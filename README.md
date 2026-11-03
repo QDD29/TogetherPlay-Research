@@ -1,1 +1,43 @@
-# TogetherPlay-Research
+# TogetherPlay Research｜一起玩什么
+
+面向 **Steam 游戏—玩伴—推荐动作联合推荐** 的课程研究材料归档。
+
+> **归档状态（2026-11-03）**：已提交文字交付说明、SHA256清单和现存实验文档。**大体积ZIP、模型权重和PDF尚未通过GitHub上传**；在仓库的 Releases 页面看到实际附件之前，不能视作归档完成。
+
+## 研究任务
+
+从真实 Steam 用户—游戏拥有关系和真实好友图生成合法候选，学习个人兴趣；通过模拟器构造现实中不可直接观测的邀请接受、共同参与与活动体验，联合选择 **(玩家, 玩伴, 游戏, 推荐动作)**，并考虑预算、冲突和个人回退。
+
+真实好友不代表真实共同开局；报告中的模拟效用也不代表真实用户满意度。
+
+## 文件与来源
+
+- [现存材料交付说明](docs/现存材料交付说明.md) — 六个分类包的来源、内容与缺口。
+- [六个包的SHA256](manifests/TogetherPlay_SHA256SUMS.txt) — 文件完整性校验标准。
+- [密集好友数据集说明](docs/密集好友数据集说明.md) — 构造口径与数据特征。
+- [密集好友单种子实验](experiments/dense_single_seed/README_zh.md) — 历史实验的使用范围。
+- [方法定义](experiments/dense_single_seed/METHODS_zh.md) — 模拟与模型边界。
+- [上传大文件的PowerShell脚本](scripts/publish_release.ps1) — **在已下载完整ZIP且安装了GitHub CLI的本机**运行。
+
+## 分类材料（需要实际上传为Release附件）
+
+| 编号 | 文件 | 大小（约） |
+|---|---|---:|
+| 00 | TogetherPlay_00_Reports_and_Code_Index.zip | 9.45 MB |
+| 01 | TogetherPlay_01_Raw_Steam_and_Provenance.zip | 177.25 MB |
+| 02 | TogetherPlay_02_Dense_Friends_Dataset.zip | 136.58 MB |
+| 03 | TogetherPlay_03_Backbone_Experiments.zip | 241.91 MB |
+| 04 | TogetherPlay_04_Early_Joint_Prototype.zip | 123.57 MB |
+| 05 | TogetherPlay_05_Later_Experiment_Records.zip | 1.77 MB |
+
+**请勿将上述大ZIP直接提交到Git历史。** 对于大文件，使用私有仓库的 GitHub Releases；本连接器只能提交UTF-8文本，不能上传Release二进制附件。
+
+## 核验与复现
+
+必须先检查 SHA256，再按照对应分支README复现。不同匿名用户命名空间不可直接合并。原始权重只从可信、经哈希核验的归档载入。
+
+## 未找到的材料
+
+2026-11-02真实好友主实验全包、后续多模拟器与密集好友单种子轮次的完整代码/权重/逐条日志、以及最新前沿增强分支的完整工程及报告**当前均未找到**。仓库中的交付说明保留此限制，避免将旧原型混作最新实验成果。
+
+*这是私有研究仓库；对外公开前还需逐项核查原始数据来源许可。*
