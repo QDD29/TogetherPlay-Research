@@ -1,0 +1,2412 @@
+{
+  "status": "PASS",
+  "repository": "QDD29/TogetherPlay-Research",
+  "branch": "cpu-rebuild-2026-11-04",
+  "commit_sha": "942396bc1e6061458c5715ad9ec6136d29814615",
+  "selected_files": 300,
+  "exact_utf8_contents_identical": 300,
+  "failures": 0,
+  "scope": "All selected small UTF-8 code/config/Markdown report/audit/result-summary files were fetched from the exact published commit and compared byte-equivalent UTF-8 strings with the exported local files. This excludes data, checkpoints, PDFs, raw candidate archives and other large artifacts.",
+  "checks": [
+    {
+      "path": "README.md",
+      "identical": true,
+      "blob_sha": "fb26156e468d79f4b21dc62e4178725943b9f97c",
+      "sha256": "4ca79f905768aa721ed1ca07a67d2f1e508f5095dae6970db2069132e7a0c020",
+      "bytes": 6549,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/README.md"
+    },
+    {
+      "path": "audit/active_data_manifest.json",
+      "identical": true,
+      "blob_sha": "11ca9cbfc05a9c9d5d99d9df9adedbea0930b1e8",
+      "sha256": "b9b4d8de9b1df9e294a2037aa47db97b8f1316fbf829c32ee41e7e3c0b6c87fd",
+      "bytes": 735,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/active_data_manifest.json"
+    },
+    {
+      "path": "audit/all_models_frozen_before_test.json",
+      "identical": true,
+      "blob_sha": "f4946833aad3ac0fc670d015f1762afb5f1c8e77",
+      "sha256": "08cace1d67a4cfe0c6ca8f5e0af3b5cbb28e02cba7c76884a12753522dbca0b3",
+      "bytes": 1734,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/all_models_frozen_before_test.json"
+    },
+    {
+      "path": "audit/attachment_archives.json",
+      "identical": true,
+      "blob_sha": "6953e23f72ace22800c1c98a45987be66a82a784",
+      "sha256": "e3f76ceced9d732c18141f8d6c4516fc652deeeecad778429a2029734be8b9dc",
+      "bytes": 1626,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/attachment_archives.json"
+    },
+    {
+      "path": "audit/backbone_run.json",
+      "identical": true,
+      "blob_sha": "6b819b09e4c3ca94904847d320952430aa2a3937",
+      "sha256": "2ef3076e8d98eeba17b5098ad45b14faf4f628e8bf5edc90943c2d0dc7e3de28",
+      "bytes": 1372,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/backbone_run.json"
+    },
+    {
+      "path": "audit/backbone_selection_frozen.json",
+      "identical": true,
+      "blob_sha": "337f7fe9946cc28154481e406fe569659c5e5ddf",
+      "sha256": "a23e167d40dd3aba8f146e2a11db05ba672e6a6dd562e024ba4de8a90f04669d",
+      "bytes": 1010,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/backbone_selection_frozen.json"
+    },
+    {
+      "path": "audit/branch_diversity.json",
+      "identical": true,
+      "blob_sha": "7547f79631b451b0bcd8d0b141c75c42bf2d73b4",
+      "sha256": "44cc6d044b35616a858668c570d7fe1b740ece9032ef5a5713dfdec23d35ef2b",
+      "bytes": 986,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/branch_diversity.json"
+    },
+    {
+      "path": "audit/constant_guard_application.json",
+      "identical": true,
+      "blob_sha": "dd8c22951d37a57eee609d045efbea60b09c327f",
+      "sha256": "fa007ef9bc6352f009a881f349eb9c7200708902616e90de21ebccd75c7d914a",
+      "bytes": 55247,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/constant_guard_application.json"
+    },
+    {
+      "path": "audit/constant_guard_evaluation.json",
+      "identical": true,
+      "blob_sha": "0e2a68ab3cf8f65cf63e1985aba4dcf32fd3685d",
+      "sha256": "7fe4ea24ea3eeb074e2422b45b1def251f6bace098d804d890b5c7479a1f5022",
+      "bytes": 1540,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/constant_guard_evaluation.json"
+    },
+    {
+      "path": "audit/constant_guard_performance_execution.json",
+      "identical": true,
+      "blob_sha": "f7331a49f518ace708cb03cc45598c1b82a6efb8",
+      "sha256": "0da3628e9082dd91ac63aa1fb1ec8e30451cd3a66fa9624528a70e5d1bbcbd1c",
+      "bytes": 1178,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/constant_guard_performance_execution.json"
+    },
+    {
+      "path": "audit/constant_guard_performance_plan.json",
+      "identical": true,
+      "blob_sha": "ce7a80206469dcf5bf525ae382d16615053ac0fd",
+      "sha256": "07e991561cc8aa9f180851a677825cc4e1f53a2b204b44bc3c788c664bd6362a",
+      "bytes": 1818,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/constant_guard_performance_plan.json"
+    },
+    {
+      "path": "audit/constant_guard_performance_verification.json",
+      "identical": true,
+      "blob_sha": "4024818b46473ce7b47cf089357304c8ae69e779",
+      "sha256": "fb1bab8038b1d90b7dd58fdaa35c421ef84489691124ab0191d184bd4b822f09",
+      "bytes": 333,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/constant_guard_performance_verification.json"
+    },
+    {
+      "path": "audit/constant_guard_protocol.json",
+      "identical": true,
+      "blob_sha": "6108c90f235dd8c12ca3eb3e099f46fb4ee8ab60",
+      "sha256": "8b2d1b2626e63c522bfe5f61702b726e872106cbdb46db4a1aa8406d6893f2d0",
+      "bytes": 207940,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/constant_guard_protocol.json"
+    },
+    {
+      "path": "audit/constant_guard_replay.json",
+      "identical": true,
+      "blob_sha": "ad991c107ed201b47878e15256bc8fbee7f6b981",
+      "sha256": "53a7ef96f2c9fcbfbee7e9b752694ef2b1b7084f0e506232d5ee5204ccd501ef",
+      "bytes": 4807,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/constant_guard_replay.json"
+    },
+    {
+      "path": "audit/constant_guard_tests.json",
+      "identical": true,
+      "blob_sha": "703bb9de07c80789b54308e0c0c1c6183ee095da",
+      "sha256": "3ca6ac452cb2210d2180a872464374eeba2eb58a8ca20342e35625666dce6836",
+      "bytes": 295,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/constant_guard_tests.json"
+    },
+    {
+      "path": "audit/constant_guard_verification.json",
+      "identical": true,
+      "blob_sha": "2af06bbad318097fed2a2a9f938e9c6acefe021f",
+      "sha256": "bb88f8db161364a2f82a137f28f37a2e3c7a66b2b5bb190808910fbadf8ff823",
+      "bytes": 60106,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/constant_guard_verification.json"
+    },
+    {
+      "path": "audit/data_files.csv",
+      "identical": true,
+      "blob_sha": "cd72c1167b18301c7cfccf965a0f0a75cbad6d96",
+      "sha256": "ad1ca134801a16dadfa9570a5c51e0da28e3353e048db188391dc02a4337248c",
+      "bytes": 7395,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/data_files.csv"
+    },
+    {
+      "path": "audit/data_restore.json",
+      "identical": true,
+      "blob_sha": "9ec99afa534c1c379ad5025c4a63c9ea0659b038",
+      "sha256": "244a0d08c302e24359373b0dbd456ab57271cdcd4beaa5a13915f72e01dc87bb",
+      "bytes": 6802,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/data_restore.json"
+    },
+    {
+      "path": "audit/debug/history_audit_initial_lookup_failure.json",
+      "identical": true,
+      "blob_sha": "806a66085ac8619e19d8194c305c1b6cf6afa2ee",
+      "sha256": "56b6c675d5880fb5eee8dcb046590e13acd59c7257f87672b801413b7613fba9",
+      "bytes": 4411,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/debug/history_audit_initial_lookup_failure.json"
+    },
+    {
+      "path": "audit/development/all_models_frozen_before_fixed_width_controls.json",
+      "identical": true,
+      "blob_sha": "873f5e6abb97918f7d9431eeb6a90df439368472",
+      "sha256": "63576d4fbd61039e5fc294533adac2603b251c510b8430e9eebd6ee87790ae7a",
+      "bytes": 972,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/development/all_models_frozen_before_fixed_width_controls.json"
+    },
+    {
+      "path": "audit/development/constant_guard_verification_initial_failure.json",
+      "identical": true,
+      "blob_sha": "7450bff2f0a8896ccf61d2758fc021c63dd13b46",
+      "sha256": "871aaa2c55fbde4b154dc9dc7de9bad5965e816afdcc1d989c9055816e20407b",
+      "bytes": 34085,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/development/constant_guard_verification_initial_failure.json"
+    },
+    {
+      "path": "audit/development/distribution_shift_diagnostic_source.py",
+      "identical": true,
+      "blob_sha": "7ce8fa70967b49e432a89562638c697815e4c81c",
+      "sha256": "8058c2f7fc102f6008232672f1912a91a0c2e265d90d5f5c6512ffffdaa05964",
+      "bytes": 20471,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/development/distribution_shift_diagnostic_source.py"
+    },
+    {
+      "path": "audit/development/guard_verifier_csv_parser_repair.json",
+      "identical": true,
+      "blob_sha": "e24698e865e7df698b2c0eaf4ae8374c0cd3301b",
+      "sha256": "7a58fd679b0a457bd7309d4a059e08557a15e4aba165da4207c65643073e3a30",
+      "bytes": 2460,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/development/guard_verifier_csv_parser_repair.json"
+    },
+    {
+      "path": "audit/development/independent_verification_initial_failure.json",
+      "identical": true,
+      "blob_sha": "a589245636f6d4da9dc0979d2802a46eb7d4f573",
+      "sha256": "daa54da4dbd71a20c1add567ed50420ff13940e000f0908b58b8eb876fc2e51e",
+      "bytes": 3144,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/development/independent_verification_initial_failure.json"
+    },
+    {
+      "path": "audit/development/selection_coordination_before_fixed_width_controls.json",
+      "identical": true,
+      "blob_sha": "2fb98ad7ba7cd92ea3223c6d67b485393bc52961",
+      "sha256": "431b8013d37ee14c8fbf35005b7cfeed80706d1426fa8bc1da1d8e8bae3dd82c",
+      "bytes": 27830,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/development/selection_coordination_before_fixed_width_controls.json"
+    },
+    {
+      "path": "audit/development/verify_constant_guard_initial.py",
+      "identical": true,
+      "blob_sha": "069b5723bbacc7ad25c941ef0d53f8540dfd2131",
+      "sha256": "5e02e0395777e4c1851e45d86d312831f82b0c76cb406734c31a440d3a42303c",
+      "bytes": 33732,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/development/verify_constant_guard_initial.py"
+    },
+    {
+      "path": "audit/diagnostic_source_preservation.json",
+      "identical": true,
+      "blob_sha": "c51e0377386c6830755ed9688c49ef7fa9e08e39",
+      "sha256": "03f16ad3185449bc83c75994f2cb0c84bc18cea2af6269b56e00b2c5ae78cb41",
+      "bytes": 600,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/diagnostic_source_preservation.json"
+    },
+    {
+      "path": "audit/distribution_shift_diagnostic.json",
+      "identical": true,
+      "blob_sha": "537abaecb7f8038fbbc983978ef47c9c33c1275c",
+      "sha256": "e934e412c7d8dccb7a70e63ec9ea680c559746c412404228b5a5f11b104906af",
+      "bytes": 222280,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/distribution_shift_diagnostic.json"
+    },
+    {
+      "path": "audit/environment.json",
+      "identical": true,
+      "blob_sha": "bb4db3ad7c49380e471f159a829289a152591636",
+      "sha256": "0db478a5c556a1efeb8ab920924e5de97918b078b18e623792e8634409780619",
+      "bytes": 362,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/environment.json"
+    },
+    {
+      "path": "audit/evaluation_complete.json",
+      "identical": true,
+      "blob_sha": "a04b84af4040c92a1c92f8c9b041b5d3251eca22",
+      "sha256": "3674c9b84ca342d7ca98d0a90af2af94ff9678fab42ca30975ca97404a87339c",
+      "bytes": 507,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/evaluation_complete.json"
+    },
+    {
+      "path": "audit/factorized_performance_verification.json",
+      "identical": true,
+      "blob_sha": "44708a6fa8e1f2ff8830c2a337281ab3b1144ca9",
+      "sha256": "de7d7143058b705246bd05482078c577fdeaae335c7b41b61e52a5bcb21a9dd9",
+      "bytes": 318,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/factorized_performance_verification.json"
+    },
+    {
+      "path": "audit/feature_lineage.json",
+      "identical": true,
+      "blob_sha": "50b0b5c94150e6eedba7e513455b419906132d68",
+      "sha256": "768b1492a596fdee68e8aa23e8b89e5359fac236eb11a6b8fc273100d68d76b8",
+      "bytes": 364,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/feature_lineage.json"
+    },
+    {
+      "path": "audit/final_public_unit_tests.json",
+      "identical": true,
+      "blob_sha": "6e075f3353bf6786dec90be143ca733d6b2b41db",
+      "sha256": "135adeb194200d938d0f5b90edcc5477cea94cc4cf668c733b98ecb4b54834fa",
+      "bytes": 907,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/final_public_unit_tests.json"
+    },
+    {
+      "path": "audit/fresh_directory_restore.json",
+      "identical": true,
+      "blob_sha": "8e7c143fbeb27ce34492f2048a5a9c0be1238e67",
+      "sha256": "cbd4bef439202c7aed9f26c36a5b4a89b156a0324b3702d6462fcc78917d4187",
+      "bytes": 6652,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/fresh_directory_restore.json"
+    },
+    {
+      "path": "audit/frozen_configuration_refit.json",
+      "identical": true,
+      "blob_sha": "673b3dc69f09cadca4b54e85da373d15a79bb2fd",
+      "sha256": "c266924744313c0dab49f28e5319014c1656c28b92cd6715f6b01229d7112625",
+      "bytes": 327,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/frozen_configuration_refit.json"
+    },
+    {
+      "path": "audit/github_browser_release_check.json",
+      "identical": true,
+      "blob_sha": "a89d7171c4ce01b8f09d7218f646613b5591faf0",
+      "sha256": "703468fd8dbfbb4b811e57029159f9b1114b184163a41e6ed66bd808aaadd81f",
+      "bytes": 720,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/github_browser_release_check.json"
+    },
+    {
+      "path": "audit/github_checkpoint.json",
+      "identical": true,
+      "blob_sha": "6cf7392fcee636c3e0dd70ab7bf515e5feb2d4ee",
+      "sha256": "ed82b22caed6398e405476b4fb2c1403623138959d588db1e6e487bbdb22c54a",
+      "bytes": 1542,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/github_checkpoint.json"
+    },
+    {
+      "path": "audit/guard_from_frozen_refit.json",
+      "identical": true,
+      "blob_sha": "f39dccbc56bed24547a0df44d7c9cec51f7d2dba",
+      "sha256": "492edf4026338b600e269d4cb9541e278a79d01739466f2cc0300f88dc4a0b3c",
+      "bytes": 4305,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/guard_from_frozen_refit.json"
+    },
+    {
+      "path": "audit/guard_independent_paired_contrasts.csv",
+      "identical": true,
+      "blob_sha": "59b0106d49d6d945443908a4e1607248e24d8459",
+      "sha256": "5bd4a535b0ddd6455301399b3ec38264bd91d9ff48f079ead7fb91d45624f216",
+      "bytes": 16830,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/guard_independent_paired_contrasts.csv"
+    },
+    {
+      "path": "audit/guard_independent_prediction_metrics.csv",
+      "identical": true,
+      "blob_sha": "69a47ffb5838628cf314c3df3099ba954bd9f333",
+      "sha256": "21ca6c7110f87195d617a0de84280697211b23b6d5c6447d0ddd3e911aa21304",
+      "bytes": 8529,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/guard_independent_prediction_metrics.csv"
+    },
+    {
+      "path": "audit/guard_verifier_repair_resolution.json",
+      "identical": true,
+      "blob_sha": "c386116c61722f74ac4c13f1022b68524dd8cd59",
+      "sha256": "8c89418f605a77144c56f8c7df681c78ebb98e4f43a44d9cc84c76c54da67b44",
+      "bytes": 785,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/guard_verifier_repair_resolution.json"
+    },
+    {
+      "path": "audit/historical_backbone_checkpoint_replay.json",
+      "identical": true,
+      "blob_sha": "f073795b7dc8bc1584762847a03f2e5087525323",
+      "sha256": "b1a50d0b25f04d12b6dc5b380dbde6de022506e8c78b13a11c4c89d463a20951",
+      "bytes": 3010,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/historical_backbone_checkpoint_replay.json"
+    },
+    {
+      "path": "audit/historical_backbone_independent.json",
+      "identical": true,
+      "blob_sha": "2e4f1d356933c937639b788b07ec4b06d2788000",
+      "sha256": "1e397630d08d29939d8006f7153fc0b39c5717820426bba743d0edf8ba042c11",
+      "bytes": 650,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/historical_backbone_independent.json"
+    },
+    {
+      "path": "audit/historical_backbone_independent_rows.csv",
+      "identical": true,
+      "blob_sha": "02280e1c47886e7f8c3092ac40a3eab9dd2deae5",
+      "sha256": "9b0755ec6bf0ed3380d2f552f5cc9824d0f8cb0e7b7541f1165e43476e95d1bb",
+      "bytes": 24022,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/historical_backbone_independent_rows.csv"
+    },
+    {
+      "path": "audit/historical_dense_protocol.json",
+      "identical": true,
+      "blob_sha": "4691a27892cda223db27d84a8b897a324dce38e2",
+      "sha256": "800e0f3da00dbfce6755b1fab403e7be18e21f3a6e1402b51724124d334d0be5",
+      "bytes": 2975,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/historical_dense_protocol.json"
+    },
+    {
+      "path": "audit/historical_dense_summary_check.json",
+      "identical": true,
+      "blob_sha": "83384c7ba19a6b040f9c3d5276838595cc6adedf",
+      "sha256": "a084c443d37226761ed88aafc042f5a30bb5daf55643b643822512279fc2f22c",
+      "bytes": 1683,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/historical_dense_summary_check.json"
+    },
+    {
+      "path": "audit/historical_early_checkpoint_replay.json",
+      "identical": true,
+      "blob_sha": "ed35dc4dd18fafe9deac86255c985ccbfa57278e",
+      "sha256": "8d25e51f1271e14267562515099bab40e079d43e72c2859f4c13f43c58c5e25a",
+      "bytes": 1503,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/historical_early_checkpoint_replay.json"
+    },
+    {
+      "path": "audit/historical_early_independent.json",
+      "identical": true,
+      "blob_sha": "f622c29c27df377f6b46802aa25a052c6f2f0aa1",
+      "sha256": "8b12c8d10dce190409715b6d956cc59ca5e8cb5d494ab1014ff4111e12410709",
+      "bytes": 640,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/historical_early_independent.json"
+    },
+    {
+      "path": "audit/historical_early_independent_rows.csv",
+      "identical": true,
+      "blob_sha": "da0e6d489e9888202c77e7bb7c70f04f3d25b2eb",
+      "sha256": "4fdade2721f738592d935c88f3ad1a915a830a33dfc059c3dc9e46bd18b8134d",
+      "bytes": 65172,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/historical_early_independent_rows.csv"
+    },
+    {
+      "path": "audit/historical_pdf_text.txt",
+      "identical": true,
+      "blob_sha": "3d5f8bc36c6593d96a4edc54b6d10149805c349d",
+      "sha256": "f4ded86ea118ed83481f7eba67fe3e6cd4744e7cf28c7df76977449042c8a444",
+      "bytes": 45165,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/historical_pdf_text.txt"
+    },
+    {
+      "path": "audit/history_files.csv",
+      "identical": true,
+      "blob_sha": "95f14bafbfe0a00b7a755eacb7c049cdc30a9b3e",
+      "sha256": "ad786194db07269d66d5e92e5a6c0a255bbbb274d453a6485e495ab1eccf3e1e",
+      "bytes": 164318,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/history_files.csv"
+    },
+    {
+      "path": "audit/history_independent_summary.json",
+      "identical": true,
+      "blob_sha": "f70a1fb7a32d190dc035387329b1a320026dbf03",
+      "sha256": "97b629c686fb84b8471ac81de8863a6527c28608b2bfb6f80f74962d332013c9",
+      "bytes": 3621,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/history_independent_summary.json"
+    },
+    {
+      "path": "audit/history_inventory.json",
+      "identical": true,
+      "blob_sha": "2eddc7a2ee04d09e6d36d2591c0d0df88b865972",
+      "sha256": "085a35e833e170294975800ac4fb48f18cbb67606447b00aa8c48c20c07d3875",
+      "bytes": 2622,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/history_inventory.json"
+    },
+    {
+      "path": "audit/independent_main_comparison.csv",
+      "identical": true,
+      "blob_sha": "62ffe4ff013f11a9b9b760abc26ba4854893cfda",
+      "sha256": "1391c177a514badb88f19e3cbb4c8ac0dff6240fdd1fddb4db2070c0043f0ea7",
+      "bytes": 12804,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/independent_main_comparison.csv"
+    },
+    {
+      "path": "audit/independent_prediction_metrics.csv",
+      "identical": true,
+      "blob_sha": "697fe99c743f9570aca2debd9ee499ea49ced5a9",
+      "sha256": "8040dc05fa5e867d4df1c286ee06cfb74a732c7405c7f5f33d452781dee0a2f8",
+      "bytes": 5309,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/independent_prediction_metrics.csv"
+    },
+    {
+      "path": "audit/joint_protocol_before_training.json",
+      "identical": true,
+      "blob_sha": "3645a1fd15d76602dded631e1582422aaf40ac04",
+      "sha256": "7e79ccd4a73b67f54fb80aca0e3671e26bdcf6fbb450dd49613639566ebafddb",
+      "bytes": 2521,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/joint_protocol_before_training.json"
+    },
+    {
+      "path": "audit/model_functional_tests.json",
+      "identical": true,
+      "blob_sha": "ca52405a1f9761d209c541326bbdd4b25ceb6e94",
+      "sha256": "7c029317e15a3f2245009fa99d81b76b095f4a78c504f274da15be453498c93e",
+      "bytes": 278,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/model_functional_tests.json"
+    },
+    {
+      "path": "audit/new_backbone_independent.json",
+      "identical": true,
+      "blob_sha": "b1066f57043877f8a5191f2e47702d77038b9733",
+      "sha256": "29568b73111942468ac59f0bc98abb26da03f971897954e4d6ab0cef5311ba9d",
+      "bytes": 1390,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/new_backbone_independent.json"
+    },
+    {
+      "path": "audit/new_backbone_independent_metrics.csv",
+      "identical": true,
+      "blob_sha": "743d36f76f4a8914b2023449d8069ffa9e892848",
+      "sha256": "22d668b3ca33c65b2d1430781e5526a89f11233ddd4bd3739224ab94fba3fd0d",
+      "bytes": 372,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/new_backbone_independent_metrics.csv"
+    },
+    {
+      "path": "audit/new_checkpoint_replay.json",
+      "identical": true,
+      "blob_sha": "ffc01cacaf426d40556f113ca86a476c76121162",
+      "sha256": "ddde1e6549162af32920bf05fd90f5802db07359af36553747336fe928eca771",
+      "bytes": 8611,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/new_checkpoint_replay.json"
+    },
+    {
+      "path": "audit/new_market_independent_verification.json",
+      "identical": true,
+      "blob_sha": "762fc1327abdaaef08060d7f4cc0a73b62c4a034",
+      "sha256": "e5473efdc5d3f2ca4b1c29370642fd2e2176f46458b66d07596c3f60ddedab85",
+      "bytes": 1075,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/new_market_independent_verification.json"
+    },
+    {
+      "path": "audit/new_model_replay.json",
+      "identical": true,
+      "blob_sha": "7e4052b93159212fc0756ad1f2bbf5c4a6fe7cee",
+      "sha256": "d2a52c15b79ebfe37bef162d31e66db1500e1da607e2f6b457590e6f039367df",
+      "bytes": 6744,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/new_model_replay.json"
+    },
+    {
+      "path": "audit/new_run_verification.json",
+      "identical": true,
+      "blob_sha": "5d6ac27ebb3a4c368b30f8b6bf655f60c1cc2a81",
+      "sha256": "56971c5e89c233d99a4c1c9ca726e5dcffcb626f34202e3ff7d04adc2f2b8c38",
+      "bytes": 13949,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/new_run_verification.json"
+    },
+    {
+      "path": "audit/new_run_verification_backbone.json",
+      "identical": true,
+      "blob_sha": "90ec380fff3e91fa2a45d2f0ea9768e2c37330ed",
+      "sha256": "34e9d2b821c112e3696b5cca40cf334cad74ed6c942a5f94d92add6ab0e9a677",
+      "bytes": 1683,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/new_run_verification_backbone.json"
+    },
+    {
+      "path": "audit/new_run_verification_controls.json",
+      "identical": true,
+      "blob_sha": "b1fe3ea6aac6459e5187937ae0eda8c064a093d1",
+      "sha256": "4df4b8a466552c75d58db7488b7caaab7abc05ffae1214e5f592bd65c16ec9f3",
+      "bytes": 770,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/new_run_verification_controls.json"
+    },
+    {
+      "path": "audit/new_run_verification_protocol.json",
+      "identical": true,
+      "blob_sha": "400dfbce4a4e06ade1715c7d31ce48f05961734c",
+      "sha256": "3190ae67d1ec36bb2581193e3b7bcc046d003b98de6f439094185ea342606210",
+      "bytes": 755,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/new_run_verification_protocol.json"
+    },
+    {
+      "path": "audit/new_training_log_verification.json",
+      "identical": true,
+      "blob_sha": "5a0d024acbb3fa7bdbbea1ae0778b4cff9a27403",
+      "sha256": "fe05a738c52b0b361fd042053ccfd9883a15dc02c887498a844c9acedd2908bf",
+      "bytes": 1169,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/new_training_log_verification.json"
+    },
+    {
+      "path": "audit/pdf_contact_sheets.json",
+      "identical": true,
+      "blob_sha": "756b526591f9b2baea95d5e9551118e0928e9b0b",
+      "sha256": "0e5a973c92ff9ab17828080b65e64949202b0af9071a678aab780a7effd20fcd",
+      "bytes": 7490,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/pdf_contact_sheets.json"
+    },
+    {
+      "path": "audit/pdf_guide_acceptance_visual_review.json",
+      "identical": true,
+      "blob_sha": "7d59ce66b661adc372985f5705224049f426108c",
+      "sha256": "c43e1b2782f7ab2548d4d5c130a75dadf6eec93dd10c8ace2bd1324097da7564",
+      "bytes": 10510,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/pdf_guide_acceptance_visual_review.json"
+    },
+    {
+      "path": "audit/pdf_history_frontier_visual_review.json",
+      "identical": true,
+      "blob_sha": "5724c03f70f31a4dcef0867bd83037052293e374",
+      "sha256": "4f294e3106735549914dabb08cb3563dbc3a1c201deb6324be85f094f752fe9a",
+      "bytes": 6617,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/pdf_history_frontier_visual_review.json"
+    },
+    {
+      "path": "audit/pdf_layout_generation.json",
+      "identical": true,
+      "blob_sha": "a351622972687159aaeb398b747bcef5be067d74",
+      "sha256": "39453bb74274ca26ab60927c95c98b9bd9289beadcfd9d378de4ecea57dc4807",
+      "bytes": 7375,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/pdf_layout_generation.json"
+    },
+    {
+      "path": "audit/pdf_render_initial_failure.json",
+      "identical": true,
+      "blob_sha": "277298634e4fca9ce1cc08816c4a9e4b3f32a556",
+      "sha256": "a88b769d4190fbb4d699ce1141035239407888c1afda35699bbeca4a6d562d55",
+      "bytes": 453,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/pdf_render_initial_failure.json"
+    },
+    {
+      "path": "audit/pdf_root_visual_spotcheck.json",
+      "identical": true,
+      "blob_sha": "97dbd53dc198064a0a57f75505f09dbc9f9a0b0f",
+      "sha256": "cf06fd0f0c0ad598006e07bcf6ad9d1d9fbf078c845d265298df1cfb84a45234",
+      "bytes": 1367,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/pdf_root_visual_spotcheck.json"
+    },
+    {
+      "path": "audit/pdf_stale_page_cleanup.json",
+      "identical": true,
+      "blob_sha": "76ba8100a579ce42adebd99d64c4c348bb496b82",
+      "sha256": "03d6c3237da70eb9bb809046b2eb531bf206f5c0cb3e25e60a4c417ece5f67f4",
+      "bytes": 496,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/pdf_stale_page_cleanup.json"
+    },
+    {
+      "path": "audit/pdf_technical_visual_review.json",
+      "identical": true,
+      "blob_sha": "817556be43acb771c0d4bbdd84f1701f05e7b21a",
+      "sha256": "3466f57a63728a3bbe46935adafc827e033f220736da962821187874f7da1bd5",
+      "bytes": 2588,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/pdf_technical_visual_review.json"
+    },
+    {
+      "path": "audit/pdf_visual_qa.json",
+      "identical": true,
+      "blob_sha": "440e4e9c1fbd4157d7bea90ab9b21c172ab97074",
+      "sha256": "32500fcdf1495c2a5354844d5d98df3c84dc2928f35825e6c1cd974e33e79a7e",
+      "bytes": 17807,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/pdf_visual_qa.json"
+    },
+    {
+      "path": "audit/pre_test_fixed_width_ablation.json",
+      "identical": true,
+      "blob_sha": "89b9399ac801e2be106138f39dc44fd27e382a72",
+      "sha256": "80cb5aa9cec4dfeebc0c1e418e8c393ee9587deb6066d1a0decc3f4be3f691f5",
+      "bytes": 455,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/pre_test_fixed_width_ablation.json"
+    },
+    {
+      "path": "audit/protocol_review_repairs.json",
+      "identical": true,
+      "blob_sha": "ba5b8e121e4ca9f903f0a869e57513144d606615",
+      "sha256": "4835e74dba0b8026d8700038cd7829dc63f24d381f468e7cde73807eb58422b9",
+      "bytes": 3221,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/protocol_review_repairs.json"
+    },
+    {
+      "path": "audit/protocol_tests.json",
+      "identical": true,
+      "blob_sha": "60cf7d0e80b7a062aa55ce6856fcc28c895ee24e",
+      "sha256": "30dff7fa527f61dd48c881eae0d00669d9b64d2ff2c27bfa98d907ce3bb8cb4f",
+      "bytes": 551,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/protocol_tests.json"
+    },
+    {
+      "path": "audit/release_runtime_consistency.json",
+      "identical": true,
+      "blob_sha": "b79a5551abdd9dc4aa74045681ac392f54c8c43c",
+      "sha256": "3cdee578595895ce3343fcff6cdb7f707955ce60f8ea683d4ee51c065d184b6a",
+      "bytes": 592,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/release_runtime_consistency.json"
+    },
+    {
+      "path": "audit/report_content_verification.json",
+      "identical": true,
+      "blob_sha": "4e901fe0ea83c8a30166e06962aac6bbb63494a0",
+      "sha256": "0391f1d854ea534be658fab36e4245963e53d3a0dcc66a1dfd62b57cc88177a0",
+      "bytes": 1049,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/report_content_verification.json"
+    },
+    {
+      "path": "audit/restore_evidence/new_model_replay.json",
+      "identical": true,
+      "blob_sha": "525d55531373303dfef2001e49075d8063726782",
+      "sha256": "101dfa74fb7ed40a025e960acf9c414cbbd07f05f05b3787cd47c9479592a3f4",
+      "bytes": 6754,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/restore_evidence/new_model_replay.json"
+    },
+    {
+      "path": "audit/restore_evidence/new_run_verification.json",
+      "identical": true,
+      "blob_sha": "91627ffd6a116e115e70c76e7a67ca725a74b6bd",
+      "sha256": "c08956580502205b6cc0e1a2e6a3288a0f97fef0656da288b8f5fbe1fcd15d65",
+      "bytes": 13949,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/restore_evidence/new_run_verification.json"
+    },
+    {
+      "path": "audit/selection_complement.json",
+      "identical": true,
+      "blob_sha": "3ee2abfe244173eed5f548d9e865063592ffd815",
+      "sha256": "d53d500055b596ee60022ab90e8414aa92db9d613ead5f425ffb8084a713687f",
+      "bytes": 12911,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/selection_complement.json"
+    },
+    {
+      "path": "audit/selection_conflict.json",
+      "identical": true,
+      "blob_sha": "10db1506b504a5f12f0fd95f3ab0de0253b5afbe",
+      "sha256": "ad00d0390551be32f30091280753b3e88d82cdf25546e2e38c41b7b71cbd30ad",
+      "bytes": 12893,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/selection_conflict.json"
+    },
+    {
+      "path": "audit/selection_coordination.json",
+      "identical": true,
+      "blob_sha": "fae6c4ce84297bde3f2413698ec6dd6db44bc35e",
+      "sha256": "d279e405cf92c0ab1a4b918fb3630073cf2a44fc82ac4839c8a5d81a1f2ad16e",
+      "bytes": 35341,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/selection_coordination.json"
+    },
+    {
+      "path": "audit/selection_fixed.json",
+      "identical": true,
+      "blob_sha": "fd649f16381da8308b4faa2cda7fc9f2b7bbdf36",
+      "sha256": "6ab378a2fcff864cd2c0eb394f35a7633613f33b36be5371118340f0e9d84444",
+      "bytes": 12872,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/selection_fixed.json"
+    },
+    {
+      "path": "audit/selection_null.json",
+      "identical": true,
+      "blob_sha": "d18280035b32478d3886c8de79702cbe681fe534",
+      "sha256": "635e03cad7e4f5038406b47d026ff87e3525bf4ccc4aa5f5cfbf404bb26e78be",
+      "bytes": 12870,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/selection_null.json"
+    },
+    {
+      "path": "audit/selection_similarity.json",
+      "identical": true,
+      "blob_sha": "e01ee8ce5f468f180048a35ecc8d0e87efb5ab46",
+      "sha256": "dc061eb3befdc0fca03357c88b5c3017839d95e3b634ced5bb5a9e12038d8f91",
+      "bytes": 12903,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/selection_similarity.json"
+    },
+    {
+      "path": "audit/selection_skill.json",
+      "identical": true,
+      "blob_sha": "ea755602e9277423d13ee4a3cae51487164573cf",
+      "sha256": "8ad0f5fa70f2f07c665c2debb79003f6db9fbc4b3322ebc367385db61fe02972",
+      "bytes": 12872,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/selection_skill.json"
+    },
+    {
+      "path": "audit/selection_threshold.json",
+      "identical": true,
+      "blob_sha": "288f0d92c7faba17f53c42933ac5c1fcba4b0cc9",
+      "sha256": "00544ef90359dda5147b0996ea38cac44030d8bfb0d8a6164890419fbd1299a9",
+      "bytes": 12889,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/selection_threshold.json"
+    },
+    {
+      "path": "audit/simulation_visibility.json",
+      "identical": true,
+      "blob_sha": "f8683178efed28dbc19baba20e14a2d5a2f24197",
+      "sha256": "8dc6756914abb0638d958d01472979bfecd78694445300e5e9a165f033577b82",
+      "bytes": 1024,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/simulation_visibility.json"
+    },
+    {
+      "path": "audit/strict_additive_control.json",
+      "identical": true,
+      "blob_sha": "2b790de185440a057d5147ce1c758c75182cec28",
+      "sha256": "5470835a88974748f0260ffff32a713ddfc72d927af8a9189182f7f43408124f",
+      "bytes": 593,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/strict_additive_control.json"
+    },
+    {
+      "path": "audit/strict_additive_control_markets.csv",
+      "identical": true,
+      "blob_sha": "7b70d110dead2cb80c6c3a0b0cd778782adccf3f",
+      "sha256": "6581ab3bda574d42993b3d5a886decd2a11a7134d54a6e00e5f32c0132a45bf8",
+      "bytes": 1657,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/strict_additive_control_markets.csv"
+    },
+    {
+      "path": "audit/technical_report_sources.json",
+      "identical": true,
+      "blob_sha": "47bad7ba022849532c160920f7d41032d994705c",
+      "sha256": "f794aff3e9df827a42df3dfa121cd85e4d14428b65dd844a06ef07aea8e712ca",
+      "bytes": 8343,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/technical_report_sources.json"
+    },
+    {
+      "path": "audit/test_market_partner_coverage.csv",
+      "identical": true,
+      "blob_sha": "014c7a1b4b8308b19c9f783b3fcce835c94ba58a",
+      "sha256": "c9ed6dd6f127e38c4694e139706600b479a6efff25b822e575efa3ad50ed3740",
+      "bytes": 27288,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/audit/test_market_partner_coverage.csv"
+    },
+    {
+      "path": "configs/USER_TASK_zh.txt",
+      "identical": true,
+      "blob_sha": "ac1b395adedd4d8cd5139de7773ea85fcfe9fca5",
+      "sha256": "491af31a3e8fd1fceb81aa3416db987d705f850e9e8bf46020cc865bb9a4ebe4",
+      "bytes": 28600,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/configs/USER_TASK_zh.txt"
+    },
+    {
+      "path": "configs/cpu_rebuild.json",
+      "identical": true,
+      "blob_sha": "2071ed4f21d5354a2f946fd15fdf0e0d9eeb096c",
+      "sha256": "3df37f612f388cf14603774777eb409957504663eef753dd612b80f1350886c7",
+      "bytes": 1594,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/configs/cpu_rebuild.json"
+    },
+    {
+      "path": "historical_reference/README.md",
+      "identical": true,
+      "blob_sha": "c2ee9be9c5792cf76c17814bc6ce79e93c4bb597",
+      "sha256": "cef7e76d593b483b2a13c1aca2665c5fe322b6ad409cbbf23063dab5f4df4a8a",
+      "bytes": 456,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/README.md"
+    },
+    {
+      "path": "historical_reference/backbone/README_zh.md",
+      "identical": true,
+      "blob_sha": "e7daffa7adfdeb6b62a1cf7cb8d40edc8668dece",
+      "sha256": "c78955974f7162e9c84cf9905c391671f5916f4ba964078c00c5b8764a27c308",
+      "bytes": 4826,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/backbone/README_zh.md"
+    },
+    {
+      "path": "historical_reference/backbone/REPORT_zh.md",
+      "identical": true,
+      "blob_sha": "1cb1e93d59281c0338dcc74e90e2a59c89c7e0f3",
+      "sha256": "9ff5da65ba957b922d49bf29f526e819e3bd54201b762924c98db23ffba3508a",
+      "bytes": 12714,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/backbone/REPORT_zh.md"
+    },
+    {
+      "path": "historical_reference/backbone/protocol.json",
+      "identical": true,
+      "blob_sha": "a24cac776283975eaf84c995a2ca09be22ba8037",
+      "sha256": "2150bc7597a76909c82d78b1955c4779840eab6e0c0c260d799cf762f448b73b",
+      "bytes": 4345,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/backbone/protocol.json"
+    },
+    {
+      "path": "historical_reference/backbone/provenance/SOURCES_AND_ADAPTATIONS.md",
+      "identical": true,
+      "blob_sha": "38af99b6b1cd45f9062ecddcd892d572dbb68371",
+      "sha256": "3d896c5b16dc68f7d3d8299e2e13bbecc036ec7b533f6a86ca49a8cb88eed578",
+      "bytes": 4765,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/backbone/provenance/SOURCES_AND_ADAPTATIONS.md"
+    },
+    {
+      "path": "historical_reference/backbone/provenance/environment.json",
+      "identical": true,
+      "blob_sha": "f34cf47836569dd10ec823de4edd226e2face05e",
+      "sha256": "63ce9f055fe64f2012d978c287aea4fbe970d5a1d0f28e348b98d87e3ff33acc",
+      "bytes": 361,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/backbone/provenance/environment.json"
+    },
+    {
+      "path": "historical_reference/backbone/requirements.txt",
+      "identical": true,
+      "blob_sha": "9b03208d736da2332c4efe0a3b10052d2fd3c0d6",
+      "sha256": "989056a73c52fc91ed3bcb0170fac2334de7789bbbf4260b729d7229739e9c08",
+      "bytes": 89,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/backbone/requirements.txt"
+    },
+    {
+      "path": "historical_reference/dense/README_zh.md",
+      "identical": true,
+      "blob_sha": "d73adbc125066f7fa3ee8e6d4ce46dc93467c1e4",
+      "sha256": "a40e28ea43edd6ac776b33a76db7c68d682efd5548ddf291ea5471bb70a0d422",
+      "bytes": 5470,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/dense/README_zh.md"
+    },
+    {
+      "path": "historical_reference/dense/audit/data_audit.json",
+      "identical": true,
+      "blob_sha": "138648a5eb2987221bf8c66e93db3e3ed01ece2a",
+      "sha256": "b48a7081afdee04b24017b8cbdf5924eef549339c71ef04c40118071a5c78fec",
+      "bytes": 367,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/dense/audit/data_audit.json"
+    },
+    {
+      "path": "historical_reference/dense/audit/final_checks_complete.json",
+      "identical": true,
+      "blob_sha": "5c2151e36e6f00c8c97c0bec2c3d7647ad78edbe",
+      "sha256": "c9112e14d602209cbc57b4570739b05113327871ccd91f86cb285973ef6b1395",
+      "bytes": 3106,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/dense/audit/final_checks_complete.json"
+    },
+    {
+      "path": "historical_reference/dense/audit/frozen_configuration_refit/verification.json",
+      "identical": true,
+      "blob_sha": "d93675e49c695189f49ae9f57c00f2c028844cb3",
+      "sha256": "349ea0d0f96250988ae74cb80caaf518879e04cf52aa73e13dd9d3ab8905702a",
+      "bytes": 812,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/dense/audit/frozen_configuration_refit/verification.json"
+    },
+    {
+      "path": "historical_reference/dense/audit/global_selection_freeze.json",
+      "identical": true,
+      "blob_sha": "dc702d17ee21345df4fb22ce80e5711b63fd1332",
+      "sha256": "16a41c430bf61715c2ff684e22b5e64e6583d5586be4c6fc9e1048d7b383e952",
+      "bytes": 4811,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/dense/audit/global_selection_freeze.json"
+    },
+    {
+      "path": "historical_reference/dense/audit/strict_additive_control.json",
+      "identical": true,
+      "blob_sha": "c694e8e9a484535bf45ef48148741a749f4b913d",
+      "sha256": "6d362ea1ca1b4ecc57790b7144e7bdf2d825fa6ca3c235b7e047fd8571a9193e",
+      "bytes": 3568,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/dense/audit/strict_additive_control.json"
+    },
+    {
+      "path": "historical_reference/dense/docs/METHODS_zh.md",
+      "identical": true,
+      "blob_sha": "1971d8275e437d3e9ae9717879c5339a220c9169",
+      "sha256": "fd40fa638ac6a18ab9b38b1425049883dc0bb276b4874e6e8f4038be8577ec1d",
+      "bytes": 10812,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/dense/docs/METHODS_zh.md"
+    },
+    {
+      "path": "historical_reference/dense/docs/PARAMETERS_zh.md",
+      "identical": true,
+      "blob_sha": "c5709999c8cb3171fbb2973c5944718b2f076c5b",
+      "sha256": "cd7885b96d5c26553427fa125dacb94e8af02ef7d99481f31dd348cea8414d38",
+      "bytes": 4528,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/dense/docs/PARAMETERS_zh.md"
+    },
+    {
+      "path": "historical_reference/dense/results/analysis/all_test_summary.csv",
+      "identical": true,
+      "blob_sha": "f6711e69274d6412cbb5ae1cca9178107f527d43",
+      "sha256": "be9ffefa6f7ed60b3f582ed358d1563399870307f8600bacf40919d67679c11c",
+      "bytes": 68687,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/dense/results/analysis/all_test_summary.csv"
+    },
+    {
+      "path": "historical_reference/dense/results/analysis/cross_world.csv",
+      "identical": true,
+      "blob_sha": "15c748b62f5361a651690ebf77b6196b3fa6dad7",
+      "sha256": "b83ff0b0b6c1f33af5332f4a6e4a954af396c199ba465ed2e44d0dfec3c8bae4",
+      "bytes": 9010,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/dense/results/analysis/cross_world.csv"
+    },
+    {
+      "path": "historical_reference/dense/results/analysis/execution_summary.json",
+      "identical": true,
+      "blob_sha": "902ecc3f74d8adde6e08577aada6c84bd2fc76cd",
+      "sha256": "11fad6da2a272abb589d50c042ee0a31965da38ab711f7c036c377249225461b",
+      "bytes": 645,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/dense/results/analysis/execution_summary.json"
+    },
+    {
+      "path": "historical_reference/dense/results/analysis/paired_contrasts.csv",
+      "identical": true,
+      "blob_sha": "88a9b5adbad56ba5111a023cda0105bc3f424020",
+      "sha256": "c084bebc0a28e65fff5ed7e72125dcc2c74648ac49014606982c55667c88111c",
+      "bytes": 23232,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/dense/results/analysis/paired_contrasts.csv"
+    },
+    {
+      "path": "historical_reference/dense/results/analysis/retraining_stress.csv",
+      "identical": true,
+      "blob_sha": "0f7104035e42c7eef11244e854a202f89ac9df3b",
+      "sha256": "37a4ed417a6f0244f86b8951f94e6238830ac83f3749385daad6451bf6947c96",
+      "bytes": 10582,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/dense/results/analysis/retraining_stress.csv"
+    },
+    {
+      "path": "historical_reference/early/README_zh.md",
+      "identical": true,
+      "blob_sha": "013e6bd515ea2a204fcf4702b367884fca9fc9fc",
+      "sha256": "3a0d22ce0c7fc1f6b94f2b5e0895a9d58540dfa2d3013eadc9da9decae22307b",
+      "bytes": 4299,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/early/README_zh.md"
+    },
+    {
+      "path": "historical_reference/early/REPORT_zh.md",
+      "identical": true,
+      "blob_sha": "d70fd71eafadb7e515298c931f574485e05107c6",
+      "sha256": "03f5cf739499b51dab4a6214391b117f64a983b2f18759c236ad314b2d218fbd",
+      "bytes": 20766,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/early/REPORT_zh.md"
+    },
+    {
+      "path": "historical_reference/early/configs/protocol.json",
+      "identical": true,
+      "blob_sha": "05e11c3960ac2f9174b787270f8d60fc8efdabe8",
+      "sha256": "55658cfd42a561920c2ef43df4678d4f2b412166193730129b239e33d2c211f9",
+      "bytes": 2597,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/early/configs/protocol.json"
+    },
+    {
+      "path": "historical_reference/early/provenance/IMPLEMENTATION_SCOPE.md",
+      "identical": true,
+      "blob_sha": "8d6a85aee2dbdcbafb0405cf53c760a3a5de3a4e",
+      "sha256": "ee53b2f0e51c9d728da0402ec044f577050fd4aa6a086aa11c7d2fd60a74d81a",
+      "bytes": 4138,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/early/provenance/IMPLEMENTATION_SCOPE.md"
+    },
+    {
+      "path": "historical_reference/early/requirements.txt",
+      "identical": true,
+      "blob_sha": "c5fc237640924eea07b431976c033bc3e2d8a256",
+      "sha256": "8249bc6d12121a83d524544aef14740e012242f90bf262c9909bba05ac47f22a",
+      "bytes": 120,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/early/requirements.txt"
+    },
+    {
+      "path": "historical_reference/multi/audit/fresh_directory_restore.json",
+      "identical": true,
+      "blob_sha": "7f8118b14ea53ef59f5c7edffdb3d28a02535fe2",
+      "sha256": "caed4e6ee6f25403ed0d67d83bf153aadb51477b12b6860b471751aea833384a",
+      "bytes": 562,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/multi/audit/fresh_directory_restore.json"
+    },
+    {
+      "path": "historical_reference/multi/audit/independent_verification.json",
+      "identical": true,
+      "blob_sha": "597aeb4de64dcf93495000c28c96293b3a36d6ba",
+      "sha256": "9734012840760dd00f7dd8124a660ae8dbb5f1b6427108e8c2110db3e1b616dd",
+      "bytes": 617,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/multi/audit/independent_verification.json"
+    },
+    {
+      "path": "historical_reference/multi/docs/PARAMETERS_zh.md",
+      "identical": true,
+      "blob_sha": "2f57a5a554e652ea61c19dd7e0e090549fe04974",
+      "sha256": "f362a5558d95609d3254c2809005e9999f10e915ece91640007e0dd7c2a3054f",
+      "bytes": 3160,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/multi/docs/PARAMETERS_zh.md"
+    },
+    {
+      "path": "historical_reference/multi/results/analysis/execution_summary.json",
+      "identical": true,
+      "blob_sha": "2593fcc96259662f46d84fbe3046063b71f2e258",
+      "sha256": "7961611bc30e54044c66c8b343cd90c6d240da9f3c081c619313358fdb303133",
+      "bytes": 1924,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/multi/results/analysis/execution_summary.json"
+    },
+    {
+      "path": "historical_reference/multi/results/analysis/learning_curve_contrasts.csv",
+      "identical": true,
+      "blob_sha": "49c29d4e87a21e8f1f7a672a01424e9c172163c8",
+      "sha256": "9cf694d0799cd83813cae591d49cc6ebfa9799660bbeb39c59a669162b61bc6e",
+      "bytes": 6846,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/multi/results/analysis/learning_curve_contrasts.csv"
+    },
+    {
+      "path": "historical_reference/multi/results/analysis/opportunity_contrasts.csv",
+      "identical": true,
+      "blob_sha": "0a60b573d91f25862a8cbca981716511cb65dece",
+      "sha256": "1b76384f36d5192f61badc2289a4019f2c443b3d9d2722d54add7daf153f24a0",
+      "bytes": 33643,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/multi/results/analysis/opportunity_contrasts.csv"
+    },
+    {
+      "path": "historical_reference/multi/results/analysis/paired_contrasts.csv",
+      "identical": true,
+      "blob_sha": "35561143cf1f92bc403256e66919ebaa4bc99665",
+      "sha256": "c61f79d86804bf1487d36bab514d7104b2c138828a1ad2d394a657d50f0e6922",
+      "bytes": 35503,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/multi/results/analysis/paired_contrasts.csv"
+    },
+    {
+      "path": "historical_reference/source/README.md",
+      "identical": true,
+      "blob_sha": "d3a22df1d3c0b36870b54ba203e1939e647fbdd1",
+      "sha256": "8f520b9530a11fad1968deed07d0017a23214a7198a6eb6841a6e05e9d952ccb",
+      "bytes": 621,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/source/README.md"
+    },
+    {
+      "path": "historical_reference/source/backbone/requirements.txt",
+      "identical": true,
+      "blob_sha": "9b03208d736da2332c4efe0a3b10052d2fd3c0d6",
+      "sha256": "989056a73c52fc91ed3bcb0170fac2334de7789bbbf4260b729d7229739e9c08",
+      "bytes": 89,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/source/backbone/requirements.txt"
+    },
+    {
+      "path": "historical_reference/source/backbone/src/analyze_study.py",
+      "identical": true,
+      "blob_sha": "5c4bdc6329b9cefa8091183f210e8439ca488c0a",
+      "sha256": "f2a5908863d3c21081fccc8da4211dc20fd9432604df2959604e2255dd00e6ea",
+      "bytes": 7001,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/source/backbone/src/analyze_study.py"
+    },
+    {
+      "path": "historical_reference/source/backbone/src/audit_source.py",
+      "identical": true,
+      "blob_sha": "b26e1b8cec045ce5b76984cc8bbe27818f3b4440",
+      "sha256": "f57227b1d83b5383f4de67a1bdd46369937ac7acf612c56613002e63d57ede83",
+      "bytes": 1823,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/source/backbone/src/audit_source.py"
+    },
+    {
+      "path": "historical_reference/source/backbone/src/backbones.py",
+      "identical": true,
+      "blob_sha": "f41f7e463557b499639950b0a903a9f13dfc9a19",
+      "sha256": "a50766c46af2c42263f7b71233a329e094693ce756e600c0a6cb3d395a4061ce",
+      "bytes": 5482,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/source/backbone/src/backbones.py"
+    },
+    {
+      "path": "historical_reference/source/backbone/src/benchmark.py",
+      "identical": true,
+      "blob_sha": "c42fb14693803fbded04625455944bcafde0d9c3",
+      "sha256": "9cc1b43c4e600c693202addc871a8ef7237ac192e13b4dd087fa2651d9855838",
+      "bytes": 1107,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/source/backbone/src/benchmark.py"
+    },
+    {
+      "path": "historical_reference/source/backbone/src/benchmark_costs.py",
+      "identical": true,
+      "blob_sha": "72ce2bf5cea27b9cf64ba1c735f135b50915ce15",
+      "sha256": "8efebc6956c0c7ee19b4071578926946639e5a16efc07a7cf95e41b03d0a9e1b",
+      "bytes": 2460,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/source/backbone/src/benchmark_costs.py"
+    },
+    {
+      "path": "historical_reference/source/backbone/src/common.py",
+      "identical": true,
+      "blob_sha": "3b61f67963099adb329216532c4d0480b7a5fd12",
+      "sha256": "cb4a46f3927a3749283a92ded5e9337eeafdc76496e34748b7d87c60159759c5",
+      "bytes": 2741,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/source/backbone/src/common.py"
+    },
+    {
+      "path": "historical_reference/source/backbone/src/create_clean_run.py",
+      "identical": true,
+      "blob_sha": "83500c0f15a2732aef6bbf339b4efafed284736d",
+      "sha256": "360ee31543031c2cc87435f1c873a0b3ec7966bf831cd2b549ae1fcbc4044b51",
+      "bytes": 1133,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/source/backbone/src/create_clean_run.py"
+    },
+    {
+      "path": "historical_reference/source/backbone/src/evaluate_mixed.py",
+      "identical": true,
+      "blob_sha": "0e8d030719f99dbd32bc933bfc51c1be23fa8910",
+      "sha256": "a85d33f703cf53069f15310c3d283e4df05f8fd4b139307cc2bfc3d6405898d8",
+      "bytes": 2922,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/source/backbone/src/evaluate_mixed.py"
+    },
+    {
+      "path": "historical_reference/source/backbone/src/evaluate_study.py",
+      "identical": true,
+      "blob_sha": "b020e43e6f762ba0c3ed519987a4d960b4ca16b3",
+      "sha256": "81c7a0fcfff3076646f9e4938e2a0014690059819943167956cc291addd6bf85",
+      "bytes": 7093,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/source/backbone/src/evaluate_study.py"
+    },
+    {
+      "path": "historical_reference/source/backbone/src/generators.py",
+      "identical": true,
+      "blob_sha": "004b953b386addef24378f6d3be1d8534a345acf",
+      "sha256": "e3d71697ed82d928d3c62866b2eed16c618184499d34469b32366c895d910015",
+      "bytes": 3562,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/source/backbone/src/generators.py"
+    },
+    {
+      "path": "historical_reference/source/backbone/src/package_study.py",
+      "identical": true,
+      "blob_sha": "9756804a0376a3963e3c92d99bd09c5eed41a604",
+      "sha256": "8d62d150e2fa72b23d16561c9445164566e29ae73ab71262f5276aedbefe9f00",
+      "bytes": 1962,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/source/backbone/src/package_study.py"
+    },
+    {
+      "path": "historical_reference/source/backbone/src/plot_results.py",
+      "identical": true,
+      "blob_sha": "c81e1932aa2faa70499c48a5fa111c598c53f58b",
+      "sha256": "359c02d95c828d2aa161e9475ce5ebdac6fc89b9ad6367eb8f2955c85112b5e6",
+      "bytes": 2027,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/source/backbone/src/plot_results.py"
+    },
+    {
+      "path": "historical_reference/source/backbone/src/portable_replay.py",
+      "identical": true,
+      "blob_sha": "e2ab7f5c38bd1769ffde66688ea0b8e0681c3e8b",
+      "sha256": "f4f650c431311428a36287b197b63f36675c77f132868262854692d3f7d99f4d",
+      "bytes": 1807,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/source/backbone/src/portable_replay.py"
+    },
+    {
+      "path": "historical_reference/source/backbone/src/postprocess_when_ready.py",
+      "identical": true,
+      "blob_sha": "fe83426c0559c481f3c5b5aba21847ef54c733ae",
+      "sha256": "ed28523dbe00cc7fa085b06fcbb0c665c76537722440b2a2097b5ea63966093b",
+      "bytes": 851,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/source/backbone/src/postprocess_when_ready.py"
+    },
+    {
+      "path": "historical_reference/source/backbone/src/prepare_study.py",
+      "identical": true,
+      "blob_sha": "7295b605e4ae4e6bb92c623656455bb5d87ee89a",
+      "sha256": "148d75801110b007e058bddbc75d56e1f2b4f6b30ecd746a0b91a36f1d2051e0",
+      "bytes": 5689,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/source/backbone/src/prepare_study.py"
+    },
+    {
+      "path": "historical_reference/source/backbone/src/run_family.py",
+      "identical": true,
+      "blob_sha": "3ea28e7c0c75f5b5e73c151d439d694e54aa9bf4",
+      "sha256": "4c7e100c1603e5777b0c1e4decdd25ebd307707e8de7ca4bfe1101d45a14f7d8",
+      "bytes": 1738,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/source/backbone/src/run_family.py"
+    },
+    {
+      "path": "historical_reference/source/backbone/src/run_scheduler.py",
+      "identical": true,
+      "blob_sha": "5126b49e36e64e31f5ed18cadbe82429f3fa429b",
+      "sha256": "c402b4708f3af939311fa920d3693d1c73701cb86fbd1798493722da645d68e5",
+      "bytes": 3834,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/source/backbone/src/run_scheduler.py"
+    },
+    {
+      "path": "historical_reference/source/backbone/src/test_implementations.py",
+      "identical": true,
+      "blob_sha": "ed784b307eede14fa9fefdf50c28083df84055a2",
+      "sha256": "2bf11731911dc5416cf116cc0a47428fabad28178ed07f60e07f944ec93413c7",
+      "bytes": 2286,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/source/backbone/src/test_implementations.py"
+    },
+    {
+      "path": "historical_reference/source/backbone/src/train_backbone.py",
+      "identical": true,
+      "blob_sha": "8abc719a262b9acf152b0d8868431fcf13b601b1",
+      "sha256": "be58e77df78e60183dabada8d53f9f88c2ec7cfe45cee37db1aa732e405e067e",
+      "bytes": 4913,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/source/backbone/src/train_backbone.py"
+    },
+    {
+      "path": "historical_reference/source/backbone/src/train_transfer.py",
+      "identical": true,
+      "blob_sha": "fc7cfbcd94fcdc8d688e23e2c9d47d644e8ee72f",
+      "sha256": "1451637387b4538cd4e4745abd1951d38998fc694bdbef4e500ce0ceb5b93a78",
+      "bytes": 3830,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/source/backbone/src/train_transfer.py"
+    },
+    {
+      "path": "historical_reference/source/backbone/src/verify_study.py",
+      "identical": true,
+      "blob_sha": "b6cc11088e5dcd0a94c2ab3fd43da33ee18d6f13",
+      "sha256": "7c8c430dff9b760fffea2afdbc9ca85f1fc9ef676ae793e3501d5bed31131239",
+      "bytes": 4720,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/source/backbone/src/verify_study.py"
+    },
+    {
+      "path": "historical_reference/source/backbone/src/write_report.py",
+      "identical": true,
+      "blob_sha": "81a38c32bd7b7a697202bf40c1977e3455a97471",
+      "sha256": "19ea4169eba7f0c6df31d473e3885da60fb9643e537f5f7c3886f92a6433b0a4",
+      "bytes": 15096,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/source/backbone/src/write_report.py"
+    },
+    {
+      "path": "historical_reference/source/early_joint/data/legacy/src/common.py",
+      "identical": true,
+      "blob_sha": "3b61f67963099adb329216532c4d0480b7a5fd12",
+      "sha256": "cb4a46f3927a3749283a92ded5e9337eeafdc76496e34748b7d87c60159759c5",
+      "bytes": 2741,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/source/early_joint/data/legacy/src/common.py"
+    },
+    {
+      "path": "historical_reference/source/early_joint/literature/build_matrix.py",
+      "identical": true,
+      "blob_sha": "3f6f0fd3d1260bd7b00d0c3a457beee339a25d7d",
+      "sha256": "2777f04a1b381d3a21a148d75da4887e130a557dfde9489809fdfd3f09bfd7a6",
+      "bytes": 7763,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/source/early_joint/literature/build_matrix.py"
+    },
+    {
+      "path": "historical_reference/source/early_joint/requirements.txt",
+      "identical": true,
+      "blob_sha": "c5fc237640924eea07b431976c033bc3e2d8a256",
+      "sha256": "8249bc6d12121a83d524544aef14740e012242f90bf262c9909bba05ac47f22a",
+      "bytes": 120,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/source/early_joint/requirements.txt"
+    },
+    {
+      "path": "historical_reference/source/early_joint/src/analyze_verify.py",
+      "identical": true,
+      "blob_sha": "bdf8e027c685359c98d53ef38e363c2e5c41e750",
+      "sha256": "3dc7eeca664688120517ea5ad33398412e20faa40ecea8de6f84640d03eedcd5",
+      "bytes": 6182,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/source/early_joint/src/analyze_verify.py"
+    },
+    {
+      "path": "historical_reference/source/early_joint/src/experiment.py",
+      "identical": true,
+      "blob_sha": "b613dd949e4598a9537af196a160d2e053a9c717",
+      "sha256": "0e2c06275fa12628a84a7394b741187f1614d430259a3542cb5413f9a9478ff3",
+      "bytes": 17990,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/source/early_joint/src/experiment.py"
+    },
+    {
+      "path": "historical_reference/source/early_joint/src/mechanisms.py",
+      "identical": true,
+      "blob_sha": "8defaf1e0d25f79847c149f027bbb19c9d921532",
+      "sha256": "d92aa906df0fb3765f412966d566f79b8530b49402623727e765c5eb3a44050b",
+      "bytes": 4435,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/source/early_joint/src/mechanisms.py"
+    },
+    {
+      "path": "historical_reference/source/early_joint/src/opportunity_diagnostic.py",
+      "identical": true,
+      "blob_sha": "8dd9ab042c00888ffa9bf274cb812e0e2d0817c7",
+      "sha256": "7c28b72736837043b70a954015983e16f76466e5315bf09fbd2c241830f1f183",
+      "bytes": 1978,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/source/early_joint/src/opportunity_diagnostic.py"
+    },
+    {
+      "path": "historical_reference/source/early_joint/src/package.py",
+      "identical": true,
+      "blob_sha": "06dcac0b805533812dbe24467d11bc1330aa308e",
+      "sha256": "56602423530f0aeb89b570c8714586672c5839c665bebec2d051101ed5ff83c6",
+      "bytes": 1008,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/source/early_joint/src/package.py"
+    },
+    {
+      "path": "historical_reference/source/early_joint/src/plot_results.py",
+      "identical": true,
+      "blob_sha": "cb12c13c45ee6886d36dc563cd10c9c7f2e5ad66",
+      "sha256": "a16124e034219624f48295eb715ef0cd14855c35789107937438e36bde5bd3ef",
+      "bytes": 2015,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/source/early_joint/src/plot_results.py"
+    },
+    {
+      "path": "historical_reference/source/early_joint/src/prepare.py",
+      "identical": true,
+      "blob_sha": "30ed4a01392c9758755c0cd0dc06dbc1b07d5b8a",
+      "sha256": "d089301272ebd1c354e8ec4d44611eb146bca80903fb0419c77441d543c9cc6f",
+      "bytes": 4046,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/source/early_joint/src/prepare.py"
+    },
+    {
+      "path": "historical_reference/source/early_joint/src/replay.py",
+      "identical": true,
+      "blob_sha": "a6e591daf2a1d09f5d872981889647dca0322b56",
+      "sha256": "3745522a2ebf3b3574cd1c3cbdfb4ef328f3c4c6cbe2a6eadc7bc8fd3a63e6cb",
+      "bytes": 1584,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/source/early_joint/src/replay.py"
+    },
+    {
+      "path": "historical_reference/source/early_joint/src/run_all.py",
+      "identical": true,
+      "blob_sha": "3c513d026986c74726b904cecbe2dd1c460c146b",
+      "sha256": "9038ad894725b0453a11e9f3f2de10f68c518ca83b5158e7623e70fb3e80d0c9",
+      "bytes": 1317,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/source/early_joint/src/run_all.py"
+    },
+    {
+      "path": "historical_reference/source/early_joint/src/smooth_sensitivity.py",
+      "identical": true,
+      "blob_sha": "f8a973c1170ede73bff3dfdaae20561d2da929e5",
+      "sha256": "c4eedc8b7630d840dcf2ed9ce8d1e17d47c0043df95ec10e6b4f9075e79aa458",
+      "bytes": 2598,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/source/early_joint/src/smooth_sensitivity.py"
+    },
+    {
+      "path": "historical_reference/source/early_joint/src/write_report.py",
+      "identical": true,
+      "blob_sha": "8b95a8e515e0eaff24025708e39d1b5f971549d2",
+      "sha256": "2fb067019cb106fae74dda48042832686a2494f021fcd492f5b27d6347ceb3fb",
+      "bytes": 20426,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/source/early_joint/src/write_report.py"
+    },
+    {
+      "path": "historical_reference/source/early_joint/tests/check.py",
+      "identical": true,
+      "blob_sha": "def0a90c876a9d07c8ddba8035e08848e93d5eab",
+      "sha256": "6813ffdf399ffc2b842f381fa5b818935ca7edce33d80efd04d1d0fcec176948",
+      "bytes": 2558,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/source/early_joint/tests/check.py"
+    },
+    {
+      "path": "historical_reference/source/source_manifest.json",
+      "identical": true,
+      "blob_sha": "2ce5888ca7721c12993084edf83265dd141927d1",
+      "sha256": "52eb1a9b6946a51985dd6811ea713a377ff0bef3f6745995503d463114b3917c",
+      "bytes": 10550,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/historical_reference/source/source_manifest.json"
+    },
+    {
+      "path": "literature/core_frontier_sources.json",
+      "identical": true,
+      "blob_sha": "654593bcaef6df9284a04552fbb06a28f1e4f6a7",
+      "sha256": "95917995db5f73f2c62b84d412b73cfc648652f4cbf78e5db9a85180c855032f",
+      "bytes": 2295,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/literature/core_frontier_sources.json"
+    },
+    {
+      "path": "literature/literature_matrix.csv",
+      "identical": true,
+      "blob_sha": "6858a346ac2e66f89f9c36cbb658902f6f6cb0b9",
+      "sha256": "c567a48f078429ffcedbb8a084f7ca958efb696dd4e6343e2352676459337ab0",
+      "bytes": 18056,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/literature/literature_matrix.csv"
+    },
+    {
+      "path": "reports/ACCEPTANCE_REPORT_zh.md",
+      "identical": true,
+      "blob_sha": "53d4ebad1b2e93def659b0858ad4fa773b48c9f1",
+      "sha256": "690801b31763a1bcfc899d17a9af374c44c75fe6f10d7ae1a97b901dc4ed3459",
+      "bytes": 20514,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/reports/ACCEPTANCE_REPORT_zh.md"
+    },
+    {
+      "path": "reports/ATTACHMENT_DATA_AUDIT_zh.md",
+      "identical": true,
+      "blob_sha": "d9c30f51ac3e80a2c7cd12d5dc10997377768882",
+      "sha256": "2f36d3997c251f6232d48f4cc6d0501504ec65e9eac82f05e6e6c64551a2592c",
+      "bytes": 9548,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/reports/ATTACHMENT_DATA_AUDIT_zh.md"
+    },
+    {
+      "path": "reports/FRONTIER_IMPLEMENTATION_zh.md",
+      "identical": true,
+      "blob_sha": "68a7847a8d685da4ea43568345c4648570e9ff38",
+      "sha256": "342de79c76c45809d0e88675ddfa531072d8a883c5491bc8dec205e0ec9ec85c",
+      "bytes": 8004,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/reports/FRONTIER_IMPLEMENTATION_zh.md"
+    },
+    {
+      "path": "reports/FRONTIER_VALIDATION_zh.md",
+      "identical": true,
+      "blob_sha": "4aedbd4a484a8d6d2ecd8638fde7400061289b91",
+      "sha256": "4aee333346362292462432d882554e854226718a6a336409199fdefc805cc290",
+      "bytes": 17082,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/reports/FRONTIER_VALIDATION_zh.md"
+    },
+    {
+      "path": "reports/HISTORICAL_REPRODUCTION_zh.md",
+      "identical": true,
+      "blob_sha": "b7d4630824fcbf090dc9ba44e9bbb9c5c4bae4a5",
+      "sha256": "8e70e265cffb8fd5392caec550219410df84276f4e5b6ce0b1442212cafd7e01",
+      "bytes": 15171,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/reports/HISTORICAL_REPRODUCTION_zh.md"
+    },
+    {
+      "path": "reports/LITERATURE_REVIEW_zh.md",
+      "identical": true,
+      "blob_sha": "9e9bc46a4befe35cb3a39bfae461cad6020037fd",
+      "sha256": "4badeb25cb34b769b8aa26141fc1eddc19a55b676e815b3b16964506977c8f4e",
+      "bytes": 21891,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/reports/LITERATURE_REVIEW_zh.md"
+    },
+    {
+      "path": "reports/REPRODUCTION_GUIDE_zh.md",
+      "identical": true,
+      "blob_sha": "170e218cbed70e38f78b0634c3dc1696e62112dd",
+      "sha256": "c0ec1332b6ea1d8890bed4e33e04d3a4bb73c91df87a87509a8ffa08f1d695cb",
+      "bytes": 15824,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/reports/REPRODUCTION_GUIDE_zh.md"
+    },
+    {
+      "path": "reports/TECHNICAL_REPORT_zh.md",
+      "identical": true,
+      "blob_sha": "fe91e4431ad49fd4c0c5e3fc128cb62e993806f8",
+      "sha256": "c52afdc20dc89390faf4feddfedd2766bbd2cfacc2b26fcb0566265cdb5e2548",
+      "bytes": 70672,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/reports/TECHNICAL_REPORT_zh.md"
+    },
+    {
+      "path": "requirements.txt",
+      "identical": true,
+      "blob_sha": "096c878554e4d3b86d533b81483f6a2e3d8aeebb",
+      "sha256": "de204cf6ee5f0674e95bf155bcf8aec25fa97d665094720be4b31a9ddafe4d88",
+      "bytes": 293,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/requirements.txt"
+    },
+    {
+      "path": "results/all_training_trials.json",
+      "identical": true,
+      "blob_sha": "d4bfbb7c310131bd343c06501c035ef5d6d52875",
+      "sha256": "e892287788d09599457f2318a1dcc1d1ca7aa4a672aa37ef4fd1099fda64e314",
+      "bytes": 131890,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/all_training_trials.json"
+    },
+    {
+      "path": "results/backbone_metrics.csv",
+      "identical": true,
+      "blob_sha": "1afdd352b93665ba68989b43f36b7a414dafb959",
+      "sha256": "795efba8eb768ae7158b9ec154571f4eb5328bb08223d4fd30fdfd22e88980e1",
+      "bytes": 376,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/backbone_metrics.csv"
+    },
+    {
+      "path": "results/backbone_training.csv",
+      "identical": true,
+      "blob_sha": "68da7939c4b426440d80265b83e01faaffce8396",
+      "sha256": "80434181f62b3f510e0af5a0a194295b004c7ba09501f0e2b82b369c3db44513",
+      "bytes": 5188,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/backbone_training.csv"
+    },
+    {
+      "path": "results/constant_guard/candidate_files.csv",
+      "identical": true,
+      "blob_sha": "027ee7d80c9a4b74d318f9dd428cb074fd3a8935",
+      "sha256": "d73ab6df156500333e5c77ea7e1e073305910e87065cae36d4d14eccf826f4c9",
+      "bytes": 216877,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/constant_guard/candidate_files.csv"
+    },
+    {
+      "path": "results/constant_guard/evaluation_complete.json",
+      "identical": true,
+      "blob_sha": "0e2a68ab3cf8f65cf63e1985aba4dcf32fd3685d",
+      "sha256": "7fe4ea24ea3eeb074e2422b45b1def251f6bace098d804d890b5c7479a1f5022",
+      "bytes": 1540,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/constant_guard/evaluation_complete.json"
+    },
+    {
+      "path": "results/constant_guard/main_comparison.csv",
+      "identical": true,
+      "blob_sha": "c96bdceb7c5d3a88054f8cbbf5d0db85832b9237",
+      "sha256": "bf9e1377ec227366f89c95ce496de03baaef732ffc8ce32663bc342f09be88ee",
+      "bytes": 16854,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/constant_guard/main_comparison.csv"
+    },
+    {
+      "path": "results/constant_guard/paired_contrasts.csv",
+      "identical": true,
+      "blob_sha": "20fbbb368ef756a9e1fc863a4c6a7f0c1976ad22",
+      "sha256": "29d91659c837e8837c6be417120f44ebc9679e1505f04a2ed2f20df91924c555",
+      "bytes": 55471,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/constant_guard/paired_contrasts.csv"
+    },
+    {
+      "path": "results/constant_guard/prediction_error_groups.csv",
+      "identical": true,
+      "blob_sha": "d077cee5de879c6adfb62df30139432a50d7e3d2",
+      "sha256": "ed2d95977473a534e9ac206d395dd866e67303d6d208e32ec0cadf200b062b8f",
+      "bytes": 201515,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/constant_guard/prediction_error_groups.csv"
+    },
+    {
+      "path": "results/constant_guard/prediction_metrics.csv",
+      "identical": true,
+      "blob_sha": "0a5bf3a8154a973970f868ee7c84f6de3a2b3ef9",
+      "sha256": "9a060aa0c14ef0557330b9586766e6435cf65a2049ff9f68500180aab464cfd8",
+      "bytes": 8528,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/constant_guard/prediction_metrics.csv"
+    },
+    {
+      "path": "results/constant_guard/progress.json",
+      "identical": true,
+      "blob_sha": "eaa393a3afc637f83a150cd396d97212ffcee904",
+      "sha256": "94c223eb85af4e8418f37212245c609130caa6fc318e7e343461eebe0921be77",
+      "bytes": 97,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/constant_guard/progress.json"
+    },
+    {
+      "path": "results/constant_guard/run_manifest.json",
+      "identical": true,
+      "blob_sha": "83195e3d63900ee2ee661c30bf4a3c1381511fbd",
+      "sha256": "ffdb7f138fe2866bc746bea8b30c17e4d18229b9be40a7592e5b2f1221517d45",
+      "bytes": 56299,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/constant_guard/run_manifest.json"
+    },
+    {
+      "path": "results/constant_guard_performance/recommendation.csv",
+      "identical": true,
+      "blob_sha": "ede13ea69e3a17f4a4ab7d4ea3236ce4bd7b49a7",
+      "sha256": "c2c517108db539a2812fb4b41f26512180fe24cdc87a46838d29f4b519bc5fa0",
+      "bytes": 763,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/constant_guard_performance/recommendation.csv"
+    },
+    {
+      "path": "results/constant_guard_performance/scoring.csv",
+      "identical": true,
+      "blob_sha": "d95cf5cd4f22f7b3f588e202d6719ea9b4c9eb63",
+      "sha256": "14d124922b8c38f86a880c7ca9d595e5763276f7f69cda67b0711af89ac3f82b",
+      "bytes": 2059,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/constant_guard_performance/scoring.csv"
+    },
+    {
+      "path": "results/constant_guard_performance/workers/recommendation_b1024_cold_factorized.json",
+      "identical": true,
+      "blob_sha": "f3762f4ee09714334b5afbc6ad005590b1712626",
+      "sha256": "eaa82fda322022a207f605240c5992aee2e79f323ea6feefbbb1c6b3e7c9147e",
+      "bytes": 64978,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/constant_guard_performance/workers/recommendation_b1024_cold_factorized.json"
+    },
+    {
+      "path": "results/constant_guard_performance/workers/recommendation_b1024_hot_factorized.json",
+      "identical": true,
+      "blob_sha": "b483f488ae1aba8b6e1cfa330e20cdacc792cea7",
+      "sha256": "9af8637556d920eeb753a0adde8d2fa50aad7e9f7bf3af264b033c3e6482de48",
+      "bytes": 65105,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/constant_guard_performance/workers/recommendation_b1024_hot_factorized.json"
+    },
+    {
+      "path": "results/constant_guard_performance/workers/recommendation_b1024_ordinary.json",
+      "identical": true,
+      "blob_sha": "d4b7a5b5ba87227e9ac2ac36756919b19bcf43a7",
+      "sha256": "1e22d263d0e38a53617657fdc4464b46a71c8d6bae6b54d41bcbb38999dbac62",
+      "bytes": 64874,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/constant_guard_performance/workers/recommendation_b1024_ordinary.json"
+    },
+    {
+      "path": "results/constant_guard_performance/workers/recommendation_b8192_cold_factorized.json",
+      "identical": true,
+      "blob_sha": "fcdd7c936a61627567474284c5af89a02866eabb",
+      "sha256": "beafb32485279f64ae202d39f40c01d41bd006082c7e02ce1d4471babbab5f98",
+      "bytes": 64978,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/constant_guard_performance/workers/recommendation_b8192_cold_factorized.json"
+    },
+    {
+      "path": "results/constant_guard_performance/workers/recommendation_b8192_hot_factorized.json",
+      "identical": true,
+      "blob_sha": "d76bbd15eefe2e2ae5a56baa4c90b9291955b291",
+      "sha256": "0e3c0df57630592515edb01153ba0801118a2031716f5ca4470aea7125ee802d",
+      "bytes": 65119,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/constant_guard_performance/workers/recommendation_b8192_hot_factorized.json"
+    },
+    {
+      "path": "results/constant_guard_performance/workers/recommendation_b8192_ordinary.json",
+      "identical": true,
+      "blob_sha": "fcde30c93071d5016f06a0ae137f9918f8573e96",
+      "sha256": "ad32b995752c5d8becd9f9631f0d7f86ce5fbcecd3067a4379c0e63f54ad5a8b",
+      "bytes": 64903,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/constant_guard_performance/workers/recommendation_b8192_ordinary.json"
+    },
+    {
+      "path": "results/constant_guard_performance/workers/scoring_n1000000_b1024_cold_factorized.json",
+      "identical": true,
+      "blob_sha": "cfd64fddd5306e2228f613e9532707c6712c9d8b",
+      "sha256": "5c88841a504badd3e1a10a804e66c11cd636a911d27ee722063f75a428df86ac",
+      "bytes": 1553,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/constant_guard_performance/workers/scoring_n1000000_b1024_cold_factorized.json"
+    },
+    {
+      "path": "results/constant_guard_performance/workers/scoring_n1000000_b1024_hot_factorized.json",
+      "identical": true,
+      "blob_sha": "2a5d9572e7ed9b30eceadc2d09c160d3fe37594a",
+      "sha256": "91c77da93e5217f473fe38d24596ffd3a42f71c58bab802f9c603465d8b0e44b",
+      "bytes": 1702,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/constant_guard_performance/workers/scoring_n1000000_b1024_hot_factorized.json"
+    },
+    {
+      "path": "results/constant_guard_performance/workers/scoring_n1000000_b1024_ordinary.json",
+      "identical": true,
+      "blob_sha": "65106bff933fa4b75bb31dca7a9ed87c896570d1",
+      "sha256": "0f4bc5c29ac1c7d74bae79d4f51f46188f5d3340fd0b9cdb6e6117a60fca4b68",
+      "bytes": 1472,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/constant_guard_performance/workers/scoring_n1000000_b1024_ordinary.json"
+    },
+    {
+      "path": "results/constant_guard_performance/workers/scoring_n1000000_b8192_cold_factorized.json",
+      "identical": true,
+      "blob_sha": "f3bd8d0557171303f4abcddeede0cf58f5a35248",
+      "sha256": "a7632e98c13737c4235cf3086ae0103d55ff94c1eb66333637d81282376f7901",
+      "bytes": 1554,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/constant_guard_performance/workers/scoring_n1000000_b8192_cold_factorized.json"
+    },
+    {
+      "path": "results/constant_guard_performance/workers/scoring_n1000000_b8192_hot_factorized.json",
+      "identical": true,
+      "blob_sha": "ace694c66f9aa0ad4d23a472a726b737605aabe4",
+      "sha256": "ce723dd105a71fdc9d88c5a65cba41fb8faa49332308d512c79ce442a8983363",
+      "bytes": 1707,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/constant_guard_performance/workers/scoring_n1000000_b8192_hot_factorized.json"
+    },
+    {
+      "path": "results/constant_guard_performance/workers/scoring_n1000000_b8192_ordinary.json",
+      "identical": true,
+      "blob_sha": "2fa4fb3e249877de11a9af63d94652bda495f86f",
+      "sha256": "298aeb98644a1edc73d79e1cce1e266b8245509893fe255f3ad3856d0fea744f",
+      "bytes": 1475,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/constant_guard_performance/workers/scoring_n1000000_b8192_ordinary.json"
+    },
+    {
+      "path": "results/constant_guard_performance/workers/scoring_n100000_b1024_cold_factorized.json",
+      "identical": true,
+      "blob_sha": "4e2368177f742be0f3647f30bc8ba15b3c6f482f",
+      "sha256": "a80703fa4f6959a77f55ea51bf7911f5dd06a4cd2abd0a41ac4c0637d2b57a53",
+      "bytes": 1548,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/constant_guard_performance/workers/scoring_n100000_b1024_cold_factorized.json"
+    },
+    {
+      "path": "results/constant_guard_performance/workers/scoring_n100000_b1024_hot_factorized.json",
+      "identical": true,
+      "blob_sha": "77650a58597360ef5b368b1cea7b461c510fafdc",
+      "sha256": "93c75330a5044a3a4bb1d3b39469ec21bef3583e23edd2f6f7a70bba620bfb62",
+      "bytes": 1705,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/constant_guard_performance/workers/scoring_n100000_b1024_hot_factorized.json"
+    },
+    {
+      "path": "results/constant_guard_performance/workers/scoring_n100000_b1024_ordinary.json",
+      "identical": true,
+      "blob_sha": "89642e756d60c63c5f08066af5cdcf1dc3f3b7b1",
+      "sha256": "d881d3b5606dfb24b74854d241292116a3ed81e267ac1d8d89e211fcf48658bd",
+      "bytes": 1474,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/constant_guard_performance/workers/scoring_n100000_b1024_ordinary.json"
+    },
+    {
+      "path": "results/constant_guard_performance/workers/scoring_n100000_b8192_cold_factorized.json",
+      "identical": true,
+      "blob_sha": "c5906a5f535fddcbdf8d5b7dfd83761ff1855ba0",
+      "sha256": "654dca8a932d42817ec0e78d4c3f39dcf4d0eb81c0e8234f86e49edbed90b4fc",
+      "bytes": 1549,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/constant_guard_performance/workers/scoring_n100000_b8192_cold_factorized.json"
+    },
+    {
+      "path": "results/constant_guard_performance/workers/scoring_n100000_b8192_hot_factorized.json",
+      "identical": true,
+      "blob_sha": "94ef683ad29747f7a8b52ab667940578cd4e24c5",
+      "sha256": "3f14443d04701eedd7eed5b65900c415077e506d6e8a4373564c8eb93f4df445",
+      "bytes": 1704,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/constant_guard_performance/workers/scoring_n100000_b8192_hot_factorized.json"
+    },
+    {
+      "path": "results/constant_guard_performance/workers/scoring_n100000_b8192_ordinary.json",
+      "identical": true,
+      "blob_sha": "3fe23b3bce93491394afb0b9d712ea54467cf136",
+      "sha256": "35da1519fb5bd218c5567497a0cdbc84373cf677e9c16abb4dd05851636154ef",
+      "bytes": 1470,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/constant_guard_performance/workers/scoring_n100000_b8192_ordinary.json"
+    },
+    {
+      "path": "results/constant_guard_performance/workers/scoring_n10000_b1024_cold_factorized.json",
+      "identical": true,
+      "blob_sha": "1cb49d5c72a168f7cddddc115bafa07f8321aa0e",
+      "sha256": "f7419b4ad6c5fc809a11ecb6717c8ff1aeeaef5183e053994ddfd5cb91c6ac04",
+      "bytes": 1549,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/constant_guard_performance/workers/scoring_n10000_b1024_cold_factorized.json"
+    },
+    {
+      "path": "results/constant_guard_performance/workers/scoring_n10000_b1024_hot_factorized.json",
+      "identical": true,
+      "blob_sha": "2c355bf04da7cb3e8a03df66170d0a75c1b5e4e2",
+      "sha256": "d595421a635765fb875491eb2ca34fad0a9202c6bf4738768999dcc1fcecfb12",
+      "bytes": 1707,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/constant_guard_performance/workers/scoring_n10000_b1024_hot_factorized.json"
+    },
+    {
+      "path": "results/constant_guard_performance/workers/scoring_n10000_b1024_ordinary.json",
+      "identical": true,
+      "blob_sha": "dc71ba7e10a6515d013e5c1ce2ec1d5847d29c86",
+      "sha256": "92529fece8b74de9d9bfe4f57743436c8e9ab99d3fe7451f5fac9463eb122a76",
+      "bytes": 1475,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/constant_guard_performance/workers/scoring_n10000_b1024_ordinary.json"
+    },
+    {
+      "path": "results/constant_guard_performance/workers/scoring_n10000_b8192_cold_factorized.json",
+      "identical": true,
+      "blob_sha": "834094a03119e98ba7aeb1863930d9c4f2d15e1e",
+      "sha256": "642de87f5fb89bf6785a3eb43441525e4121b88ae4e1ab1170c433807225c9ef",
+      "bytes": 1555,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/constant_guard_performance/workers/scoring_n10000_b8192_cold_factorized.json"
+    },
+    {
+      "path": "results/constant_guard_performance/workers/scoring_n10000_b8192_hot_factorized.json",
+      "identical": true,
+      "blob_sha": "c062cd471d031d28bb6985719d39da9e309a1bea",
+      "sha256": "b804f6419b323490543f6ed8a39c03ca1c25409e878c36b5db8bddd75cec41ac",
+      "bytes": 1701,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/constant_guard_performance/workers/scoring_n10000_b8192_hot_factorized.json"
+    },
+    {
+      "path": "results/constant_guard_performance/workers/scoring_n10000_b8192_ordinary.json",
+      "identical": true,
+      "blob_sha": "fa497cee5acf76c0ee7e15f45ebc4db90c76d6ff",
+      "sha256": "20add85dfe3b095b82422b2079b334431b0445970ee2914f4aa1c3e0553e9166",
+      "bytes": 1471,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/constant_guard_performance/workers/scoring_n10000_b8192_ordinary.json"
+    },
+    {
+      "path": "results/lightgcn_ranking_split2.csv",
+      "identical": true,
+      "blob_sha": "dcda5824e2444ffe3d68cd10d1d06a5a271532df",
+      "sha256": "402105bd48997dd3cb57386a3458e9c4efee120e61f8a16c2e4d1e0f7737751f",
+      "bytes": 174757,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/lightgcn_ranking_split2.csv"
+    },
+    {
+      "path": "results/lightgcn_ranking_split3.csv",
+      "identical": true,
+      "blob_sha": "b19590d0049461403884f49f44be6359960ee34e",
+      "sha256": "50f16530e78c28db45b5183470c1424f78ca9c47800a94e0f89101311d7964f0",
+      "bytes": 173003,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/lightgcn_ranking_split3.csv"
+    },
+    {
+      "path": "results/main_comparison.csv",
+      "identical": true,
+      "blob_sha": "8bd966952e75a8f89071d3a73a409bab9730fa39",
+      "sha256": "874d6835cabf8dbde06b92c37410f4eeacc2a47566d29d522cd2cffc118aa4da",
+      "bytes": 14866,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/main_comparison.csv"
+    },
+    {
+      "path": "results/model_inference_timing.csv",
+      "identical": true,
+      "blob_sha": "3772b997333e5f14320b65a0256089464831482b",
+      "sha256": "fdee5463c80ede568edcabb8326f1006d2583dc382a8f72407a43a3836ded810",
+      "bytes": 1027,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/model_inference_timing.csv"
+    },
+    {
+      "path": "results/paired_contrasts.csv",
+      "identical": true,
+      "blob_sha": "64439fe31d75403c5edd1daeb3f6c4eb6f74e635",
+      "sha256": "15647d820089a0f58762b564580864986932cd3206e42eabe44e4e1709ddc105",
+      "bytes": 23555,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/paired_contrasts.csv"
+    },
+    {
+      "path": "results/performance/recommendation.csv",
+      "identical": true,
+      "blob_sha": "e87622e1b572adfb9c584717891f10aeb8e729a1",
+      "sha256": "b303cdf97ec768db1b0b0ae79465a7d611c77d7d5ffc71b5d6d554b1198c8844",
+      "bytes": 766,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/performance/recommendation.csv"
+    },
+    {
+      "path": "results/performance/scoring.csv",
+      "identical": true,
+      "blob_sha": "990b89e4550cc513a89310674a63ebdebab5479f",
+      "sha256": "5c2fd4bb3a945fc32c943d92a0fbd514fb974f73ad040d0c039b130791260344",
+      "bytes": 2065,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/performance/scoring.csv"
+    },
+    {
+      "path": "results/performance/workers/recommendation_b1024_cold_factorized.json",
+      "identical": true,
+      "blob_sha": "1d6d4e3c959f338b199785db1c8ef0c3ffbcf851",
+      "sha256": "638522250249f32268cb91ec85f6f065e98bb87517baec58c9d9e654729bf98e",
+      "bytes": 64961,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/performance/workers/recommendation_b1024_cold_factorized.json"
+    },
+    {
+      "path": "results/performance/workers/recommendation_b1024_hot_factorized.json",
+      "identical": true,
+      "blob_sha": "387feedccfa60c38a4d73c4407cfe726cc4a2a1e",
+      "sha256": "07aee8314764e060b9d8901f3acf7201bdf6110b87c13048c607be3ab4e60c83",
+      "bytes": 65094,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/performance/workers/recommendation_b1024_hot_factorized.json"
+    },
+    {
+      "path": "results/performance/workers/recommendation_b1024_ordinary.json",
+      "identical": true,
+      "blob_sha": "5fe8b7428412c4535f96d8e0fb2e57c8198f37e8",
+      "sha256": "3ddfc0cb92c6b6c8e7911c3fb9439800e280f549941ef4a403e4fb0c172f4b5a",
+      "bytes": 64815,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/performance/workers/recommendation_b1024_ordinary.json"
+    },
+    {
+      "path": "results/performance/workers/recommendation_b8192_cold_factorized.json",
+      "identical": true,
+      "blob_sha": "f682d009d55c729932988161bc5b6ac36ec02312",
+      "sha256": "4e31645187f0b97c445db1b4231b52fcb768309556c3b94b8b6913da875da759",
+      "bytes": 64910,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/performance/workers/recommendation_b8192_cold_factorized.json"
+    },
+    {
+      "path": "results/performance/workers/recommendation_b8192_hot_factorized.json",
+      "identical": true,
+      "blob_sha": "05da46a537bb68b35d05a5bb2c2966572f956499",
+      "sha256": "5fa62427a86e66ad7c8b0ad13e73a957c9845b2a9de227a5aa57773ada11ba23",
+      "bytes": 65119,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/performance/workers/recommendation_b8192_hot_factorized.json"
+    },
+    {
+      "path": "results/performance/workers/recommendation_b8192_ordinary.json",
+      "identical": true,
+      "blob_sha": "c57ee8b91830c49a7acf3d4acdfe3ca4ff10479c",
+      "sha256": "cca67be1b753181a965bb02fddc0cb8317e79085ccaeb844872fdfc3635233bd",
+      "bytes": 64866,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/performance/workers/recommendation_b8192_ordinary.json"
+    },
+    {
+      "path": "results/performance/workers/scoring_n1000000_b1024_cold_factorized.json",
+      "identical": true,
+      "blob_sha": "e017feafd3cb1c34d52baf2f077cba3bbbafed22",
+      "sha256": "4bcd9276902a1d188abe705cf9776de7e868ed168f7b47cdbee82365df1345d4",
+      "bytes": 1557,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/performance/workers/scoring_n1000000_b1024_cold_factorized.json"
+    },
+    {
+      "path": "results/performance/workers/scoring_n1000000_b1024_hot_factorized.json",
+      "identical": true,
+      "blob_sha": "26f1d1c2ce5a7b6fca17fe23e211006b454a3c1a",
+      "sha256": "c8c328f308b9d8796ccab09988e1978f90ab6466970277d37367a08f4b29e146",
+      "bytes": 1709,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/performance/workers/scoring_n1000000_b1024_hot_factorized.json"
+    },
+    {
+      "path": "results/performance/workers/scoring_n1000000_b1024_ordinary.json",
+      "identical": true,
+      "blob_sha": "8eab2050f43ee1d13c5ddb6ee007b6b44e1e7e1e",
+      "sha256": "27d32096beee34e82951a5f5f2804b345360776df8a9219f84905b7d35fc47a3",
+      "bytes": 1475,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/performance/workers/scoring_n1000000_b1024_ordinary.json"
+    },
+    {
+      "path": "results/performance/workers/scoring_n1000000_b8192_cold_factorized.json",
+      "identical": true,
+      "blob_sha": "e0fc9d826a5bd556b8f226cb9cb1d1572cd7a9bc",
+      "sha256": "dd327543934c14888d0b9f7bfab9ac372e12fff908ffbd8f4dd187b0081c9eac",
+      "bytes": 1553,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/performance/workers/scoring_n1000000_b8192_cold_factorized.json"
+    },
+    {
+      "path": "results/performance/workers/scoring_n1000000_b8192_hot_factorized.json",
+      "identical": true,
+      "blob_sha": "5c556753400707ea33ef58b410b478962b63bd5a",
+      "sha256": "b4cd49113ac8eda68bdbaed6dc13d6ac0a7c597001f3135b17cd8bed405f99f8",
+      "bytes": 1709,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/performance/workers/scoring_n1000000_b8192_hot_factorized.json"
+    },
+    {
+      "path": "results/performance/workers/scoring_n1000000_b8192_ordinary.json",
+      "identical": true,
+      "blob_sha": "5a099f165c137e1de16d8deda611a632e6f84b26",
+      "sha256": "f78ceb4c03ac21c318700f1f5064356ddb6a9e5526a99d13be6124ff0d014449",
+      "bytes": 1470,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/performance/workers/scoring_n1000000_b8192_ordinary.json"
+    },
+    {
+      "path": "results/performance/workers/scoring_n100000_b1024_cold_factorized.json",
+      "identical": true,
+      "blob_sha": "44139d8da01d6e3e47981a9900d9d05b8cf32e45",
+      "sha256": "b580d1e5c0d30a506350ce765d1647b36374f069a72cf010729c15c9d98a7aa0",
+      "bytes": 1551,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/performance/workers/scoring_n100000_b1024_cold_factorized.json"
+    },
+    {
+      "path": "results/performance/workers/scoring_n100000_b1024_hot_factorized.json",
+      "identical": true,
+      "blob_sha": "f4dcd1fc2a81677f0a6d73dd11364f2d6b4d1e3d",
+      "sha256": "bd9b9432dc153367090379b47224132dd8d0cd4b202c1927c2704cf9f0a4b2bc",
+      "bytes": 1708,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/performance/workers/scoring_n100000_b1024_hot_factorized.json"
+    },
+    {
+      "path": "results/performance/workers/scoring_n100000_b1024_ordinary.json",
+      "identical": true,
+      "blob_sha": "1cf712d836f37ccb8236dc5839d6b004c0768914",
+      "sha256": "99bbd28e18e01fd8872cd434e61426e471f98ca5be08e007cfb957c80bfaffd0",
+      "bytes": 1468,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/performance/workers/scoring_n100000_b1024_ordinary.json"
+    },
+    {
+      "path": "results/performance/workers/scoring_n100000_b8192_cold_factorized.json",
+      "identical": true,
+      "blob_sha": "4906ea8eb43ece876e9aa6937a684f7a493e3ef8",
+      "sha256": "fb3f42fa2afc9bdc3d56437c7b674931cc711b995154fb06d05af0a04a12d5ba",
+      "bytes": 1554,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/performance/workers/scoring_n100000_b8192_cold_factorized.json"
+    },
+    {
+      "path": "results/performance/workers/scoring_n100000_b8192_hot_factorized.json",
+      "identical": true,
+      "blob_sha": "874f5a4c45267b9f6fb65d12a52c4f4e39a04442",
+      "sha256": "176eb51cc23c6f2a957d2a58e71c3d05324a5b576208f0f68a856b852803593f",
+      "bytes": 1704,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/performance/workers/scoring_n100000_b8192_hot_factorized.json"
+    },
+    {
+      "path": "results/performance/workers/scoring_n100000_b8192_ordinary.json",
+      "identical": true,
+      "blob_sha": "dd131f1f36cb9348b9ce15ab6c65b63f7dd83726",
+      "sha256": "840ff6d0eda0ff069fd23e8bc1a22ea5adc5598e51f4b31e69c9f6ec6472cd08",
+      "bytes": 1475,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/performance/workers/scoring_n100000_b8192_ordinary.json"
+    },
+    {
+      "path": "results/performance/workers/scoring_n10000_b1024_cold_factorized.json",
+      "identical": true,
+      "blob_sha": "0d999cde68867938f53c4772e04a37681cedc34f",
+      "sha256": "31fdb3b15f314919043ec0018c4498252fd2beab3d7ad24f511ce0a399b821f2",
+      "bytes": 1551,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/performance/workers/scoring_n10000_b1024_cold_factorized.json"
+    },
+    {
+      "path": "results/performance/workers/scoring_n10000_b1024_hot_factorized.json",
+      "identical": true,
+      "blob_sha": "2fdd4ad09e1cbb3962e240bd281bee5b2abb98c9",
+      "sha256": "6a945cd7e9a3ac51c4a4e21aca200baaf9a3f003d31323263666e129fd0686dd",
+      "bytes": 1708,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/performance/workers/scoring_n10000_b1024_hot_factorized.json"
+    },
+    {
+      "path": "results/performance/workers/scoring_n10000_b1024_ordinary.json",
+      "identical": true,
+      "blob_sha": "e467b62b2e42cf3eac08d02e1984e393bec06653",
+      "sha256": "b784cdf2026b7f4541ac542a58ff5a2dc67cd4bb3a1390c3c40aa6eeafbb6cd0",
+      "bytes": 1480,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/performance/workers/scoring_n10000_b1024_ordinary.json"
+    },
+    {
+      "path": "results/performance/workers/scoring_n10000_b8192_cold_factorized.json",
+      "identical": true,
+      "blob_sha": "22b4e5582604399fc2196e229828273124545bed",
+      "sha256": "e24ac4103f471fbb017a13d93300f849e31fadf644a4ad0dccb24c4e131c9622",
+      "bytes": 1557,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/performance/workers/scoring_n10000_b8192_cold_factorized.json"
+    },
+    {
+      "path": "results/performance/workers/scoring_n10000_b8192_hot_factorized.json",
+      "identical": true,
+      "blob_sha": "0fe0dbb991ad4f553e63f17726199168cb2a69c1",
+      "sha256": "53552239308cea11f5982be75f5a1bf766a9c50026ae3f29290d17f77a4f5f22",
+      "bytes": 1710,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/performance/workers/scoring_n10000_b8192_hot_factorized.json"
+    },
+    {
+      "path": "results/performance/workers/scoring_n10000_b8192_ordinary.json",
+      "identical": true,
+      "blob_sha": "ca8db9dd0804d7470c9990a95bbff7d8448a844c",
+      "sha256": "d44f59e6f40ee4a52f9056d8fd937ce38342e0d3b54cfa97596c9df3d4db625b",
+      "bytes": 1475,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/performance/workers/scoring_n10000_b8192_ordinary.json"
+    },
+    {
+      "path": "results/prediction_metrics.csv",
+      "identical": true,
+      "blob_sha": "cc36ef7aa88336b3231378d6211e103ca5b59503",
+      "sha256": "c982cdc9403a82bb210576c9b25c26c11ae80c898c7970e02c94b8b918bdc292",
+      "bytes": 5302,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/results/prediction_metrics.csv"
+    },
+    {
+      "path": "run.py",
+      "identical": true,
+      "blob_sha": "91b7b40950f61837b57011672b2aac2d8b55c451",
+      "sha256": "dc21d73f65bbdc67420734618a6676bfdf9508d0334594568c3d9e7adec9730e",
+      "bytes": 6567,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/run.py"
+    },
+    {
+      "path": "scripts/audit_data.py",
+      "identical": true,
+      "blob_sha": "841a985df93e8160aac918e588d739402ff8ee52",
+      "sha256": "43e2e8e5080f5d8655d67e72bde77de2dbf10a37370692d6d7ab79d0f640c4d7",
+      "bytes": 22416,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/scripts/audit_data.py"
+    },
+    {
+      "path": "scripts/audit_history.py",
+      "identical": true,
+      "blob_sha": "6971d91d5ce43bc333354f7cb56a98c62e3c517d",
+      "sha256": "32d3cdc01b5edb6027afdaee70ee193a3cd6c01f2923d09c1414ff9d364bf614",
+      "bytes": 21329,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/scripts/audit_history.py"
+    },
+    {
+      "path": "scripts/benchmark_inference.py",
+      "identical": true,
+      "blob_sha": "35b98e3bf8022786e51031d4bc2157167ca882d8",
+      "sha256": "20decd276c19caf139c692444279ffff76d3a546c47250dccf91fcaaf0429629",
+      "bytes": 21959,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/scripts/benchmark_inference.py"
+    },
+    {
+      "path": "scripts/benchmark_models.py",
+      "identical": true,
+      "blob_sha": "0a5da63bb375242203766d493f76402b34255fe7",
+      "sha256": "2a4f0879a71172d695d2626e4efa58b3a6f463ab286bff3be7fbae652c63688a",
+      "bytes": 1643,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/scripts/benchmark_models.py"
+    },
+    {
+      "path": "scripts/build_acceptance_report.py",
+      "identical": true,
+      "blob_sha": "9dab3088e24bc9d59f01b8f51a158dee1b0c58c1",
+      "sha256": "6c786924f6a41f2501fe09af73dbbf178e5a66a849af2fe8c935b310e6538590",
+      "bytes": 24221,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/scripts/build_acceptance_report.py"
+    },
+    {
+      "path": "scripts/build_frontier_report.py",
+      "identical": true,
+      "blob_sha": "e51b12237073e47b920038893f3551f61e2623bf",
+      "sha256": "5bba2fec5350789da9e999fd5b28ebd567c422c6e88c2de1c5eaa012b85969f9",
+      "bytes": 14578,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/scripts/build_frontier_report.py"
+    },
+    {
+      "path": "scripts/build_technical_report.py",
+      "identical": true,
+      "blob_sha": "fb92a1081db944175d511542af88480e170ef4b8",
+      "sha256": "39db7d339240012f8ef998fe030f3e572fc84f55876353b47fe6675124c45d9e",
+      "bytes": 110241,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/scripts/build_technical_report.py"
+    },
+    {
+      "path": "scripts/check_guard_from_refit.py",
+      "identical": true,
+      "blob_sha": "4cd6b7662c7453fe39efa8f0d9a7ca9211c9dd12",
+      "sha256": "6f92c5a420f1b59f4c8e291cbc49c5572374d3a262c894e51576d2dd50637afd",
+      "bytes": 3492,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/scripts/check_guard_from_refit.py"
+    },
+    {
+      "path": "scripts/check_report_tables.py",
+      "identical": true,
+      "blob_sha": "306dc1269bd3ebe1940f64b27843fc7df411b9ca",
+      "sha256": "2db1b7327acbbfb100691a57e66876844488dc4eb61ce432db452db38d6b0e13",
+      "bytes": 10874,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/scripts/check_report_tables.py"
+    },
+    {
+      "path": "scripts/constant_feature_guard.py",
+      "identical": true,
+      "blob_sha": "570ee38f7f3a779a48c3e6d29ae10bbbcb629405",
+      "sha256": "ada414b28008f3fa040b45d846321cf18603261a9da3096ac6dffbaf96a559c7",
+      "bytes": 18404,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/scripts/constant_feature_guard.py"
+    },
+    {
+      "path": "scripts/diagnose_distribution_shift.py",
+      "identical": true,
+      "blob_sha": "2afc3e8dec977cef05060f4ba52d061d99bce848",
+      "sha256": "a81f9f313db85f658b2033fcdf6b9f68a688a05e29f9537be3c6fddc2ca8f7cc",
+      "bytes": 20708,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/scripts/diagnose_distribution_shift.py"
+    },
+    {
+      "path": "scripts/export_github_sources.py",
+      "identical": true,
+      "blob_sha": "e7fc3044c6e0ebdfe228ffec91ca2cf5ea229529",
+      "sha256": "420c013a7c2bd70a569de1de5ad09de539f4a27a448cf54dc12bf47310cc3e11",
+      "bytes": 3019,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/scripts/export_github_sources.py"
+    },
+    {
+      "path": "scripts/package_release.py",
+      "identical": true,
+      "blob_sha": "0107ed97e2db21ad60e978e1fd88f377d44fef02",
+      "sha256": "de96fd26f0dd2b7fdec249c12acac95cf21ded7be962f327ceef08da34abea59",
+      "bytes": 2733,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/scripts/package_release.py"
+    },
+    {
+      "path": "scripts/refit_frozen.py",
+      "identical": true,
+      "blob_sha": "7f1f825f6bfd5870d9685a208ace367527d9fbe8",
+      "sha256": "1d4082f3ae91143c236499fed44a65df5f750868bd26329396dcd1c6a48f59d0",
+      "bytes": 2186,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/scripts/refit_frozen.py"
+    },
+    {
+      "path": "scripts/render_technical_pdf.py",
+      "identical": true,
+      "blob_sha": "b230f7bfc677462529084b6552958f14fcf3ce2b",
+      "sha256": "941d1921ddf7a5750a933341fc3f34115a8164b766d911d70f94ebab857d2df8",
+      "bytes": 22668,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/scripts/render_technical_pdf.py"
+    },
+    {
+      "path": "scripts/replay_history.py",
+      "identical": true,
+      "blob_sha": "121209b783d59ac9c8f36a0136ddb0cd8d86b164",
+      "sha256": "f1921cfd48ab755d7d79fcc4f23d9f3109b8b2ae22e8c8d46dbee9aadfa16663",
+      "bytes": 9501,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/scripts/replay_history.py"
+    },
+    {
+      "path": "scripts/replay_new_models.py",
+      "identical": true,
+      "blob_sha": "333c6f1714d6c80ceb925aaefb0919aa3241424d",
+      "sha256": "5c76eb3c35dc21bdfbb3225d78d02edc76946bfcc0b024f280a21edad35e2461",
+      "bytes": 2017,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/scripts/replay_new_models.py"
+    },
+    {
+      "path": "scripts/run_guarded_holdout.py",
+      "identical": true,
+      "blob_sha": "161ee828cee99d8c3da3bf0e99aa7e1eef751a51",
+      "sha256": "2482aa4b919dd9529b4d7dae00498cd9e5fe0bd03c5503e9252540e56213017f",
+      "bytes": 13115,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/scripts/run_guarded_holdout.py"
+    },
+    {
+      "path": "scripts/upload_github_release.py",
+      "identical": true,
+      "blob_sha": "bfadd78fdc36cc24f2a554fb9fd0782ad8b1b190",
+      "sha256": "8e72beb647f0534bc24cd22cb05a574812c4e3f2cc404eb80c2b9e8f401ed60a",
+      "bytes": 4904,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/scripts/upload_github_release.py"
+    },
+    {
+      "path": "scripts/verify_constant_guard.py",
+      "identical": true,
+      "blob_sha": "c8ab387a50ff25aa00ad3f8e0fb5eb45f4690562",
+      "sha256": "dfdbf28ca1213b13c377e4e527ac0e67ca2a3fe1998e08543c15f899a424114d",
+      "bytes": 33924,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/scripts/verify_constant_guard.py"
+    },
+    {
+      "path": "scripts/verify_new_run.py",
+      "identical": true,
+      "blob_sha": "ca334488bbc7851c461349ae12dce078110c71c2",
+      "sha256": "b9b51b33b359a6748d65029d385be92b0dca9de7ae1a6cc119f055b61a69d2ca",
+      "bytes": 43065,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/scripts/verify_new_run.py"
+    },
+    {
+      "path": "source_data_builder/GPL-3.0.txt",
+      "identical": true,
+      "blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "bytes": 35149,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/source_data_builder/GPL-3.0.txt"
+    },
+    {
+      "path": "source_data_builder/LICENSE_NOTICE.txt",
+      "identical": true,
+      "blob_sha": "617de55f64a2b49b13f05528fa232e6f3a47199a",
+      "sha256": "c6f01558f6ab2b560d21ab3a2c1b6f5dd69f207e533fd4ddffe7f0051b80c7a6",
+      "bytes": 983,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/source_data_builder/LICENSE_NOTICE.txt"
+    },
+    {
+      "path": "source_data_builder/ORIGINAL_DATASET_MANIFEST_SHA256.json",
+      "identical": true,
+      "blob_sha": "136a49c3e13fa30a3d4d53485228820bb39a9360",
+      "sha256": "7404befdaafceae660e9e26e1765726534462f54dfa535d1d70e316de1d61691",
+      "bytes": 7521,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/source_data_builder/ORIGINAL_DATASET_MANIFEST_SHA256.json"
+    },
+    {
+      "path": "source_data_builder/README.md",
+      "identical": true,
+      "blob_sha": "5c2cfadeee42515fb4664f6f62e5565892b0eff4",
+      "sha256": "95f447f0cd7f029d4c9c4529fc920ff090692620cf18ae808a2e6166e2eff2ff",
+      "bytes": 6238,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/source_data_builder/README.md"
+    },
+    {
+      "path": "source_data_builder/README_zh.md",
+      "identical": true,
+      "blob_sha": "23afb06b36b6cd719a0a88672634238cdf3543d4",
+      "sha256": "c0910b35332599067a19da46ba5096d7e69efc8231f25e5d04abf28d9bdd29b0",
+      "bytes": 10543,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/source_data_builder/README_zh.md"
+    },
+    {
+      "path": "source_data_builder/configs/build.json",
+      "identical": true,
+      "blob_sha": "2e413459bee5aa0af9f9c88b29057334c49cc3cd",
+      "sha256": "4ec21240e38cfd3f9f8c3456e276d50e33fc917ceeab52608d46fbba9ff22e31",
+      "bytes": 761,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/source_data_builder/configs/build.json"
+    },
+    {
+      "path": "source_data_builder/docs/SOURCE_README.md",
+      "identical": true,
+      "blob_sha": "7c29e15ff02b2ba4b332ed805b3bed54add27711",
+      "sha256": "c2fae15425b575a1b9bdfa5946c0758a84abcc3b446af73c3b86c2a4f5fd396d",
+      "bytes": 2980,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/source_data_builder/docs/SOURCE_README.md"
+    },
+    {
+      "path": "source_data_builder/requirements.txt",
+      "identical": true,
+      "blob_sha": "fb2d551d80b25b60a9a5837076d498f6282777ba",
+      "sha256": "6436ccdc8139d810863ea533097d65fc5700c2b63d7e0ede2af9e9ff8a44d3ad",
+      "bytes": 57,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/source_data_builder/requirements.txt"
+    },
+    {
+      "path": "source_data_builder/run.py",
+      "identical": true,
+      "blob_sha": "ebad6db3c9e1af95e715b52e982fb37d786964ab",
+      "sha256": "8dc59fdb7b75a8b8e9600c2167fe49761fbb01864fcdc7ff42deab1bbf4f61f9",
+      "bytes": 2122,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/source_data_builder/run.py"
+    },
+    {
+      "path": "source_data_builder/source_provenance.json",
+      "identical": true,
+      "blob_sha": "274ff99844b1ee93f7128e28556ff65ed11c0bad",
+      "sha256": "e5ae0cc83ea54b50f4d38b768d46357f781ac00ca5327e3f5c9c3c63d9f460fe",
+      "bytes": 4712,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/source_data_builder/source_provenance.json"
+    },
+    {
+      "path": "source_data_builder/src/build_dataset.py",
+      "identical": true,
+      "blob_sha": "70d248f9647509909e3866a28790c485841b3825",
+      "sha256": "684cd0a83f6124e4abdc4ce0fd62b5a4a46f5919f8820da0a8cd41e2025cd185",
+      "bytes": 15522,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/source_data_builder/src/build_dataset.py"
+    },
+    {
+      "path": "source_data_builder/src/load_dataset.py",
+      "identical": true,
+      "blob_sha": "22dca097a0fdb70d20c37b9a20fefdb3ae99c634",
+      "sha256": "878b7f111e5d9a3022196a7d347eabafd579dac07a09b1ac4223be781d679636",
+      "bytes": 3392,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/source_data_builder/src/load_dataset.py"
+    },
+    {
+      "path": "source_data_builder/src/prepare_source.py",
+      "identical": true,
+      "blob_sha": "45d6181419d237d4324e7e550b4ea5252d1c2cbe",
+      "sha256": "bafd97bb08ce1b177874e898986fb8a56d00d7a1003524998b3a3225d2ddd73d",
+      "bytes": 7880,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/source_data_builder/src/prepare_source.py"
+    },
+    {
+      "path": "source_data_builder/src/profile_bounded_cores.py",
+      "identical": true,
+      "blob_sha": "dc16b0657c7b99b729365aac50c8690df1249a13",
+      "sha256": "f18cddac77d59d2d6104783cda242bc322eb792278c57119ae62d34ce8a0e275",
+      "bytes": 1765,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/source_data_builder/src/profile_bounded_cores.py"
+    },
+    {
+      "path": "source_data_builder/src/verify_dataset.py",
+      "identical": true,
+      "blob_sha": "ae31deac9d8e7943462709b79c853a23cebaa484",
+      "sha256": "a28651bfce80a9f7d2971aee324d15068797211ca806217ff2643bb2c4a583e8",
+      "bytes": 7544,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/source_data_builder/src/verify_dataset.py"
+    },
+    {
+      "path": "source_data_builder/src/write_readme.py",
+      "identical": true,
+      "blob_sha": "750a8e6e1a36fddc0ee3574c249a25c1f0957e4d",
+      "sha256": "fac833fa9f777c4817ca535b737bc1f34b7f5f67a2fbc4b0854a24a8a50e18f6",
+      "bytes": 11040,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/source_data_builder/src/write_readme.py"
+    },
+    {
+      "path": "src/togetherplay/__init__.py",
+      "identical": true,
+      "blob_sha": "0662440f6a2f76df2ae6a27b537060fba19289ae",
+      "sha256": "66f60bc32b2564994e79fe45f06d4326f0454a60771f37fdcd78c173192a78d7",
+      "bytes": 122,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/src/togetherplay/__init__.py"
+    },
+    {
+      "path": "src/togetherplay/allocation.py",
+      "identical": true,
+      "blob_sha": "9456711e6ae4027df682a98b8510b3b235474e77",
+      "sha256": "63b5f25315adb59d1249495a427f7f68cb5107945c6387a83b3810ae91c5ddc4",
+      "bytes": 3035,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/src/togetherplay/allocation.py"
+    },
+    {
+      "path": "src/togetherplay/backbone.py",
+      "identical": true,
+      "blob_sha": "4b4f2b8f3c0a3a24689c0be6cc0b5fbcd1e8f568",
+      "sha256": "f4e0201bd94fc1c86ff2a8fa1a0b9378106790021e2e9d6350c0ef8d8ea93c4a",
+      "bytes": 6977,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/src/togetherplay/backbone.py"
+    },
+    {
+      "path": "src/togetherplay/common.py",
+      "identical": true,
+      "blob_sha": "fbcd8cc5091be58b5f3516af502a96fee045c981",
+      "sha256": "832a64838f6cf4db9f7026a9b41ee2c3da20bc9ec4e5333bfccae29582309bf6",
+      "bytes": 1728,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/src/togetherplay/common.py"
+    },
+    {
+      "path": "src/togetherplay/data.py",
+      "identical": true,
+      "blob_sha": "c690a12298f5e36f917f47fca73e87f3e5959e01",
+      "sha256": "3acfa25276f2276c49a858ae1806d631c980586251be6509b6e2605d504dd951",
+      "bytes": 4399,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/src/togetherplay/data.py"
+    },
+    {
+      "path": "src/togetherplay/experiment.py",
+      "identical": true,
+      "blob_sha": "aadf305b437fab3c71992038dd66173a102697a5",
+      "sha256": "8df75377b278e4049abdbe1d7609fc2de5ef53cd6f09f83692ad48c9dd4d3b84",
+      "bytes": 17575,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/src/togetherplay/experiment.py"
+    },
+    {
+      "path": "src/togetherplay/factorized.py",
+      "identical": true,
+      "blob_sha": "2bca263a65b02281281fa4b4faccb66270ea7bfa",
+      "sha256": "840c0f43b661706ff7a228c9bf2e045d5174400bf01ecc1c49124faf1111f6cf",
+      "bytes": 12528,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/src/togetherplay/factorized.py"
+    },
+    {
+      "path": "src/togetherplay/models.py",
+      "identical": true,
+      "blob_sha": "e2ce4fcefa3b444da92fd777c3b87706d7a8e72e",
+      "sha256": "cf3e4238becf66619368ecb73d33e67b7bffee69dcd0433381dbfe26e2b6f3bf",
+      "bytes": 15643,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/src/togetherplay/models.py"
+    },
+    {
+      "path": "src/togetherplay/simulator.py",
+      "identical": true,
+      "blob_sha": "1d43eec0abe60c267344a39f87fc66905e58a0af",
+      "sha256": "e70589da24ace111b9506f0185e242cf5ae859ef7113a6b917a92ce8b2766497",
+      "bytes": 13484,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/src/togetherplay/simulator.py"
+    },
+    {
+      "path": "tests/test_constant_guard.py",
+      "identical": true,
+      "blob_sha": "079c939ad4de2935ccd0c462654fa9ea81c64414",
+      "sha256": "24cf5a2bde12ea01b24940a8a48131e291c0c38aa5e694dd9d30f8d0159ee7b4",
+      "bytes": 5279,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/tests/test_constant_guard.py"
+    },
+    {
+      "path": "tests/test_models.py",
+      "identical": true,
+      "blob_sha": "e39ca480683228a0d4e8ae9cedcfd36da9879302",
+      "sha256": "e100b99261843a098c7d6139acfaf7c33b954e86bc34c6d4809f2ebade275f29",
+      "bytes": 11745,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/tests/test_models.py"
+    },
+    {
+      "path": "tests/test_protocol.py",
+      "identical": true,
+      "blob_sha": "2921f9015f004180bb48a59ea94ee6f130d289cf",
+      "sha256": "d3f7571636caa93b3cdbbb95876fd466a26b39b1d94e548ee493c400d48fe6a3",
+      "bytes": 18148,
+      "url": "https://github.com/QDD29/TogetherPlay-Research/blob/942396bc1e6061458c5715ad9ec6136d29814615/tests/test_protocol.py"
+    }
+  ]
+}

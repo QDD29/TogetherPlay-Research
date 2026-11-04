@@ -1,0 +1,17 @@
+{
+  "status": "PARTIAL",
+  "repository": "QDD29/TogetherPlay-Research",
+  "branch": "cpu-rebuild-2026-11-04",
+  "source_commit_sha": "942396bc1e6061458c5715ad9ec6136d29814615",
+  "source_uploaded_files": 300,
+  "source_readback_verified_files": 300,
+  "source_roundtrip_status": "PASS",
+  "source_readback_receipt": "audit/github_remote_readback.json",
+  "large_artifacts_uploaded_to_github": false,
+  "github_releases_upload": "NOT VERIFIED",
+  "github_releases_download_and_sha256_check": "NOT VERIFIED",
+  "reason": "All 300 selected small source/config/Markdown report/audit/summary files were uploaded and read back exactly. The connected GitHub tool has no Releases asset upload operation; the browser fallback showed the private repository as a logged-out 404. Large-asset upload was not performed. Complete downloadable ZIP artifacts are provided separately.",
+  "browser_evidence": "audit/github_browser_release_check.json",
+  "optional_local_continuation_script": "scripts/upload_github_release.py",
+  "local_continuation_execution": "NOT VERIFIED; --help only"
+}
