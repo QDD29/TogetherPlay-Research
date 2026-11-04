@@ -1,0 +1,149 @@
+{
+  "status": "PASS",
+  "markets": 20,
+  "maximum_absolute_gap": 0.0,
+  "seconds": 0.7935209274291992,
+  "scope": "Artificial additive software control; not the primary null world and not learned-model performance.",
+  "details": [
+    {
+      "market": 0,
+      "users": 32,
+      "oracle_with_pairs": 4.970134161412716,
+      "oracle_solo_only": 4.970134161412716,
+      "difference": 0.0
+    },
+    {
+      "market": 1,
+      "users": 32,
+      "oracle_with_pairs": 4.719107896089554,
+      "oracle_solo_only": 4.719107896089554,
+      "difference": 0.0
+    },
+    {
+      "market": 2,
+      "users": 32,
+      "oracle_with_pairs": 4.860320590436459,
+      "oracle_solo_only": 4.860320590436459,
+      "difference": 0.0
+    },
+    {
+      "market": 3,
+      "users": 32,
+      "oracle_with_pairs": 4.532600186765194,
+      "oracle_solo_only": 4.532600186765194,
+      "difference": 0.0
+    },
+    {
+      "market": 4,
+      "users": 32,
+      "oracle_with_pairs": 5.360981538891792,
+      "oracle_solo_only": 5.360981538891792,
+      "difference": 0.0
+    },
+    {
+      "market": 5,
+      "users": 32,
+      "oracle_with_pairs": 5.110032424330711,
+      "oracle_solo_only": 5.110032424330711,
+      "difference": 0.0
+    },
+    {
+      "market": 6,
+      "users": 32,
+      "oracle_with_pairs": 5.800288364291191,
+      "oracle_solo_only": 5.800288364291191,
+      "difference": 0.0
+    },
+    {
+      "market": 7,
+      "users": 32,
+      "oracle_with_pairs": 5.60358339548111,
+      "oracle_solo_only": 5.60358339548111,
+      "difference": 0.0
+    },
+    {
+      "market": 8,
+      "users": 32,
+      "oracle_with_pairs": 4.09933952242136,
+      "oracle_solo_only": 4.09933952242136,
+      "difference": 0.0
+    },
+    {
+      "market": 9,
+      "users": 32,
+      "oracle_with_pairs": 4.523204013705254,
+      "oracle_solo_only": 4.523204013705254,
+      "difference": 0.0
+    },
+    {
+      "market": 10,
+      "users": 32,
+      "oracle_with_pairs": 4.6465523317456245,
+      "oracle_solo_only": 4.6465523317456245,
+      "difference": 0.0
+    },
+    {
+      "market": 11,
+      "users": 32,
+      "oracle_with_pairs": 5.90442581474781,
+      "oracle_solo_only": 5.90442581474781,
+      "difference": 0.0
+    },
+    {
+      "market": 12,
+      "users": 32,
+      "oracle_with_pairs": 5.040940344333649,
+      "oracle_solo_only": 5.040940344333649,
+      "difference": 0.0
+    },
+    {
+      "market": 13,
+      "users": 32,
+      "oracle_with_pairs": 5.614558666944504,
+      "oracle_solo_only": 5.614558666944504,
+      "difference": 0.0
+    },
+    {
+      "market": 14,
+      "users": 32,
+      "oracle_with_pairs": 4.5121345445513725,
+      "oracle_solo_only": 4.5121345445513725,
+      "difference": 0.0
+    },
+    {
+      "market": 15,
+      "users": 32,
+      "oracle_with_pairs": 5.1665904596447945,
+      "oracle_solo_only": 5.1665904596447945,
+      "difference": 0.0
+    },
+    {
+      "market": 16,
+      "users": 32,
+      "oracle_with_pairs": 4.493307545781136,
+      "oracle_solo_only": 4.493307545781136,
+      "difference": 0.0
+    },
+    {
+      "market": 17,
+      "users": 32,
+      "oracle_with_pairs": 3.8865874633193016,
+      "oracle_solo_only": 3.8865874633193016,
+      "difference": 0.0
+    },
+    {
+      "market": 18,
+      "users": 32,
+      "oracle_with_pairs": 6.119586765766144,
+      "oracle_solo_only": 6.119586765766144,
+      "difference": 0.0
+    },
+    {
+      "market": 19,
+      "users": 32,
+      "oracle_with_pairs": 5.365475043654442,
+      "oracle_solo_only": 5.365475043654442,
+      "difference": 0.0
+    }
+  ]
+}

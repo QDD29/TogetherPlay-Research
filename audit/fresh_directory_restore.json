@@ -1,0 +1,145 @@
+{
+  "source_root": "/workspace/scratch/7b7fa703260e/TogetherPlay-Research",
+  "restored_root": "/workspace/scratch/7b7fa703260e/TogetherPlay-restored-cpu-check",
+  "started_utc": "2026-11-04T10:54:52.127989+00:00",
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "/workspace/scratch/7b7fa703260e/TogetherPlay-Research/run.py",
+    "restore",
+    "--dest",
+    "/workspace/scratch/7b7fa703260e/TogetherPlay-restored-cpu-check"
+  ],
+  "public_command": "python3 run.py restore --dest /workspace/scratch/7b7fa703260e/TogetherPlay-restored-cpu-check",
+  "source_manifest_sha256": "3c22439bf490c760c01c0188cdcc23ac763de9de855eee8a4f807d308811b7c6",
+  "manifest_files": 3027,
+  "log_path": "/workspace/scratch/7b7fa703260e/fresh_directory_restore_public.log",
+  "environment_dependencies": "/workspace/scratch/7b7fa703260e/.deps",
+  "full_search_retraining": false,
+  "exit_code": 0,
+  "completed_utc": "2026-11-04T11:00:12.267769+00:00",
+  "elapsed_seconds": 320.13122803199985,
+  "status": "PASS",
+  "audit_completed_utc": "2026-11-04T11:02:57.736446+00:00",
+  "restore_directory_was_absent_at_invocation": true,
+  "source_and_restored_files_checked_again_after_public_restore": 3027,
+  "all_tested_manifest_files_in_both_roots_unchanged": true,
+  "tested_file_categories": {
+    "README.md": 1,
+    "assets": 3,
+    "audit": 102,
+    "checkpoints": 88,
+    "configs": 2,
+    "data": 33,
+    "historical_reference": 73,
+    "literature": 2,
+    "reports": 8,
+    "requirements.txt": 1,
+    "results": 2665,
+    "run.py": 1,
+    "scripts": 20,
+    "source_data_builder": 16,
+    "src": 9,
+    "tests": 3
+  },
+  "tested_manifest_snapshot": "audit/restore_evidence/SHA256_tested.json",
+  "log_delivery_path": "audit/fresh_directory_restore_public.log",
+  "phases": {
+    "initial_integrity": {
+      "status": "PASS",
+      "files": 3027,
+      "evidence": "Public restore completed its mandatory first integrity command; repeated independent SHA comparison after all phases."
+    },
+    "v1_model_replay": {
+      "status": "PASS",
+      "models": 38,
+      "candidate_prediction_rows": 158100,
+      "actual_root": "/workspace/scratch/7b7fa703260e/TogetherPlay-restored-cpu-check"
+    },
+    "v1_independent_verification": {
+      "status": "PASS",
+      "subphases": [
+        "protocol",
+        "backbone",
+        "controls",
+        "markets",
+        "replay"
+      ],
+      "markets": 1280,
+      "protocol_tests": 22,
+      "evidence": "audit/restore_evidence/new_run_verification.json"
+    },
+    "guard_projection_replay": {
+      "status": "PASS",
+      "evaluation_identifiers": 38
+    },
+    "guard_independent_verification": {
+      "status": "PASS",
+      "actual_root": "/workspace/scratch/7b7fa703260e/TogetherPlay-restored-cpu-check",
+      "subphases": [
+        "integrity_before",
+        "projection",
+        "markets",
+        "checkpoint_replay",
+        "integrity_after"
+      ],
+      "evaluation_identifiers": 38,
+      "markets": 1280,
+      "candidate_prediction_rows": 128308,
+      "evidence": "audit/constant_guard_verification.json"
+    }
+  },
+  "copies_back_to_delivery": [
+    {
+      "source": "/workspace/scratch/7b7fa703260e/TogetherPlay-restored-cpu-check/audit/constant_guard_verification.json",
+      "delivery_path": "audit/constant_guard_verification.json",
+      "sha256": "bb88f8db161364a2f82a137f28f37a2e3c7a66b2b5bb190808910fbadf8ff823"
+    },
+    {
+      "source": "/workspace/scratch/7b7fa703260e/TogetherPlay-restored-cpu-check/audit/constant_guard_replay.json",
+      "delivery_path": "audit/constant_guard_replay.json",
+      "sha256": "53a7ef96f2c9fcbfbee7e9b752694ef2b1b7084f0e506232d5ee5204ccd501ef"
+    },
+    {
+      "source": "/workspace/scratch/7b7fa703260e/TogetherPlay-restored-cpu-check/audit/reruns/new_model_replay.json",
+      "delivery_path": "audit/restore_evidence/new_model_replay.json",
+      "sha256": "101dfa74fb7ed40a025e960acf9c414cbbd07f05f05b3787cd47c9479592a3f4"
+    },
+    {
+      "source": "/workspace/scratch/7b7fa703260e/TogetherPlay-restored-cpu-check/audit/reruns/new_run_verification.json",
+      "delivery_path": "audit/restore_evidence/new_run_verification.json",
+      "sha256": "c08956580502205b6cc0e1a2e6a3288a0f97fef0656da288b8f5fbe1fcd15d65"
+    },
+    {
+      "source": "/workspace/scratch/7b7fa703260e/TogetherPlay-restored-cpu-check/manifests/SHA256.json",
+      "delivery_path": "audit/restore_evidence/SHA256_tested.json",
+      "sha256": "3c22439bf490c760c01c0188cdcc23ac763de9de855eee8a4f807d308811b7c6"
+    },
+    {
+      "source": "/workspace/scratch/7b7fa703260e/fresh_directory_restore_public.log",
+      "delivery_path": "audit/fresh_directory_restore_public.log",
+      "sha256": "2657ececceb60b43169fcdd41534f3f00d17b74a9020797999ec3eea9c03a907"
+    },
+    {
+      "source": "/workspace/scratch/7b7fa703260e/TogetherPlay-restored-cpu-check/audit/guard_independent_market_metrics.csv.gz",
+      "delivery_path": "audit/guard_independent_market_metrics.csv.gz",
+      "sha256": "0a469083392956ac350556652a16178894f9a5d15d71cd32f9618735dd32b571"
+    },
+    {
+      "source": "/workspace/scratch/7b7fa703260e/TogetherPlay-restored-cpu-check/audit/guard_independent_prediction_metrics.csv",
+      "delivery_path": "audit/guard_independent_prediction_metrics.csv",
+      "sha256": "21ca6c7110f87195d617a0de84280697211b23b6d5c6447d0ddd3e911aa21304"
+    },
+    {
+      "source": "/workspace/scratch/7b7fa703260e/TogetherPlay-restored-cpu-check/audit/guard_independent_paired_contrasts.csv",
+      "delivery_path": "audit/guard_independent_paired_contrasts.csv",
+      "sha256": "5bd4a535b0ddd6455301399b3ec38264bd91d9ff48f079ead7fb91d45624f216"
+    }
+  ],
+  "scope": "Real execution through public run.py restore in a previously absent project directory. All code/data/weights/results in the tested manifest were read from the restored project and remained byte-identical to source; CPU dependency installation was shared. This is not a new isolated Python environment or a second full hyperparameter-search retraining.",
+  "second_full_search_retraining": "NOT VERIFIED",
+  "new_training_performed_in_this_restore": false,
+  "original_data_builder_full_rebuild_in_this_restore": false,
+  "guard_verifier_initial_failure": "audit/development/constant_guard_verification_initial_failure.json",
+  "guard_verifier_repair": "audit/development/guard_verifier_csv_parser_repair.json",
+  "delivery_manifest_note": "This records the actual manifest immediately before the successful restore. Final delivery adds this evidence and later documentation/performance files and will regenerate its own package manifest."
+}

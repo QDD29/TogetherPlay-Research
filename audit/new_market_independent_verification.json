@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "counts": {
+    "candidates": 1739085,
+    "group_candidates": 1014516,
+    "individual_candidates": 685774,
+    "fallback_obligations_checked": 1670736,
+    "users": 38795,
+    "markets": 1280,
+    "action_records_checked": 304656,
+    "allocation_records_checked": 15040,
+    "greedy_replays_checked": 11200
+  },
+  "aggregate_method_rows": 188,
+  "aggregate_prediction_rows": 76,
+  "paired_bootstrap_intervals_recomputed": 82,
+  "maximum_fp32_vs_fp64_error_sum_difference": 1.8347886623359955e-06,
+  "scope": "All saved markets, source candidate legality, honest missingness, train/test pairs, same-game personal coverage, budget/conflict, deterministic greedy replay, independent expected/realized sums and MAE/RMSE/paired bootstrap.",
+  "not_claimed": [
+    "No live Steam invitation or real satisfaction validation",
+    "Conditional overlapping-market bootstrap is not a multi-seed or independent-user confidence interval",
+    "Candidate selection and hidden simulator assumptions remain synthetic"
+  ],
+  "elapsed_seconds": 75.01587537100022
+}

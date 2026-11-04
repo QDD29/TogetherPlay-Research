@@ -1,0 +1,45 @@
+{
+  "kind": "scoring",
+  "mode": "ordinary",
+  "candidate_count": 1000000,
+  "batch_size": 1024,
+  "repeats": 3,
+  "seconds": [
+    10.262138654999944,
+    9.972791301000143,
+    13.423189806000664
+  ],
+  "median_seconds": 10.262138654999944,
+  "min_seconds": 9.972791301000143,
+  "p95_seconds": 13.107084690900592,
+  "rows_per_second": 97445.57480840287,
+  "cold_cache_build_seconds": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "hot_initial_cache": null,
+  "final_cache": {
+    "cache_build_seconds": 0.0,
+    "projected_cache_bytes": 0,
+    "entity_table_bytes": 8237552,
+    "branches": 8,
+    "hidden_width": 48,
+    "users": 4372,
+    "games": 34088
+  },
+  "baseline_peak_rss_mib": 414.66796875,
+  "peak_rss_mib": 510.87890625,
+  "max_repeat_prediction_difference": 0.0,
+  "prediction_sha256": "acd39061e0ac518c4a7a3570ac50d5c74589e758660a30dae0336cbb04fca7cc",
+  "workload_sha256": "61f4b4b17a18b2852e7ff7fc4818f359af20f59238bc1677c00f4f3d404ce715",
+  "device": "cpu",
+  "dtype": "float32",
+  "threads": 4,
+  "parameters": 14080,
+  "branches": 8,
+  "torch": "2.15.0+cpu",
+  "pid": 142,
+  "timing_scope": "Prepared candidate indices and context -> joined materialization or factorized lookups -> full network output; model and table loading excluded; cold includes cache construction.",
+  "memory_scope": "Fresh worker ru_maxrss including imports, model, entity tables, candidate arrays, outputs and projection caches; not GPU memory or an isolated tensor-allocation measure."
+}

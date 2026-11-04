@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "reviewer": "root",
+  "scope": "Independent visual spot check of final rendered technical report pages 4, 23 and 27; full five-report page coverage is recorded separately by the report reviewers.",
+  "pdf": "reports/TECHNICAL_REPORT_zh.pdf",
+  "pdf_sha256": "9b392d2bf9723038b7938ce0687beac9018331e7e6552e873fa3a8d63ebc5af2",
+  "pages": [
+    {
+      "page": 4,
+      "image": "audit/pdf_render/TECHNICAL_REPORT_zh/page-04.png",
+      "sha256": "201a65864acb7471c013883c35d197ffad6ec76e92af107f6d57da50c1984388"
+    },
+    {
+      "page": 23,
+      "image": "audit/pdf_render/TECHNICAL_REPORT_zh/page-23.png",
+      "sha256": "aa767d190311e80b4b0860d2cc10846cd59f62010a15697139715ccbe2b64398"
+    },
+    {
+      "page": 27,
+      "image": "audit/pdf_render/TECHNICAL_REPORT_zh/page-27.png",
+      "sha256": "6ffa1fd6eb3b8466c5340c293d63a06fb70b633c82150aa4da6ef4036a7bf40e"
+    }
+  ],
+  "observations": [
+    "Page 4 body and section heading are fully visible with no isolated final section heading.",
+    "Page 23 model and diagnostic tables retain legible complete numeric entries and column alignment.",
+    "Page 27 full timing and cache-construction tables show all tested scales, batch sizes, slowdowns and memory figures without clipping."
+  ],
+  "method": "Actual rendered PNGs inspected using view_image; not text extraction alone."
+}

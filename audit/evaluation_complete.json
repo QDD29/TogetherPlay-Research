@@ -1,0 +1,12 @@
+{
+  "status": "COMPLETED",
+  "test_generated": true,
+  "markets": 1280,
+  "method_market_rows": 15040,
+  "model_market_prediction_rows": 6080,
+  "elapsed_seconds": 251.29343578600128,
+  "selection_manifest_sha256": "08cace1d67a4cfe0c6ca8f5e0af3b5cbb28e02cba7c76884a12753522dbca0b3",
+  "primary_analysis": "coordination/B fixed before test",
+  "unit": "synthetic expected net utility per all roster-user opportunities",
+  "prediction_metrics": "active actions a>0; deterministic no-op values fixed at zero"
+}

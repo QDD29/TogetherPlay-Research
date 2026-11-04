@@ -1,0 +1,172 @@
+{
+  "status": "PASS",
+  "scope": "Read-only linkage check: previously executed from-initialization frozen-configuration refit followed by the already fixed deterministic guard projection. No new training, selection, or checkpoint writes.",
+  "mask": [
+    132,
+    154
+  ],
+  "modified_parameters": [
+    "core.layers.0.weight"
+  ],
+  "source_files": {
+    "from_initialization_refit": "/workspace/scratch/7b7fa703260e/TogetherPlay-Research/audit/refit/refit.pt",
+    "final_guard": "/workspace/scratch/7b7fa703260e/TogetherPlay-Research/checkpoints/constant_guard/coordination/tabm8.pt",
+    "observable_features": "/workspace/scratch/7b7fa703260e/TogetherPlay-Research/data/observable_features.npz",
+    "prediction_validation": "/workspace/scratch/7b7fa703260e/TogetherPlay-Research/data/simulation/coordination/validation.npz"
+  },
+  "input_sha256_before": {
+    "from_initialization_refit": "63aa31a506751695e6f62b5a1c3e3f6e49f94867e67042cb19c62503a9865c23",
+    "final_guard": "8f916b14822fe27263782e20569b958087274f79253a9878d1e9edbf361eef00",
+    "observable_features": "3be7a693411639b96df65cc221ec811fc3f78225c3e6d4380a230dbae9570152",
+    "prediction_validation": "30c52b371dfae4a8c37aad8f6aaabb421f005547efa059e111868da1831141d3"
+  },
+  "all_input_files_unchanged": true,
+  "configuration_equal": true,
+  "state_tensor_count": 14,
+  "all_state_tensors_exactly_equal": true,
+  "state_tensor_checks": [
+    {
+      "tensor": "input_mean",
+      "shape": [
+        169
+      ],
+      "dtype": "torch.float32",
+      "exact_equal": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "tensor": "input_scale",
+      "shape": [
+        169
+      ],
+      "dtype": "torch.float32",
+      "exact_equal": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "tensor": "swap_indices",
+      "shape": [
+        169
+      ],
+      "dtype": "torch.int64",
+      "exact_equal": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "tensor": "swap_signs",
+      "shape": [
+        169
+      ],
+      "dtype": "torch.float32",
+      "exact_equal": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "tensor": "core.head_weight",
+      "shape": [
+        8,
+        48
+      ],
+      "dtype": "torch.float32",
+      "exact_equal": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "tensor": "core.head_bias",
+      "shape": [
+        8
+      ],
+      "dtype": "torch.float32",
+      "exact_equal": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "tensor": "core.layers.0.weight",
+      "shape": [
+        48,
+        169
+      ],
+      "dtype": "torch.float32",
+      "exact_equal": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "tensor": "core.layers.0.r",
+      "shape": [
+        8,
+        169
+      ],
+      "dtype": "torch.float32",
+      "exact_equal": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "tensor": "core.layers.0.s",
+      "shape": [
+        8,
+        48
+      ],
+      "dtype": "torch.float32",
+      "exact_equal": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "tensor": "core.layers.0.bias",
+      "shape": [
+        8,
+        48
+      ],
+      "dtype": "torch.float32",
+      "exact_equal": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "tensor": "core.layers.1.weight",
+      "shape": [
+        48,
+        48
+      ],
+      "dtype": "torch.float32",
+      "exact_equal": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "tensor": "core.layers.1.r",
+      "shape": [
+        8,
+        48
+      ],
+      "dtype": "torch.float32",
+      "exact_equal": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "tensor": "core.layers.1.s",
+      "shape": [
+        8,
+        48
+      ],
+      "dtype": "torch.float32",
+      "exact_equal": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "tensor": "core.layers.1.bias",
+      "shape": [
+        8,
+        48
+      ],
+      "dtype": "torch.float32",
+      "exact_equal": true,
+      "max_abs_difference": 0.0
+    }
+  ],
+  "prediction_validation_rows": 8450,
+  "validation_member_max_abs_difference": 0.0,
+  "validation_mean_max_abs_difference": 0.0,
+  "validation_member_outputs_exactly_equal": true,
+  "validation_mean_outputs_exactly_equal": true,
+  "torch_version": "2.15.0+cpu",
+  "threads": 1,
+  "elapsed_seconds": 0.5453755799990176
+}

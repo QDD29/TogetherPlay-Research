@@ -1,0 +1,113 @@
+{
+  "status": "FAIL",
+  "type": "Historical checkpoint inference replay, no retraining",
+  "source": "/workspace/scratch/7b7fa703260e/recovered/nested/backbone/steam_backbone_comparison",
+  "torch_version": "2.15.0+cpu",
+  "historical_torch_version": "2.10.0+cpu",
+  "runs": [
+    {
+      "status": "FAIL",
+      "tag": "mf_s17_c1",
+      "method": "dm_reference_residual",
+      "checkpoint_sha256": "36ff5249c2ff5c4c1ed35f7922c67338bc376656072c5356d0da8d181385b60b",
+      "max_vector_difference": 6.556510925292969e-07,
+      "vectors_bitwise_equal": false,
+      "vector_atol": 1e-05,
+      "users": 9063,
+      "ranking_users_mismatched": 1,
+      "rank_mismatch_diagnostics": [
+        {
+          "user_id": 5212,
+          "changed_positions_1based": [
+            5,
+            6
+          ],
+          "historical_top20": [
+            168,
+            87,
+            2,
+            240,
+            723,
+            86,
+            26,
+            13,
+            740,
+            74,
+            62,
+            20,
+            157,
+            39,
+            10,
+            136,
+            28,
+            44,
+            71,
+            665
+          ],
+          "replayed_top20": [
+            168,
+            87,
+            2,
+            240,
+            86,
+            723,
+            26,
+            13,
+            740,
+            74,
+            62,
+            20,
+            157,
+            39,
+            10,
+            136,
+            28,
+            44,
+            71,
+            665
+          ],
+          "top20_set_equal": true,
+          "changed_item_indices": [
+            86,
+            723
+          ],
+          "historical_changed_item_scores": [
+            3.908409357070923,
+            3.9084105491638184
+          ],
+          "replayed_changed_item_scores": [
+            3.90841007232666,
+            3.908409595489502
+          ],
+          "max_changed_item_score_difference": 9.5367431640625e-07
+        }
+      ],
+      "recall20": 0.18519815633471043,
+      "historical_recall20": 0.18519815633471043,
+      "ndcg20": 0.13279506080905254,
+      "historical_ndcg20": 0.13279506080905254,
+      "seconds": 3.0804810310000903
+    },
+    {
+      "status": "PASS",
+      "tag": "lightgcn_s17_c1",
+      "method": "dm_reference_residual",
+      "checkpoint_sha256": "aedaa27735f8f63b3da8b228042fff8a6c103471544e19c308d5205248ef8f8c",
+      "max_vector_difference": 2.9802322387695312e-08,
+      "vectors_bitwise_equal": false,
+      "vector_atol": 1e-05,
+      "users": 9063,
+      "ranking_users_mismatched": 0,
+      "rank_mismatch_diagnostics": [],
+      "recall20": 0.19618703716940755,
+      "historical_recall20": 0.19618703716940755,
+      "ndcg20": 0.14522939029931983,
+      "historical_ndcg20": 0.14522939029931983,
+      "seconds": 2.293206752000515
+    }
+  ],
+  "not_evidence_for": "New dense-friend LightGCN training or TabM outcomes",
+  "executed_at_utc": "2026-11-04T09:43:05.218036+00:00",
+  "python": "3.12.14",
+  "device": "CPU"
+}

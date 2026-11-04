@@ -1,0 +1,42 @@
+{
+  "status": "LOCAL_CSV_VALIDATION_PASS_FULL_RERUN_PENDING",
+  "initial_script_sha256": "5e02e0395777e4c1851e45d86d312831f82b0c76cb406734c31a440d3a42303c",
+  "initial_failure_phase": "markets",
+  "initial_failure": {
+    "phase": "markets",
+    "type": "DTypePromotionError",
+    "message": "The DType <class 'numpy.dtypes.StrDType'> could not be promoted by <class 'numpy.dtypes._PyFloatDType'>. This means that no common DType exists for the given inputs. For example they cannot be stored in a single array unless the dtype is `object`. The full list of DTypes is: (<class 'numpy.dtypes.StrDType'>, <class 'numpy.dtypes._PyFloatDType'>)"
+  },
+  "preserved_script": "audit/development/verify_constant_guard_initial.py",
+  "preserved_report": "audit/development/constant_guard_verification_initial_failure.json",
+  "preserved_log": "audit/development/constant_guard_verification_initial_failure.log",
+  "intended_repair": "Explicit float conversion for nonempty grouped mae/rmse/bias and relative_percent fields; retain literal null mechanism and explicit empty groups; add actual root metadata. No model, policy, simulator, or result change.",
+  "refit_guard_files_copied": [
+    {
+      "source": "/workspace/scratch/7b7fa703260e/tmp/check_guard_from_refit.py",
+      "destination": "scripts/check_guard_from_refit.py",
+      "sha256": "6f92c5a420f1b59f4c8e291cbc49c5572374d3a262c894e51576d2dd50637afd"
+    },
+    {
+      "source": "/workspace/scratch/7b7fa703260e/tmp/guard_from_frozen_refit.json",
+      "destination": "audit/guard_from_frozen_refit.json",
+      "sha256": "492edf4026338b600e269d4cb9541e278a79d01739466f2cc0300f88dc4a0b3c"
+    }
+  ],
+  "updated_script_sha256": "dfdbf28ca1213b13c377e4e527ac0e67ca2a3fe1998e08543c15f899a424114d",
+  "local_validation": {
+    "group_rows": 1380,
+    "numeric_group_ratios_parsed_and_recomputed": 3036,
+    "empty_groups_preserved": 368,
+    "contrast_rows": 188,
+    "numeric_relative_percentages_recomputed": 172,
+    "zero_baseline_blanks_preserved": 16,
+    "literal_null_preserved": true,
+    "source_csv_sha256": {
+      "prediction_error_groups.csv": "ed2d95977473a534e9ac206d395dd866e67303d6d208e32ec0cadf200b062b8f",
+      "paired_contrasts.csv": "29d91659c837e8837c6be417120f44ebc9679e1505f04a2ed2f20df91924c555"
+    },
+    "ast_parsed": true
+  },
+  "full_rerun_plan": "One public restore in a fresh directory, including its guard-verify final stage; no additional source-directory full rerun."
+}

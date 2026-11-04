@@ -1,0 +1,201 @@
+{
+  "status": "PASS",
+  "operation": "read-only deterministic projection replay",
+  "checks": [
+    {
+      "family": "null",
+      "model": "symmetric_mlp",
+      "all_reconstructed_state_tensors_identical": true
+    },
+    {
+      "family": "null",
+      "model": "tabm8",
+      "all_reconstructed_state_tensors_identical": true
+    },
+    {
+      "family": "null",
+      "model": "independent_ensemble",
+      "all_reconstructed_state_tensors_identical": true
+    },
+    {
+      "family": "null",
+      "model": "hgb",
+      "byte_identical": true
+    },
+    {
+      "family": "fixed",
+      "model": "symmetric_mlp",
+      "all_reconstructed_state_tensors_identical": true
+    },
+    {
+      "family": "fixed",
+      "model": "tabm8",
+      "all_reconstructed_state_tensors_identical": true
+    },
+    {
+      "family": "fixed",
+      "model": "independent_ensemble",
+      "all_reconstructed_state_tensors_identical": true
+    },
+    {
+      "family": "fixed",
+      "model": "hgb",
+      "byte_identical": true
+    },
+    {
+      "family": "similarity",
+      "model": "symmetric_mlp",
+      "all_reconstructed_state_tensors_identical": true
+    },
+    {
+      "family": "similarity",
+      "model": "tabm8",
+      "all_reconstructed_state_tensors_identical": true
+    },
+    {
+      "family": "similarity",
+      "model": "independent_ensemble",
+      "all_reconstructed_state_tensors_identical": true
+    },
+    {
+      "family": "similarity",
+      "model": "hgb",
+      "byte_identical": true
+    },
+    {
+      "family": "complement",
+      "model": "symmetric_mlp",
+      "all_reconstructed_state_tensors_identical": true
+    },
+    {
+      "family": "complement",
+      "model": "tabm8",
+      "all_reconstructed_state_tensors_identical": true
+    },
+    {
+      "family": "complement",
+      "model": "independent_ensemble",
+      "all_reconstructed_state_tensors_identical": true
+    },
+    {
+      "family": "complement",
+      "model": "hgb",
+      "byte_identical": true
+    },
+    {
+      "family": "skill",
+      "model": "symmetric_mlp",
+      "all_reconstructed_state_tensors_identical": true
+    },
+    {
+      "family": "skill",
+      "model": "tabm8",
+      "all_reconstructed_state_tensors_identical": true
+    },
+    {
+      "family": "skill",
+      "model": "independent_ensemble",
+      "all_reconstructed_state_tensors_identical": true
+    },
+    {
+      "family": "skill",
+      "model": "hgb",
+      "byte_identical": true
+    },
+    {
+      "family": "coordination",
+      "model": "plain_mlp",
+      "all_reconstructed_state_tensors_identical": true
+    },
+    {
+      "family": "coordination",
+      "model": "symmetric_mlp",
+      "all_reconstructed_state_tensors_identical": true
+    },
+    {
+      "family": "coordination",
+      "model": "tabm1",
+      "all_reconstructed_state_tensors_identical": true
+    },
+    {
+      "family": "coordination",
+      "model": "tabm4",
+      "all_reconstructed_state_tensors_identical": true
+    },
+    {
+      "family": "coordination",
+      "model": "tabm8",
+      "all_reconstructed_state_tensors_identical": true
+    },
+    {
+      "family": "coordination",
+      "model": "tabm16",
+      "all_reconstructed_state_tensors_identical": true
+    },
+    {
+      "family": "coordination",
+      "model": "independent_ensemble",
+      "all_reconstructed_state_tensors_identical": true
+    },
+    {
+      "family": "coordination",
+      "model": "hgb",
+      "byte_identical": true
+    },
+    {
+      "family": "coordination",
+      "model": "tabm1_width48",
+      "all_reconstructed_state_tensors_identical": true
+    },
+    {
+      "family": "coordination",
+      "model": "symmetric_mlp_width48",
+      "all_reconstructed_state_tensors_identical": true
+    },
+    {
+      "family": "conflict",
+      "model": "symmetric_mlp",
+      "all_reconstructed_state_tensors_identical": true
+    },
+    {
+      "family": "conflict",
+      "model": "tabm8",
+      "all_reconstructed_state_tensors_identical": true
+    },
+    {
+      "family": "conflict",
+      "model": "independent_ensemble",
+      "all_reconstructed_state_tensors_identical": true
+    },
+    {
+      "family": "conflict",
+      "model": "hgb",
+      "byte_identical": true
+    },
+    {
+      "family": "threshold",
+      "model": "symmetric_mlp",
+      "all_reconstructed_state_tensors_identical": true
+    },
+    {
+      "family": "threshold",
+      "model": "tabm8",
+      "all_reconstructed_state_tensors_identical": true
+    },
+    {
+      "family": "threshold",
+      "model": "independent_ensemble",
+      "all_reconstructed_state_tensors_identical": true
+    },
+    {
+      "family": "threshold",
+      "model": "hgb",
+      "byte_identical": true
+    }
+  ],
+  "evaluation_identifiers": 38,
+  "integrity": {
+    "checked_files": 1478,
+    "all_unchanged": true
+  }
+}

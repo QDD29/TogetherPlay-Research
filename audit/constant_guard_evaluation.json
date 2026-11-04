@@ -1,0 +1,24 @@
+{
+  "status": "COMPLETED",
+  "study_id": "2026-11-04-constant-guard-post-test-v1",
+  "study_scope": "One post-test engineering repair supplement. V1 test outcomes motivated this intervention; this study is not test-blind and does not replace or revise V1 main-test results.",
+  "protocol_sha256": "8b2d1b2626e63c522bfe5f61702b726e872106cbdb46db4a1aa8406d6893f2d0",
+  "guard_application_sha256": "fa007ef9bc6352f009a881f349eb9c7200708902616e90de21ebccd75c7d914a",
+  "implementation_sha256": "2482aa4b919dd9529b4d7dae00498cd9e5fe0bd03c5503e9252540e56213017f",
+  "completed_utc": "2026-11-04T10:48:14.577596+00:00",
+  "markets": 1280,
+  "method_market_rows": 16320,
+  "model_market_prediction_rows": 7360,
+  "grouped_error_rows": 1380,
+  "all_guard_checkpoints_unchanged": true,
+  "v1_integrity_after": {
+    "checked_files": 1478,
+    "all_unchanged": true
+  },
+  "solver_non_success_count": 0,
+  "solver_non_success": [],
+  "primary_analysis": "coordination/B guarded tabm8 versus frozen V1 symmetric-MLP identity with same guard; original_tabm8 is an additional paired same-pool reference, not reselected.",
+  "event_holdout_scope": "Only fresh event/candidate random streams. Same synthetic world, original fitted backbone, known users and pair partitions. A uses previously observed feedback train pairs. B uses the original held-out pair partition. Not new users, not an independent world.",
+  "policies": "Original V1 selected policies kept. No guard policy-validation optimization performed.",
+  "elapsed_seconds": 335.2618543869994
+}

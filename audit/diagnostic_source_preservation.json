@@ -1,0 +1,8 @@
+{
+  "original_source_sha256": "8058c2f7fc102f6008232672f1912a91a0c2e265d90d5f5c6512ffffdaa05964",
+  "original_source_archive": "audit/development/distribution_shift_diagnostic_source.py",
+  "portable_source": "scripts/diagnose_distribution_shift.py",
+  "portable_sha256": "a81f9f313db85f658b2033fcdf6b9f68a688a05e29f9537be3c6fddc2ca8f7cc",
+  "changes": "Only root discovery, src import path, and rerun output routing; diagnostic calculations unchanged. No diagnostic rerun performed after copying.",
+  "original_diagnostic_sha256": "e934e412c7d8dccb7a70e63ec9ea680c559746c412404228b5a5f11b104906af"
+}

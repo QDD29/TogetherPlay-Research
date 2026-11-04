@@ -1,0 +1,436 @@
+{
+  "status": "PASS",
+  "task_date": "2026-11-04",
+  "finalized_utc": "2026-11-04T11:37:45.078642+00:00",
+  "pdf_count": 5,
+  "total_pdf_pages": 62,
+  "total_pages_visually_reviewed": 62,
+  "contact_sheets_actually_viewed": 32,
+  "additional_full_size_page_views": 15,
+  "review_method": "Actual view_image inspection of all final page contact sheets by three reviewers, plus dense-page and cover views and a separate root spotcheck; not inferred from text extraction.",
+  "font_check": {
+    "source": "/workspace/scratch/7b7fa703260e/TogetherPlay-Research/assets/fonts/NotoSansSC.ttf",
+    "requested_characters": 951,
+    "embedded": true,
+    "font": "Noto Sans SC",
+    "license": "assets/fonts/OFL.txt",
+    "missing_glyphs": []
+  },
+  "reports": [
+    {
+      "pdf": "reports/TECHNICAL_REPORT_zh.pdf",
+      "sha256": "9b392d2bf9723038b7938ce0687beac9018331e7e6552e873fa3a8d63ebc5af2",
+      "source": "reports/TECHNICAL_REPORT_zh.md",
+      "source_sha256": "c52afdc20dc89390faf4feddfedd2766bbd2cfacc2b26fcb0566265cdb5e2548",
+      "bytes": 287465,
+      "pages": 28,
+      "all_pages_reviewed": true,
+      "review_record": "audit/pdf_technical_visual_review.json"
+    },
+    {
+      "pdf": "reports/HISTORICAL_REPRODUCTION_zh.pdf",
+      "sha256": "bd154b054e28c2c629dfdbf5cd60fbb07867644eb923cae99b9751daf2cdc8e5",
+      "source": "reports/HISTORICAL_REPRODUCTION_zh.md",
+      "source_sha256": "8e70e265cffb8fd5392caec550219410df84276f4e5b6ce0b1442212cafd7e01",
+      "bytes": 147054,
+      "pages": 7,
+      "all_pages_reviewed": true,
+      "review_record": "audit/pdf_history_frontier_visual_review.json"
+    },
+    {
+      "pdf": "reports/FRONTIER_VALIDATION_zh.pdf",
+      "sha256": "91fdeaf41e9b2db5bb1bc724744fe7b261a09a13e2f4d8c069ec1b0125184930",
+      "source": "reports/FRONTIER_VALIDATION_zh.md",
+      "source_sha256": "4aee333346362292462432d882554e854226718a6a336409199fdefc805cc290",
+      "bytes": 149927,
+      "pages": 10,
+      "all_pages_reviewed": true,
+      "review_record": "audit/pdf_history_frontier_visual_review.json"
+    },
+    {
+      "pdf": "reports/REPRODUCTION_GUIDE_zh.pdf",
+      "sha256": "b0bb7cd2c9d2b0e6483e971a576bb069e31845c789b976f130c0cfacd394c28d",
+      "source": "reports/REPRODUCTION_GUIDE_zh.md",
+      "source_sha256": "c0ec1332b6ea1d8890bed4e33e04d3a4bb73c91df87a87509a8ffa08f1d695cb",
+      "bytes": 145773,
+      "pages": 8,
+      "all_pages_reviewed": true,
+      "review_record": "audit/pdf_guide_acceptance_visual_review.json"
+    },
+    {
+      "pdf": "reports/ACCEPTANCE_REPORT_zh.pdf",
+      "sha256": "af388ed17a5b127ad77917db19280579b55e9e69621c477698364b5267d2b694",
+      "source": "reports/ACCEPTANCE_REPORT_zh.md",
+      "source_sha256": "690801b31763a1bcfc899d17a9af374c44c75fe6f10d7ae1a97b901dc4ed3459",
+      "bytes": 163889,
+      "pages": 9,
+      "all_pages_reviewed": true,
+      "review_record": "audit/pdf_guide_acceptance_visual_review.json"
+    }
+  ],
+  "review_records": [
+    {
+      "path": "audit/pdf_technical_visual_review.json",
+      "sha256": "3466f57a63728a3bbe46935adafc827e033f220736da962821187874f7da1bd5",
+      "status": "PASS"
+    },
+    {
+      "path": "audit/pdf_history_frontier_visual_review.json",
+      "sha256": "4f294e3106735549914dabb08cb3563dbc3a1c201deb6324be85f094f752fe9a",
+      "status": "PASS"
+    },
+    {
+      "path": "audit/pdf_guide_acceptance_visual_review.json",
+      "sha256": "c43e1b2782f7ab2548d4d5c130a75dadf6eec93dd10c8ace2bd1324097da7564",
+      "status": "PASS"
+    },
+    {
+      "path": "audit/pdf_root_visual_spotcheck.json",
+      "sha256": "cf06fd0f0c0ad598006e07bcf6ad9d1d9fbf078c845d265298df1cfb84a45234",
+      "status": "PASS"
+    }
+  ],
+  "numeric_report_verification": {
+    "path": "audit/report_content_verification.json",
+    "sha256": "0391f1d854ea534be658fab36e4245963e53d3a0dcc66a1dfd62b57cc88177a0",
+    "status": "PASS",
+    "scalar_values_checked": 601,
+    "scope": "Saved CSV/JSON values agree with Markdown at displayed precision; separate from PDF layout review."
+  },
+  "remaining_material_visual_issues": [],
+  "nonblocking_notes": [
+    {
+      "pdf": "reports/REPRODUCTION_GUIDE_zh.pdf",
+      "page": 7,
+      "location": "Before the guard-prepare/apply/evaluate command block",
+      "issue": "The colon after 再按顺序运行 appears alone on the next line.",
+      "severity": "cosmetic_nonblocking",
+      "impact": "Commands and surrounding instructions remain complete and readable."
+    },
+    {
+      "pdf": "reports/ACCEPTANCE_REPORT_zh.pdf",
+      "page": 8,
+      "location": "Long audit evidence paths in the failure-preservation and runtime-consistency paragraphs",
+      "issue": "Long paths wrap within the page; all characters remain visible.",
+      "severity": "cosmetic_nonblocking",
+      "impact": "No cross-page split or loss of evidence text."
+    }
+  ],
+  "resolved_layout_issues": [
+    "Long numeric values and short status/model identifiers now receive minimum readable column widths.",
+    "Scientific exponent and Top20 labels are kept intact in historical table cells.",
+    "Heading keep-with-next chains survive adjacent headings and leading table spacers.",
+    "Rendered page directories and contact sheets contain only current PDF pages."
+  ],
+  "marker": {
+    "operation": "create",
+    "expected_output_count": 5,
+    "invocations_this_five_pdf_operation": 1,
+    "note": "Marker ran before initial PDF creation; revision and visual-QA passes did not invoke it again."
+  },
+  "frozen_files": [
+    {
+      "path": "scripts/build_technical_report.py",
+      "sha256": "39db7d339240012f8ef998fe030f3e572fc84f55876353b47fe6675124c45d9e"
+    },
+    {
+      "path": "scripts/check_report_tables.py",
+      "sha256": "2db1b7327acbbfb100691a57e66876844488dc4eb61ce432db452db38d6b0e13"
+    },
+    {
+      "path": "scripts/render_technical_pdf.py",
+      "sha256": "941d1921ddf7a5750a933341fc3f34115a8164b766d911d70f94ebab857d2df8"
+    },
+    {
+      "path": "reports/TECHNICAL_REPORT_zh.md",
+      "sha256": "c52afdc20dc89390faf4feddfedd2766bbd2cfacc2b26fcb0566265cdb5e2548"
+    },
+    {
+      "path": "reports/TECHNICAL_REPORT_zh.pdf",
+      "sha256": "9b392d2bf9723038b7938ce0687beac9018331e7e6552e873fa3a8d63ebc5af2"
+    },
+    {
+      "path": "reports/HISTORICAL_REPRODUCTION_zh.md",
+      "sha256": "8e70e265cffb8fd5392caec550219410df84276f4e5b6ce0b1442212cafd7e01"
+    },
+    {
+      "path": "reports/HISTORICAL_REPRODUCTION_zh.pdf",
+      "sha256": "bd154b054e28c2c629dfdbf5cd60fbb07867644eb923cae99b9751daf2cdc8e5"
+    },
+    {
+      "path": "reports/FRONTIER_VALIDATION_zh.md",
+      "sha256": "4aee333346362292462432d882554e854226718a6a336409199fdefc805cc290"
+    },
+    {
+      "path": "reports/FRONTIER_VALIDATION_zh.pdf",
+      "sha256": "91fdeaf41e9b2db5bb1bc724744fe7b261a09a13e2f4d8c069ec1b0125184930"
+    },
+    {
+      "path": "reports/REPRODUCTION_GUIDE_zh.md",
+      "sha256": "c0ec1332b6ea1d8890bed4e33e04d3a4bb73c91df87a87509a8ffa08f1d695cb"
+    },
+    {
+      "path": "reports/REPRODUCTION_GUIDE_zh.pdf",
+      "sha256": "b0bb7cd2c9d2b0e6483e971a576bb069e31845c789b976f130c0cfacd394c28d"
+    },
+    {
+      "path": "reports/ACCEPTANCE_REPORT_zh.md",
+      "sha256": "690801b31763a1bcfc899d17a9af374c44c75fe6f10d7ae1a97b901dc4ed3459"
+    },
+    {
+      "path": "reports/ACCEPTANCE_REPORT_zh.pdf",
+      "sha256": "af388ed17a5b127ad77917db19280579b55e9e69621c477698364b5267d2b694"
+    }
+  ],
+  "generated_page_images": [
+    {
+      "path": "audit/pdf_render/TECHNICAL_REPORT_zh/page-01.png",
+      "sha256": "7eba0948099fb27a23b528a33ce28df261899617addc174cb412ac38048e2f2f"
+    },
+    {
+      "path": "audit/pdf_render/TECHNICAL_REPORT_zh/page-02.png",
+      "sha256": "1cfa264c013c26b8ba02385300af5596943d42f31f3a555cbbdb6bf89e00d6fd"
+    },
+    {
+      "path": "audit/pdf_render/TECHNICAL_REPORT_zh/page-03.png",
+      "sha256": "7b00ef1502b85a133c13094cc6d3e8c4caf68bc1095558506540e9466269092d"
+    },
+    {
+      "path": "audit/pdf_render/TECHNICAL_REPORT_zh/page-04.png",
+      "sha256": "201a65864acb7471c013883c35d197ffad6ec76e92af107f6d57da50c1984388"
+    },
+    {
+      "path": "audit/pdf_render/TECHNICAL_REPORT_zh/page-05.png",
+      "sha256": "97310cfeceaba7e063af3256734f57241508c47f5bcd7618b6d68b0165158d53"
+    },
+    {
+      "path": "audit/pdf_render/TECHNICAL_REPORT_zh/page-06.png",
+      "sha256": "4d41477801eeaaf363ef362d0b661ac1aac9a511d6b38dc05310c9ae5308b604"
+    },
+    {
+      "path": "audit/pdf_render/TECHNICAL_REPORT_zh/page-07.png",
+      "sha256": "2a2475e4495861dce5820e8fef8a60168eb59245484b6569e62d666212e6481a"
+    },
+    {
+      "path": "audit/pdf_render/TECHNICAL_REPORT_zh/page-08.png",
+      "sha256": "c8b0b13ef349d591922d9ea985cb5df97cf8498b6ea577a53ceba95a184d8802"
+    },
+    {
+      "path": "audit/pdf_render/TECHNICAL_REPORT_zh/page-09.png",
+      "sha256": "7cae2a0bb39dd9094e4ee89799bbfc1bbb25c9263ec736c2947c81d9f8099787"
+    },
+    {
+      "path": "audit/pdf_render/TECHNICAL_REPORT_zh/page-10.png",
+      "sha256": "df7d1c5550ad63647929ca535c0d916ee47d1638bbcd155c55ff46c792615a7c"
+    },
+    {
+      "path": "audit/pdf_render/TECHNICAL_REPORT_zh/page-11.png",
+      "sha256": "f6e17667b90607d1f5114083d97288df1cc31c8d406a545fc5d043682dbf1ae7"
+    },
+    {
+      "path": "audit/pdf_render/TECHNICAL_REPORT_zh/page-12.png",
+      "sha256": "26b18bc8edf7982a0f69a859c07146b1718c8ca15d09bf403ada2854a883ace3"
+    },
+    {
+      "path": "audit/pdf_render/TECHNICAL_REPORT_zh/page-13.png",
+      "sha256": "9e991b6f38876184a65d9c197caa726848dc9cde7d928f6a3a8626207e2920c0"
+    },
+    {
+      "path": "audit/pdf_render/TECHNICAL_REPORT_zh/page-14.png",
+      "sha256": "c68a35f6d016bc18f26ba5ef510cca224b0925d4495c50eb3d4c456f0a0d87f6"
+    },
+    {
+      "path": "audit/pdf_render/TECHNICAL_REPORT_zh/page-15.png",
+      "sha256": "d12c7f015f959c52185ed2e5f2b52b8e70044fa2dc70f19574c54eeff93a2cba"
+    },
+    {
+      "path": "audit/pdf_render/TECHNICAL_REPORT_zh/page-16.png",
+      "sha256": "4345513a734bde2d3f64e04d1a24daae5888f5089ea6af48ba27e3fe5466ef59"
+    },
+    {
+      "path": "audit/pdf_render/TECHNICAL_REPORT_zh/page-17.png",
+      "sha256": "57abfac0274da029d977abbaacefa381f0e83b356dad7a28757d9ae197599474"
+    },
+    {
+      "path": "audit/pdf_render/TECHNICAL_REPORT_zh/page-18.png",
+      "sha256": "795b7cfc3123c5b0834ee5bc1d235a4e7576460805be6d7f1e9e1606fbfd3943"
+    },
+    {
+      "path": "audit/pdf_render/TECHNICAL_REPORT_zh/page-19.png",
+      "sha256": "61193dfff49f3ecaf5c9cb6691e3dd736b310b3ea76d685859c5611901e198c8"
+    },
+    {
+      "path": "audit/pdf_render/TECHNICAL_REPORT_zh/page-20.png",
+      "sha256": "6c250fef306f207f8f3ee30252ddbcb8b8cd87fcfecdb0f1706f8441ebd3625f"
+    },
+    {
+      "path": "audit/pdf_render/TECHNICAL_REPORT_zh/page-21.png",
+      "sha256": "53a729b1ecd6ee2262df924517dcf824dbf4aa5bf21c39517e3d317e4bfe6095"
+    },
+    {
+      "path": "audit/pdf_render/TECHNICAL_REPORT_zh/page-22.png",
+      "sha256": "63e2f7bea96183f6505b3b910f2badd08196cf119b69a4364442700983d093ea"
+    },
+    {
+      "path": "audit/pdf_render/TECHNICAL_REPORT_zh/page-23.png",
+      "sha256": "aa767d190311e80b4b0860d2cc10846cd59f62010a15697139715ccbe2b64398"
+    },
+    {
+      "path": "audit/pdf_render/TECHNICAL_REPORT_zh/page-24.png",
+      "sha256": "84854f7a5b476522eb9eb584a675377e616aebc78a1f7681e635cd7d58727b9d"
+    },
+    {
+      "path": "audit/pdf_render/TECHNICAL_REPORT_zh/page-25.png",
+      "sha256": "5bd4a3654d6c84c29b3fbb747a328deaf65f2b34f352d39ee02ef39cef3834de"
+    },
+    {
+      "path": "audit/pdf_render/TECHNICAL_REPORT_zh/page-26.png",
+      "sha256": "20b27cbed0ed7c5846c92d2c96091ff1f2705df9367f148774b55b968df85386"
+    },
+    {
+      "path": "audit/pdf_render/TECHNICAL_REPORT_zh/page-27.png",
+      "sha256": "6ffa1fd6eb3b8466c5340c293d63a06fb70b633c82150aa4da6ef4036a7bf40e"
+    },
+    {
+      "path": "audit/pdf_render/TECHNICAL_REPORT_zh/page-28.png",
+      "sha256": "43445b9c68c2238c09c0e08f81661c8b5decda7363d3312aa969658d433e759f"
+    },
+    {
+      "path": "audit/pdf_render/HISTORICAL_REPRODUCTION_zh/page-1.png",
+      "sha256": "d6ca9a4ba58698340aa08ea80dc468f0b80936340bb37909e596b86b1a9b4986"
+    },
+    {
+      "path": "audit/pdf_render/HISTORICAL_REPRODUCTION_zh/page-2.png",
+      "sha256": "f5c9badbfd996bf2548dbe82fa8ee9e346e4c5cbe8cd77b3698cdee97f2012ab"
+    },
+    {
+      "path": "audit/pdf_render/HISTORICAL_REPRODUCTION_zh/page-3.png",
+      "sha256": "86c9c8e74c171b6c1781349400e0d91a01130c5c638b54ee1b5d3a28ae4cc05a"
+    },
+    {
+      "path": "audit/pdf_render/HISTORICAL_REPRODUCTION_zh/page-4.png",
+      "sha256": "5f0f03426f659e252111f36c66251af89ea9c8ded17b0ef9ded1eda06245a0f5"
+    },
+    {
+      "path": "audit/pdf_render/HISTORICAL_REPRODUCTION_zh/page-5.png",
+      "sha256": "d2ad9aa0f150bf83237dd7f5da0674821aca387c8ba196c9fbdf3fbc99087cf2"
+    },
+    {
+      "path": "audit/pdf_render/HISTORICAL_REPRODUCTION_zh/page-6.png",
+      "sha256": "66f3ca4b7643fd140a23eb46e196c0dae7623f8b1f9ff5be81be88e543aefa46"
+    },
+    {
+      "path": "audit/pdf_render/HISTORICAL_REPRODUCTION_zh/page-7.png",
+      "sha256": "cda4de1cbeb8659a185bbe3dd08d2426acdd6a0455b3b6fdd40af3b774bb26b5"
+    },
+    {
+      "path": "audit/pdf_render/FRONTIER_VALIDATION_zh/page-01.png",
+      "sha256": "fc2b3a149d94279e5b59b64054a44682fd481c6fe8113eb110feac4f8edccd39"
+    },
+    {
+      "path": "audit/pdf_render/FRONTIER_VALIDATION_zh/page-02.png",
+      "sha256": "21241aa6460a890fee020deaed78ae778b4dc5cf5989e4161c5c6968d9481e38"
+    },
+    {
+      "path": "audit/pdf_render/FRONTIER_VALIDATION_zh/page-03.png",
+      "sha256": "3b4b254680c3fbe8063fa536b2c55119b284cd2ef55069357698d1906c4948a4"
+    },
+    {
+      "path": "audit/pdf_render/FRONTIER_VALIDATION_zh/page-04.png",
+      "sha256": "62c05354d5753180c5817a52ed8b596c50f527b98a4ac674816e17c485d123ca"
+    },
+    {
+      "path": "audit/pdf_render/FRONTIER_VALIDATION_zh/page-05.png",
+      "sha256": "3ff95640e2585f38bf31cc19466ac088bbab0d065981bc876278167ee108ae5a"
+    },
+    {
+      "path": "audit/pdf_render/FRONTIER_VALIDATION_zh/page-06.png",
+      "sha256": "88634e66dc0e8da0f0b34abb41df34459e7b79bfa8040a2be5c84b2cfe150b1d"
+    },
+    {
+      "path": "audit/pdf_render/FRONTIER_VALIDATION_zh/page-07.png",
+      "sha256": "bd6e5f750af70e028cb3144fb2d18aeaddb4749395887fddd1fc0624892bf0e1"
+    },
+    {
+      "path": "audit/pdf_render/FRONTIER_VALIDATION_zh/page-08.png",
+      "sha256": "f8ba9ba22b80aadc7180cefc7b16ed9b1728e6231de3438e965849f954f73b5f"
+    },
+    {
+      "path": "audit/pdf_render/FRONTIER_VALIDATION_zh/page-09.png",
+      "sha256": "c9122ec6c1fe4ca93608c4b4d78406323ad5936a7e4a6c32844d5357a4b5becd"
+    },
+    {
+      "path": "audit/pdf_render/FRONTIER_VALIDATION_zh/page-10.png",
+      "sha256": "e330ceb44d68eb9cfa4e23225462c9013c9083f921f8d1bec1937b0d38c177a8"
+    },
+    {
+      "path": "audit/pdf_render/REPRODUCTION_GUIDE_zh/page-1.png",
+      "sha256": "f90492967a39d1f0330f8196c45095dbde64843c1616fae5dbec47a9022a1393"
+    },
+    {
+      "path": "audit/pdf_render/REPRODUCTION_GUIDE_zh/page-2.png",
+      "sha256": "77312ba7a0c91712e5bf05ae3b85c8940c1612861e894fe1e157f3883f065592"
+    },
+    {
+      "path": "audit/pdf_render/REPRODUCTION_GUIDE_zh/page-3.png",
+      "sha256": "37088c20956b5cb30770d31a6583c82f009608081aa24b70a5a08e2348a20e73"
+    },
+    {
+      "path": "audit/pdf_render/REPRODUCTION_GUIDE_zh/page-4.png",
+      "sha256": "9078462fb3d304902cbb4f5a0ea68eba46f8a4fcafbbf677f591f41c07fdfff3"
+    },
+    {
+      "path": "audit/pdf_render/REPRODUCTION_GUIDE_zh/page-5.png",
+      "sha256": "48805a2535d555eb40d45df63c988444b363011bb3036c31bf24bddbdf9903ef"
+    },
+    {
+      "path": "audit/pdf_render/REPRODUCTION_GUIDE_zh/page-6.png",
+      "sha256": "bbfb74204adb5289dba3ee305e0d8204d9f6e25da02730da30764acfde50dcfa"
+    },
+    {
+      "path": "audit/pdf_render/REPRODUCTION_GUIDE_zh/page-7.png",
+      "sha256": "3fbe1fd7453b1202bb562b580d3cb64a9cb8d8642d001f607fcd9ceb8ae4437c"
+    },
+    {
+      "path": "audit/pdf_render/REPRODUCTION_GUIDE_zh/page-8.png",
+      "sha256": "58be34803086ca170ec03c6ee75dc02959db8e3ace30a7e2d5b9b497d747aae2"
+    },
+    {
+      "path": "audit/pdf_render/ACCEPTANCE_REPORT_zh/page-1.png",
+      "sha256": "665977f23bf97999dcacdf3e0f2f3d5b2a15b0e48185aec3efab15619d365a9b"
+    },
+    {
+      "path": "audit/pdf_render/ACCEPTANCE_REPORT_zh/page-2.png",
+      "sha256": "8cf5e7ba3c081083de4d4278d2d65700d0e7a661805996d95d0cc96382690334"
+    },
+    {
+      "path": "audit/pdf_render/ACCEPTANCE_REPORT_zh/page-3.png",
+      "sha256": "c0d9de0ca75ce296b35fa0b1d6cb110c54c02c3321f93c7383113dad43044508"
+    },
+    {
+      "path": "audit/pdf_render/ACCEPTANCE_REPORT_zh/page-4.png",
+      "sha256": "800995d242c8b8f13a70d17cf119e70e076dd09ff6c0a4c5918ad87b53edf07d"
+    },
+    {
+      "path": "audit/pdf_render/ACCEPTANCE_REPORT_zh/page-5.png",
+      "sha256": "706441a144188e22be7fa61b3f39f36c129b2758357b718f3256fe639ba4e4a1"
+    },
+    {
+      "path": "audit/pdf_render/ACCEPTANCE_REPORT_zh/page-6.png",
+      "sha256": "9aa0812a08d8c0468bea9fae01d4c51cf8767759db24a07e84d52f9226f6300d"
+    },
+    {
+      "path": "audit/pdf_render/ACCEPTANCE_REPORT_zh/page-7.png",
+      "sha256": "1b4db7d2a4856ae77fe40635ec2b6847926b090509ace0815e02a008aa064ec3"
+    },
+    {
+      "path": "audit/pdf_render/ACCEPTANCE_REPORT_zh/page-8.png",
+      "sha256": "e8cd10b54c99e52fb0546acfc1c0177da1dcbf5c987aff7f3faf8efe23baf216"
+    },
+    {
+      "path": "audit/pdf_render/ACCEPTANCE_REPORT_zh/page-9.png",
+      "sha256": "5407e7b0f89f79fb2865b4ac00ec03dc056532ec8cdf4b7a229c10d48936420e"
+    }
+  ],
+  "scope_boundary": "This final audit checks layout, source/PDF identity, full visual coverage and report-table agreement. It does not upgrade experimental validity, full-retraining, offline-dependency or GitHub-release completion claims."
+}

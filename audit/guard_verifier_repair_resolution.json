@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "initial_failure": "audit/development/constant_guard_verification_initial_failure.json",
+  "initial_script": "audit/development/verify_constant_guard_initial.py",
+  "local_parser_validation": "audit/development/guard_verifier_csv_parser_repair.json",
+  "full_rerun": "audit/constant_guard_verification.json",
+  "full_rerun_sha256": "bb88f8db161364a2f82a137f28f37a2e3c7a66b2b5bb190808910fbadf8ff823",
+  "full_rerun_actual_root": "/workspace/scratch/7b7fa703260e/TogetherPlay-restored-cpu-check",
+  "full_rerun_status": "PASS",
+  "changed_only": "Known nonempty CSV numeric fields explicitly converted to float; actual-root metadata added. No study model/result/simulator/policy changes.",
+  "full_reruns_after_local_repair": 1,
+  "public_restore_exit_code": 0
+}

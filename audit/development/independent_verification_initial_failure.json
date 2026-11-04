@@ -1,0 +1,98 @@
+{
+  "audit_utc": "2026-11-04T10:23:17.730364+00:00",
+  "phase": "all",
+  "status": "FAIL",
+  "results": {
+    "protocol": {
+      "status": "PASS",
+      "tests_run": 22,
+      "failures": [],
+      "errors": [],
+      "skipped": [],
+      "elapsed_seconds": 5.179914682001254,
+      "monte_carlo": {
+        "actions": 6,
+        "samples_per_action": 40000,
+        "world": "explicit toy world",
+        "seed": 910117
+      },
+      "source_sha256": {
+        "backbone.py": "f4e0201bd94fc1c86ff2a8fa1a0b9378106790021e2e9d6350c0ef8d8ea93c4a",
+        "simulator.py": "e70589da24ace111b9506f0185e242cf5ae859ef7113a6b917a92ce8b2766497",
+        "allocation.py": "63b5f25315adb59d1249495a427f7f68cb5107945c6387a83b3810ae91c5ddc4"
+      }
+    },
+    "backbone": {
+      "status": "PASS",
+      "scope": "Independent owned-catalog ranking from saved model parameters and direct dataset arrays; no production ranking function imported.",
+      "active_data_files_matched_to_source_sha256": 7,
+      "training_edges": 1363989,
+      "withheld_overlap": 0,
+      "embedding_replay_max_abs_error": 4.470348358154297e-08,
+      "user_metric_rows_recomputed": 26232,
+      "aggregate_rows_recomputed": 6,
+      "results": [
+        {
+          "model": "LightGCN",
+          "split": 2,
+          "users": 4372,
+          "recall20": 0.2412619836681626,
+          "ndcg20": 0.3367209323444507
+        },
+        {
+          "model": "LightGCN",
+          "split": 3,
+          "users": 4372,
+          "recall20": 0.2988739404357013,
+          "ndcg20": 0.4616859387060413
+        },
+        {
+          "model": "Popularity",
+          "split": 2,
+          "users": 4372,
+          "recall20": 0.241665984683004,
+          "ndcg20": 0.33896892980596577
+        },
+        {
+          "model": "Popularity",
+          "split": 3,
+          "users": 4372,
+          "recall20": 0.3036407994724734,
+          "ndcg20": 0.47233990370871626
+        },
+        {
+          "model": "TruncatedSVD",
+          "split": 2,
+          "users": 4372,
+          "recall20": 0.2924277436266543,
+          "ndcg20": 0.4188698779007407
+        },
+        {
+          "model": "TruncatedSVD",
+          "split": 3,
+          "users": 4372,
+          "recall20": 0.38651591693240017,
+          "ndcg20": 0.6447366204053127
+        }
+      ],
+      "elapsed_seconds": 4.973635575001026
+    },
+    "controls": {
+      "status": "PASS",
+      "markets": 20,
+      "seed": 20261104,
+      "maximum_absolute_difference": 0.0,
+      "tolerance": 1e-08,
+      "real_friend_edges_used": true,
+      "definition": "Pair action is a=4 only, utility exactly equals two corresponding individual utilities, exposure cost2=1+1, identical participants; no single-invite economy or two-person-only games.",
+      "independent_optimum": "Sum of largest budget positive per-user best individual values; checked against both production MILP solves.",
+      "is_synthetic_software_control_not_empirical_gain": true,
+      "elapsed_seconds": 0.750633421999737
+    }
+  },
+  "error": {
+    "phase": "markets",
+    "type": "KeyError",
+    "message": "('null', 'A', 0, 'symmetric_mlp')"
+  }
+}

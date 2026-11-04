@@ -1,0 +1,21 @@
+{
+  "id": "steam-coordination-v1", "date": "2026-10-31",
+  "status": "frozen_before_new_simulation_results", "real_data_role": "personal_graph_embeddings_owned_candidates_only",
+  "joint_labels": "SIMULATED_NOT_MEASURED", "friend_graph": "NOT_AVAILABLE_CONSTRUCTED_PAIRS",
+  "backbone": "frozen LightGCN seed17 from supplied archive; no diffusion in this new task",
+  "seeds": [17,29,43], "worlds": ["heterogeneous", "no_social", "organic_high", "coordination_high", "no_overlap", "asymmetric"],
+  "candidate_games_per_pair": 8, "train_pairs": 6400, "validation_pairs": 1600, "test_pairs": 1600,
+  "train_logged_actions_per_pair": 4, "validation_logged_actions_per_pair": 1, "test_logged_actions_per_pair": 4,
+  "simulation_splits": "user-disjoint, no simulated test user in train or validation; LightGCN transductive existing users",
+  "session_pairs": 16, "exposure_budget_per_session": 24, "cost_per_exposure": 0.008, "linked_cost_extra": 0.012,
+  "actions": ["none","personal_u","personal_v","independent_personal","invite_u","invite_v","both_unlinked","both_linked"],
+  "costs": [0,1,1,2,1,1,2,2], "utility_floor": 0.55, "individual_loss_tolerance": 0.01,
+  "algorithms": ["independent","group_average","least_misery","fixed_friend","social_utility","response_aware","proposed_safe","proposed_no_guard","direct_outcome","oracle_safe","oracle_unconstrained"],
+  "model_selection": "predeclared 100/200-tree joint models; choose on validation binary logloss; utility 150 trees fixed",
+  "xgboost": {"max_depth":4,"learning_rate":0.06,"n_jobs":2,"tree_method":"hist","random_state":"seed"},
+  "primary": "paired-session expected net utility difference vs independent under SAME exposure cap; simulator units not real satisfaction",
+  "secondary": ["incremental_joint_activities","linked_share","exposure_spend","directional_harm_probability","utility_MAE","joint_Brier","selection_regret"],
+  "inference": "report world and seed separately; session bootstrap conditional on constructed contexts; no real-world causal claim",
+  "extra_tests": ["train coordination_high -> test no_social and nonlinear formula world", "random-partner-label permutation", "same-action expected value equals own finite-state enumeration", "budget DP vs brute force", "DR OPE known propensity diagnostic"],
+  "limits": ["fixed disjoint pair opportunities within sessions; no overlapping-friend network optimizer", "no true solo/co-play utility or availability labels", "metadata co-op not verified current online compatibility", "no LLM user simulator and no paid model API", "RAM measured CPU, VRAM not measured"]
+}

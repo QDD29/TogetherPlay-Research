@@ -1,0 +1,143 @@
+{
+  "executed_at_utc": "2026-11-04T09:39:55.533853+00:00",
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "device": "CPU",
+  "status": "FAIL",
+  "historical_backbone": {
+    "status": "FAIL",
+    "scope": "Independent recomputation from saved rankings and original sparse relevance, not model retraining",
+    "evaluation_files": 150,
+    "user_ranking_records": 1317273,
+    "per_user_array_checks": 750,
+    "aggregate_scalar_checks": 1152,
+    "max_numeric_difference": 9.71445146547012e-17,
+    "graph_shape": [
+      10000,
+      4069
+    ],
+    "graph_train_edges": 616824,
+    "warm_split_edge_intersections": {
+      "train_validation": 0,
+      "train_test": 0,
+      "validation_test": 0
+    },
+    "warm_cold_item_intersections": {
+      "warm_val": 0,
+      "warm_test": 0,
+      "val_test": 0
+    },
+    "seconds": 4.531613175999155,
+    "failures": [
+      {
+        "file": "SVD128_cosine__test.npz",
+        "error": "aggregate row cannot be resolved",
+        "matches": 0
+      },
+      {
+        "file": "SVD128_cosine__val.npz",
+        "error": "aggregate row cannot be resolved",
+        "matches": 0
+      },
+      {
+        "file": "TFIDF_cosine__test.npz",
+        "error": "aggregate row cannot be resolved",
+        "matches": 0
+      },
+      {
+        "file": "TFIDF_cosine__val.npz",
+        "error": "aggregate row cannot be resolved",
+        "matches": 0
+      },
+      {
+        "file": "random__test.npz",
+        "error": "aggregate row cannot be resolved",
+        "matches": 0
+      },
+      {
+        "file": "random__val.npz",
+        "error": "aggregate row cannot be resolved",
+        "matches": 0
+      }
+    ]
+  },
+  "historical_early": {
+    "status": "PASS",
+    "scope": "Independent recomputation of existing simulated-pair historical records; these are not true Steam friends",
+    "saved_runs": 42,
+    "policy_rows": 462,
+    "decision_records": 739200,
+    "scalar_metrics_recomputed": 4620,
+    "constraint_checks": 5736,
+    "sessions_with_disjoint_members_checked": 4200,
+    "candidate_ownership_cells_checked": 1075200,
+    "training_logs_checked": 36,
+    "training_log_rows": 921600,
+    "nonparticipant_experience_cells_verified_missing": 1723218,
+    "max_metric_difference": 1.0658141036401503e-14,
+    "max_net_formula_difference": 0.0,
+    "seconds": 8.699758423000276,
+    "failures": []
+  },
+  "dense_saved_table_consistency": {
+    "status": "PASS",
+    "scope": "Saved aggregate-table arithmetic only; missing candidate arrays and checkpoints prevent independent decision replay",
+    "main_summary_rows": 384,
+    "families": [
+      "complement",
+      "conflict",
+      "coordination",
+      "fixed",
+      "null",
+      "similarity",
+      "skill",
+      "threshold"
+    ],
+    "aggregate_consistency_checks": 192,
+    "max_difference": 3.979039320256561e-13,
+    "historical_coordination_B": {
+      "selected_system": 0.1453857616521418,
+      "selected_personal_only": 0.1326448122039437,
+      "raw_hgb": 0.142452656570822,
+      "selected_fixed_partner": 0.1379124191589653,
+      "set_attention": 0.1435070664621889,
+      "selected_exact": 0.1476709254086017
+    },
+    "historical_execution_record": {
+      "world_seed": 17,
+      "families": 8,
+      "model_families": 7,
+      "hpo_trials": 1344,
+      "hpo_states": {
+        "COMPLETE": 760,
+        "PRUNED": 584
+      },
+      "main_full_fit_configurations": 112,
+      "validation_policy_rows": 1008,
+      "main_strategy_rows": 384,
+      "market_strategy_rows": 30720,
+      "main_synthetic_train_log_rows": 768000,
+      "main_observed_joint_experience_labels": 154953,
+      "cross_world_paths": 56,
+      "parameter_settings": 64,
+      "supplement_refits": 50,
+      "candidate_conditions": 24,
+      "test_used_for_selection": false,
+      "scope": "one world/training seed; bootstrap varies sampled markets conditional on this fixed world and trained model"
+    },
+    "missing_for_strict_replay": [
+      "src/core.py",
+      "src/models.py",
+      "run.py",
+      "configs/protocol.json",
+      "checkpoints/",
+      "per-market candidate arrays",
+      "per-candidate predictions",
+      "Optuna study database"
+    ],
+    "failures": []
+  },
+  "strict_dense_model_replay": "NOT VERIFIED: historical source and checkpoints absent",
+  "strict_frontier_replay": "NOT VERIFIED: all original frontier implementation artifacts absent",
+  "seconds": 15.11423958100022
+}

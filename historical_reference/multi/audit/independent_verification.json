@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "counts": {
+    "main_jobs": 40,
+    "main_policy_rows": 1640,
+    "main_candidates": 220016,
+    "main_selected": 910915,
+    "supplement_jobs": 404,
+    "supplement_policy_rows": 2252,
+    "sweep_transfer_rows": 5729,
+    "numeric_checks": 73857,
+    "realized_policy_rows": 8200
+  },
+  "errors": [],
+  "seconds": 33.78167435399973,
+  "scope": "Independent saved arithmetic, allocation constraints, actual ownership/friend qualification, split isolation, frozen experimental-source hashes, aggregate CSV agreement. Not independent empirical validation of simulator behavioral assumptions."
+}

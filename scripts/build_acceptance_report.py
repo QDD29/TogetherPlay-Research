@@ -37,7 +37,7 @@ def main():
     refit = read('audit/frozen_configuration_refit.json')
     github = read('audit/github_delivery.json')
     guard = read('audit/constant_guard_verification.json')
-    guards = read('audit/constant_guard_holdout_complete.json')
+    guards = read('audit/constant_guard_evaluation.json')
     data = read('audit/data_restore.json')
     counts = verification.get('results', {}).get('markets', {}).get('counts', {})
     main_rows = [r for r in rows('results/main_comparison.csv')
@@ -48,7 +48,7 @@ def main():
     frontier_status = 'PASS' if status(guard) == 'PASS' else 'PARTIAL'
     layers = [
         ['L1 数据恢复', 'PASS' if status(data) == 'PASS' else status(data),
-         '49项原始哈希、真实拥有/好友记录认证、数量/映射/划分与候选资格通过',
+         '02密集数据内层清单49项SHA256、真实拥有/好友记录认证、数量/映射/划分与候选资格通过',
          'audit/data_restore.json；reports/ATTACHMENT_DATA_AUDIT_zh.md'],
         ['L2 历史复现', 'PARTIAL',
          '03/04保存结果可复算；历史LightGCN与早期原型回放通过；MF有1个近似平局排序差异；05及原前沿缺源码/权重',
@@ -64,6 +64,22 @@ def main():
          'manifests/SHA256.json；audit/github_delivery.json；交付目录SHA256SUMS.txt'],
     ]
     performance = read('audit/factorized_performance_verification.json')
+    guard_scoring = rows('results/constant_guard_performance/scoring.csv')
+    guard_recommendation = rows('results/constant_guard_performance/recommendation.csv')
+    performance_rows = []
+    for label, source, time_field, count_filter in [
+            ('100万候选评分', guard_scoring, 'median_seconds', lambda r: r['candidate_count'] == '1000000'),
+            ('24市场完整推荐', guard_recommendation, 'median_batch_seconds', lambda r: True)]:
+        for batch in ['1024', '8192']:
+            group = {r['mode']: r for r in source if r['batch_size'] == batch and count_filter(r)}
+            if set(group) != {'ordinary', 'cold_factorized', 'hot_factorized'}:
+                continue
+            performance_rows.append([label, batch,
+                f"{float(group['ordinary'][time_field]):.4f}",
+                f"{float(group['cold_factorized'][time_field]):.4f}",
+                f"{float(group['hot_factorized'][time_field]):.4f}",
+                f"{float(group['hot_factorized']['speedup_vs_ordinary']):.3f}×"])
+    guard_performance_table = table(['修复模型工作负载', '批大小', '普通秒', '冷缓存秒', '热缓存秒', '普通/热缓存耗时'], performance_rows)
     v1table = table(['方法', '模拟期望净效用/用户机会', '活动候选RMSE'], [
         [name, f"{float(metrics[name]['expected_net_per_user']):.6f}",
          f"{float(error_rows[name]['rmse']):.6f}" if name in error_rows else '不适用']
@@ -80,7 +96,7 @@ def main():
 
 ## 一、验收结论及使用范围
 
-本次确实恢复并认证了附件中的真实Steam密集好友数据，重新训练了CPU版LightGCN、普通/对称MLP、TabM式参数高效集成和HGB，运行了八种独立模拟机制、约束分配、因子化性能测试和独立数值核验。原前沿工程及其25项文献矩阵没有找回；本次生成的是新的工程与15项文献综述，不能冒充原文件恢复。
+本次确实恢复并认证了附件中的真实Steam密集好友数据，重新训练了CPU版LightGCN、普通/对称MLP、TabM式参数高效集成和HGB，运行了与预测模型解耦的八种模拟机制、约束分配、因子化性能测试和独立数值核验。原前沿工程及其25项文献矩阵没有找回；本次生成的是新的工程与15项文献综述，不能冒充原文件恢复。
 
 下表的PASS只表示对应范围已执行并有证据。它不表示全部方法有效，不表示原历史数值已重新训练得到，也不表示真实Steam满意度提高。
 
@@ -120,7 +136,7 @@ L2保留PARTIAL，是因为历史条件确有缺失并存在一个严格排序�
 
 ### 4.1 实际训练与测试
 
-主场景为测试前固定的coordination/B。联合训练共有44次实际拟合：主场景八类模型各两个预设配置，共16次；其余七机制各四个冻结配置，共28次。全部完成，失败0、剪枝0。Optuna仅记录预设试验，不称为1,344次TPE搜索。训练早停只看独立预测验证集，配置和分配策略只看独立好友验证市场。
+主场景为测试前固定的coordination/B。联合训练共有44次实际拟合：主场景八类模型各两个预设配置，共16次；其余七机制各四个冻结配置，共28次。全部完成，失败0、剪枝0。Optuna仅记录预设试验，不称为1,344次TPE搜索。35次神经网络拟合均执行预定的16轮训练，保存轮次按独立预测验证集RMSE选择，没有提前终止；配置和分配策略只看独立好友验证市场。其余9次拟合属于HGB。
 
 V1正式测试共{counts.get('markets', 'NOT VERIFIED'):,}个市场、{counts.get('candidates', 0):,}个候选、{counts.get('users', 0):,}个实际队列用户机会。部分队列不足32人，分母不能机械乘32。所有方法使用相同候选和预算，合法可单独游玩的共同游戏补齐个人推荐回退。
 
@@ -132,7 +148,7 @@ V1主场景结果如下。它们是完整保留的原冻结运行，随后发现
 
 ### 4.2 发现的具体缺陷
 
-V1训练的个人回退也来自共同多人游戏，导致游戏多人标记在31,091条有效训练样本和8,450条预测验证样本中始终为1。标准化尺度下限0.01使测试中的非多人个人候选变为-100；相关首层权重从未获得数据梯度，只有AdamW衰减。
+V1训练的个人回退也来自共同多人游戏。以coordination机制为例，游戏多人标记在31,091条有效训练样本和8,450条预测验证样本中始终为1。标准化尺度下限0.01使测试中的非多人个人候选变为-100；相关首层权重从未获得数据梯度，只有AdamW衰减。
 
 主场景B的非多人个人候选占活动候选10.91%，却贡献TabM8平方误差的96.20%。TabM8在多人候选上的RMSE为0.034335，在非多人个人候选上为0.493745。该问题会混杂分支数、普通MLP和对称MLP之间的比较；V1的预测准确率不支持TabM8优于普通MLP。
 
@@ -148,6 +164,10 @@ V1训练的个人回退也来自共同多人游戏，导致游戏多人标记在
 
 {guardtable}
 
+在同一批新的coordination/B市场上，guard TabM8相对同池原TabM8提高0.002901（3.53%），95%配对区间为[0.002280, 0.003530]；这里使用2,498个实际用户机会，不能与V1旧市场直接相减。相对同样guard的普通MLP为+10.68%、对称MLP为+13.38%、同模型仅个人推荐为+8.69%。相对HGB的点差仅+1.03%，区间[-0.00000770, 0.00176103]跨过0，所以不宣称可靠胜过HGB。
+
+补充独立验证覆盖1,743,905个候选、38,899个用户机会、16,320条分配、330,996条选中动作、12,480次贪心回放；204条效用、92条预测误差、1,380条分组误差和188个配对区间全部复算。38个guard及8个原TabM8参照共46个评价标识，在A/B各一个市场回放92次、128,308行，最大预测差0。有效训练/逐行预测验证的成员输出保持，最大差0；1,502,130是跨模型累计的前向检查行数，不是独立样本数或新增训练量。
+
 ### 4.4 因子化推理与效率
 
 TabM实现共享主体权重和分支专属输入/输出缩放，训练逐分支计算损失，推理取平均；它不是几个独立MLP改名。对称模型在原始特征层交换玩家、邀请方向及双方活动条件，再分别标准化。
@@ -156,13 +176,22 @@ TabM实现共享主体权重和分支专属输入/输出缩放，训练逐分支
 
 在CPU四线程、FP32、100万候选、同批大小8192时，评分中位耗时普通16.230秒、热缓存12.611秒，约1.287倍；普通峰值RSS565.75MiB、热缓存608.11MiB。缓存约62.77MiB，并不节省内存。部分其他规模/批大小反而变慢，完整表见技术报告；性能候选是从验证候选整行重采样，不是100万个独特真实活动。
 
-另测24个真实好友验证市场的完整候选生成、评分和贪心分配：批大小1024时普通1.541秒、热缓存1.083秒，约1.423倍；批大小8192约1.139倍。三次重复的中位数只支持这些明确工作负载，不能写成任意硬件或所有候选规模都加速。修复后权重的数值一致性另行验证，原性能数字不冒称修复模型重新完整计时。
+V1另测24个真实好友验证市场的完整候选生成、评分和贪心分配：批大小1024时普通1.541秒、热缓存1.083秒，约1.423倍；批大小8192约1.139倍。这些属于原V1检查点，不能代替修复模型的性能测量。
+
+修复检查点又独立执行了一次完整的3规模×2批大小×普通/冷缓存/热缓存评分和24市场完整流程测量，每单元三次重复。数值最大误差5.96e-8，288次决策比较一致；全部计时单元及慢于普通的结果均保留。关键实测如下：
+
+{guard_performance_table}
+
+修复模型在100万候选、批8192时，热缓存评分中位耗时约为普通的1/1.881，但峰值RSS从566.50MiB增加到631.42MiB。**修复模型的24市场完整推荐在两种批大小下均未获得加速**：热缓存分别为0.784倍和0.951倍，冷缓存也未超过普通路径。不可沿用V1的完整流程正向数字宣称最终修复系统加速。小规模评分同样不普遍变快，例如10,000候选、批8192时热缓存仅0.458倍。
+
+性能有明显计时波动，三次重复的中位数只支持本检查点、该硬件、该输入重采样和缓存条件，不能承诺固定倍数或普遍加速。证据在 `results/constant_guard_performance/` 和 `audit/constant_guard_performance_execution.json`。
 
 ## 五、独立验证覆盖
 
 {table(['本次验证', '实际结果', '主要证据'], [
     ['底座逐用户指标', '26,232条；6条汇总一致；独立SciPy传播误差4.47e-8', 'audit/new_backbone_independent.json'],
     ['协议测试', '22项通过；6动作各40,000次Monte Carlo', 'audit/new_run_verification.json'],
+    ['最终公开单元测试入口', '48项全部通过；环境PYTHONPATH只含外部依赖，无项目src依赖', 'audit/final_public_unit_tests.json'],
     ['模型及因子化单元测试', '19项通过，涵盖共享/调制/梯度/交换/数值与缓存失效', 'audit/model_functional_tests.json'],
     ['严格加性负控制', '20个真实好友小市场，最大差0', 'audit/strict_additive_control.json'],
     ['候选与分配独立复算', f"{counts.get('allocation_records_checked', 0):,}条分配、{counts.get('action_records_checked', 0):,}条动作、{counts.get('greedy_replays_checked', 0):,}次贪心回放", 'audit/new_market_independent_verification.json'],
@@ -176,30 +205,42 @@ TabM实现共享主体权重和分支专属输入/输出缩放，训练逐分支
 
 第一次独立核验因CSV读取器将机制名null解析为缺失值而失败，失败报告保存在 `audit/development/independent_verification_initial_failure.*`；只修复核验器，未改模型和结果。历史MF排序失败、训练覆盖缺陷等也保留，不将失败文件删除后宣称从未失败。
 
+guard首次独立核验在所有逐市场检查后、分组汇总阶段也遇到CSV类型问题：保留null字符串后，带空值的数值列变为字符串。原失败、日志和实际脚本SHA均保存在 `audit/development/constant_guard_verification_initial_failure.*`。只修复两个显式数值转换；局部复核3,036个非空比率、172个相对百分比及16个零基准空白后，在全新目录重跑完整核验并通过，未修改任何实验结果。
+
 置信区间是固定模拟世界、固定训练模型条件下的配对市场Bootstrap。好友市场用户可能重复，不能解释为独立用户抽样或多随机种子稳定性。模拟器的隐藏状态不是模型评分；带噪观测人格是合成问卷代理，也不是Steam真实字段。
 
 ## 六、L4：工程恢复与运行命令
 
-完整包内有源码、构造器、配置、依赖、映射/划分、合成日志、所有正式拟合检查点、逐候选预测、选择冻结、原失败记录、独立核验脚本、报告和SHA清单。
+完整包内有源码、构造器、配置、依赖清单与安装说明、映射/划分、合成日志、所有正式拟合检查点、逐候选预测、选择冻结、原失败记录、独立核验脚本、报告和SHA清单；不包含完整离线Python运行环境。
 
 ```bash
 python run.py integrity
 python run.py test
 python run.py replay
 python run.py verify
+python run.py guard-replay
+python run.py guard-verify
 python run.py restore --dest ../TogetherPlay-restored
 python run.py refit
 ```
 
-`restore`必须使用不存在的目录；从实际保存的权重重新预测并独立复算，不能把仅解压ZIP当作恢复成功。恢复审计状态为 **{status(restore)}**。从初始化重训的冻结配置为TabM8，CPU训练45.61秒，8,450条验证预测最大差0。
+`restore`必须使用不存在的目录；从实际保存的权重重新预测并独立复算，不能把仅解压ZIP当作恢复成功。恢复审计状态为 **{status(restore)}**，公开命令实际运行320.13秒、exit code 0。以恢复前冻结的3,027项测试清单为依据，恢复完成后对源目录和新目录逐项复核，全部SHA一致，覆盖33份数据、88份检查点及2,665份结果。本次共享已安装CPU依赖，未新建独立虚拟环境。后续文档、性能和交付记录会新增或更新文件；最终交付清单在打包时重新生成，3,027不是最终包成员数。实际恢复所用清单原样保存在 `audit/restore_evidence/SHA256_tested.json`。
+
+从初始化重训的冻结配置为TabM8，CPU训练45.61秒，8,450条验证预测最大差0。对该已重训检查点再施加固定guard投影后，与交付guard的14个状态张量、全部成员及平均预测逐元素一致，见 `audit/guard_from_frozen_refit.json`；这项衔接检查没有新增训练或选参。
+
+恢复之后修正了一处测试入口路径：guard单元测试显式定位本工程src。公开 `python run.py test` 在不预设项目src的环境变量条件下实际通过48项；它没有改变生产模型代码。打包前又比较2,822个已恢复的运行源码、配置、数据、检查点及正式结果文件，全部字节保持，见 `audit/release_runtime_consistency.json`。
 
 完整调参重跑命令：`python run.py full --dest ../TogetherPlay-full-retrain`。该命令已提供，**第二次完整调参重跑未执行，状态NOT VERIFIED**。原始主训练44次拟合确实执行，不把一次配置的重训外推成全部模型重训。原始构造器rebuild和GPU性能也未执行。
+
+本次完整重跑说明针对打包的 `configs/cpu_rebuild.json`。当前full入口不向子流程透传额外的 `--config` 参数；不要用 `full --config custom.json` 期待自定义全流水线。修改实验配置属于新的研究目录和新的冻结协议，不在本次已验收范围内。
 
 ## 七、L5：实际保存与远端边界
 
 GitHub目标是用户指定的私有仓库 `QDD29/TogetherPlay-Research`，工作分支 `cpu-rebuild-2026-11-04`。专门审计记录源码提交及从远端读回核验的实际范围；GitHub中只有文件名或清单不算大型文件备份。
 
 当前GitHub交付记录状态：**{status(github)}**。源代码提交信息以 `audit/github_delivery.json` 为准，不在本报告硬编码自引用的最终commit。当前连接器未提供Releases附件上传功能；浏览器检查该私有仓库时显示未登录的404页，因此本次没有完成大型文件的GitHub上传或回下载，不能判完整远端恢复PASS。
+
+随包提供 `scripts/upload_github_release.py`，可以在本地已认证的GitHub CLI环境中上传这四个ZIP并自动重新下载核对SHA。它拒绝覆盖已存在的Release；本次只实际检查了该脚本的帮助入口，上传/下载功能 **NOT VERIFIED**，不能将脚本存在记为远端交付成功。
 
 完整ZIP与三个按内容分组的ZIP都包含相同顶层目录。使用分包时全部解压到同一父目录，不能把第二个包再解压到已经存在的工程目录内部。外层 `SHA256SUMS.txt`校验四个交付ZIP；内部 `manifests/SHA256.json`校验工程文件。最终文件大小、成员数、CRC和SHA以交付时实际生成的 `release_inventory.json` 为准。
 

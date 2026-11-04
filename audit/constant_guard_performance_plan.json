@@ -1,0 +1,46 @@
+{
+  "status": "PLANNED_NOT_RUN",
+  "created_utc": "2026-11-04T10:43:35.372403+00:00",
+  "command_argv": [
+    "python3",
+    "scripts/benchmark_inference.py",
+    "--checkpoint",
+    "checkpoints/constant_guard/coordination/tabm8.pt",
+    "--alpha",
+    "1.0",
+    "--penalty",
+    "0.0",
+    "--output",
+    "results/constant_guard_performance",
+    "--verification-output",
+    "audit/constant_guard_performance_verification.json"
+  ],
+  "checkpoint_sha256": "8f916b14822fe27263782e20569b958087274f79253a9878d1e9edbf361eef00",
+  "protocol_sha256": "8b2d1b2626e63c522bfe5f61702b726e872106cbdb46db4a1aa8406d6893f2d0",
+  "benchmark_source_sha256": "20decd276c19caf139c692444279ffff76d3a546c47250dccf91fcaaf0429629",
+  "candidate_counts": [
+    10000,
+    100000,
+    1000000
+  ],
+  "batch_sizes": [
+    1024,
+    8192
+  ],
+  "repeats_per_cell": 3,
+  "threads": 4,
+  "modes": [
+    "ordinary",
+    "cold_factorized",
+    "hot_factorized"
+  ],
+  "recommendation_markets_per_repeat": 24,
+  "seed": 17,
+  "source_candidates": "data/simulation/coordination/validation.npz",
+  "source_candidates_sha256": "30c52b371dfae4a8c37aad8f6aaabb421f005547efa059e111868da1831141d3",
+  "v1_performance_sha256": "d626a846c6117c31f4ce721765ea527c23fa3bda3c81a91f4650195bcc0c0b2a",
+  "v1_verification_sha256": "de7d7143058b705246bd05482078c577fdeaae335c7b41b61e52a5bcb21a9dd9",
+  "start_gate": "After guarded 1280-market evaluation AND independent guarded verification release CPU.",
+  "selection_policy": "One complete measured run; retain all 3 repetitions and all cells. Do not rerun to select faster results. Runtime failures, if any, are retained separately.",
+  "scope": "New checkpoint-specific performance evidence. Same documented timing scopes and input sampling as frozen V1 benchmark; separate output and verification paths."
+}

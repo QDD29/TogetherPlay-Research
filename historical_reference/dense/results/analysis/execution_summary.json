@@ -1,0 +1,22 @@
+{
+  "world_seed": 17,
+  "families": 8,
+  "model_families": 7,
+  "hpo_trials": 1344,
+  "hpo_states": {
+    "COMPLETE": 760,
+    "PRUNED": 584
+  },
+  "main_full_fit_configurations": 112,
+  "validation_policy_rows": 1008,
+  "main_strategy_rows": 384,
+  "market_strategy_rows": 30720,
+  "main_synthetic_train_log_rows": 768000,
+  "main_observed_joint_experience_labels": 154953,
+  "cross_world_paths": 56,
+  "parameter_settings": 64,
+  "supplement_refits": 50,
+  "candidate_conditions": 24,
+  "test_used_for_selection": false,
+  "scope": "one world/training seed; bootstrap varies sampled markets conditional on this fixed world and trained model"
+}

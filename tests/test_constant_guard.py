@@ -8,6 +8,7 @@ import numpy as np
 import torch
 
 ROOT=Path(__file__).resolve().parents[1]
+sys.path.insert(0,str(ROOT/'src'))
 sys.path.insert(0,str(ROOT/'scripts'))
 from constant_feature_guard import strict_constant_mask,project_copy,predict,explicit_normalization_mask_members,write_json
 from togetherplay.models import FeatureLayout,build_model

@@ -1,0 +1,218 @@
+{
+  "status": "PASS",
+  "reviewed_utc": "2026-11-04T11:36:35.175638+00:00",
+  "reviewer": "data_restore",
+  "actual_root": "/workspace/scratch/7b7fa703260e/TogetherPlay-Research",
+  "review_type": "Actual visual inspection using view_image on final contact sheets and selected original page PNGs; not text-only verification",
+  "total_pages_reviewed": 17,
+  "contact_sheets_viewed_count": 9,
+  "full_resolution_pages_viewed_count": 6,
+  "documents": [
+    {
+      "pdf": "reports/REPRODUCTION_GUIDE_zh.pdf",
+      "pdf_sha256": "b0bb7cd2c9d2b0e6483e971a576bb069e31845c789b976f130c0cfacd394c28d",
+      "status": "PASS",
+      "pages_reviewed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "contact_sheets_viewed": [
+        "audit/pdf_render/contact_sheets/REPRODUCTION_GUIDE_zh_01-02.png",
+        "audit/pdf_render/contact_sheets/REPRODUCTION_GUIDE_zh_03-04.png",
+        "audit/pdf_render/contact_sheets/REPRODUCTION_GUIDE_zh_05-06.png",
+        "audit/pdf_render/contact_sheets/REPRODUCTION_GUIDE_zh_07-08.png"
+      ],
+      "full_resolution_pngs_viewed": [
+        "audit/pdf_render/REPRODUCTION_GUIDE_zh/page-5.png",
+        "audit/pdf_render/REPRODUCTION_GUIDE_zh/page-7.png",
+        "audit/pdf_render/REPRODUCTION_GUIDE_zh/page-8.png"
+      ],
+      "visual_findings": {
+        "fonts": "Chinese and Latin glyphs, numbers, symbols and commands are readable.",
+        "layout": "No visible content clipping, overlapping text or missing rows.",
+        "pagination": "All pages covered; observed headings match contents page numbers; no orphan section heading; page labels are sequential.",
+        "tables": "Headers and numerical cells remain readable, including the dense tables; acceptance PARTIAL labels now stay on one line.",
+        "commands": "The long benchmark commands and guard/restore commands were enlarged and inspected; all text is visible."
+      }
+    },
+    {
+      "pdf": "reports/ACCEPTANCE_REPORT_zh.pdf",
+      "pdf_sha256": "af388ed17a5b127ad77917db19280579b55e9e69621c477698364b5267d2b694",
+      "status": "PASS",
+      "pages_reviewed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "contact_sheets_viewed": [
+        "audit/pdf_render/contact_sheets/ACCEPTANCE_REPORT_zh_01-02.png",
+        "audit/pdf_render/contact_sheets/ACCEPTANCE_REPORT_zh_03-04.png",
+        "audit/pdf_render/contact_sheets/ACCEPTANCE_REPORT_zh_05-06.png",
+        "audit/pdf_render/contact_sheets/ACCEPTANCE_REPORT_zh_07-08.png",
+        "audit/pdf_render/contact_sheets/ACCEPTANCE_REPORT_zh_09-09.png"
+      ],
+      "full_resolution_pngs_viewed": [
+        "audit/pdf_render/ACCEPTANCE_REPORT_zh/page-3.png",
+        "audit/pdf_render/ACCEPTANCE_REPORT_zh/page-7.png",
+        "audit/pdf_render/ACCEPTANCE_REPORT_zh/page-8.png"
+      ],
+      "visual_findings": {
+        "fonts": "Chinese and Latin glyphs, numbers, symbols and commands are readable.",
+        "layout": "No visible content clipping, overlapping text or missing rows.",
+        "pagination": "All pages covered; observed headings match contents page numbers; no orphan section heading; page labels are sequential.",
+        "tables": "Headers and numerical cells remain readable, including the dense tables; acceptance PARTIAL labels now stay on one line.",
+        "commands": "The long benchmark commands and guard/restore commands were enlarged and inspected; all text is visible."
+      }
+    }
+  ],
+  "blocking_issues": [],
+  "minor_notes": [
+    {
+      "pdf": "reports/REPRODUCTION_GUIDE_zh.pdf",
+      "page": 7,
+      "location": "Before the guard-prepare/apply/evaluate command block",
+      "issue": "The colon after 再按顺序运行 appears alone on the next line.",
+      "severity": "cosmetic_nonblocking",
+      "impact": "Commands and surrounding instructions remain complete and readable."
+    },
+    {
+      "pdf": "reports/ACCEPTANCE_REPORT_zh.pdf",
+      "page": 8,
+      "location": "Long audit evidence paths in the failure-preservation and runtime-consistency paragraphs",
+      "issue": "Long paths wrap within the page; all characters remain visible.",
+      "severity": "cosmetic_nonblocking",
+      "impact": "No cross-page split or loss of evidence text."
+    }
+  ],
+  "resolved_initial_notes": [
+    {
+      "pdf": "reports/ACCEPTANCE_REPORT_zh.pdf",
+      "page": 3,
+      "resolution": "PARTIAL is no longer split across lines."
+    },
+    {
+      "pdf": "reports/ACCEPTANCE_REPORT_zh.pdf",
+      "page": 8,
+      "resolution": "The guard verifier failure path and paragraph now remain on the same page."
+    }
+  ],
+  "reviewed_image_sha256": {
+    "audit/pdf_render/contact_sheets/REPRODUCTION_GUIDE_zh_01-02.png": "387f7b199be948ee10e3556c4dad75575b99c82d14030ef77ca188366b2fd615",
+    "audit/pdf_render/contact_sheets/REPRODUCTION_GUIDE_zh_03-04.png": "7d36e6b660d042e49b6f917dd3a66cbdf1251b1809edf742cc009443213374fc",
+    "audit/pdf_render/contact_sheets/REPRODUCTION_GUIDE_zh_05-06.png": "903636c3da8eca358954599fe679d6cd90ef313475059a50b15eee94733f2f8b",
+    "audit/pdf_render/contact_sheets/REPRODUCTION_GUIDE_zh_07-08.png": "add4c6d49fe864f065c48a2012027a33a5c858a04bbf9117bf5fb02d9f666a20",
+    "audit/pdf_render/REPRODUCTION_GUIDE_zh/page-5.png": "48805a2535d555eb40d45df63c988444b363011bb3036c31bf24bddbdf9903ef",
+    "audit/pdf_render/REPRODUCTION_GUIDE_zh/page-7.png": "3fbe1fd7453b1202bb562b580d3cb64a9cb8d8642d001f607fcd9ceb8ae4437c",
+    "audit/pdf_render/REPRODUCTION_GUIDE_zh/page-8.png": "58be34803086ca170ec03c6ee75dc02959db8e3ace30a7e2d5b9b497d747aae2",
+    "audit/pdf_render/contact_sheets/ACCEPTANCE_REPORT_zh_01-02.png": "221013cd3bc08b91a17cafe06f56d608e6d7ac99605564cf990592e3814806c7",
+    "audit/pdf_render/contact_sheets/ACCEPTANCE_REPORT_zh_03-04.png": "b8960abdf33d9137d754151e5ed92e3fc33c521c2684d58833e0671fd171d34e",
+    "audit/pdf_render/contact_sheets/ACCEPTANCE_REPORT_zh_05-06.png": "74b33a939c165d0b657bd3b6b989516ceb7632d2eee353559a977902e9911b4f",
+    "audit/pdf_render/contact_sheets/ACCEPTANCE_REPORT_zh_07-08.png": "d873ddc91c8c31bf965d31175809e893d2b37ae904492575acb6bec6171d3c3e",
+    "audit/pdf_render/contact_sheets/ACCEPTANCE_REPORT_zh_09-09.png": "82f11bdb9acca28afa520ec20b975764731bf60fdaf937fb8663c0b37674e74e",
+    "audit/pdf_render/ACCEPTANCE_REPORT_zh/page-3.png": "c0d9de0ca75ce296b35fa0b1d6cb110c54c02c3321f93c7383113dad43044508",
+    "audit/pdf_render/ACCEPTANCE_REPORT_zh/page-7.png": "1b4db7d2a4856ae77fe40635ec2b6847926b090509ace0815e02a008aa064ec3",
+    "audit/pdf_render/ACCEPTANCE_REPORT_zh/page-8.png": "e8cd10b54c99e52fb0546acfc1c0177da1dcbf5c987aff7f3faf8efe23baf216"
+  },
+  "scope_boundary": "Visual QA only. This review does not rerun training, numerical verification, source recovery or packaging. The two final PDF SHA256 values identify the exact reviewed versions.",
+  "initial_review": {
+    "status": "INITIAL_REVIEW_PENDING_RERENDER",
+    "reviewed_utc": "2026-11-04T11:24:52.392838+00:00",
+    "review_type": "Actual visual inspection using view_image, not text-only verification",
+    "total_pages_reviewed": 16,
+    "documents": [
+      {
+        "pdf": "reports/REPRODUCTION_GUIDE_zh.pdf",
+        "pdf_sha256": "4a1db9368c0e9beff779fb58ee60a40cc9f804649e9ed135769e86dce26be887",
+        "pages_reviewed": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "contact_sheets_viewed": [
+          "audit/pdf_render/contact_sheets/REPRODUCTION_GUIDE_zh_01-02.png",
+          "audit/pdf_render/contact_sheets/REPRODUCTION_GUIDE_zh_03-04.png",
+          "audit/pdf_render/contact_sheets/REPRODUCTION_GUIDE_zh_05-06.png",
+          "audit/pdf_render/contact_sheets/REPRODUCTION_GUIDE_zh_07-07.png"
+        ]
+      },
+      {
+        "pdf": "reports/ACCEPTANCE_REPORT_zh.pdf",
+        "pdf_sha256": "08a879b43753b9f46e1f8a508c6603cde189ac3515ae4b2e92dcf9e7b9e005d0",
+        "pages_reviewed": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "contact_sheets_viewed": [
+          "audit/pdf_render/contact_sheets/ACCEPTANCE_REPORT_zh_01-02.png",
+          "audit/pdf_render/contact_sheets/ACCEPTANCE_REPORT_zh_03-04.png",
+          "audit/pdf_render/contact_sheets/ACCEPTANCE_REPORT_zh_05-06.png",
+          "audit/pdf_render/contact_sheets/ACCEPTANCE_REPORT_zh_07-08.png",
+          "audit/pdf_render/contact_sheets/ACCEPTANCE_REPORT_zh_09-09.png"
+        ]
+      }
+    ],
+    "full_resolution_pngs_viewed": [
+      "audit/pdf_render/REPRODUCTION_GUIDE_zh/page-5.png",
+      "audit/pdf_render/REPRODUCTION_GUIDE_zh/page-7.png",
+      "audit/pdf_render/ACCEPTANCE_REPORT_zh/page-3.png",
+      "audit/pdf_render/ACCEPTANCE_REPORT_zh/page-7.png",
+      "audit/pdf_render/ACCEPTANCE_REPORT_zh/page-8.png"
+    ],
+    "initial_findings": {
+      "blocking_issues": [],
+      "legibility": "Chinese and Latin glyphs, dense data tables, primary commands and page numbers are readable; no visible clipping or overlapping text observed.",
+      "pagination": "All pages covered; table headers repeat on table continuation pages; guide and acceptance contents pages point to observed section pages."
+    },
+    "minor_notes": [
+      {
+        "pdf": "reports/ACCEPTANCE_REPORT_zh.pdf",
+        "page": 3,
+        "location": "L1-L5 table, status column, L2 and L5",
+        "issue": "PARTIAL wraps as PARTI / AL; legible but unnecessarily splits status label."
+      },
+      {
+        "pdf": "reports/REPRODUCTION_GUIDE_zh.pdf",
+        "page": 7,
+        "location": "middle, immediately before guard-prepare/apply/evaluate code block",
+        "issue": "The colon after 再按顺序运行 occupies a separate line."
+      },
+      {
+        "pdf": "reports/ACCEPTANCE_REPORT_zh.pdf",
+        "pages": [
+          7,
+          8
+        ],
+        "location": "failure-preservation paragraph crossing the page boundary",
+        "issue": "An audit evidence path is split across pages after verifi; remaining cation_initial_failure.* continues at page8 top. All content remains visible."
+      }
+    ],
+    "next_action": "Renderer owner announced a rerender to repair short-column widths and heading/table pagination. These findings refer only to the SHA values above; final approval waits for updated renders.",
+    "pdf_or_markdown_modified": false,
+    "marker_invoked": false
+  },
+  "pdf_or_markdown_modified": false,
+  "marker_invoked": false
+}

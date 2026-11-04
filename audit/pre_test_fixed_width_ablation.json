@@ -1,0 +1,11 @@
+{
+  "test_generated": false,
+  "new_training_runs": 0,
+  "added_models": [
+    "tabm1_width48",
+    "symmetric_mlp_width48"
+  ],
+  "reason": "Before any heldout test generation, add already-trained width48/lr.001 controls to separate branch count from separately selected width/lr. Original frozen records preserved under audit/development. Main TabM choice unchanged.",
+  "source_trials": "results/all_training_trials.json",
+  "primary_choice": "tabm8"
+}

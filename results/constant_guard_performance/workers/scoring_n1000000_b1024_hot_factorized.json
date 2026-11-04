@@ -1,0 +1,53 @@
+{
+  "kind": "scoring",
+  "mode": "hot_factorized",
+  "candidate_count": 1000000,
+  "batch_size": 1024,
+  "repeats": 3,
+  "seconds": [
+    28.05108319899955,
+    12.2476783839993,
+    9.696274526000707
+  ],
+  "median_seconds": 12.2476783839993,
+  "min_seconds": 9.696274526000707,
+  "p95_seconds": 26.470742717499522,
+  "rows_per_second": 81648.12698759523,
+  "cold_cache_build_seconds": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "hot_initial_cache": {
+    "cache_build_seconds": 0.11690147399895068,
+    "projected_cache_bytes": 65823744,
+    "entity_table_bytes": 8237552,
+    "branches": 8,
+    "hidden_width": 48,
+    "users": 4372,
+    "games": 34088
+  },
+  "final_cache": {
+    "cache_build_seconds": 0.11690147399895068,
+    "projected_cache_bytes": 65823744,
+    "entity_table_bytes": 8237552,
+    "branches": 8,
+    "hidden_width": 48,
+    "users": 4372,
+    "games": 34088
+  },
+  "baseline_peak_rss_mib": 413.5703125,
+  "peak_rss_mib": 571.07421875,
+  "max_repeat_prediction_difference": 0.0,
+  "prediction_sha256": "eec98346557c703322690bdcf4981b547dfe1a1c73ac3589c2c991916d363ea6",
+  "workload_sha256": "61f4b4b17a18b2852e7ff7fc4818f359af20f59238bc1677c00f4f3d404ce715",
+  "device": "cpu",
+  "dtype": "float32",
+  "threads": 4,
+  "parameters": 14080,
+  "branches": 8,
+  "torch": "2.15.0+cpu",
+  "pid": 154,
+  "timing_scope": "Prepared candidate indices and context -> joined materialization or factorized lookups -> full network output; model and table loading excluded; cold includes cache construction.",
+  "memory_scope": "Fresh worker ru_maxrss including imports, model, entity tables, candidate arrays, outputs and projection caches; not GPU memory or an isolated tensor-allocation measure."
+}

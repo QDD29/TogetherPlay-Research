@@ -1,0 +1,21 @@
+{
+  "repository": "QDD29/TogetherPlay-Research",
+  "branch": "cpu-rebuild-2026-11-04",
+  "commit": "9442d55322de4d411682d2f01cad50af97bae696",
+  "files": {
+    "run.py": "dac5bf3644987f2e2840fe4edc1b7062cfc1cecad3f85abe24c82f4cfefd2a07",
+    "README.md": "511e6003465b01a560f6007fa4c7e9c5ded70fb93638ae1c97241ca12b2e45ba",
+    "requirements.txt": "de204cf6ee5f0674e95bf155bcf8aec25fa97d665094720be4b31a9ddafe4d88",
+    "configs/cpu_rebuild.json": "3df37f612f388cf14603774777eb409957504663eef753dd612b80f1350886c7",
+    "src/togetherplay/__init__.py": "66f60bc32b2564994e79fe45f06d4326f0454a60771f37fdcd78c173192a78d7",
+    "src/togetherplay/allocation.py": "63b5f25315adb59d1249495a427f7f68cb5107945c6387a83b3810ae91c5ddc4",
+    "src/togetherplay/backbone.py": "f4e0201bd94fc1c86ff2a8fa1a0b9378106790021e2e9d6350c0ef8d8ea93c4a",
+    "src/togetherplay/common.py": "832a64838f6cf4db9f7026a9b41ee2c3da20bc9ec4e5333bfccae29582309bf6",
+    "src/togetherplay/data.py": "3acfa25276f2276c49a858ae1806d631c980586251be6509b6e2605d504dd951",
+    "src/togetherplay/experiment.py": "37718fd13ebcb45ecc1ccf736737f0b5e824b8cec5c0b5b0a70a5502237bd814",
+    "src/togetherplay/factorized.py": "840c0f43b661706ff7a228c9bf2e045d5174400bf01ecc1c49124faf1111f6cf",
+    "src/togetherplay/models.py": "cf3e4238becf66619368ecb73d33e67b7bffee69dcd0433381dbfe26e2b6f3bf",
+    "src/togetherplay/simulator.py": "e70589da24ace111b9506f0185e242cf5ae859ef7113a6b917a92ce8b2766497"
+  },
+  "state": "initial source checkpoint; artifacts and final reports not yet published"
+}

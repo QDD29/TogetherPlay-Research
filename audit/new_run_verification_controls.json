@@ -1,0 +1,19 @@
+{
+  "audit_utc": "2026-11-04T09:59:33.376641+00:00",
+  "phase": "controls",
+  "status": "PASS",
+  "results": {
+    "controls": {
+      "status": "PASS",
+      "markets": 20,
+      "seed": 20261104,
+      "maximum_absolute_difference": 0.0,
+      "tolerance": 1e-08,
+      "real_friend_edges_used": true,
+      "definition": "Pair action is a=4 only, utility exactly equals two corresponding individual utilities, exposure cost2=1+1, identical participants; no single-invite economy or two-person-only games.",
+      "independent_optimum": "Sum of largest budget positive per-user best individual values; checked against both production MILP solves.",
+      "is_synthetic_software_control_not_empirical_gain": true,
+      "elapsed_seconds": 0.9537724439996964
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "selected": {
+    "lr": 0.01,
+    "selected_epoch": 10,
+    "validation_ndcg20": 0.34382222819352054,
+    "training_and_validation_seconds": 43.94139332400027,
+    "checkpoint": "checkpoints/backbone/lightgcn_lr0.01.pt"
+  },
+  "trials": [
+    {
+      "lr": 0.01,
+      "selected_epoch": 10,
+      "validation_ndcg20": 0.34382222819352054,
+      "training_and_validation_seconds": 43.94139332400027,
+      "checkpoint": "checkpoints/backbone/lightgcn_lr0.01.pt"
+    },
+    {
+      "lr": 0.03,
+      "selected_epoch": 5,
+      "validation_ndcg20": 0.34320712595372216,
+      "training_and_validation_seconds": 50.96889835999991,
+      "checkpoint": "checkpoints/backbone/lightgcn_lr0.03.pt"
+    },
+    {
+      "lr": 0.06,
+      "selected_epoch": 5,
+      "validation_ndcg20": 0.3428447040290403,
+      "training_and_validation_seconds": 44.69180811899969,
+      "checkpoint": "checkpoints/backbone/lightgcn_lr0.06.pt"
+    }
+  ],
+  "seed": 17,
+  "training_edges": 1363989,
+  "graph": "positive_split=1 only"
+}

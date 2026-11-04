@@ -1,0 +1,231 @@
+{
+  "status": "PASS",
+  "audit_generated_utc": "2026-11-04T09:38:43.423962+00:00",
+  "audit_scope": "Independent re-execution; all dense_capped2000 ownership/playtime rows, all friendship edges and all candidate sets reconciled against attached original Steam CSVs; all 49 dense release manifest entries checked.",
+  "dataset_root": "/workspace/scratch/7b7fa703260e/recovered/nested/dense/dense_friends_dataset",
+  "raw_root": "/workspace/scratch/7b7fa703260e/recovered/nested/raw/hf",
+  "source_archive_sha256": "10d6e40c124ccaf41f2dd38a1b7093a41a61b78b4e97a825f4d6c092f5130256",
+  "dense_release_manifest_entries_verified": 49,
+  "counts": {
+    "users": 4372,
+    "eligible_friend_pairs": 59199,
+    "user_game_ownerships": 2932131,
+    "friend_game_candidates": 4795762,
+    "catalog_games": 34088,
+    "unique_owned_games": 25908,
+    "positive_split_counts": {
+      "0": 1232120,
+      "1": 1363989,
+      "2": 168011,
+      "3": 168011
+    },
+    "recent_playtime_anomalies": 31,
+    "min_eligible_friends": 10,
+    "mean_eligible_friends": 27.080969807868254,
+    "min_games_with_two_plus_friends": 9,
+    "connected_components": 4,
+    "largest_component_users": 4322
+  },
+  "historical_expected_counts": {
+    "users": 4372,
+    "eligible_friend_pairs": 59199,
+    "user_game_ownerships": 2932131,
+    "friend_game_candidates": 4795762,
+    "catalog_games": 34088
+  },
+  "friend_split_statistics": {
+    "train": {
+      "pairs": 34533,
+      "minimum_degree": 4,
+      "mean_degree": 15.797346752058555
+    },
+    "validation": {
+      "pairs": 12329,
+      "minimum_degree": 2,
+      "mean_degree": 5.639981701738335
+    },
+    "test": {
+      "pairs": 12337,
+      "minimum_degree": 2,
+      "mean_degree": 5.643641354071363
+    }
+  },
+  "source_reconciliation": {
+    "raw_unique_users": 79314,
+    "raw_user_rows": 80000,
+    "raw_catalog_games": 34088,
+    "raw_interaction_rows_scanned": 25228753,
+    "raw_friend_rows_scanned": 10000133,
+    "selected_raw_interaction_rows": 3086326,
+    "selected_duplicate_interaction_rows": 154195,
+    "selected_unique_ownership_rows_checked": 2932131,
+    "playtime_reconciliation_is_full_cohort_not_sample": true,
+    "selected_raw_internal_friendships": 59513,
+    "eligible_friend_edges_checked": 59199,
+    "observed_both_directions": 59083,
+    "observed_one_direction_only": 116,
+    "time_aggregation": "maximum independently for cumulative and recent fields; never sum"
+  },
+  "training_graph": {
+    "shape": [
+      4372,
+      34088
+    ],
+    "edges": 1363989,
+    "uses_positive_split": 1,
+    "withheld_pair_overlap": 0,
+    "zero_playtime_edges": 0,
+    "split_seed": 20261103,
+    "is_temporal_split": false
+  },
+  "constructed_markets": [
+    {
+      "scheme": "uniform_all",
+      "markets": 500,
+      "user_opportunities": 32000,
+      "fraction_two_plus": 0.073875,
+      "fraction_zero": 0.6914375
+    },
+    {
+      "scheme": "neighborhood_all",
+      "markets": 500,
+      "user_opportunities": 31544,
+      "fraction_two_plus": 0.8694521937610956,
+      "fraction_zero": 0.0
+    },
+    {
+      "scheme": "neighborhood_test",
+      "markets": 500,
+      "user_opportunities": 31409,
+      "fraction_two_plus": 0.46808239676525837,
+      "fraction_zero": 0.0
+    }
+  ],
+  "schemas": {
+    "users": [
+      "user_index",
+      "source_user_id",
+      "master_user_index",
+      "owned_games",
+      "positive_games_audit_only",
+      "eligible_friend_degree",
+      "train_friend_degree",
+      "validation_friend_degree",
+      "test_friend_degree",
+      "games_with_2plus_friends",
+      "max_friends_for_one_game"
+    ],
+    "friendships": [
+      "edge_index",
+      "user_u",
+      "user_v",
+      "shared_multiplayer_tag_games",
+      "observed_both_directions",
+      "pair_split",
+      "is_synthetic"
+    ],
+    "games": [
+      "game_index",
+      "source_game_id",
+      "name",
+      "numReviews",
+      "avgReviewScore",
+      "price",
+      "genres",
+      "tags",
+      "description",
+      "numFollowers",
+      "multiplayer_tag_proxy"
+    ],
+    "interactions": {
+      "shape": {
+        "shape": [
+          2
+        ],
+        "dtype": "int64"
+      },
+      "indptr": {
+        "shape": [
+          4373
+        ],
+        "dtype": "int32"
+      },
+      "game_index": {
+        "shape": [
+          2932131
+        ],
+        "dtype": "int32"
+      },
+      "playtime_forever": {
+        "shape": [
+          2932131
+        ],
+        "dtype": "uint32"
+      },
+      "playtime_2weeks": {
+        "shape": [
+          2932131
+        ],
+        "dtype": "uint32"
+      },
+      "positive_split": {
+        "shape": [
+          2932131
+        ],
+        "dtype": "uint8"
+      },
+      "recent_playtime_valid": {
+        "shape": [
+          2932131
+        ],
+        "dtype": "bool"
+      }
+    },
+    "pair_games": {
+      "indptr": {
+        "shape": [
+          59200
+        ],
+        "dtype": "int64"
+      },
+      "game_index": {
+        "shape": [
+          4795762
+        ],
+        "dtype": "int32"
+      }
+    }
+  },
+  "boundaries": [
+    "This is a social-dense conditional cohort, not a random representative sample of Steam.",
+    "Friendship and ownership are real source records; co-ownership and multiplayer tags do not prove real joint play.",
+    "Pair split, positive split, and market rosters are constructed; no genuine activity timestamp, invitation, joint participation, or satisfaction labels exist here.",
+    "All ownerships may establish candidate eligibility, but only positive_split=1 may feed the LightGCN training graph or training-time preference summaries.",
+    "The users.csv full-history positive_games_audit_only column is audit-only and must not be used as a training feature.",
+    "The 31 recent-playtime anomalies preserve original values; recent_playtime_valid=False must be masked to missing for feature use.",
+    "The source cohort-selection/core-building procedure was inspected, not rerun on the complete 79,314-user source in this audit.",
+    "Other cohort views pass saved-manifest hash verification, but this script's new full raw-source reconciliation covers dense_capped2000 only."
+  ],
+  "check_groups_executed": 75711,
+  "check_groups_failed": 0,
+  "elapsed_seconds": 27.531016967999676,
+  "peak_rss_mib": 424.73046875,
+  "environment": {
+    "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.39",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3"
+  },
+  "check_details_file": "data_restore_checks.jsonl.gz",
+  "check_details_sha256": "eb43d853d337b3b353cf1e300b3966b22516cc303d2f4abc3a01108b1f76445d",
+  "inventoried_files": {
+    "dense_release": {
+      "files": 50,
+      "bytes": 489744419
+    },
+    "raw_source": {
+      "files": 17,
+      "bytes": 637232955
+    }
+  }
+}

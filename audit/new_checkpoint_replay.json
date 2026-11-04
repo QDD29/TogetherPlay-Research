@@ -1,0 +1,277 @@
+{
+  "status": "PASS",
+  "model_replays": 38,
+  "candidate_prediction_rows": 54188,
+  "max_abs_error": 1.4901161193847656e-08,
+  "tolerance": 1e-05,
+  "scope": "All selected model checkpoints on B market000 per family; inputs reconstructed directly from saved observable entity tables, action one-hot and archived context.",
+  "records": [
+    {
+      "family": "null",
+      "model": "symmetric_mlp",
+      "rows": 1426,
+      "max_abs_error": 3.725290298461914e-09,
+      "checkpoint_sha256": "f98c350326c462d5e39d12475ccef5c42f526abecf742a5f772b1e0aca732a9b"
+    },
+    {
+      "family": "null",
+      "model": "tabm8",
+      "rows": 1426,
+      "max_abs_error": 0.0,
+      "checkpoint_sha256": "ac4b0d166c824a941b228c23fc98271fc218a6794a61595c9d76b0ce9757d463"
+    },
+    {
+      "family": "null",
+      "model": "independent_ensemble",
+      "rows": 1426,
+      "max_abs_error": 0.0,
+      "checkpoint_sha256": "ff0883b1e80906ae5a9d97b3352fa4c4e072aebe41080640a17dfcca6db8a395"
+    },
+    {
+      "family": "null",
+      "model": "hgb",
+      "rows": 1426,
+      "max_abs_error": 0.0,
+      "checkpoint_sha256": "29e2b396bd974047176882554a73231e0b14fb126df7e5f52c7d1e85a57fb729"
+    },
+    {
+      "family": "fixed",
+      "model": "symmetric_mlp",
+      "rows": 1426,
+      "max_abs_error": 0.0,
+      "checkpoint_sha256": "22dcd24f9e5f7bbfbfede5c9947d98e8cf8e5185b30b4fd27461c53be8330d35"
+    },
+    {
+      "family": "fixed",
+      "model": "tabm8",
+      "rows": 1426,
+      "max_abs_error": 0.0,
+      "checkpoint_sha256": "339c716c690b854d311c4f320a43457aa4bc2ae1095790e105bbefe674a4f0a1"
+    },
+    {
+      "family": "fixed",
+      "model": "independent_ensemble",
+      "rows": 1426,
+      "max_abs_error": 0.0,
+      "checkpoint_sha256": "3a7b83f37c49d782d7ac365b29916bf19bd49145c56218ba9839fc9a4f776371"
+    },
+    {
+      "family": "fixed",
+      "model": "hgb",
+      "rows": 1426,
+      "max_abs_error": 0.0,
+      "checkpoint_sha256": "a39531fadea4c9181c1a58abfa746e403ce4f199030bd38eecb004290ac5eee5"
+    },
+    {
+      "family": "similarity",
+      "model": "symmetric_mlp",
+      "rows": 1426,
+      "max_abs_error": 0.0,
+      "checkpoint_sha256": "2bfb021f3ad49216c41bc4a51f83ad5f347f6d87df70ae4ff3c3622eec5797e9"
+    },
+    {
+      "family": "similarity",
+      "model": "tabm8",
+      "rows": 1426,
+      "max_abs_error": 0.0,
+      "checkpoint_sha256": "1d27ac47658a894bab2e083c801316b328e899aa0515541ddb9737a7d411fa3f"
+    },
+    {
+      "family": "similarity",
+      "model": "independent_ensemble",
+      "rows": 1426,
+      "max_abs_error": 0.0,
+      "checkpoint_sha256": "305c7eaf4b38870e3f3655826ecd88cbe64700389b9741232b37f114c227438c"
+    },
+    {
+      "family": "similarity",
+      "model": "hgb",
+      "rows": 1426,
+      "max_abs_error": 0.0,
+      "checkpoint_sha256": "5a96f0853654588dae89dd84f57660cf05144f52794ca5eb22d2fcb11117c249"
+    },
+    {
+      "family": "complement",
+      "model": "symmetric_mlp",
+      "rows": 1426,
+      "max_abs_error": 1.4901161193847656e-08,
+      "checkpoint_sha256": "45f450db785f25969f156f5a11c96cf5680580c494abf3979d639a644e3e6869"
+    },
+    {
+      "family": "complement",
+      "model": "tabm8",
+      "rows": 1426,
+      "max_abs_error": 0.0,
+      "checkpoint_sha256": "b190e8b89f7a08e68859e8c1d8bf0670ac74988d83d01dd53de3bb41901f0172"
+    },
+    {
+      "family": "complement",
+      "model": "independent_ensemble",
+      "rows": 1426,
+      "max_abs_error": 7.450580596923828e-09,
+      "checkpoint_sha256": "03180292a9282d18786c2cf9409481ce12090446447677cc20d77dd5cc419243"
+    },
+    {
+      "family": "complement",
+      "model": "hgb",
+      "rows": 1426,
+      "max_abs_error": 0.0,
+      "checkpoint_sha256": "a73a5ba4bd71c2a20e94fe43c054be78c7e95bb3bde77f88c837c9870853f65a"
+    },
+    {
+      "family": "skill",
+      "model": "symmetric_mlp",
+      "rows": 1426,
+      "max_abs_error": 0.0,
+      "checkpoint_sha256": "b9f0867f4ddb51ec94de4ae97f1df186967c6ec97ee0a7d17e06be6442b7ebe6"
+    },
+    {
+      "family": "skill",
+      "model": "tabm8",
+      "rows": 1426,
+      "max_abs_error": 0.0,
+      "checkpoint_sha256": "ca45e1b2a9398f3ac18e0e3af885c4b42d718e6795892ff4a5f2011a64ba78a4"
+    },
+    {
+      "family": "skill",
+      "model": "independent_ensemble",
+      "rows": 1426,
+      "max_abs_error": 0.0,
+      "checkpoint_sha256": "9083905283d2605fcd0ce6f96bcc69d1481395d4de3fc2a0fcd51a21420b7b06"
+    },
+    {
+      "family": "skill",
+      "model": "hgb",
+      "rows": 1426,
+      "max_abs_error": 0.0,
+      "checkpoint_sha256": "3f3bce6a88bfc92acf9485bdcaaca4c4a70b049f6fd5d538859417ada7c14f44"
+    },
+    {
+      "family": "coordination",
+      "model": "plain_mlp",
+      "rows": 1426,
+      "max_abs_error": 7.450580596923828e-09,
+      "checkpoint_sha256": "629642e584e1ae67d5caaba5328a2ede9bf50a3036a6cae8829fc20ecda5e785"
+    },
+    {
+      "family": "coordination",
+      "model": "symmetric_mlp",
+      "rows": 1426,
+      "max_abs_error": 0.0,
+      "checkpoint_sha256": "130aef69c4b0bf3eae55462d8f5a347b8e03d4e72a021e6e1ee8501a3585f710"
+    },
+    {
+      "family": "coordination",
+      "model": "tabm1",
+      "rows": 1426,
+      "max_abs_error": 0.0,
+      "checkpoint_sha256": "09a4e3adde2b73030ef39b7f5a4910f5d67dedd02cbc4996b1f152fda48ba9ca"
+    },
+    {
+      "family": "coordination",
+      "model": "tabm4",
+      "rows": 1426,
+      "max_abs_error": 0.0,
+      "checkpoint_sha256": "5dc5ec9d41effa4d57aaa53a53edd3de1795b70a0994524852240a72762f630d"
+    },
+    {
+      "family": "coordination",
+      "model": "tabm8",
+      "rows": 1426,
+      "max_abs_error": 0.0,
+      "checkpoint_sha256": "dab47337757f8a9d20905badbcf03cf1cdb4c1478fcc65cf89465642c198201d"
+    },
+    {
+      "family": "coordination",
+      "model": "tabm16",
+      "rows": 1426,
+      "max_abs_error": 0.0,
+      "checkpoint_sha256": "a0f7e32145eb40904e1cc3e8f7dc4abdd2866dba4c537d0561cdefd44ce006e5"
+    },
+    {
+      "family": "coordination",
+      "model": "independent_ensemble",
+      "rows": 1426,
+      "max_abs_error": 0.0,
+      "checkpoint_sha256": "fa7eca17769ea9fefae43592a2cb9b246f305818cade3d6abbeb10ec8df66e18"
+    },
+    {
+      "family": "coordination",
+      "model": "hgb",
+      "rows": 1426,
+      "max_abs_error": 0.0,
+      "checkpoint_sha256": "dfa980d7bc547ffeb2e26d604bac487c1f33da3534afcffbe075ebe3ba2f9060"
+    },
+    {
+      "family": "coordination",
+      "model": "tabm1_width48",
+      "rows": 1426,
+      "max_abs_error": 0.0,
+      "checkpoint_sha256": "cb9a73d7d4c553c0aa190bd3ee1b8b7d4ea8df1d6b1786f38178c3e9a596b67a"
+    },
+    {
+      "family": "coordination",
+      "model": "symmetric_mlp_width48",
+      "rows": 1426,
+      "max_abs_error": 7.450580596923828e-09,
+      "checkpoint_sha256": "f00d64a12480ab53a0d7c3acf20e606e2386c53e41bb04cfe8b1b331093fd08b"
+    },
+    {
+      "family": "conflict",
+      "model": "symmetric_mlp",
+      "rows": 1426,
+      "max_abs_error": 0.0,
+      "checkpoint_sha256": "9dcbba40524e66a3bf121997c514b2db73f979c0dcf33bb314ad8faac038fc4a"
+    },
+    {
+      "family": "conflict",
+      "model": "tabm8",
+      "rows": 1426,
+      "max_abs_error": 0.0,
+      "checkpoint_sha256": "9e81744bf62f5853a3185782bf8392622ad891868b4e3424bdc6d87263af0d88"
+    },
+    {
+      "family": "conflict",
+      "model": "independent_ensemble",
+      "rows": 1426,
+      "max_abs_error": 7.450580596923828e-09,
+      "checkpoint_sha256": "d7adc6e02cbc0e450825acf7944a0ac2664ecad9df0bc32ff2cbd6bf7b6c8a40"
+    },
+    {
+      "family": "conflict",
+      "model": "hgb",
+      "rows": 1426,
+      "max_abs_error": 0.0,
+      "checkpoint_sha256": "133a4d14d69ce56ed01335cfae58e830408cda4e95f0f190153181d0880900be"
+    },
+    {
+      "family": "threshold",
+      "model": "symmetric_mlp",
+      "rows": 1426,
+      "max_abs_error": 3.725290298461914e-09,
+      "checkpoint_sha256": "e5eb3ba6f97ee7d112e61cc30b1017386fb37ee06e29ad7e365e3785c6444a9a"
+    },
+    {
+      "family": "threshold",
+      "model": "tabm8",
+      "rows": 1426,
+      "max_abs_error": 0.0,
+      "checkpoint_sha256": "214ecb3c088e101c5d80ccfe5e307e7f5b8e359e3961117f4e9bb802303974e2"
+    },
+    {
+      "family": "threshold",
+      "model": "independent_ensemble",
+      "rows": 1426,
+      "max_abs_error": 7.450580596923828e-09,
+      "checkpoint_sha256": "534e82a760694206cd4ebc40f4f782926ac105b281cbfb0cf4e5ecc1785ceaf6"
+    },
+    {
+      "family": "threshold",
+      "model": "hgb",
+      "rows": 1426,
+      "max_abs_error": 0.0,
+      "checkpoint_sha256": "f237c2b89cfe8bf26429f4b353c01381ed8d577b898bd19a432f4be2c509e1bd"
+    }
+  ],
+  "elapsed_seconds": 1.228775260000475
+}

@@ -1,0 +1,92 @@
+{
+  "source": "recovered/TogetherPlay_Delivery_2026-11-03/05_密集好友单种子实验_仅现存材料/dense_joint_experiment/docs/METHODS_zh.md and PARAMETERS_zh.md",
+  "evidence_level": "historical documentation; exact simulator implementation absent",
+  "seed": 17,
+  "target_market_users": 32,
+  "market_generation": "Expand along true friendship neighborhoods; do not fill small connected components with strangers",
+  "pair_game_limit": 6,
+  "initial_personal_game_limit": 8,
+  "complete_solo_options_for_all_solo_eligible_pair_games": true,
+  "budget_fraction": 0.75,
+  "budget_rounding": "floor(fraction * actual number of market users)",
+  "every_participant_consumes_conflict_slot": true,
+  "invite_target_consumes_conflict_slot": true,
+  "single_invite_exposures": 1,
+  "dual_action_exposures": 2,
+  "outside_option_per_user": 0.35,
+  "exposure_cost": 0.025,
+  "active_invite_cost": 0.008,
+  "linked_coordination_cost": 0.012,
+  "synthetic_requires_two_fraction": 0.15,
+  "experience_beta_concentration": 35,
+  "feedback_probability": 0.85,
+  "observation_noise": 0.1,
+  "general_friction": 0.45,
+  "general_response_correlation": 0.15,
+  "coordination_friction": 1.1,
+  "coordination_response_correlation": 0.25,
+  "states": [
+    "none",
+    "only_u",
+    "only_v",
+    "both_separate",
+    "both_joint"
+  ],
+  "experience_if_not_participated": "missing, never zero",
+  "train_feedback_correction": "inverse probability of complete observed participant feedback using known MCAR design",
+  "lightgcn": {
+    "train_edges": 1363989,
+    "dimension": 32,
+    "layers": 2,
+    "learning_rates_compared": 3,
+    "epochs_max": 30,
+    "validation_every": 5,
+    "validation_users": 768,
+    "graph_positive_split": 1
+  },
+  "hpo": {
+    "families": 8,
+    "models": 7,
+    "trials_per_model_family": 24,
+    "total_trials": 1344,
+    "complete": 760,
+    "pruned": 584,
+    "search_log_rows": 24000,
+    "search_validation_markets": 12,
+    "full_fit_log_rows": 96000,
+    "full_fit_configurations": 112,
+    "final_validation_markets": 36,
+    "tree_low_high_full_iterations": [
+      30,
+      100,
+      160
+    ],
+    "neural_low_high_full_epochs": [
+      4,
+      16,
+      24
+    ]
+  },
+  "selection": {
+    "greedy_alpha": [
+      0,
+      0.5,
+      1
+    ],
+    "pair_score_penalty": [
+      0,
+      0.01,
+      0.03
+    ],
+    "penalty_not_deducted_again_from_realized_value": true
+  },
+  "test": {
+    "A": "new event contexts on training friendship pairs, possibly seen pair-game combinations",
+    "B": "held-out joint feedback on real test friendship pairs whose existence is known",
+    "markets_each_regime": 80,
+    "B_user_opportunities": 2560,
+    "A_user_opportunities": 2549,
+    "confidence_interval": "bootstrap markets conditional on one trained model and hidden world"
+  },
+  "reproduction_limit": "Can reconstruct methodology; absent formulas, model, random streams and caches prohibit declaring numerically identical protocol replay."
+}

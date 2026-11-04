@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "family": "coordination",
+  "method": "token_mlp",
+  "configuration": {
+    "method": "token_mlp",
+    "candidate_rank": 0,
+    "trial": 18,
+    "alpha": 0.0,
+    "pair_penalty": 0.03,
+    "validation_net": 0.14769427105784416,
+    "full_fit_seconds": 0.0,
+    "fresh_fit": false,
+    "candidate_matched_final_validation": true,
+    "params": {
+      "width": 128,
+      "depth": 3,
+      "lr": 0.0008881703643660576,
+      "weight_decay": 2.2647459824308613e-05,
+      "dropout": 0.042232871441332503,
+      "batch_size": 512
+    },
+    "budget": 24,
+    "parameter_count": 41345
+  },
+  "rows": 96000,
+  "observed_log_arrays_equal": true,
+  "maximum_validation_prediction_error": 0.0,
+  "seconds": 35.91698932647705,
+  "fresh_initialization": true,
+  "new_hyperparameter_search": false
+}

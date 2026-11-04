@@ -1,0 +1,174 @@
+{
+  "schema_version": 1,
+  "task_date": "2026-11-04",
+  "reviewer": "history_audit",
+  "status": "PASS",
+  "scope": "Final rendered PDF visual review of historical reproduction and frontier validation reports; read-only inspection of the PDFs, Markdown and PNGs.",
+  "documents": [
+    {
+      "pdf": "reports/HISTORICAL_REPRODUCTION_zh.pdf",
+      "sha256": "bd154b054e28c2c629dfdbf5cd60fbb07867644eb923cae99b9751daf2cdc8e5",
+      "bytes": 147054,
+      "pages": 7,
+      "pages_visually_reviewed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "contact_sheets": [
+        {
+          "path": "audit/pdf_render/contact_sheets/HISTORICAL_REPRODUCTION_zh_01-02.png",
+          "sha256": "9dd4429f2a4a6055dd4e2885d2cc071a14793f94e99c8a8ba6db834d07d91397",
+          "viewed": true,
+          "view_mode": "view_image high"
+        },
+        {
+          "path": "audit/pdf_render/contact_sheets/HISTORICAL_REPRODUCTION_zh_03-04.png",
+          "sha256": "fb67cc21162050420aec0255f9237978a0d6f1edf16b50969f996eba1a64ebd3",
+          "viewed": true,
+          "view_mode": "view_image high"
+        },
+        {
+          "path": "audit/pdf_render/contact_sheets/HISTORICAL_REPRODUCTION_zh_05-06.png",
+          "sha256": "df844956a412a27694e886ed96244e5d04204f3ebc918db615d6cadf68b58818",
+          "viewed": true,
+          "view_mode": "view_image high"
+        },
+        {
+          "path": "audit/pdf_render/contact_sheets/HISTORICAL_REPRODUCTION_zh_07-07.png",
+          "sha256": "38fea23c5ebd4271e4f865332a13a40c29cca7d0de067c7b67e851dfe4cddabb",
+          "viewed": true,
+          "view_mode": "view_image high"
+        }
+      ],
+      "full_page_views": [
+        {
+          "page": 4,
+          "path": "audit/pdf_render/HISTORICAL_REPRODUCTION_zh/page-4.png",
+          "sha256": "5f0f03426f659e252111f36c66251af89ea9c8ded17b0ef9ded1eda06245a0f5",
+          "viewed": true,
+          "view_mode": "view_image original"
+        },
+        {
+          "page": 5,
+          "path": "audit/pdf_render/HISTORICAL_REPRODUCTION_zh/page-5.png",
+          "sha256": "d2ad9aa0f150bf83237dd7f5da0674821aca387c8ba196c9fbdf3fbc99087cf2",
+          "viewed": true,
+          "view_mode": "view_image original"
+        }
+      ],
+      "status": "PASS",
+      "material_visual_issues": []
+    },
+    {
+      "pdf": "reports/FRONTIER_VALIDATION_zh.pdf",
+      "sha256": "91fdeaf41e9b2db5bb1bc724744fe7b261a09a13e2f4d8c069ec1b0125184930",
+      "bytes": 149927,
+      "pages": 10,
+      "pages_visually_reviewed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "contact_sheets": [
+        {
+          "path": "audit/pdf_render/contact_sheets/FRONTIER_VALIDATION_zh_01-02.png",
+          "sha256": "d2b2f24dd1698a7070659018c310ac13c012b2f4ee000e88bebf29016dfc0abe",
+          "viewed": true,
+          "view_mode": "view_image high"
+        },
+        {
+          "path": "audit/pdf_render/contact_sheets/FRONTIER_VALIDATION_zh_03-04.png",
+          "sha256": "d02c898d25f50e8389ab1442b3ebfb605fdfac0fea75e964679b3a1dd383f8cf",
+          "viewed": true,
+          "view_mode": "view_image high"
+        },
+        {
+          "path": "audit/pdf_render/contact_sheets/FRONTIER_VALIDATION_zh_05-06.png",
+          "sha256": "b81194a93693b51bdea8878e9948e227551579bd0fe041d9b2320bc6b578b8cb",
+          "viewed": true,
+          "view_mode": "view_image high"
+        },
+        {
+          "path": "audit/pdf_render/contact_sheets/FRONTIER_VALIDATION_zh_07-08.png",
+          "sha256": "ac162010b1305233bb4ce45488c532b1f46a037dff1e8a85d36d1161468cc699",
+          "viewed": true,
+          "view_mode": "view_image high"
+        },
+        {
+          "path": "audit/pdf_render/contact_sheets/FRONTIER_VALIDATION_zh_09-10.png",
+          "sha256": "f7840b341caee3d401902b4363b17aaf56b1a9022188f724039946466e4fd869",
+          "viewed": true,
+          "view_mode": "view_image high"
+        }
+      ],
+      "full_page_views": [
+        {
+          "page": 7,
+          "path": "audit/pdf_render/FRONTIER_VALIDATION_zh/page-07.png",
+          "sha256": "bd6e5f750af70e028cb3144fb2d18aeaddb4749395887fddd1fc0624892bf0e1",
+          "viewed": true,
+          "view_mode": "view_image original"
+        },
+        {
+          "page": 9,
+          "path": "audit/pdf_render/FRONTIER_VALIDATION_zh/page-09.png",
+          "sha256": "c9122ec6c1fe4ca93608c4b4d78406323ad5936a7e4a6c32844d5357a4b5becd",
+          "viewed": true,
+          "view_mode": "view_image original"
+        }
+      ],
+      "status": "PASS",
+      "material_visual_issues": []
+    }
+  ],
+  "total_pages_reviewed": 17,
+  "total_contact_sheets_actually_opened": 9,
+  "full_page_images_actually_opened": 4,
+  "checks": {
+    "chinese_and_latin_text_legible": true,
+    "no_visible_missing_glyphs_or_placeholder_boxes": true,
+    "no_text_or_table_clipping_at_page_edges": true,
+    "no_visible_text_or_table_overlap": true,
+    "titles_and_table_headers_legible": true,
+    "toc_pages_consistent_with_visible_sections": true,
+    "page_numbers_complete": true,
+    "dense_numeric_tables_reviewed_at_original_resolution": true,
+    "historical_page_5_long_decimals_kept_intact": true,
+    "historical_page_5_scientific_notation_exponents_kept_with_mantissas": true,
+    "historical_page_5_Top20_identifier_kept_intact": true,
+    "frontier_page_7_signed_intervals_and_model_names_legible": true,
+    "frontier_page_9_performance_rows_and_units_legible": true
+  },
+  "initial_review_followup": [
+    {
+      "document": "HISTORICAL_REPRODUCTION_zh.pdf",
+      "initial_page": 5,
+      "issue": "Some long decimals, scientific notation exponents and Top20 were split inside narrow table cells.",
+      "final_status": "RESOLVED",
+      "final_page": 5
+    },
+    {
+      "document": "FRONTIER_VALIDATION_zh.pdf",
+      "issue": "Pagination changed from 9 to 10 pages after renderer adjustments.",
+      "final_status": "All 10 final pages re-opened through five contact sheets; final TOC and page numbers checked."
+    }
+  ],
+  "remaining_material_visual_issues": [],
+  "limitations": [
+    "This record verifies visual layout for the exact two PDF hashes listed; it is not a new experiment, numerical re-analysis, training run or substantive claim audit.",
+    "Some pages retain whitespace to keep complete tables together; no missing continuation or isolated heading without accompanying text was observed.",
+    "No PDF was regenerated, no marker command was run, and no Markdown or renderer file was changed by this review."
+  ]
+}

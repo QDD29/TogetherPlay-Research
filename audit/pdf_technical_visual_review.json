@@ -1,0 +1,78 @@
+{
+  "status": "PASS",
+  "reviewer": "tabm_factorized",
+  "audit_utc": "2026-11-04T11:34:35.790348+00:00",
+  "pdf": "reports/TECHNICAL_REPORT_zh.pdf",
+  "pdf_sha256": "9b392d2bf9723038b7938ce0687beac9018331e7e6552e873fa3a8d63ebc5af2",
+  "source_sha256": "c52afdc20dc89390faf4feddfedd2766bbd2cfacc2b26fcb0566265cdb5e2548",
+  "pages": 28,
+  "pages_reviewed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28
+  ],
+  "contact_sheets_reviewed": [
+    "audit/pdf_render/contact_sheets/TECHNICAL_REPORT_zh_01-02.png",
+    "audit/pdf_render/contact_sheets/TECHNICAL_REPORT_zh_03-04.png",
+    "audit/pdf_render/contact_sheets/TECHNICAL_REPORT_zh_05-06.png",
+    "audit/pdf_render/contact_sheets/TECHNICAL_REPORT_zh_07-08.png",
+    "audit/pdf_render/contact_sheets/TECHNICAL_REPORT_zh_09-10.png",
+    "audit/pdf_render/contact_sheets/TECHNICAL_REPORT_zh_11-12.png",
+    "audit/pdf_render/contact_sheets/TECHNICAL_REPORT_zh_13-14.png",
+    "audit/pdf_render/contact_sheets/TECHNICAL_REPORT_zh_15-16.png",
+    "audit/pdf_render/contact_sheets/TECHNICAL_REPORT_zh_17-18.png",
+    "audit/pdf_render/contact_sheets/TECHNICAL_REPORT_zh_19-20.png",
+    "audit/pdf_render/contact_sheets/TECHNICAL_REPORT_zh_21-22.png",
+    "audit/pdf_render/contact_sheets/TECHNICAL_REPORT_zh_23-24.png",
+    "audit/pdf_render/contact_sheets/TECHNICAL_REPORT_zh_25-26.png",
+    "audit/pdf_render/contact_sheets/TECHNICAL_REPORT_zh_27-28.png"
+  ],
+  "native_pages_reviewed": [
+    1,
+    11
+  ],
+  "findings": {
+    "missing_glyphs": false,
+    "text_or_table_clipping": false,
+    "overlap": false,
+    "orphan_section_headings": false,
+    "unreadable_decimal_wrap": false
+  },
+  "resolved_issues": [
+    "Preserve a minimum column width for long numeric cells and short identifiers.",
+    "Keep headings connected through table spacers and adjacent headings.",
+    "Scientific exponent and Top20 table tokens use natural preceding breaks."
+  ],
+  "notes": [
+    "Technical cover chart values and caution label are legible.",
+    "All 28 final technical report pages inspected in two-page contact sheets; pages 1 and 11 also inspected at native render size.",
+    "Root independent spotcheck separately covers final pages 4, 23, and 27.",
+    "Header/footer pixels present on all examined pages; contact-sheet display can make pale small text hard to distinguish.",
+    "Visual QA is distinct from the 601-value CSV/JSON report-content verification."
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "data/dense_capped2000/audit.json": "c197cbed650710907592e5ce9e43ac99ce9201aef892943ad3a2f3bc17c423c0",
+  "data/dense_capped2000/friendships.csv.gz": "7399e5cdf114a0d22421d69ecc66bac20afe8c29a695d4725731f0f2dc093201",
+  "data/dense_capped2000/interactions.npz": "1ac202e95961c12096e8dc6d1679eed3f4a0c5beffe2f5e96174c5334ac4b70a",
+  "data/dense_capped2000/pair_games.npz": "0f838ebb4683c2354a9ca80d298f6a8eec59ce99971e49dd42115e81a14b975b",
+  "data/dense_capped2000/users.csv": "43dad29fb99db5970c4122c738c5bfc56f14c501c609fa995301f38d507152b2",
+  "data/game_mapping.csv": "2e09079cd6c9e0c703b68d262d969b6928c076820f418d5171dcb543c9100cf1",
+  "data/games.csv.gz": "8182a572890f17652342db482cf6bcf283b60252595f659f44e011fbaae1d279"
+}

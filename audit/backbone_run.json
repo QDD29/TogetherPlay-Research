@@ -1,0 +1,57 @@
+{
+  "selected": {
+    "lr": 0.01,
+    "selected_epoch": 10,
+    "validation_ndcg20": 0.34382222819352054,
+    "training_and_validation_seconds": 43.94139332400027,
+    "checkpoint": "checkpoints/backbone/lightgcn_lr0.01.pt"
+  },
+  "models": [
+    {
+      "model": "LightGCN",
+      "split": 2,
+      "recall20": 0.24126198366816198,
+      "ndcg20": 0.33672093234445055,
+      "users": 4372
+    },
+    {
+      "model": "LightGCN",
+      "split": 3,
+      "recall20": 0.29887394043570126,
+      "ndcg20": 0.46168593870604224,
+      "users": 4372
+    },
+    {
+      "model": "Popularity",
+      "split": 2,
+      "recall20": 0.2416659846830032,
+      "ndcg20": 0.33896892980596494,
+      "users": 4372
+    },
+    {
+      "model": "Popularity",
+      "split": 3,
+      "recall20": 0.3036407994724734,
+      "ndcg20": 0.4723399037087166,
+      "users": 4372
+    },
+    {
+      "model": "TruncatedSVD",
+      "split": 2,
+      "recall20": 0.2924277436266548,
+      "ndcg20": 0.41886987790074065,
+      "users": 4372
+    },
+    {
+      "model": "TruncatedSVD",
+      "split": 3,
+      "recall20": 0.3865159169324007,
+      "ndcg20": 0.6447366204053122,
+      "users": 4372
+    }
+  ],
+  "svd_fit_and_evaluation_seconds": 5.515799320999577,
+  "peak_rss_mib": 874.9765625,
+  "device": "cpu",
+  "embedding_sha256": "f55b731fc20643e5c540812d54c5bf8d3298dc2b0c35345db8a4e5c3bb0c2915"
+}

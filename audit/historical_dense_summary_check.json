@@ -1,0 +1,58 @@
+{
+  "status": "PASS",
+  "scope": "Saved aggregate-table arithmetic only; missing candidate arrays and checkpoints prevent independent decision replay",
+  "main_summary_rows": 384,
+  "families": [
+    "complement",
+    "conflict",
+    "coordination",
+    "fixed",
+    "null",
+    "similarity",
+    "skill",
+    "threshold"
+  ],
+  "aggregate_consistency_checks": 192,
+  "max_difference": 3.979039320256561e-13,
+  "historical_coordination_B": {
+    "selected_system": 0.1453857616521418,
+    "selected_personal_only": 0.1326448122039437,
+    "raw_hgb": 0.142452656570822,
+    "selected_fixed_partner": 0.1379124191589653,
+    "set_attention": 0.1435070664621889,
+    "selected_exact": 0.1476709254086017
+  },
+  "historical_execution_record": {
+    "world_seed": 17,
+    "families": 8,
+    "model_families": 7,
+    "hpo_trials": 1344,
+    "hpo_states": {
+      "COMPLETE": 760,
+      "PRUNED": 584
+    },
+    "main_full_fit_configurations": 112,
+    "validation_policy_rows": 1008,
+    "main_strategy_rows": 384,
+    "market_strategy_rows": 30720,
+    "main_synthetic_train_log_rows": 768000,
+    "main_observed_joint_experience_labels": 154953,
+    "cross_world_paths": 56,
+    "parameter_settings": 64,
+    "supplement_refits": 50,
+    "candidate_conditions": 24,
+    "test_used_for_selection": false,
+    "scope": "one world/training seed; bootstrap varies sampled markets conditional on this fixed world and trained model"
+  },
+  "missing_for_strict_replay": [
+    "src/core.py",
+    "src/models.py",
+    "run.py",
+    "configs/protocol.json",
+    "checkpoints/",
+    "per-market candidate arrays",
+    "per-candidate predictions",
+    "Optuna study database"
+  ],
+  "failures": []
+}

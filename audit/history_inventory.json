@@ -1,0 +1,95 @@
+{
+  "historical_backbone": {
+    "root": "/workspace/scratch/7b7fa703260e/recovered/nested/backbone/steam_backbone_comparison",
+    "files": 678,
+    "bytes": 257302266,
+    "suffix_counts": {
+      ".txt": 2,
+      ".json": 108,
+      ".md": 3,
+      ".csv": 14,
+      ".npz": 228,
+      ".npy": 167,
+      ".joblib": 1,
+      ".png": 1,
+      ".log": 76,
+      ".pt": 56,
+      ".py": 22
+    },
+    "python_files": 22,
+    "pytorch_checkpoints": 56,
+    "joblib_objects": 1,
+    "original_manifest_check": {
+      "status": "PASS",
+      "original_manifest_entries_checked": 677,
+      "failures": []
+    }
+  },
+  "early_simulated_partners": {
+    "root": "/workspace/scratch/7b7fa703260e/recovered/nested/early/steam_joint_coordination",
+    "files": 441,
+    "bytes": 158536620,
+    "suffix_counts": {
+      ".md": 4,
+      ".json": 129,
+      ".npz": 86,
+      ".npy": 3,
+      ".csv": 143,
+      ".py": 14,
+      ".png": 1,
+      ".sha256": 1,
+      ".txt": 2,
+      ".joblib": 36,
+      ".log": 22
+    },
+    "python_files": 14,
+    "pytorch_checkpoints": 0,
+    "joblib_objects": 36,
+    "original_manifest_check": {
+      "status": "PASS",
+      "original_manifest_entries_checked": 440,
+      "failures": []
+    }
+  },
+  "dense_partial": {
+    "root": "/workspace/scratch/7b7fa703260e/recovered/TogetherPlay_Delivery_2026-11-03/05_密集好友单种子实验_仅现存材料/dense_joint_experiment",
+    "files": 15,
+    "bytes": 1035545,
+    "suffix_counts": {
+      ".md": 3,
+      ".pdf": 1,
+      ".json": 6,
+      ".png": 1,
+      ".csv": 4
+    },
+    "python_files": 0,
+    "pytorch_checkpoints": 0,
+    "joblib_objects": 0
+  },
+  "multi_partial": {
+    "root": "/workspace/scratch/7b7fa703260e/recovered/TogetherPlay_Delivery_2026-11-03/04_多模拟器实验_仅现存材料/joint_simulator_study",
+    "files": 8,
+    "bytes": 868050,
+    "suffix_counts": {
+      ".pdf": 1,
+      ".json": 3,
+      ".md": 1,
+      ".csv": 3
+    },
+    "python_files": 0,
+    "pytorch_checkpoints": 0,
+    "joblib_objects": 0
+  },
+  "historical_pdf": {
+    "bytes": 1674082,
+    "sha256": "366888479d1cfb8cb038f5affb569e06092bab931744e7fadb5786f960113746",
+    "pages": 23,
+    "scope": "2 delivery explanation pages + 12 dense study pages + 9 multi-simulator pages; complete text extracted, tables visually reviewed"
+  },
+  "frontier": {
+    "status": "NOT VERIFIED",
+    "found": false,
+    "evidence": "delivery/00_交付说明/缺失材料清单.json and delivery/06_前沿增强实验_缺失说明/必须先读.md",
+    "historical_2_87_and_1_55_percent": "Not independently verifiable from the supplied files"
+  }
+}

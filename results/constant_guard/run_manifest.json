@@ -1,0 +1,1371 @@
+{
+  "status": "STARTED",
+  "started_utc": "2026-11-04T10:42:39.315783+00:00",
+  "study_id": "2026-11-04-constant-guard-post-test-v1",
+  "protocol_sha256": "8b2d1b2626e63c522bfe5f61702b726e872106cbdb46db4a1aa8406d6893f2d0",
+  "guard_application_sha256": "fa007ef9bc6352f009a881f349eb9c7200708902616e90de21ebccd75c7d914a",
+  "implementation_sha256": "2482aa4b919dd9529b4d7dae00498cd9e5fe0bd03c5503e9252540e56213017f",
+  "study_scope": "One post-test engineering repair supplement. V1 test outcomes motivated this intervention; this study is not test-blind and does not replace or revise V1 main-test results.",
+  "holdout": {
+    "markets_per_family_regime": 80,
+    "regimes": [
+      "A",
+      "B"
+    ],
+    "candidate_seed_A": "150000 + market_index",
+    "candidate_seed_B": "160000 + market_index",
+    "execute_seed": "180000 + family_index*2000 + (1000 if B else 0) + market_index",
+    "world_seed": 17,
+    "expected_markets": 1280,
+    "scope": "Only fresh event/candidate random streams. Same synthetic world, original fitted backbone, known users and pair partitions. A uses previously observed feedback train pairs. B uses the original held-out pair partition. Not new users, not an independent world.",
+    "retry_policy": "No seed replacement or outcome-based rerun. Runtime failures must be recorded separately and resumed only at the identical frozen seed/input."
+  },
+  "bootstrap": {
+    "resamples": 2000,
+    "seed": 17,
+    "unit": "paired market",
+    "scope": "Conditional paired-market bootstrap; fixed world/model seeds and overlapping user rosters. Not multi-seed, independent-user, or real-world evidence."
+  },
+  "checkpoint_records": [
+    {
+      "family": "null",
+      "model": "symmetric_mlp",
+      "source_checkpoint": "checkpoints/null/symmetric_mlp_trial0.pt",
+      "source_sha256": "f98c350326c462d5e39d12475ccef5c42f526abecf742a5f772b1e0aca732a9b",
+      "guard_checkpoint": "checkpoints/constant_guard/null/symmetric_mlp.pt",
+      "original_policy": {
+        "alpha": 1.0,
+        "penalty": 0.0,
+        "value": 0.07077947544290665
+      },
+      "train_rows": 31086,
+      "prediction_validation_rows": 8450,
+      "protocol_sha256": "8b2d1b2626e63c522bfe5f61702b726e872106cbdb46db4a1aa8406d6893f2d0",
+      "mask": [
+        132,
+        154
+      ],
+      "mask_closed_under_role_swap": true,
+      "modified_parameters": [
+        "core.layers.0.weight"
+      ],
+      "all_other_parameters_and_buffers_identical": true,
+      "training_max_member_abs_difference": 0.0,
+      "training_max_abs_difference": 0.0,
+      "prediction_validation_max_member_abs_difference": 0.0,
+      "prediction_validation_max_abs_difference": 0.0,
+      "weight_projection_vs_normalization_mask_max_member_abs_difference": 0.0,
+      "factorized_max_member_abs_difference": 6.705522537231445e-08,
+      "factorized_max_abs_difference": 6.705522537231445e-08,
+      "factorized_qa_rows": 9876,
+      "factorized_qa_nonmultiplayer_personal_rows": 164,
+      "factorized_qa_noop_rows": 32,
+      "guard_sha256": "105a5f6c2a4a43574f29880c1f8c99c4bd904c5be435cf8072743a68b9f5f031",
+      "status": "PASS"
+    },
+    {
+      "family": "null",
+      "model": "tabm8",
+      "source_checkpoint": "checkpoints/null/tabm8_trial0.pt",
+      "source_sha256": "ac4b0d166c824a941b228c23fc98271fc218a6794a61595c9d76b0ce9757d463",
+      "guard_checkpoint": "checkpoints/constant_guard/null/tabm8.pt",
+      "original_policy": {
+        "alpha": 1.0,
+        "penalty": 0.0,
+        "value": 0.07684464784378701
+      },
+      "train_rows": 31086,
+      "prediction_validation_rows": 8450,
+      "protocol_sha256": "8b2d1b2626e63c522bfe5f61702b726e872106cbdb46db4a1aa8406d6893f2d0",
+      "mask": [
+        132,
+        154
+      ],
+      "mask_closed_under_role_swap": true,
+      "modified_parameters": [
+        "core.layers.0.weight"
+      ],
+      "all_other_parameters_and_buffers_identical": true,
+      "training_max_member_abs_difference": 0.0,
+      "training_max_abs_difference": 0.0,
+      "prediction_validation_max_member_abs_difference": 0.0,
+      "prediction_validation_max_abs_difference": 0.0,
+      "weight_projection_vs_normalization_mask_max_member_abs_difference": 0.0,
+      "factorized_max_member_abs_difference": 8.940696716308594e-08,
+      "factorized_max_abs_difference": 5.960464477539063e-08,
+      "factorized_qa_rows": 9876,
+      "factorized_qa_nonmultiplayer_personal_rows": 164,
+      "factorized_qa_noop_rows": 32,
+      "guard_sha256": "da5b1c0f0cf24da3ed971541a8dd7a751db820925533206f9c433abc7713f3d5",
+      "status": "PASS"
+    },
+    {
+      "family": "null",
+      "model": "independent_ensemble",
+      "source_checkpoint": "checkpoints/null/independent_ensemble_trial0.pt",
+      "source_sha256": "ff0883b1e80906ae5a9d97b3352fa4c4e072aebe41080640a17dfcca6db8a395",
+      "guard_checkpoint": "checkpoints/constant_guard/null/independent_ensemble.pt",
+      "original_policy": {
+        "alpha": 1.0,
+        "penalty": 0.0,
+        "value": 0.07468056028827708
+      },
+      "train_rows": 31086,
+      "prediction_validation_rows": 8450,
+      "protocol_sha256": "8b2d1b2626e63c522bfe5f61702b726e872106cbdb46db4a1aa8406d6893f2d0",
+      "mask": [
+        132,
+        154
+      ],
+      "mask_closed_under_role_swap": true,
+      "modified_parameters": [
+        "core.members.0.layers.0.weight",
+        "core.members.1.layers.0.weight",
+        "core.members.2.layers.0.weight",
+        "core.members.3.layers.0.weight"
+      ],
+      "all_other_parameters_and_buffers_identical": true,
+      "training_max_member_abs_difference": 0.0,
+      "training_max_abs_difference": 0.0,
+      "prediction_validation_max_member_abs_difference": 0.0,
+      "prediction_validation_max_abs_difference": 0.0,
+      "weight_projection_vs_normalization_mask_max_member_abs_difference": 0.0,
+      "factorized_max_member_abs_difference": 1.2665987014770508e-07,
+      "factorized_max_abs_difference": 5.960464477539063e-08,
+      "factorized_qa_rows": 9876,
+      "factorized_qa_nonmultiplayer_personal_rows": 164,
+      "factorized_qa_noop_rows": 32,
+      "guard_sha256": "73f4d72afbfffcb186236917f9729e22b693b2b11464d519a5e7f6e21e66e429",
+      "status": "PASS"
+    },
+    {
+      "family": "null",
+      "model": "hgb",
+      "source_checkpoint": "checkpoints/null/hgb_trial0.joblib",
+      "source_sha256": "29e2b396bd974047176882554a73231e0b14fb126df7e5f52c7d1e85a57fb729",
+      "guard_checkpoint": "checkpoints/constant_guard/null/hgb.joblib",
+      "original_policy": {
+        "alpha": 1.0,
+        "penalty": 0.03,
+        "value": 0.07769868094870384
+      },
+      "train_rows": 31086,
+      "prediction_validation_rows": 8450,
+      "protocol_sha256": "8b2d1b2626e63c522bfe5f61702b726e872106cbdb46db4a1aa8406d6893f2d0",
+      "mask": [
+        132,
+        154
+      ],
+      "mask_closed_under_role_swap": true,
+      "modified_parameters": [],
+      "byte_identical": true,
+      "hgb_mask_features_used_in_nonleaf_splits": [],
+      "training_max_abs_difference": 0.0,
+      "prediction_validation_max_abs_difference": 0.0,
+      "hgb_constant_input_invariance_max_abs_difference": 0.0,
+      "factorized_equivalence": "not_applicable_to_HGB",
+      "guard_sha256": "29e2b396bd974047176882554a73231e0b14fb126df7e5f52c7d1e85a57fb729",
+      "status": "PASS"
+    },
+    {
+      "family": "fixed",
+      "model": "symmetric_mlp",
+      "source_checkpoint": "checkpoints/fixed/symmetric_mlp_trial0.pt",
+      "source_sha256": "22dcd24f9e5f7bbfbfede5c9947d98e8cf8e5185b30b4fd27461c53be8330d35",
+      "guard_checkpoint": "checkpoints/constant_guard/fixed/symmetric_mlp.pt",
+      "original_policy": {
+        "alpha": 1.0,
+        "penalty": 0.0,
+        "value": 0.07418791315657028
+      },
+      "train_rows": 31136,
+      "prediction_validation_rows": 8450,
+      "protocol_sha256": "8b2d1b2626e63c522bfe5f61702b726e872106cbdb46db4a1aa8406d6893f2d0",
+      "mask": [
+        132,
+        154
+      ],
+      "mask_closed_under_role_swap": true,
+      "modified_parameters": [
+        "core.layers.0.weight"
+      ],
+      "all_other_parameters_and_buffers_identical": true,
+      "training_max_member_abs_difference": 0.0,
+      "training_max_abs_difference": 0.0,
+      "prediction_validation_max_member_abs_difference": 0.0,
+      "prediction_validation_max_abs_difference": 0.0,
+      "weight_projection_vs_normalization_mask_max_member_abs_difference": 0.0,
+      "factorized_max_member_abs_difference": 8.940696716308594e-08,
+      "factorized_max_abs_difference": 8.940696716308594e-08,
+      "factorized_qa_rows": 9876,
+      "factorized_qa_nonmultiplayer_personal_rows": 164,
+      "factorized_qa_noop_rows": 32,
+      "guard_sha256": "f7baf4859b567a189bba71c7b34403ce624415d24c7a30bb68b086bae20d4437",
+      "status": "PASS"
+    },
+    {
+      "family": "fixed",
+      "model": "tabm8",
+      "source_checkpoint": "checkpoints/fixed/tabm8_trial0.pt",
+      "source_sha256": "339c716c690b854d311c4f320a43457aa4bc2ae1095790e105bbefe674a4f0a1",
+      "guard_checkpoint": "checkpoints/constant_guard/fixed/tabm8.pt",
+      "original_policy": {
+        "alpha": 1.0,
+        "penalty": 0.0,
+        "value": 0.07920633747856667
+      },
+      "train_rows": 31136,
+      "prediction_validation_rows": 8450,
+      "protocol_sha256": "8b2d1b2626e63c522bfe5f61702b726e872106cbdb46db4a1aa8406d6893f2d0",
+      "mask": [
+        132,
+        154
+      ],
+      "mask_closed_under_role_swap": true,
+      "modified_parameters": [
+        "core.layers.0.weight"
+      ],
+      "all_other_parameters_and_buffers_identical": true,
+      "training_max_member_abs_difference": 0.0,
+      "training_max_abs_difference": 0.0,
+      "prediction_validation_max_member_abs_difference": 0.0,
+      "prediction_validation_max_abs_difference": 0.0,
+      "weight_projection_vs_normalization_mask_max_member_abs_difference": 0.0,
+      "factorized_max_member_abs_difference": 1.4901161193847656e-07,
+      "factorized_max_abs_difference": 5.960464477539063e-08,
+      "factorized_qa_rows": 9876,
+      "factorized_qa_nonmultiplayer_personal_rows": 164,
+      "factorized_qa_noop_rows": 32,
+      "guard_sha256": "ff983715cb4c184725aa7bee084ba28c8b2de1892a334fda8c43eafd722a81d4",
+      "status": "PASS"
+    },
+    {
+      "family": "fixed",
+      "model": "independent_ensemble",
+      "source_checkpoint": "checkpoints/fixed/independent_ensemble_trial0.pt",
+      "source_sha256": "3a7b83f37c49d782d7ac365b29916bf19bd49145c56218ba9839fc9a4f776371",
+      "guard_checkpoint": "checkpoints/constant_guard/fixed/independent_ensemble.pt",
+      "original_policy": {
+        "alpha": 1.0,
+        "penalty": 0.0,
+        "value": 0.07590353615740512
+      },
+      "train_rows": 31136,
+      "prediction_validation_rows": 8450,
+      "protocol_sha256": "8b2d1b2626e63c522bfe5f61702b726e872106cbdb46db4a1aa8406d6893f2d0",
+      "mask": [
+        132,
+        154
+      ],
+      "mask_closed_under_role_swap": true,
+      "modified_parameters": [
+        "core.members.0.layers.0.weight",
+        "core.members.1.layers.0.weight",
+        "core.members.2.layers.0.weight",
+        "core.members.3.layers.0.weight"
+      ],
+      "all_other_parameters_and_buffers_identical": true,
+      "training_max_member_abs_difference": 0.0,
+      "training_max_abs_difference": 0.0,
+      "prediction_validation_max_member_abs_difference": 0.0,
+      "prediction_validation_max_abs_difference": 0.0,
+      "weight_projection_vs_normalization_mask_max_member_abs_difference": 0.0,
+      "factorized_max_member_abs_difference": 1.043081283569336e-07,
+      "factorized_max_abs_difference": 5.960464477539063e-08,
+      "factorized_qa_rows": 9876,
+      "factorized_qa_nonmultiplayer_personal_rows": 164,
+      "factorized_qa_noop_rows": 32,
+      "guard_sha256": "ee6e7611b0ea336b322fb0ef4328ec0fab3814ceab9806cec4f6b0299a4311d0",
+      "status": "PASS"
+    },
+    {
+      "family": "fixed",
+      "model": "hgb",
+      "source_checkpoint": "checkpoints/fixed/hgb_trial0.joblib",
+      "source_sha256": "a39531fadea4c9181c1a58abfa746e403ce4f199030bd38eecb004290ac5eee5",
+      "guard_checkpoint": "checkpoints/constant_guard/fixed/hgb.joblib",
+      "original_policy": {
+        "alpha": 1.0,
+        "penalty": 0.03,
+        "value": 0.08321658299958452
+      },
+      "train_rows": 31136,
+      "prediction_validation_rows": 8450,
+      "protocol_sha256": "8b2d1b2626e63c522bfe5f61702b726e872106cbdb46db4a1aa8406d6893f2d0",
+      "mask": [
+        132,
+        154
+      ],
+      "mask_closed_under_role_swap": true,
+      "modified_parameters": [],
+      "byte_identical": true,
+      "hgb_mask_features_used_in_nonleaf_splits": [],
+      "training_max_abs_difference": 0.0,
+      "prediction_validation_max_abs_difference": 0.0,
+      "hgb_constant_input_invariance_max_abs_difference": 0.0,
+      "factorized_equivalence": "not_applicable_to_HGB",
+      "guard_sha256": "a39531fadea4c9181c1a58abfa746e403ce4f199030bd38eecb004290ac5eee5",
+      "status": "PASS"
+    },
+    {
+      "family": "similarity",
+      "model": "symmetric_mlp",
+      "source_checkpoint": "checkpoints/similarity/symmetric_mlp_trial0.pt",
+      "source_sha256": "2bfb021f3ad49216c41bc4a51f83ad5f347f6d87df70ae4ff3c3622eec5797e9",
+      "guard_checkpoint": "checkpoints/constant_guard/similarity/symmetric_mlp.pt",
+      "original_policy": {
+        "alpha": 1.0,
+        "penalty": 0.0,
+        "value": 0.06617126930901344
+      },
+      "train_rows": 31060,
+      "prediction_validation_rows": 8450,
+      "protocol_sha256": "8b2d1b2626e63c522bfe5f61702b726e872106cbdb46db4a1aa8406d6893f2d0",
+      "mask": [
+        132,
+        154
+      ],
+      "mask_closed_under_role_swap": true,
+      "modified_parameters": [
+        "core.layers.0.weight"
+      ],
+      "all_other_parameters_and_buffers_identical": true,
+      "training_max_member_abs_difference": 0.0,
+      "training_max_abs_difference": 0.0,
+      "prediction_validation_max_member_abs_difference": 0.0,
+      "prediction_validation_max_abs_difference": 0.0,
+      "weight_projection_vs_normalization_mask_max_member_abs_difference": 0.0,
+      "factorized_max_member_abs_difference": 5.960464477539063e-08,
+      "factorized_max_abs_difference": 5.960464477539063e-08,
+      "factorized_qa_rows": 9876,
+      "factorized_qa_nonmultiplayer_personal_rows": 164,
+      "factorized_qa_noop_rows": 32,
+      "guard_sha256": "513faed53ea74638911b1a5a48cc70766b10216cdbd4690c95c54b2f09ef87dc",
+      "status": "PASS"
+    },
+    {
+      "family": "similarity",
+      "model": "tabm8",
+      "source_checkpoint": "checkpoints/similarity/tabm8_trial0.pt",
+      "source_sha256": "1d27ac47658a894bab2e083c801316b328e899aa0515541ddb9737a7d411fa3f",
+      "guard_checkpoint": "checkpoints/constant_guard/similarity/tabm8.pt",
+      "original_policy": {
+        "alpha": 1.0,
+        "penalty": 0.0,
+        "value": 0.0764568492453149
+      },
+      "train_rows": 31060,
+      "prediction_validation_rows": 8450,
+      "protocol_sha256": "8b2d1b2626e63c522bfe5f61702b726e872106cbdb46db4a1aa8406d6893f2d0",
+      "mask": [
+        132,
+        154
+      ],
+      "mask_closed_under_role_swap": true,
+      "modified_parameters": [
+        "core.layers.0.weight"
+      ],
+      "all_other_parameters_and_buffers_identical": true,
+      "training_max_member_abs_difference": 0.0,
+      "training_max_abs_difference": 0.0,
+      "prediction_validation_max_member_abs_difference": 0.0,
+      "prediction_validation_max_abs_difference": 0.0,
+      "weight_projection_vs_normalization_mask_max_member_abs_difference": 0.0,
+      "factorized_max_member_abs_difference": 1.1920928955078125e-07,
+      "factorized_max_abs_difference": 5.960464477539063e-08,
+      "factorized_qa_rows": 9876,
+      "factorized_qa_nonmultiplayer_personal_rows": 164,
+      "factorized_qa_noop_rows": 32,
+      "guard_sha256": "c42158cb1e7a194130768ee66079a0e6a4bab0608d05d403b37c149afa98deca",
+      "status": "PASS"
+    },
+    {
+      "family": "similarity",
+      "model": "independent_ensemble",
+      "source_checkpoint": "checkpoints/similarity/independent_ensemble_trial0.pt",
+      "source_sha256": "305c7eaf4b38870e3f3655826ecd88cbe64700389b9741232b37f114c227438c",
+      "guard_checkpoint": "checkpoints/constant_guard/similarity/independent_ensemble.pt",
+      "original_policy": {
+        "alpha": 1.0,
+        "penalty": 0.0,
+        "value": 0.07450597891782193
+      },
+      "train_rows": 31060,
+      "prediction_validation_rows": 8450,
+      "protocol_sha256": "8b2d1b2626e63c522bfe5f61702b726e872106cbdb46db4a1aa8406d6893f2d0",
+      "mask": [
+        132,
+        154
+      ],
+      "mask_closed_under_role_swap": true,
+      "modified_parameters": [
+        "core.members.0.layers.0.weight",
+        "core.members.1.layers.0.weight",
+        "core.members.2.layers.0.weight",
+        "core.members.3.layers.0.weight"
+      ],
+      "all_other_parameters_and_buffers_identical": true,
+      "training_max_member_abs_difference": 0.0,
+      "training_max_abs_difference": 0.0,
+      "prediction_validation_max_member_abs_difference": 0.0,
+      "prediction_validation_max_abs_difference": 0.0,
+      "weight_projection_vs_normalization_mask_max_member_abs_difference": 0.0,
+      "factorized_max_member_abs_difference": 1.1920928955078125e-07,
+      "factorized_max_abs_difference": 5.960464477539063e-08,
+      "factorized_qa_rows": 9876,
+      "factorized_qa_nonmultiplayer_personal_rows": 164,
+      "factorized_qa_noop_rows": 32,
+      "guard_sha256": "7dd9f6a4fb8f1cc39af46838e6404cad32a657bbe21abaee193e9fe29e06fe7d",
+      "status": "PASS"
+    },
+    {
+      "family": "similarity",
+      "model": "hgb",
+      "source_checkpoint": "checkpoints/similarity/hgb_trial0.joblib",
+      "source_sha256": "5a96f0853654588dae89dd84f57660cf05144f52794ca5eb22d2fcb11117c249",
+      "guard_checkpoint": "checkpoints/constant_guard/similarity/hgb.joblib",
+      "original_policy": {
+        "alpha": 1.0,
+        "penalty": 0.0,
+        "value": 0.07863196350158529
+      },
+      "train_rows": 31060,
+      "prediction_validation_rows": 8450,
+      "protocol_sha256": "8b2d1b2626e63c522bfe5f61702b726e872106cbdb46db4a1aa8406d6893f2d0",
+      "mask": [
+        132,
+        154
+      ],
+      "mask_closed_under_role_swap": true,
+      "modified_parameters": [],
+      "byte_identical": true,
+      "hgb_mask_features_used_in_nonleaf_splits": [],
+      "training_max_abs_difference": 0.0,
+      "prediction_validation_max_abs_difference": 0.0,
+      "hgb_constant_input_invariance_max_abs_difference": 0.0,
+      "factorized_equivalence": "not_applicable_to_HGB",
+      "guard_sha256": "5a96f0853654588dae89dd84f57660cf05144f52794ca5eb22d2fcb11117c249",
+      "status": "PASS"
+    },
+    {
+      "family": "complement",
+      "model": "symmetric_mlp",
+      "source_checkpoint": "checkpoints/complement/symmetric_mlp_trial0.pt",
+      "source_sha256": "45f450db785f25969f156f5a11c96cf5680580c494abf3979d639a644e3e6869",
+      "guard_checkpoint": "checkpoints/constant_guard/complement/symmetric_mlp.pt",
+      "original_policy": {
+        "alpha": 1.0,
+        "penalty": 0.0,
+        "value": 0.07288757981138026
+      },
+      "train_rows": 31055,
+      "prediction_validation_rows": 8450,
+      "protocol_sha256": "8b2d1b2626e63c522bfe5f61702b726e872106cbdb46db4a1aa8406d6893f2d0",
+      "mask": [
+        132,
+        154
+      ],
+      "mask_closed_under_role_swap": true,
+      "modified_parameters": [
+        "core.layers.0.weight"
+      ],
+      "all_other_parameters_and_buffers_identical": true,
+      "training_max_member_abs_difference": 0.0,
+      "training_max_abs_difference": 0.0,
+      "prediction_validation_max_member_abs_difference": 0.0,
+      "prediction_validation_max_abs_difference": 0.0,
+      "weight_projection_vs_normalization_mask_max_member_abs_difference": 0.0,
+      "factorized_max_member_abs_difference": 6.705522537231445e-08,
+      "factorized_max_abs_difference": 6.705522537231445e-08,
+      "factorized_qa_rows": 9876,
+      "factorized_qa_nonmultiplayer_personal_rows": 164,
+      "factorized_qa_noop_rows": 32,
+      "guard_sha256": "f23a67aebae498037361b4a214928fed6615255f03d22d7b83d183530af32b6b",
+      "status": "PASS"
+    },
+    {
+      "family": "complement",
+      "model": "tabm8",
+      "source_checkpoint": "checkpoints/complement/tabm8_trial0.pt",
+      "source_sha256": "b190e8b89f7a08e68859e8c1d8bf0670ac74988d83d01dd53de3bb41901f0172",
+      "guard_checkpoint": "checkpoints/constant_guard/complement/tabm8.pt",
+      "original_policy": {
+        "alpha": 1.0,
+        "penalty": 0.0,
+        "value": 0.08140905978197747
+      },
+      "train_rows": 31055,
+      "prediction_validation_rows": 8450,
+      "protocol_sha256": "8b2d1b2626e63c522bfe5f61702b726e872106cbdb46db4a1aa8406d6893f2d0",
+      "mask": [
+        132,
+        154
+      ],
+      "mask_closed_under_role_swap": true,
+      "modified_parameters": [
+        "core.layers.0.weight"
+      ],
+      "all_other_parameters_and_buffers_identical": true,
+      "training_max_member_abs_difference": 0.0,
+      "training_max_abs_difference": 0.0,
+      "prediction_validation_max_member_abs_difference": 0.0,
+      "prediction_validation_max_abs_difference": 0.0,
+      "weight_projection_vs_normalization_mask_max_member_abs_difference": 0.0,
+      "factorized_max_member_abs_difference": 1.4901161193847656e-07,
+      "factorized_max_abs_difference": 5.960464477539063e-08,
+      "factorized_qa_rows": 9876,
+      "factorized_qa_nonmultiplayer_personal_rows": 164,
+      "factorized_qa_noop_rows": 32,
+      "guard_sha256": "116f7f1717e22099ba99e97197f4fa74401a5942cb916425a5c4eff7511cb9cc",
+      "status": "PASS"
+    },
+    {
+      "family": "complement",
+      "model": "independent_ensemble",
+      "source_checkpoint": "checkpoints/complement/independent_ensemble_trial0.pt",
+      "source_sha256": "03180292a9282d18786c2cf9409481ce12090446447677cc20d77dd5cc419243",
+      "guard_checkpoint": "checkpoints/constant_guard/complement/independent_ensemble.pt",
+      "original_policy": {
+        "alpha": 1.0,
+        "penalty": 0.0,
+        "value": 0.07879916626088163
+      },
+      "train_rows": 31055,
+      "prediction_validation_rows": 8450,
+      "protocol_sha256": "8b2d1b2626e63c522bfe5f61702b726e872106cbdb46db4a1aa8406d6893f2d0",
+      "mask": [
+        132,
+        154
+      ],
+      "mask_closed_under_role_swap": true,
+      "modified_parameters": [
+        "core.members.0.layers.0.weight",
+        "core.members.1.layers.0.weight",
+        "core.members.2.layers.0.weight",
+        "core.members.3.layers.0.weight"
+      ],
+      "all_other_parameters_and_buffers_identical": true,
+      "training_max_member_abs_difference": 0.0,
+      "training_max_abs_difference": 0.0,
+      "prediction_validation_max_member_abs_difference": 0.0,
+      "prediction_validation_max_abs_difference": 0.0,
+      "weight_projection_vs_normalization_mask_max_member_abs_difference": 0.0,
+      "factorized_max_member_abs_difference": 1.1920928955078125e-07,
+      "factorized_max_abs_difference": 5.960464477539063e-08,
+      "factorized_qa_rows": 9876,
+      "factorized_qa_nonmultiplayer_personal_rows": 164,
+      "factorized_qa_noop_rows": 32,
+      "guard_sha256": "be8da582b97aca71e4fd30dd0516903138ab81fb43204538696f3c047e81881a",
+      "status": "PASS"
+    },
+    {
+      "family": "complement",
+      "model": "hgb",
+      "source_checkpoint": "checkpoints/complement/hgb_trial0.joblib",
+      "source_sha256": "a73a5ba4bd71c2a20e94fe43c054be78c7e95bb3bde77f88c837c9870853f65a",
+      "guard_checkpoint": "checkpoints/constant_guard/complement/hgb.joblib",
+      "original_policy": {
+        "alpha": 1.0,
+        "penalty": 0.0,
+        "value": 0.08565947365887622
+      },
+      "train_rows": 31055,
+      "prediction_validation_rows": 8450,
+      "protocol_sha256": "8b2d1b2626e63c522bfe5f61702b726e872106cbdb46db4a1aa8406d6893f2d0",
+      "mask": [
+        132,
+        154
+      ],
+      "mask_closed_under_role_swap": true,
+      "modified_parameters": [],
+      "byte_identical": true,
+      "hgb_mask_features_used_in_nonleaf_splits": [],
+      "training_max_abs_difference": 0.0,
+      "prediction_validation_max_abs_difference": 0.0,
+      "hgb_constant_input_invariance_max_abs_difference": 0.0,
+      "factorized_equivalence": "not_applicable_to_HGB",
+      "guard_sha256": "a73a5ba4bd71c2a20e94fe43c054be78c7e95bb3bde77f88c837c9870853f65a",
+      "status": "PASS"
+    },
+    {
+      "family": "skill",
+      "model": "symmetric_mlp",
+      "source_checkpoint": "checkpoints/skill/symmetric_mlp_trial0.pt",
+      "source_sha256": "b9f0867f4ddb51ec94de4ae97f1df186967c6ec97ee0a7d17e06be6442b7ebe6",
+      "guard_checkpoint": "checkpoints/constant_guard/skill/symmetric_mlp.pt",
+      "original_policy": {
+        "alpha": 1.0,
+        "penalty": 0.0,
+        "value": 0.0725638359150988
+      },
+      "train_rows": 31016,
+      "prediction_validation_rows": 8450,
+      "protocol_sha256": "8b2d1b2626e63c522bfe5f61702b726e872106cbdb46db4a1aa8406d6893f2d0",
+      "mask": [
+        132,
+        154
+      ],
+      "mask_closed_under_role_swap": true,
+      "modified_parameters": [
+        "core.layers.0.weight"
+      ],
+      "all_other_parameters_and_buffers_identical": true,
+      "training_max_member_abs_difference": 0.0,
+      "training_max_abs_difference": 0.0,
+      "prediction_validation_max_member_abs_difference": 0.0,
+      "prediction_validation_max_abs_difference": 0.0,
+      "weight_projection_vs_normalization_mask_max_member_abs_difference": 0.0,
+      "factorized_max_member_abs_difference": 7.450580596923828e-08,
+      "factorized_max_abs_difference": 7.450580596923828e-08,
+      "factorized_qa_rows": 9876,
+      "factorized_qa_nonmultiplayer_personal_rows": 164,
+      "factorized_qa_noop_rows": 32,
+      "guard_sha256": "44c5cbca5857a302accdc369803e977820b593616f6e72a15197afadd4bd4895",
+      "status": "PASS"
+    },
+    {
+      "family": "skill",
+      "model": "tabm8",
+      "source_checkpoint": "checkpoints/skill/tabm8_trial0.pt",
+      "source_sha256": "ca45e1b2a9398f3ac18e0e3af885c4b42d718e6795892ff4a5f2011a64ba78a4",
+      "guard_checkpoint": "checkpoints/constant_guard/skill/tabm8.pt",
+      "original_policy": {
+        "alpha": 1.0,
+        "penalty": 0.0,
+        "value": 0.07831878326040634
+      },
+      "train_rows": 31016,
+      "prediction_validation_rows": 8450,
+      "protocol_sha256": "8b2d1b2626e63c522bfe5f61702b726e872106cbdb46db4a1aa8406d6893f2d0",
+      "mask": [
+        132,
+        154
+      ],
+      "mask_closed_under_role_swap": true,
+      "modified_parameters": [
+        "core.layers.0.weight"
+      ],
+      "all_other_parameters_and_buffers_identical": true,
+      "training_max_member_abs_difference": 0.0,
+      "training_max_abs_difference": 0.0,
+      "prediction_validation_max_member_abs_difference": 0.0,
+      "prediction_validation_max_abs_difference": 0.0,
+      "weight_projection_vs_normalization_mask_max_member_abs_difference": 0.0,
+      "factorized_max_member_abs_difference": 1.1920928955078125e-07,
+      "factorized_max_abs_difference": 5.960464477539063e-08,
+      "factorized_qa_rows": 9876,
+      "factorized_qa_nonmultiplayer_personal_rows": 164,
+      "factorized_qa_noop_rows": 32,
+      "guard_sha256": "8b5afbcea2e9e180c4b2d79aeb559a320bcd485f26fadee3c3d11c60d02ac3ec",
+      "status": "PASS"
+    },
+    {
+      "family": "skill",
+      "model": "independent_ensemble",
+      "source_checkpoint": "checkpoints/skill/independent_ensemble_trial0.pt",
+      "source_sha256": "9083905283d2605fcd0ce6f96bcc69d1481395d4de3fc2a0fcd51a21420b7b06",
+      "guard_checkpoint": "checkpoints/constant_guard/skill/independent_ensemble.pt",
+      "original_policy": {
+        "alpha": 1.0,
+        "penalty": 0.0,
+        "value": 0.07585669610094517
+      },
+      "train_rows": 31016,
+      "prediction_validation_rows": 8450,
+      "protocol_sha256": "8b2d1b2626e63c522bfe5f61702b726e872106cbdb46db4a1aa8406d6893f2d0",
+      "mask": [
+        132,
+        154
+      ],
+      "mask_closed_under_role_swap": true,
+      "modified_parameters": [
+        "core.members.0.layers.0.weight",
+        "core.members.1.layers.0.weight",
+        "core.members.2.layers.0.weight",
+        "core.members.3.layers.0.weight"
+      ],
+      "all_other_parameters_and_buffers_identical": true,
+      "training_max_member_abs_difference": 0.0,
+      "training_max_abs_difference": 0.0,
+      "prediction_validation_max_member_abs_difference": 0.0,
+      "prediction_validation_max_abs_difference": 0.0,
+      "weight_projection_vs_normalization_mask_max_member_abs_difference": 0.0,
+      "factorized_max_member_abs_difference": 1.1920928955078125e-07,
+      "factorized_max_abs_difference": 5.960464477539063e-08,
+      "factorized_qa_rows": 9876,
+      "factorized_qa_nonmultiplayer_personal_rows": 164,
+      "factorized_qa_noop_rows": 32,
+      "guard_sha256": "9137db96076a6949b02be5be05e0ffda69f3fe3b71289f4f039442b95edfadbb",
+      "status": "PASS"
+    },
+    {
+      "family": "skill",
+      "model": "hgb",
+      "source_checkpoint": "checkpoints/skill/hgb_trial0.joblib",
+      "source_sha256": "3f3bce6a88bfc92acf9485bdcaaca4c4a70b049f6fd5d538859417ada7c14f44",
+      "guard_checkpoint": "checkpoints/constant_guard/skill/hgb.joblib",
+      "original_policy": {
+        "alpha": 1.0,
+        "penalty": 0.0,
+        "value": 0.0798775962692626
+      },
+      "train_rows": 31016,
+      "prediction_validation_rows": 8450,
+      "protocol_sha256": "8b2d1b2626e63c522bfe5f61702b726e872106cbdb46db4a1aa8406d6893f2d0",
+      "mask": [
+        132,
+        154
+      ],
+      "mask_closed_under_role_swap": true,
+      "modified_parameters": [],
+      "byte_identical": true,
+      "hgb_mask_features_used_in_nonleaf_splits": [],
+      "training_max_abs_difference": 0.0,
+      "prediction_validation_max_abs_difference": 0.0,
+      "hgb_constant_input_invariance_max_abs_difference": 0.0,
+      "factorized_equivalence": "not_applicable_to_HGB",
+      "guard_sha256": "3f3bce6a88bfc92acf9485bdcaaca4c4a70b049f6fd5d538859417ada7c14f44",
+      "status": "PASS"
+    },
+    {
+      "family": "coordination",
+      "model": "plain_mlp",
+      "source_checkpoint": "checkpoints/coordination/plain_mlp_trial1.pt",
+      "source_sha256": "629642e584e1ae67d5caaba5328a2ede9bf50a3036a6cae8829fc20ecda5e785",
+      "guard_checkpoint": "checkpoints/constant_guard/coordination/plain_mlp.pt",
+      "original_policy": {
+        "alpha": 1.0,
+        "penalty": 0.0,
+        "value": 0.07144961601242106
+      },
+      "train_rows": 31091,
+      "prediction_validation_rows": 8450,
+      "protocol_sha256": "8b2d1b2626e63c522bfe5f61702b726e872106cbdb46db4a1aa8406d6893f2d0",
+      "mask": [
+        132,
+        154
+      ],
+      "mask_closed_under_role_swap": true,
+      "modified_parameters": [
+        "core.layers.0.weight"
+      ],
+      "all_other_parameters_and_buffers_identical": true,
+      "training_max_member_abs_difference": 0.0,
+      "training_max_abs_difference": 0.0,
+      "prediction_validation_max_member_abs_difference": 0.0,
+      "prediction_validation_max_abs_difference": 0.0,
+      "weight_projection_vs_normalization_mask_max_member_abs_difference": 0.0,
+      "factorized_max_member_abs_difference": 8.940696716308594e-08,
+      "factorized_max_abs_difference": 8.940696716308594e-08,
+      "factorized_qa_rows": 9876,
+      "factorized_qa_nonmultiplayer_personal_rows": 164,
+      "factorized_qa_noop_rows": 32,
+      "guard_sha256": "99b4abcca3e42e01e9104ce86c5a4941be4c4c300e9bc02e52428761e8f0e643",
+      "status": "PASS"
+    },
+    {
+      "family": "coordination",
+      "model": "symmetric_mlp",
+      "source_checkpoint": "checkpoints/coordination/symmetric_mlp_trial1.pt",
+      "source_sha256": "130aef69c4b0bf3eae55462d8f5a347b8e03d4e72a021e6e1ee8501a3585f710",
+      "guard_checkpoint": "checkpoints/constant_guard/coordination/symmetric_mlp.pt",
+      "original_policy": {
+        "alpha": 0.0,
+        "penalty": 0.0,
+        "value": 0.05603931574745381
+      },
+      "train_rows": 31091,
+      "prediction_validation_rows": 8450,
+      "protocol_sha256": "8b2d1b2626e63c522bfe5f61702b726e872106cbdb46db4a1aa8406d6893f2d0",
+      "mask": [
+        132,
+        154
+      ],
+      "mask_closed_under_role_swap": true,
+      "modified_parameters": [
+        "core.layers.0.weight"
+      ],
+      "all_other_parameters_and_buffers_identical": true,
+      "training_max_member_abs_difference": 0.0,
+      "training_max_abs_difference": 0.0,
+      "prediction_validation_max_member_abs_difference": 0.0,
+      "prediction_validation_max_abs_difference": 0.0,
+      "weight_projection_vs_normalization_mask_max_member_abs_difference": 0.0,
+      "factorized_max_member_abs_difference": 8.940696716308594e-08,
+      "factorized_max_abs_difference": 8.940696716308594e-08,
+      "factorized_qa_rows": 9876,
+      "factorized_qa_nonmultiplayer_personal_rows": 164,
+      "factorized_qa_noop_rows": 32,
+      "guard_sha256": "ffcbe461c1582aaeec7d522e7c9756a75753f56ed129117f0c7183d544909206",
+      "status": "PASS"
+    },
+    {
+      "family": "coordination",
+      "model": "tabm1",
+      "source_checkpoint": "checkpoints/coordination/tabm1_trial1.pt",
+      "source_sha256": "09a4e3adde2b73030ef39b7f5a4910f5d67dedd02cbc4996b1f152fda48ba9ca",
+      "guard_checkpoint": "checkpoints/constant_guard/coordination/tabm1.pt",
+      "original_policy": {
+        "alpha": 1.0,
+        "penalty": 0.0,
+        "value": 0.06870939138721913
+      },
+      "train_rows": 31091,
+      "prediction_validation_rows": 8450,
+      "protocol_sha256": "8b2d1b2626e63c522bfe5f61702b726e872106cbdb46db4a1aa8406d6893f2d0",
+      "mask": [
+        132,
+        154
+      ],
+      "mask_closed_under_role_swap": true,
+      "modified_parameters": [
+        "core.layers.0.weight"
+      ],
+      "all_other_parameters_and_buffers_identical": true,
+      "training_max_member_abs_difference": 0.0,
+      "training_max_abs_difference": 0.0,
+      "prediction_validation_max_member_abs_difference": 0.0,
+      "prediction_validation_max_abs_difference": 0.0,
+      "weight_projection_vs_normalization_mask_max_member_abs_difference": 0.0,
+      "factorized_max_member_abs_difference": 8.940696716308594e-08,
+      "factorized_max_abs_difference": 8.940696716308594e-08,
+      "factorized_qa_rows": 9876,
+      "factorized_qa_nonmultiplayer_personal_rows": 164,
+      "factorized_qa_noop_rows": 32,
+      "guard_sha256": "8cfbfbde2d6fcd1d696f4ee262c59581b479b38846c60ac663f13e76e6853560",
+      "status": "PASS"
+    },
+    {
+      "family": "coordination",
+      "model": "tabm4",
+      "source_checkpoint": "checkpoints/coordination/tabm4_trial0.pt",
+      "source_sha256": "5dc5ec9d41effa4d57aaa53a53edd3de1795b70a0994524852240a72762f630d",
+      "guard_checkpoint": "checkpoints/constant_guard/coordination/tabm4.pt",
+      "original_policy": {
+        "alpha": 1.0,
+        "penalty": 0.0,
+        "value": 0.07581335020826217
+      },
+      "train_rows": 31091,
+      "prediction_validation_rows": 8450,
+      "protocol_sha256": "8b2d1b2626e63c522bfe5f61702b726e872106cbdb46db4a1aa8406d6893f2d0",
+      "mask": [
+        132,
+        154
+      ],
+      "mask_closed_under_role_swap": true,
+      "modified_parameters": [
+        "core.layers.0.weight"
+      ],
+      "all_other_parameters_and_buffers_identical": true,
+      "training_max_member_abs_difference": 0.0,
+      "training_max_abs_difference": 0.0,
+      "prediction_validation_max_member_abs_difference": 0.0,
+      "prediction_validation_max_abs_difference": 0.0,
+      "weight_projection_vs_normalization_mask_max_member_abs_difference": 0.0,
+      "factorized_max_member_abs_difference": 9.685754776000977e-08,
+      "factorized_max_abs_difference": 5.960464477539063e-08,
+      "factorized_qa_rows": 9876,
+      "factorized_qa_nonmultiplayer_personal_rows": 164,
+      "factorized_qa_noop_rows": 32,
+      "guard_sha256": "14aabee84cc71b505530469398684cf514bd461e8060607b8bcdba6daa5fb27e",
+      "status": "PASS"
+    },
+    {
+      "family": "coordination",
+      "model": "tabm8",
+      "source_checkpoint": "checkpoints/coordination/tabm8_trial0.pt",
+      "source_sha256": "dab47337757f8a9d20905badbcf03cf1cdb4c1478fcc65cf89465642c198201d",
+      "guard_checkpoint": "checkpoints/constant_guard/coordination/tabm8.pt",
+      "original_policy": {
+        "alpha": 1.0,
+        "penalty": 0.0,
+        "value": 0.07865474167022299
+      },
+      "train_rows": 31091,
+      "prediction_validation_rows": 8450,
+      "protocol_sha256": "8b2d1b2626e63c522bfe5f61702b726e872106cbdb46db4a1aa8406d6893f2d0",
+      "mask": [
+        132,
+        154
+      ],
+      "mask_closed_under_role_swap": true,
+      "modified_parameters": [
+        "core.layers.0.weight"
+      ],
+      "all_other_parameters_and_buffers_identical": true,
+      "training_max_member_abs_difference": 0.0,
+      "training_max_abs_difference": 0.0,
+      "prediction_validation_max_member_abs_difference": 0.0,
+      "prediction_validation_max_abs_difference": 0.0,
+      "weight_projection_vs_normalization_mask_max_member_abs_difference": 0.0,
+      "factorized_max_member_abs_difference": 1.1920928955078125e-07,
+      "factorized_max_abs_difference": 5.960464477539063e-08,
+      "factorized_qa_rows": 9876,
+      "factorized_qa_nonmultiplayer_personal_rows": 164,
+      "factorized_qa_noop_rows": 32,
+      "guard_sha256": "8f916b14822fe27263782e20569b958087274f79253a9878d1e9edbf361eef00",
+      "status": "PASS"
+    },
+    {
+      "family": "coordination",
+      "model": "tabm16",
+      "source_checkpoint": "checkpoints/coordination/tabm16_trial0.pt",
+      "source_sha256": "a0f7e32145eb40904e1cc3e8f7dc4abdd2866dba4c537d0561cdefd44ce006e5",
+      "guard_checkpoint": "checkpoints/constant_guard/coordination/tabm16.pt",
+      "original_policy": {
+        "alpha": 1.0,
+        "penalty": 0.0,
+        "value": 0.07856170563621724
+      },
+      "train_rows": 31091,
+      "prediction_validation_rows": 8450,
+      "protocol_sha256": "8b2d1b2626e63c522bfe5f61702b726e872106cbdb46db4a1aa8406d6893f2d0",
+      "mask": [
+        132,
+        154
+      ],
+      "mask_closed_under_role_swap": true,
+      "modified_parameters": [
+        "core.layers.0.weight"
+      ],
+      "all_other_parameters_and_buffers_identical": true,
+      "training_max_member_abs_difference": 0.0,
+      "training_max_abs_difference": 0.0,
+      "prediction_validation_max_member_abs_difference": 0.0,
+      "prediction_validation_max_abs_difference": 0.0,
+      "weight_projection_vs_normalization_mask_max_member_abs_difference": 0.0,
+      "factorized_max_member_abs_difference": 1.1920928955078125e-07,
+      "factorized_max_abs_difference": 5.960464477539063e-08,
+      "factorized_qa_rows": 9876,
+      "factorized_qa_nonmultiplayer_personal_rows": 164,
+      "factorized_qa_noop_rows": 32,
+      "guard_sha256": "2629dbebd16525cd801de3805e1829d09e40d96c7460913b172b1fa7bb60c161",
+      "status": "PASS"
+    },
+    {
+      "family": "coordination",
+      "model": "independent_ensemble",
+      "source_checkpoint": "checkpoints/coordination/independent_ensemble_trial0.pt",
+      "source_sha256": "fa7eca17769ea9fefae43592a2cb9b246f305818cade3d6abbeb10ec8df66e18",
+      "guard_checkpoint": "checkpoints/constant_guard/coordination/independent_ensemble.pt",
+      "original_policy": {
+        "alpha": 1.0,
+        "penalty": 0.0,
+        "value": 0.07444697047801728
+      },
+      "train_rows": 31091,
+      "prediction_validation_rows": 8450,
+      "protocol_sha256": "8b2d1b2626e63c522bfe5f61702b726e872106cbdb46db4a1aa8406d6893f2d0",
+      "mask": [
+        132,
+        154
+      ],
+      "mask_closed_under_role_swap": true,
+      "modified_parameters": [
+        "core.members.0.layers.0.weight",
+        "core.members.1.layers.0.weight",
+        "core.members.2.layers.0.weight",
+        "core.members.3.layers.0.weight"
+      ],
+      "all_other_parameters_and_buffers_identical": true,
+      "training_max_member_abs_difference": 0.0,
+      "training_max_abs_difference": 0.0,
+      "prediction_validation_max_member_abs_difference": 0.0,
+      "prediction_validation_max_abs_difference": 0.0,
+      "weight_projection_vs_normalization_mask_max_member_abs_difference": 0.0,
+      "factorized_max_member_abs_difference": 1.4901161193847656e-07,
+      "factorized_max_abs_difference": 8.940696716308594e-08,
+      "factorized_qa_rows": 9876,
+      "factorized_qa_nonmultiplayer_personal_rows": 164,
+      "factorized_qa_noop_rows": 32,
+      "guard_sha256": "6af119e4c48af26118851368bd69e06b08e4b3605b406787ad28ea2a095badee",
+      "status": "PASS"
+    },
+    {
+      "family": "coordination",
+      "model": "hgb",
+      "source_checkpoint": "checkpoints/coordination/hgb_trial0.joblib",
+      "source_sha256": "dfa980d7bc547ffeb2e26d604bac487c1f33da3534afcffbe075ebe3ba2f9060",
+      "guard_checkpoint": "checkpoints/constant_guard/coordination/hgb.joblib",
+      "original_policy": {
+        "alpha": 1.0,
+        "penalty": 0.0,
+        "value": 0.07967438406132638
+      },
+      "train_rows": 31091,
+      "prediction_validation_rows": 8450,
+      "protocol_sha256": "8b2d1b2626e63c522bfe5f61702b726e872106cbdb46db4a1aa8406d6893f2d0",
+      "mask": [
+        132,
+        154
+      ],
+      "mask_closed_under_role_swap": true,
+      "modified_parameters": [],
+      "byte_identical": true,
+      "hgb_mask_features_used_in_nonleaf_splits": [],
+      "training_max_abs_difference": 0.0,
+      "prediction_validation_max_abs_difference": 0.0,
+      "hgb_constant_input_invariance_max_abs_difference": 0.0,
+      "factorized_equivalence": "not_applicable_to_HGB",
+      "guard_sha256": "dfa980d7bc547ffeb2e26d604bac487c1f33da3534afcffbe075ebe3ba2f9060",
+      "status": "PASS"
+    },
+    {
+      "family": "coordination",
+      "model": "tabm1_width48",
+      "source_checkpoint": "checkpoints/coordination/tabm1_trial0.pt",
+      "source_sha256": "cb9a73d7d4c553c0aa190bd3ee1b8b7d4ea8df1d6b1786f38178c3e9a596b67a",
+      "guard_checkpoint": "checkpoints/constant_guard/coordination/tabm1_width48.pt",
+      "original_policy": {
+        "alpha": 0.0,
+        "penalty": 0.0,
+        "value": 0.032347407905345266
+      },
+      "train_rows": 31091,
+      "prediction_validation_rows": 8450,
+      "protocol_sha256": "8b2d1b2626e63c522bfe5f61702b726e872106cbdb46db4a1aa8406d6893f2d0",
+      "mask": [
+        132,
+        154
+      ],
+      "mask_closed_under_role_swap": true,
+      "modified_parameters": [
+        "core.layers.0.weight"
+      ],
+      "all_other_parameters_and_buffers_identical": true,
+      "training_max_member_abs_difference": 0.0,
+      "training_max_abs_difference": 0.0,
+      "prediction_validation_max_member_abs_difference": 0.0,
+      "prediction_validation_max_abs_difference": 0.0,
+      "weight_projection_vs_normalization_mask_max_member_abs_difference": 0.0,
+      "factorized_max_member_abs_difference": 1.1920928955078125e-07,
+      "factorized_max_abs_difference": 1.1920928955078125e-07,
+      "factorized_qa_rows": 9876,
+      "factorized_qa_nonmultiplayer_personal_rows": 164,
+      "factorized_qa_noop_rows": 32,
+      "guard_sha256": "824463b9c6e056a4917b62fe193a1e613be6807a201ebb2770bd51bf02fe673e",
+      "status": "PASS"
+    },
+    {
+      "family": "coordination",
+      "model": "symmetric_mlp_width48",
+      "source_checkpoint": "checkpoints/coordination/symmetric_mlp_trial0.pt",
+      "source_sha256": "f00d64a12480ab53a0d7c3acf20e606e2386c53e41bb04cfe8b1b331093fd08b",
+      "guard_checkpoint": "checkpoints/constant_guard/coordination/symmetric_mlp_width48.pt",
+      "original_policy": {
+        "alpha": 0.0,
+        "penalty": 0.0,
+        "value": 0.03560817114850308
+      },
+      "train_rows": 31091,
+      "prediction_validation_rows": 8450,
+      "protocol_sha256": "8b2d1b2626e63c522bfe5f61702b726e872106cbdb46db4a1aa8406d6893f2d0",
+      "mask": [
+        132,
+        154
+      ],
+      "mask_closed_under_role_swap": true,
+      "modified_parameters": [
+        "core.layers.0.weight"
+      ],
+      "all_other_parameters_and_buffers_identical": true,
+      "training_max_member_abs_difference": 0.0,
+      "training_max_abs_difference": 0.0,
+      "prediction_validation_max_member_abs_difference": 0.0,
+      "prediction_validation_max_abs_difference": 0.0,
+      "weight_projection_vs_normalization_mask_max_member_abs_difference": 0.0,
+      "factorized_max_member_abs_difference": 9.685754776000977e-08,
+      "factorized_max_abs_difference": 9.685754776000977e-08,
+      "factorized_qa_rows": 9876,
+      "factorized_qa_nonmultiplayer_personal_rows": 164,
+      "factorized_qa_noop_rows": 32,
+      "guard_sha256": "18fddac41dcd8f3647728dd0380a88775436f005af9b594d566781e023b2417b",
+      "status": "PASS"
+    },
+    {
+      "family": "conflict",
+      "model": "symmetric_mlp",
+      "source_checkpoint": "checkpoints/conflict/symmetric_mlp_trial0.pt",
+      "source_sha256": "9dcbba40524e66a3bf121997c514b2db73f979c0dcf33bb314ad8faac038fc4a",
+      "guard_checkpoint": "checkpoints/constant_guard/conflict/symmetric_mlp.pt",
+      "original_policy": {
+        "alpha": 1.0,
+        "penalty": 0.0,
+        "value": 0.06836528584678123
+      },
+      "train_rows": 31069,
+      "prediction_validation_rows": 8450,
+      "protocol_sha256": "8b2d1b2626e63c522bfe5f61702b726e872106cbdb46db4a1aa8406d6893f2d0",
+      "mask": [
+        132,
+        154
+      ],
+      "mask_closed_under_role_swap": true,
+      "modified_parameters": [
+        "core.layers.0.weight"
+      ],
+      "all_other_parameters_and_buffers_identical": true,
+      "training_max_member_abs_difference": 0.0,
+      "training_max_abs_difference": 0.0,
+      "prediction_validation_max_member_abs_difference": 0.0,
+      "prediction_validation_max_abs_difference": 0.0,
+      "weight_projection_vs_normalization_mask_max_member_abs_difference": 0.0,
+      "factorized_max_member_abs_difference": 5.960464477539063e-08,
+      "factorized_max_abs_difference": 5.960464477539063e-08,
+      "factorized_qa_rows": 9876,
+      "factorized_qa_nonmultiplayer_personal_rows": 164,
+      "factorized_qa_noop_rows": 32,
+      "guard_sha256": "09b6811a2274fdda8ad91bc29a2c470945cc3aa5cfa652775936d394cadd4b98",
+      "status": "PASS"
+    },
+    {
+      "family": "conflict",
+      "model": "tabm8",
+      "source_checkpoint": "checkpoints/conflict/tabm8_trial0.pt",
+      "source_sha256": "9e81744bf62f5853a3185782bf8392622ad891868b4e3424bdc6d87263af0d88",
+      "guard_checkpoint": "checkpoints/constant_guard/conflict/tabm8.pt",
+      "original_policy": {
+        "alpha": 1.0,
+        "penalty": 0.0,
+        "value": 0.07735442607960802
+      },
+      "train_rows": 31069,
+      "prediction_validation_rows": 8450,
+      "protocol_sha256": "8b2d1b2626e63c522bfe5f61702b726e872106cbdb46db4a1aa8406d6893f2d0",
+      "mask": [
+        132,
+        154
+      ],
+      "mask_closed_under_role_swap": true,
+      "modified_parameters": [
+        "core.layers.0.weight"
+      ],
+      "all_other_parameters_and_buffers_identical": true,
+      "training_max_member_abs_difference": 0.0,
+      "training_max_abs_difference": 0.0,
+      "prediction_validation_max_member_abs_difference": 0.0,
+      "prediction_validation_max_abs_difference": 0.0,
+      "weight_projection_vs_normalization_mask_max_member_abs_difference": 0.0,
+      "factorized_max_member_abs_difference": 1.1920928955078125e-07,
+      "factorized_max_abs_difference": 5.960464477539063e-08,
+      "factorized_qa_rows": 9876,
+      "factorized_qa_nonmultiplayer_personal_rows": 164,
+      "factorized_qa_noop_rows": 32,
+      "guard_sha256": "0dc4085f37f629549e157120a500b01209a1ebd888260ae3fbb077bde8468c1c",
+      "status": "PASS"
+    },
+    {
+      "family": "conflict",
+      "model": "independent_ensemble",
+      "source_checkpoint": "checkpoints/conflict/independent_ensemble_trial0.pt",
+      "source_sha256": "d7adc6e02cbc0e450825acf7944a0ac2664ecad9df0bc32ff2cbd6bf7b6c8a40",
+      "guard_checkpoint": "checkpoints/constant_guard/conflict/independent_ensemble.pt",
+      "original_policy": {
+        "alpha": 1.0,
+        "penalty": 0.0,
+        "value": 0.07546588334631413
+      },
+      "train_rows": 31069,
+      "prediction_validation_rows": 8450,
+      "protocol_sha256": "8b2d1b2626e63c522bfe5f61702b726e872106cbdb46db4a1aa8406d6893f2d0",
+      "mask": [
+        132,
+        154
+      ],
+      "mask_closed_under_role_swap": true,
+      "modified_parameters": [
+        "core.members.0.layers.0.weight",
+        "core.members.1.layers.0.weight",
+        "core.members.2.layers.0.weight",
+        "core.members.3.layers.0.weight"
+      ],
+      "all_other_parameters_and_buffers_identical": true,
+      "training_max_member_abs_difference": 0.0,
+      "training_max_abs_difference": 0.0,
+      "prediction_validation_max_member_abs_difference": 0.0,
+      "prediction_validation_max_abs_difference": 0.0,
+      "weight_projection_vs_normalization_mask_max_member_abs_difference": 0.0,
+      "factorized_max_member_abs_difference": 1.043081283569336e-07,
+      "factorized_max_abs_difference": 5.960464477539063e-08,
+      "factorized_qa_rows": 9876,
+      "factorized_qa_nonmultiplayer_personal_rows": 164,
+      "factorized_qa_noop_rows": 32,
+      "guard_sha256": "60c69457b67c9f3cd2403b244ed327ec21dd5d1fcabd0850f2301f47f88dcffb",
+      "status": "PASS"
+    },
+    {
+      "family": "conflict",
+      "model": "hgb",
+      "source_checkpoint": "checkpoints/conflict/hgb_trial0.joblib",
+      "source_sha256": "133a4d14d69ce56ed01335cfae58e830408cda4e95f0f190153181d0880900be",
+      "guard_checkpoint": "checkpoints/constant_guard/conflict/hgb.joblib",
+      "original_policy": {
+        "alpha": 1.0,
+        "penalty": 0.0,
+        "value": 0.08039461678646981
+      },
+      "train_rows": 31069,
+      "prediction_validation_rows": 8450,
+      "protocol_sha256": "8b2d1b2626e63c522bfe5f61702b726e872106cbdb46db4a1aa8406d6893f2d0",
+      "mask": [
+        132,
+        154
+      ],
+      "mask_closed_under_role_swap": true,
+      "modified_parameters": [],
+      "byte_identical": true,
+      "hgb_mask_features_used_in_nonleaf_splits": [],
+      "training_max_abs_difference": 0.0,
+      "prediction_validation_max_abs_difference": 0.0,
+      "hgb_constant_input_invariance_max_abs_difference": 0.0,
+      "factorized_equivalence": "not_applicable_to_HGB",
+      "guard_sha256": "133a4d14d69ce56ed01335cfae58e830408cda4e95f0f190153181d0880900be",
+      "status": "PASS"
+    },
+    {
+      "family": "threshold",
+      "model": "symmetric_mlp",
+      "source_checkpoint": "checkpoints/threshold/symmetric_mlp_trial0.pt",
+      "source_sha256": "e5eb3ba6f97ee7d112e61cc30b1017386fb37ee06e29ad7e365e3785c6444a9a",
+      "guard_checkpoint": "checkpoints/constant_guard/threshold/symmetric_mlp.pt",
+      "original_policy": {
+        "alpha": 1.0,
+        "penalty": 0.0,
+        "value": 0.073419396547561
+      },
+      "train_rows": 31108,
+      "prediction_validation_rows": 8450,
+      "protocol_sha256": "8b2d1b2626e63c522bfe5f61702b726e872106cbdb46db4a1aa8406d6893f2d0",
+      "mask": [
+        132,
+        154
+      ],
+      "mask_closed_under_role_swap": true,
+      "modified_parameters": [
+        "core.layers.0.weight"
+      ],
+      "all_other_parameters_and_buffers_identical": true,
+      "training_max_member_abs_difference": 0.0,
+      "training_max_abs_difference": 0.0,
+      "prediction_validation_max_member_abs_difference": 0.0,
+      "prediction_validation_max_abs_difference": 0.0,
+      "weight_projection_vs_normalization_mask_max_member_abs_difference": 0.0,
+      "factorized_max_member_abs_difference": 9.685754776000977e-08,
+      "factorized_max_abs_difference": 9.685754776000977e-08,
+      "factorized_qa_rows": 9876,
+      "factorized_qa_nonmultiplayer_personal_rows": 164,
+      "factorized_qa_noop_rows": 32,
+      "guard_sha256": "5b061dd43346bac041677d17b6cfefbd7523588634d909c93adb30451ef90610",
+      "status": "PASS"
+    },
+    {
+      "family": "threshold",
+      "model": "tabm8",
+      "source_checkpoint": "checkpoints/threshold/tabm8_trial0.pt",
+      "source_sha256": "214ecb3c088e101c5d80ccfe5e307e7f5b8e359e3961117f4e9bb802303974e2",
+      "guard_checkpoint": "checkpoints/constant_guard/threshold/tabm8.pt",
+      "original_policy": {
+        "alpha": 1.0,
+        "penalty": 0.03,
+        "value": 0.080449696392455
+      },
+      "train_rows": 31108,
+      "prediction_validation_rows": 8450,
+      "protocol_sha256": "8b2d1b2626e63c522bfe5f61702b726e872106cbdb46db4a1aa8406d6893f2d0",
+      "mask": [
+        132,
+        154
+      ],
+      "mask_closed_under_role_swap": true,
+      "modified_parameters": [
+        "core.layers.0.weight"
+      ],
+      "all_other_parameters_and_buffers_identical": true,
+      "training_max_member_abs_difference": 0.0,
+      "training_max_abs_difference": 0.0,
+      "prediction_validation_max_member_abs_difference": 0.0,
+      "prediction_validation_max_abs_difference": 0.0,
+      "weight_projection_vs_normalization_mask_max_member_abs_difference": 0.0,
+      "factorized_max_member_abs_difference": 1.4901161193847656e-07,
+      "factorized_max_abs_difference": 5.960464477539063e-08,
+      "factorized_qa_rows": 9876,
+      "factorized_qa_nonmultiplayer_personal_rows": 164,
+      "factorized_qa_noop_rows": 32,
+      "guard_sha256": "791ec2b2702694e05dbb399287d3a8a6d7d0354ed6b0b50ee95fd7b0ddb0a918",
+      "status": "PASS"
+    },
+    {
+      "family": "threshold",
+      "model": "independent_ensemble",
+      "source_checkpoint": "checkpoints/threshold/independent_ensemble_trial0.pt",
+      "source_sha256": "534e82a760694206cd4ebc40f4f782926ac105b281cbfb0cf4e5ecc1785ceaf6",
+      "guard_checkpoint": "checkpoints/constant_guard/threshold/independent_ensemble.pt",
+      "original_policy": {
+        "alpha": 1.0,
+        "penalty": 0.0,
+        "value": 0.0775421363242129
+      },
+      "train_rows": 31108,
+      "prediction_validation_rows": 8450,
+      "protocol_sha256": "8b2d1b2626e63c522bfe5f61702b726e872106cbdb46db4a1aa8406d6893f2d0",
+      "mask": [
+        132,
+        154
+      ],
+      "mask_closed_under_role_swap": true,
+      "modified_parameters": [
+        "core.members.0.layers.0.weight",
+        "core.members.1.layers.0.weight",
+        "core.members.2.layers.0.weight",
+        "core.members.3.layers.0.weight"
+      ],
+      "all_other_parameters_and_buffers_identical": true,
+      "training_max_member_abs_difference": 0.0,
+      "training_max_abs_difference": 0.0,
+      "prediction_validation_max_member_abs_difference": 0.0,
+      "prediction_validation_max_abs_difference": 0.0,
+      "weight_projection_vs_normalization_mask_max_member_abs_difference": 0.0,
+      "factorized_max_member_abs_difference": 1.1920928955078125e-07,
+      "factorized_max_abs_difference": 5.960464477539063e-08,
+      "factorized_qa_rows": 9876,
+      "factorized_qa_nonmultiplayer_personal_rows": 164,
+      "factorized_qa_noop_rows": 32,
+      "guard_sha256": "8ab55f1de3cc4035f57b313507ad1d1fe870d025938b9803922a872e7ac11ba5",
+      "status": "PASS"
+    },
+    {
+      "family": "threshold",
+      "model": "hgb",
+      "source_checkpoint": "checkpoints/threshold/hgb_trial0.joblib",
+      "source_sha256": "f237c2b89cfe8bf26429f4b353c01381ed8d577b898bd19a432f4be2c509e1bd",
+      "guard_checkpoint": "checkpoints/constant_guard/threshold/hgb.joblib",
+      "original_policy": {
+        "alpha": 1.0,
+        "penalty": 0.0,
+        "value": 0.08252919893315498
+      },
+      "train_rows": 31108,
+      "prediction_validation_rows": 8450,
+      "protocol_sha256": "8b2d1b2626e63c522bfe5f61702b726e872106cbdb46db4a1aa8406d6893f2d0",
+      "mask": [
+        132,
+        154
+      ],
+      "mask_closed_under_role_swap": true,
+      "modified_parameters": [],
+      "byte_identical": true,
+      "hgb_mask_features_used_in_nonleaf_splits": [],
+      "training_max_abs_difference": 0.0,
+      "prediction_validation_max_abs_difference": 0.0,
+      "hgb_constant_input_invariance_max_abs_difference": 0.0,
+      "factorized_equivalence": "not_applicable_to_HGB",
+      "guard_sha256": "f237c2b89cfe8bf26429f4b353c01381ed8d577b898bd19a432f4be2c509e1bd",
+      "status": "PASS"
+    }
+  ],
+  "v1_integrity_before": {
+    "checked_files": 1478,
+    "all_unchanged": true
+  }
+}

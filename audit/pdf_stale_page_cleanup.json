@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "removed": [
+    {
+      "path": "audit/pdf_render/TECHNICAL_REPORT_zh/page-29.png",
+      "sha256": "8afa57feebb4ae394d975486ca328962afbfd864bd038ba5463072767810e665"
+    },
+    {
+      "path": "audit/pdf_render/HISTORICAL_REPRODUCTION_zh/page-8.png",
+      "sha256": "17bf68dedaab57e4dd5667374b989b067718f21075bcedbaac54118fc5d6ad44"
+    }
+  ],
+  "final_page_images": 62,
+  "scope": "Only generated PNG pages with page index greater than final PDF page count removed."
+}

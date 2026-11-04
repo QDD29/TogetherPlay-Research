@@ -224,6 +224,8 @@ def build_guard_sections(root: Path):
             f"相对同池原TabM8，差值为 {fmt(same_pool['difference'])}（{percent(same_pool['relative_percent'])}），配对95%区间为 [{fmt(same_pool['ci_low'])}, {fmt(same_pool['ci_high'])}]。"
             f"相对同样guard的对称MLP变化 {percent(symmetric['relative_percent'])}；相对HGB变化 {percent(hgb['relative_percent'])}。"
             "这些是事后启动、固定修复规则下的条件结果，不恢复原V1作为无缺陷架构对照的地位。\n\n"+source_note(*required))
+        if float(hgb['ci_low']) <= 0 <= float(hgb['ci_high']):
+            add(f"相对HGB的配对95%区间为 [{fmt(hgb['ci_low'])}, {fmt(hgb['ci_high'])}]，跨过零；本次结果不能支持guard TabM8稳定超过HGB。")
         model_rows=[]
         for name in [*protocol['models']['coordination']['models'],'original_tabm8']:
             r=row_where(main,family='coordination',regime='B',method=name)
@@ -256,7 +258,7 @@ def build_guard_sections(root: Path):
             spec=protocol['models']['coordination']['models'][name]['training_spec']
             fixed.append((MODEL_ZH[name],spec['width'],spec['lr'],fmt(er['rmse']),fmt(r['expected_net_per_user'])))
         add("### 14.4 相同宽度与学习率的修复后分支对照\n\n"+table(['guard模型','宽度','原训练学习率','新事件RMSE','期望净效用/用户'],fixed)+"\n\n"
-            "这些模型均来自V1已训练检查点的相同屏蔽操作，没有追加拟合，也没有根据新事件更换主分支数。恒定方向干扰被移除，但仍只有原固定初始化、有限训练预算和未补足的候选训练覆盖，不能把这一张表当成跨数据、跨种子的普遍分支规律。")
+            "这些模型均来自V1已训练检查点的相同屏蔽操作，没有追加拟合，也没有根据新事件更换主分支数。K=16在当前新事件上的净效用点估计较高，主报告仍保留原先冻结的K=8。恒定方向干扰被移除，但仍只有原固定初始化、有限训练预算和未补足的候选训练覆盖，不能把这一张表当成跨数据、跨种子的普遍分支规律。")
         family_rows=[]
         for family in protocol['family_order']:
             for regime in ['A','B']:
@@ -277,7 +279,7 @@ def build_guard_sections(root: Path):
         add("### 14.6 修复研究的独立核验\n\n"+table(['检查项目','判定','实际范围/数值'],[
             ('guard独立核验总记录',status(independent),'见原JSON'),
             ('原冻结文件完整性：前/后',f"{status(results.get('integrity_before'))} / {status(results.get('integrity_after'))}",'分别检查'),
-            ('权重投影及前向保持',status(projection),f"{integer(projection.get('evaluation_identifiers'))}个评价标识；{integer(projection.get('forward_identity_rows_checked'))}行前向"),
+            ('权重投影及前向保持',status(projection),f"{integer(projection.get('evaluation_identifiers'))}个评价标识；跨模型累计{integer(projection.get('forward_identity_rows_checked'))}行前向"),
             ('前向分支最大差','数值',fmt(projection.get('maximum_member_difference'),9)),
             ('新事件市场核验',status(markets),f"{integer(counts.get('markets'))}市场；{integer(counts.get('candidates'))}候选"),
             ('效用/预测误差汇总复算','数量',f"{integer(markets.get('aggregate_method_rows'))} / {integer(markets.get('aggregate_prediction_rows'))}"),
@@ -287,8 +289,16 @@ def build_guard_sections(root: Path):
             ('检查点回放',status(replay),f"{integer(replay.get('checkpoint_identities'))}标识；{integer(replay.get('candidate_prediction_rows'))}行"),
             ('检查点回放最大差','数值',fmt(replay.get('max_abs_error'),9)),
         ])+"\n\n"
-            "独立核验分别检查原文件未变、投影范围、训练与逐行验证前向、新事件候选和分配、效用/预测误差及配对区间。通过这些检查仍不等于补齐训练支持、获得多种子证据或验证真实玩家体验。\n\n"+
+            "独立核验分别检查原文件未变、投影范围、训练与逐行验证前向、新事件候选和分配、效用/预测误差及配对区间。前向行数是多个模型累计核对的数量，不是唯一训练样本数量。通过这些检查仍不等于补齐训练支持、获得多种子证据或验证真实玩家体验。\n\n"+
             source_note(independent_path,'scripts/verify_constant_guard.py'))
+        resolution_path='audit/guard_verifier_repair_resolution.json'
+        resolution=read_json(root/resolution_path,optional=True)
+        if resolution:
+            sources.add(resolution_path)
+            add("首次独立guard验证曾在空分组比率的CSV读取上遇到类型错误，失败日志和当时的验证器源码快照均保留。修正只把已知非空的数值字段显式转换为float，没有更改模型、结果、模拟器或策略。"
+                f"局部读取复核之后，在全新目录实际完整重跑 {integer(resolution.get('full_reruns_after_local_repair'))} 次；最终记录为 {resolution.get('full_rerun_status','未记录')}。"
+                "本报告保留初次失败与后续成功的完整链路，不把局部检查替代整套核验。\n\n"+
+                source_note(resolution_path,resolution['initial_failure'],resolution['initial_script'],resolution['full_rerun']))
     performance_path='results/constant_guard_performance/inference_benchmark.json'
     performance=read_json(root/performance_path,optional=True)
     if performance is None:
@@ -321,6 +331,11 @@ def build_guard_sections(root: Path):
             recommendation.append((r['batch_size'],MODE_ZH[r['mode']],r['market_count'],fmt(r['median_batch_seconds'],3),fmt(r['mean_market_seconds']*1000,2),fmt(r['p95_market_seconds']*1000,2),fmt(r['speedup_vs_ordinary'],3),fmt(r['peak_rss_mib'],1)))
         add("### 15.2 修复检查点完整推荐流程\n\n"+table(['批大小','路径','市场数/轮','全批中位秒','平均毫秒/市场','P95毫秒','加速比','峰值MiB'],recommendation)+"\n\n"
             "冷模式每轮24市场起点清空缓存，只在首市场建立一次并供后续市场复用；热模式在计时前建立。加速比是三轮全批总耗时中位数之比，逐市场均值是全部重复的均值，两者不能混算。")
+        hot_complete=[r for r in performance['recommendation'] if r['mode']=='hot_factorized']
+        if hot_complete and all(r['speedup_vs_ordinary']<1 for r in hot_complete):
+            add("**本次guard完整推荐流程在两种批大小下均未取得加速。** 热缓存相对普通路径的倍率分别为 "+
+                "、".join(f"批大小{r['batch_size']}：{r['speedup_vs_ordinary']:.3f}倍" for r in hot_complete)+
+                "，全部低于1。百万候选评分阶段的较快结果不能替代完整推荐延迟；原V1完整流程的正向倍率也不能沿用于guard检查点。")
         maximum=max(r['max_absolute_error'] for r in performance['numerical_correctness'])
         add(f"本节普通/因子化最大绝对预测差为 {maximum:.9g}，全部绝对误差阈值检查为 {performance['all_absolute_error_checks_pass']}；"
             f"候选池一致为 {performance['all_candidate_pools_equal']}，最终动作一致为 {performance['all_decisions_equal']}。"
@@ -395,6 +410,18 @@ def build(root: Path):
     if has_confirmed_defect:
         add("**版本说明：以下主表保留原冻结V1运行。事后诊断已确认训练与逐行预测验证没有覆盖非多人个人游戏，且训练恒定列在这类市场候选上被标准化为异常输入。原始模型、预测和数值均保留，但V1收益及分支消融不能作为纯TabM优势的因果证据。** 缺陷、输入探针与修复边界见第6.6节；任何后续修复都必须另列版本与新评价记录，不能覆盖原始成绩。\n\n"+
             source_note('audit/distribution_shift_diagnostic.json'))
+    guard_main_path='results/constant_guard/main_comparison.csv'
+    guard_contrast_path='results/constant_guard/paired_contrasts.csv'
+    if (root/guard_main_path).is_file() and (root/guard_contrast_path).is_file():
+        guard_main=read_csv(root/guard_main_path);guard_contrasts=read_csv(root/guard_contrast_path)
+        point=row_where(guard_main,family='coordination',regime='B',method='tabm8')
+        original=row_where(guard_contrasts,family='coordination',regime='B',baseline='original_tabm8')
+        symmetric=row_where(guard_contrasts,family='coordination',regime='B',baseline='symmetric_mlp')
+        hgb_guard=row_where(guard_contrasts,family='coordination',regime='B',baseline='hgb')
+        hgb_note='，但区间跨零，不能支持稳定超过HGB' if float(hgb_guard['ci_low'])<=0<=float(hgb_guard['ci_high']) else ''
+        add(f"**另列的事后guard补充研究**保持原模型和策略，只屏蔽训练中严格恒定且归一化为零的输入方向；在新事件同池比较中，TabM8净效用为 {fmt(point['expected_net_per_user'])}/用户机会，相对原TabM8变化 {percent(original['relative_percent'])}，相对同样修复的对称MLP变化 {percent(symmetric['relative_percent'])}。"
+            f"相对HGB点估计变化 {percent(hgb_guard['relative_percent'])}{hgb_note}。该研究在V1缺陷发现后实施，不替代V1，也不代表新用户或新模拟世界；完整结果与独立计时见第14、15节。\n\n"+
+            source_note('audit/constant_guard_protocol.json',guard_main_path,guard_contrast_path))
     add("## 1. 本次回答了什么问题\n\n"
         "多人游戏推荐需要同时回答三个问题：玩什么、找哪位好友一起玩、用哪种推荐方式促成活动。单独判断两个人各自喜欢某款游戏，不能直接得到他们能否共同参与以及是否值得花费推荐资源。\n\n"
         "本项目以候选 `(u, v, g, a)` 为决策单位：u和v是真实好友，g是合法游戏，a是推荐动作。系统在多个好友和多个共同游戏中选择活动，并保留个人推荐与不推荐选项；在每轮曝光预算和参与者冲突约束下，联合分配有限推荐机会。\n\n"
@@ -528,8 +555,9 @@ def build(root: Path):
         "不同模型的参数量、计算量和训练耗时分别报告，不能把同输入等同于所有资源完全相同。\n\n" +
         table(["比较项", "实际设计"], [
             ("主机制模型", "普通MLP、对称MLP、TabM式K=1/4/8/16、独立MLP集成、HGB"),
-            ("主机制配置", f"两组预先配对：width/lr = {list(zip(j['widths'],j['learning_rates']))}；不是全部组合的笛卡尔积"),
-            ("神经网络训练", f"depth={j['depth']}，dropout={j['dropout']}，最多{j['epochs']}轮，batch={j['batch_size']}"),
+            ("神经模型配置", f"两组预先配对：width/lr = {list(zip(j['widths'],j['learning_rates']))}；不是全部组合的笛卡尔积"),
+            ("HGB配置", "两组预先配对：max_leaf_nodes/learning_rate = (15, 0.05)、(31, 0.1)；不使用神经宽度/学习率口径"),
+            ("神经网络训练", f"depth={j['depth']}，dropout={j['dropout']}，每次均完整执行{j['epochs']}轮，batch={j['batch_size']}"),
             ("训练情境", f"每机制抽取{integer(j['training_contexts'])}个好友-游戏场景，展开动作并剔除不可独玩个人候选"),
             ("验证情境", f"每机制{integer(j['prediction_validation_contexts'])}个预测验证场景，另用{market['validation_markets']}个验证市场选择策略"),
             ("策略参数", "贪心alpha取0/1，双人保守扣分取0/0.03；只按验证市场期望净效用选择"),
@@ -537,7 +565,7 @@ def build(root: Path):
             ("正式主搜索", f"记录{len(search)}次预设配置试验；Optuna负责记录枚举，不是TPE自适应搜索"),
             ("全部拟合", f"完成{len(trained)}次，失败{len(failed)}次，剪枝{frozen.get('pruned','未记录')}次；额外拟合{len(trials)-len(search)}次"),
         ]) + "\n\n"
-        "每轮训练后的检查点按预测验证RMSE选择；最终配置和贪心策略再按独立验证好友市场的净效用选择。所有机制的配置在测试前保存冻结记录。"
+        "35次神经网络拟合均完成16轮训练，没有实际早停；再从逐轮检查点中选预测验证RMSE最低者。因此表中的选中轮不是训练停止轮。最终配置和贪心策略再按独立验证好友市场的净效用选择。所有机制的配置在测试前保存冻结记录。"
         "V1模拟器、候选规则、动作成本和主分析场景没有根据最终测试结果调整。这个选择时序事实不表示候选覆盖与预处理设计不存在缺陷；事后发现的具体问题在第6.6节另行说明。\n\n" + source_note("src/togetherplay/models.py", "src/togetherplay/experiment.py", "audit/all_models_frozen_before_test.json", "results/all_training_trials.json"))
     model_rows = []
     for name, record in selections["coordination"]["models"].items():
@@ -545,7 +573,7 @@ def build(root: Path):
         point = row_where(main,family="coordination",regime="B",method=name)
         model_rows.append((MODEL_ZH.get(name,name), integer(record.get("parameters")), str(record["selected_epoch"]), fmt(record["training_seconds"],2),fmt(er["rmse"]),fmt(er["mae"]),fmt(point["expected_net_per_user"])))
     add("### 6.1 主场景模型对照\n\n" + table(["模型", "参数量", "选中轮", "训练秒", "测试RMSE", "测试MAE", "测试净效用/用户"], model_rows) + "\n\n"
-        "HGB不使用神经网络参数量口径。神经网络训练秒数只计优化循环，不含每轮验证；HGB计fit阶段。完整试验日志还保存训练加逐轮验证的时间，但数据构造和验证分配另有成本。"
+        "HGB不使用神经网络参数量口径；其行中的160表示固定完成的boosting迭代数，且关闭early_stopping。神经模型的选中轮表示完整16轮训练后保留的最佳验证检查点，不是停止轮。神经网络训练秒数只计优化循环，不含每轮验证；HGB计fit阶段。完整试验日志还保存训练加逐轮验证的时间，但数据构造和验证分配另有成本。"
         "RMSE和MAE针对候选动作的解析期望净效用，推荐净效用则经过预算及冲突分配；两种指标衡量不同问题，不保证排序一致。\n\n" +
         source_note("audit/selection_coordination.json", "results/prediction_metrics.csv", "results/main_comparison.csv", "results/all_training_trials.json"))
     selected_error=row_where(errors,family='coordination',regime='B',model=chosen)
@@ -732,7 +760,7 @@ def build(root: Path):
         f"这些计数描述本轮条件比较，不能替代预先指定主场景的结果，也不能据此挑种子。相对HGB的 {len(hgb_comparisons)} 个机制/划分比较中，TabM点估计低于HGB的有 {len(hgb_losses)} 个；主场景相对HGB变化为 {percent(primary_hgb['relative_percent'])}。这项强基线负向结果与相对MLP的正向结果具有同等地位。\n\n"
         "第一，真实的是好友和拥有记录，邀请、同步、满意度及问卷类属性是合成变量。当前收益只能说明评分与分配方法能否利用既定模拟机制，不证明真实平台在线效果。\n\n"
         "第二，LightGCN的有限更新预算下没有保证胜过SVD或流行度；保持其作为既定主线模块有助于连续比较，但实际部署若追求质量，应重新验证底座选择。\n\n"
-        "第三，TabM并非在每个场景都必然更好；每个家族只有两组预设配置，训练预算较小。独立集成匹配的是近似参数预算，计算量不完全相同；K=1也保留调制参数。\n\n"
+        "第三，TabM并非在每个场景都必然更好；主机制每类方法只比较两组预设配置，其他七机制沿用冻结配置而没有另搜，训练预算较小。独立集成匹配的是近似参数预算，计算量不完全相同；K=1也保留调制参数。\n\n"
         "第四，所有训练模型和隐藏世界使用固定种子，市场重采样区间不构成多种子或跨平台稳健性证明。市场中的用户可重复出现，尚未执行按独立用户或图社区的重采样推断。\n\n"
         "本次评分器直接预测活动总增量净效用，没有分别训练接受、参与和体验的多任务输出头，也没有逐人最低体验硬约束；不能声称最大化总效用就保证双方每个人都获得改善。\n\n"
         "第五，联合优化面向当前候选集合，候选广度限制了可达解；MILP只在给定预测值下求解，预测偏差仍会传递到选择。固定玩伴对照是明确但较保守的规则。\n\n"
@@ -845,7 +873,7 @@ python run.py demo --study v1 --family coordination --regime B --market 0
 
 完整交付包已包含本次活动数据：`data/dense_capped2000`、游戏目录与映射、训练期统计、可观察特征及合成日志。用户编号和游戏编号必须来自同一版本映射，不能与历史03/04工程的匿名编号混用。
 
-03/04历史工程的38份原源码和README另保存在 `historical_reference/source/`，逐文件来源见该目录的 `source_manifest.json`。这些源码不等于历史运行所需的全部大数据与权重；重做历史03/04检查点任务仍需用户对应原附件。原历史密集模拟器及前沿权重的缺失边界也不因恢复这些早期源码而消失。
+03/04历史工程的38份原源码及依赖文件另保存在 `historical_reference/source/`，另附来源说明，逐文件来源见该目录的 `source_manifest.json`。这些源码不等于历史运行所需的全部大数据与权重；重做历史03/04检查点任务仍需用户对应原附件。原历史密集模拟器及前沿权重的缺失边界也不因恢复这些早期源码而消失。
 
 若从原02号包重做准备，先继续解压其内层 `Steam_Dense_Friends_2026-11-03.zip`，得到 `dense_friends_dataset` 目录，再运行：
 
@@ -873,7 +901,9 @@ python run.py full --dest ../TogetherPlay_fresh_training
 
 当前 `full` 的实际顺序是：复制本工程数据和代码到新目录，清空复制目录中的结果、检查点、模拟日志及旧constant_guard审计，再从初始化训练底座、重新生成模拟日志、训练联合模型、评价、独立验证与检查点回放。它不执行原始Steam密集队列重筛选，也不自动重做guard研究、性能基准、PDF报告、远端上传或完整发布打包。
 
-也可以在新的工作副本中逐步执行：
+当前 `full` 入口不会把自定义 `--config` 透传给复制目录中的子任务，因此本节完整重跑说明仅针对打包的默认 `configs/cpu_rebuild.json`。自定义配置不属于本文所描述的完整重跑入口范围。第二次 full 完整调参未执行，状态为 NOT VERIFIED。
+
+在自行建立的干净工程目录中，也可使用以下分步入口。该目录须已有源码、配置和冻结数据，但没有旧结果、旧检查点、模拟日志及guard冻结记录；不要把完整交付目录直接当作干净目录执行这些训练命令。
 
 ```bash
 python run.py backbone
@@ -885,7 +915,7 @@ python run.py replay
 
 测试前必须存在全部冻结配置记录。主分析固定为coordination/B；其他机制结果仍全部保存，不用最好的测试场景替换主场景。修改随机种子、成本、特征或模拟器后应建立新版本目录，不能沿用旧检查点和旧成绩。
 
-当前配置中LightGCN最多每学习率 {config['backbone']['epochs']} 次更新，每次采样 {config['backbone']['samples_per_epoch']:,} 个BPR三元组；这里的一轮不是全量数据epoch。联合神经模型最多 {config['joint']['epochs']} 轮，每轮会遍历当前完整反馈训练行。主机制8类方法各2组预设配置，另按确定性规则增加2个已训练宽48检查点的辅助评价标识，不增加拟合；其余7机制仅用主机制冻结配置重训4类方法。
+当前配置中LightGCN每学习率执行 {config['backbone']['epochs']} 次更新，每次采样 {config['backbone']['samples_per_epoch']:,} 个BPR三元组；这里的一轮不是全量数据epoch。35次联合神经拟合都完整执行 {config['joint']['epochs']} 轮，没有实际早停；每轮遍历当前完整反馈训练行，之后选逐轮验证RMSE最低的检查点。主机制8类方法各2组预设配置：神经模型配对width/lr，HGB配对叶节点数/学习率。另按确定性规则增加2个已训练宽48检查点的辅助评价标识，不增加拟合；其余7机制仅用主机制冻结配置重训4类方法。
 
 本次已记录的全部联合拟合训练循环计时之和为 {training_seconds:.2f} 秒，拟合加逐轮验证计时之和为 {fit_seconds:.2f} 秒。它们都不是完整任务墙钟时间：还需额外的数据生成、验证策略评价、测试MILP、独立核验和归档。另一台机器的CPU、内存带宽和库版本不同，不能直接承诺相同耗时。
 
@@ -902,14 +932,14 @@ python run.py refit
 先确认没有其他训练或性能任务争用CPU，再运行：
 
 ```bash
-python run.py benchmark --checkpoint {checkpoint} --alpha {pol['alpha']} --penalty {pol['penalty']}
+python run.py benchmark --checkpoint {checkpoint} --alpha {pol['alpha']} --penalty {pol['penalty']} --output audit/reruns/performance_v1 --verification-output audit/reruns/performance_v1_verification.json
 ```
 
 默认测1万、10万、100万候选，批大小1024/8192，普通/冷缓存/热缓存三条路径，各3次，并另测24个真实验证好友市场的完整推荐流程。源候选是已保存验证NPZ，百万规模是整行重采样，context不改写。
 
 脚本保存源文件哈希、抽样索引、独立进程峰值RSS、缓存成本、逐市场决策和误差最坏行。评分阶段与完整推荐流程分别写表，任何数值或决策一致性失败都导致非零退出。冷缓存指投影缓存重新构建，不是操作系统页缓存或首次Python启动。
 
-当前保存的性能证据是 `results/performance/inference_benchmark.json` 和 `audit/factorized_performance_verification.json`。重新计时会受实际机器负载影响；不能只选择最快的一次替换3次记录。
+当前保存的性能证据是 `results/performance/inference_benchmark.json` 和 `audit/factorized_performance_verification.json`；上面的复算命令将新结果写到独立的 `audit/reruns/`，保留正式结果及其哈希。每次复算都应选尚未使用的输出目录，后续重复可加日期或序号。重新计时会受实际机器负载影响；不能只选择最快的一次替换3次记录。
 
 ## 8. 在全新目录恢复保存结果
 
@@ -984,10 +1014,10 @@ python run.py guard-verify
 guard检查点的独立性能入口为：
 
 ```bash
-python run.py benchmark --checkpoint checkpoints/constant_guard/coordination/tabm8.pt --alpha 1.0 --penalty 0.0 --output results/constant_guard_performance --verification-output audit/constant_guard_performance_verification.json
+python run.py benchmark --checkpoint checkpoints/constant_guard/coordination/tabm8.pt --alpha 1.0 --penalty 0.0 --output audit/reruns/performance_guard --verification-output audit/reruns/performance_guard_verification.json
 ```
 
-它与V1基准采用相同规模、批大小、3次重复和24市场，写入独立输出目录。两套性能必须分别读取，不能拿旧权重的计时当作新权重实测。重新测量前确认没有训练、市场评价或独立验证同时争用CPU。
+它与V1基准采用相同规模、批大小、3次重复和24市场，新复算写入 `audit/reruns/`，不会覆盖 `results/constant_guard_performance/` 的正式实测记录。示例目录应当尚未存在，后续复算另加未使用的后缀；两套性能必须分别读取，不能拿旧权重的计时当作新权重实测。重新测量前确认没有训练、市场评价或独立验证同时争用CPU。原实际执行命令保存在 `audit/constant_guard_performance_execution.json`，它是已运行证据，不应在原交付目录照抄覆盖。
 
 修复研究属于发现V1缺陷后的工程补充；训练期严格常数屏蔽不等于补齐个人游戏的训练分布。新事件继续使用相同用户、底座和模拟世界，效果范围以技术报告第14节及对应审计为准。
 '''

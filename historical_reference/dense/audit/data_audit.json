@@ -1,0 +1,16 @@
+{
+  "users": 4372,
+  "games": 34088,
+  "ownership_rows": 2932131,
+  "train_positive_rows": 1363989,
+  "validation_positive_rows": 168011,
+  "test_positive_rows": 168011,
+  "friend_edges": 59199,
+  "friend_split_counts": {
+    "train": 34533,
+    "test": 12337,
+    "validation": 12329
+  },
+  "friend_game_candidates": 4795762,
+  "all_user_features_train_only": true
+}

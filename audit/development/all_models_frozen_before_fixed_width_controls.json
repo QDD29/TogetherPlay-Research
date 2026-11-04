@@ -1,0 +1,28 @@
+{
+  "families": [
+    "coordination",
+    "null",
+    "fixed",
+    "similarity",
+    "complement",
+    "skill",
+    "conflict",
+    "threshold"
+  ],
+  "test_generated": false,
+  "search_trials": 16,
+  "frozen_additional_fits": 28,
+  "complete": 44,
+  "failed": 0,
+  "pruned": 0,
+  "selections": {
+    "coordination": "431b8013d37ee14c8fbf35005b7cfeed80706d1426fa8bc1da1d8e8bae3dd82c",
+    "null": "635e03cad7e4f5038406b47d026ff87e3525bf4ccc4aa5f5cfbf404bb26e78be",
+    "fixed": "6ab378a2fcff864cd2c0eb394f35a7633613f33b36be5371118340f0e9d84444",
+    "similarity": "dc061eb3befdc0fca03357c88b5c3017839d95e3b634ced5bb5a9e12038d8f91",
+    "complement": "d53d500055b596ee60022ab90e8414aa92db9d613ead5f425ffb8084a713687f",
+    "skill": "8ad0f5fa70f2f07c665c2debb79003f6db9fbc4b3322ebc367385db61fe02972",
+    "conflict": "ad00d0390551be32f30091280753b3e88d82cdf25546e2e38c41b7b71cbd30ad",
+    "threshold": "00544ef90359dda5147b0996ea38cac44030d8bfb0d8a6164890419fbd1299a9"
+  }
+}

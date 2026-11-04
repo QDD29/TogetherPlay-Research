@@ -1,0 +1,37 @@
+{
+  "families": [
+    "coordination",
+    "null",
+    "fixed",
+    "similarity",
+    "complement",
+    "skill",
+    "conflict",
+    "threshold"
+  ],
+  "test_generated": false,
+  "search_trials": 16,
+  "frozen_additional_fits": 28,
+  "complete": 44,
+  "failed": 0,
+  "pruned": 0,
+  "selections": {
+    "coordination": "d279e405cf92c0ab1a4b918fb3630073cf2a44fc82ac4839c8a5d81a1f2ad16e",
+    "null": "635e03cad7e4f5038406b47d026ff87e3525bf4ccc4aa5f5cfbf404bb26e78be",
+    "fixed": "6ab378a2fcff864cd2c0eb394f35a7633613f33b36be5371118340f0e9d84444",
+    "similarity": "dc061eb3befdc0fca03357c88b5c3017839d95e3b634ced5bb5a9e12038d8f91",
+    "complement": "d53d500055b596ee60022ab90e8414aa92db9d613ead5f425ffb8084a713687f",
+    "skill": "8ad0f5fa70f2f07c665c2debb79003f6db9fbc4b3322ebc367385db61fe02972",
+    "conflict": "ad00d0390551be32f30091280753b3e88d82cdf25546e2e38c41b7b71cbd30ad",
+    "threshold": "00544ef90359dda5147b0996ea38cac44030d8bfb0d8a6164890419fbd1299a9"
+  },
+  "frozen_artifacts": {
+    "configs/cpu_rebuild.json": "3df37f612f388cf14603774777eb409957504663eef753dd612b80f1350886c7",
+    "src/togetherplay/simulator.py": "e70589da24ace111b9506f0185e242cf5ae859ef7113a6b917a92ce8b2766497",
+    "src/togetherplay/allocation.py": "63b5f25315adb59d1249495a427f7f68cb5107945c6387a83b3810ae91c5ddc4",
+    "src/togetherplay/experiment.py": "8df75377b278e4049abdbe1d7609fc2de5ef53cd6f09f83692ad48c9dd4d3b84",
+    "src/togetherplay/models.py": "cf3e4238becf66619368ecb73d33e67b7bffee69dcd0433381dbfe26e2b6f3bf",
+    "data/observable_features.npz": "3be7a693411639b96df65cc221ec811fc3f78225c3e6d4380a230dbae9570152",
+    "checkpoints/backbone/embeddings.npz": "f55b731fc20643e5c540812d54c5bf8d3298dc2b0c35345db8a4e5c3bb0c2915"
+  }
+}

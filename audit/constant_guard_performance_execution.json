@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-04T11:03:50.582605+00:00",
+  "command_argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "scripts/benchmark_inference.py",
+    "--checkpoint",
+    "checkpoints/constant_guard/coordination/tabm8.pt",
+    "--alpha",
+    "1.0",
+    "--penalty",
+    "0.0",
+    "--output",
+    "results/constant_guard_performance",
+    "--verification-output",
+    "audit/constant_guard_performance_verification.json"
+  ],
+  "plan_sha256": "07e991561cc8aa9f180851a677825cc4e1f53a2b204b44bc3c788c664bd6362a",
+  "fresh_restore_sha256": "cbd4bef439202c7aed9f26c36a5b4a89b156a0324b3702d6462fcc78917d4187",
+  "guard_independent_verification_sha256": "bb88f8db161364a2f82a137f28f37a2e3c7a66b2b5bb190808910fbadf8ff823",
+  "cpu_release": "Explicit completion signal from independent-verification agent before this execution",
+  "attempt": 1,
+  "exit_code": 0,
+  "finished_utc": "2026-11-04T11:12:08.393614+00:00",
+  "wall_seconds": 497.81091238200133,
+  "log": "audit/constant_guard_performance_run.log",
+  "v1_performance_unchanged": true,
+  "v1_verification_unchanged": true,
+  "guard_checkpoint_unchanged": true
+}

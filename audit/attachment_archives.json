@@ -1,0 +1,50 @@
+[
+  {
+    "file": "TogetherPlay_00_Reports_and_Code_Index.zip",
+    "bytes": 9454138,
+    "sha256": "c087548033efab6223bbcae7fada58420dcc4fb59b546f0f9a94381630eb4993",
+    "members": 595,
+    "uncompressed_bytes": 23683907,
+    "crc_verified_during_extraction": true
+  },
+  {
+    "file": "TogetherPlay_01_Raw_Steam_and_Provenance.zip",
+    "bytes": 177249912,
+    "sha256": "842725f10019da6d70fa7cccb14ea1935b96626f3fe0a41ad469f2e2c3caa5ae",
+    "members": 12,
+    "uncompressed_bytes": 190395048,
+    "crc_verified_during_extraction": true
+  },
+  {
+    "file": "TogetherPlay_02_Dense_Friends_Dataset.zip",
+    "bytes": 136579697,
+    "sha256": "8ff61197784c37cf64358bef604e302ae4bf174b414fcb310449b78d30cc6493",
+    "members": 11,
+    "uncompressed_bytes": 136608525,
+    "crc_verified_during_extraction": true
+  },
+  {
+    "file": "TogetherPlay_03_Backbone_Experiments.zip",
+    "bytes": 241914327,
+    "sha256": "974989ef579c5b924532147bb3f119e9bddcdca72a6e74536de8c6a589de6ea8",
+    "members": 6,
+    "uncompressed_bytes": 242061907,
+    "crc_verified_during_extraction": true
+  },
+  {
+    "file": "TogetherPlay_04_Early_Joint_Prototype.zip",
+    "bytes": 123571498,
+    "sha256": "22a08f71b0b3966a4b92b56bfdfdb7fb65c83244545330631ee3278e14082c43",
+    "members": 7,
+    "uncompressed_bytes": 123665456,
+    "crc_verified_during_extraction": true
+  },
+  {
+    "file": "TogetherPlay_05_Later_Experiment_Records.zip",
+    "bytes": 1772897,
+    "sha256": "8df56c7fd0183c1f2e77ef1b002fb3c3bfe2cf19f247df9eede94f02c54a67bf",
+    "members": 31,
+    "uncompressed_bytes": 1925567,
+    "crc_verified_during_extraction": true
+  }
+]

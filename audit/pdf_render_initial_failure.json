@@ -1,0 +1,15 @@
+{
+  "stage": "PNG rendering after all five PDFs authored",
+  "pdf_authoring_succeeded": true,
+  "pdf_pages": [
+    27,
+    7,
+    9,
+    7,
+    9
+  ],
+  "error": "Bundled pdftoppm failed to load libpoppler.so.160 (exit 127).",
+  "repair": "Renderer probes pdftoppm -v and uses a working executable; /usr/bin/pdftoppm 24.02.0 verified. No report content or experiment result changed.",
+  "pdf_skill_marker_runs": 1,
+  "expected_unique_final_outputs": 5
+}

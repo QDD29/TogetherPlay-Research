@@ -1,0 +1,11 @@
+{
+  "summary": "results/constant_guard_performance/inference_benchmark.json",
+  "numerical_comparisons": 12,
+  "max_absolute_error": 5.960464477539063e-08,
+  "absolute_error_pass": true,
+  "decision_comparisons": 288,
+  "candidate_pool_equal": true,
+  "decisions_equal": true,
+  "recommendation_tested": true,
+  "gpu_tested": false
+}

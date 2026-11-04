@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "tests": 7,
+  "failures": 0,
+  "errors": 0,
+  "torch_version": "2.15.0+cpu",
+  "elapsed_seconds": 0.12518676100080484,
+  "scope": "Synthetic fixtures and structural tests before guard application; subtests cover all neural architectures and role-sensitive edge cases."
+}

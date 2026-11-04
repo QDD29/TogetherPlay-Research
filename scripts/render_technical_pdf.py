@@ -46,7 +46,9 @@ BODY_WIDTH = PAGE_W - MARGIN_L - MARGIN_R
 
 
 def clean(text):
-    return str(text).replace('\u2011','-').replace('\u2013','-').replace('\u2014','-')
+    text=str(text).replace('\u2011','-').replace('\u2013','-').replace('\u2014','-')
+    powers={0x2070:'0',0x00b9:'1',0x00b2:'2',0x00b3:'3',0x2074:'4',0x2075:'5',0x2076:'6',0x2077:'7',0x2078:'8',0x2079:'9',0x207a:'+',0x207b:'-'}
+    return re.sub('10(['+''.join(chr(c) for c in powers)+']+)',lambda m:'10^'+m.group(1).translate(powers),text)
 
 
 def prepare_fonts(text: str, font_source: Path):
@@ -129,8 +131,46 @@ def make_table(lines,sty):
         lengths=sorted(char_units(r[column]) for r in rows[1:]) or [8]
         typical=lengths[int(.75*(len(lengths)-1))]
         weights.append(max(6,min(36,max(char_units(rows[0][column])*.8,typical*.68))))
-    widths=[BODY_WIDTH*w/sum(weights) for w in weights]
-    formatted=[[Paragraph(inline(value),sty['header'] if i==0 else sty['cell']) for value in row] for i,row in enumerate(rows)]
+    # Give exact numbers and short identifiers enough room to stay readable.
+    # Remaining columns retain the original content-weighted allocation.
+    minimum=[]
+    for column in range(n):
+        header=re.sub(r'[*`]', '',clean(rows[0][column]))
+        header_width=pdfmetrics.stringWidth(header,sty['header'].fontName,sty['header'].fontSize)+11
+        floor=header_width if header_width<=72 else 44
+        for row in rows[1:]:
+            value=re.sub(r'[*`]', '',clean(row[column]))
+            atomic=(re.fullmatch(r'[+-]?\d[\d,]*(?:\.\d+)?(?:[eE][+-]?\d+)?%?',value)
+                    or re.fullmatch(r'[A-Za-z_][A-Za-z0-9_ =./-]*',value)
+                    or re.fullmatch(r'TabM式 K=\d+',value))
+            if atomic:
+                needed=pdfmetrics.stringWidth(value,sty['cell'].fontName,sty['cell'].fontSize)+11
+                if needed<=115:floor=max(floor,needed)
+        minimum.append(floor)
+    if sum(minimum)>BODY_WIDTH:
+        minimum=[x*BODY_WIDTH/sum(minimum) for x in minimum]
+    widths=[0.0]*n;pending=set(range(n));remaining=BODY_WIDTH
+    while pending:
+        total=sum(weights[c] for c in pending)
+        fixed=[c for c in pending if remaining*weights[c]/total<minimum[c]]
+        if not fixed:
+            for c in pending:widths[c]=remaining*weights[c]/total
+            break
+        for c in fixed:
+            widths[c]=minimum[c];remaining-=widths[c];pending.remove(c)
+    formatted=[]
+    for i,row in enumerate(rows):
+        style=sty['header'] if i==0 else sty['cell']
+        cells=[]
+        for column,value in enumerate(row):
+            markup=inline(value)
+            plain=re.sub(r'[*`]', '',clean(value))
+            if pdfmetrics.stringWidth(plain,style.fontName,style.fontSize)>widths[column]-10:
+                # CJK paragraph wrapping may split an exponent or Top20 label.
+                # Use a natural break immediately before those short tokens.
+                markup=re.sub(r'(?<=[\u4e00-\u9fff；，])((?:Top\d+)|(?:\d+(?:\.\d+)?×10\^[+-]?\d+))',r'<br/>\1',markup)
+            cells.append(Paragraph(markup,style))
+        formatted.append(cells)
     t=LongTable(formatted,colWidths=widths,repeatRows=1,hAlign='LEFT',splitByRow=1,splitInRow=1)
     commands=[('BACKGROUND',(0,0),(-1,0),NAVY),('VALIGN',(0,0),(-1,-1),'TOP'),
               ('LEFTPADDING',(0,0),(-1,-1),5),('RIGHTPADDING',(0,0),(-1,-1),5),
@@ -139,31 +179,37 @@ def make_table(lines,sty):
     for i in range(1,len(rows)):
         if i%2==0:commands.append(('BACKGROUND',(0,i),(-1,i),PALE))
     t.setStyle(TableStyle(commands))
-    return [Spacer(1,4),t,Spacer(1,10)]
+    lead=Spacer(1,4);lead.keepWithNext=True
+    return [lead,t,Spacer(1,10)]
 
 
 class SummaryBars(Flowable):
     """Precise data chart, drawn directly from the saved primary result CSV."""
     def __init__(self,regular,bold):
-        super().__init__();self.width=BODY_WIDTH;self.height=218
+        super().__init__();self.width=BODY_WIDTH;self.height=238
         self.regular,self.bold=regular,bold
         self.rows=[]
-        path=ROOT/'results/main_comparison.csv'
+        guarded=ROOT/'results/constant_guard/main_comparison.csv'
+        self.is_guard=guarded.is_file()
+        path=guarded if self.is_guard else ROOT/'results/main_comparison.csv'
+        self.source=str(path.relative_to(ROOT))
         if path.is_file():
             with path.open(encoding='utf-8') as f:
                 records=list(csv.DictReader(f))
             order=['plain_mlp','symmetric_mlp','tabm1','tabm4','tabm8','tabm16','independent_ensemble','hgb']
             labels=['普通MLP','对称MLP','TabM式 K=1','TabM式 K=4','TabM式 K=8','TabM式 K=16','独立MLP集成','HGB']
+            if self.is_guard:
+                order=['original_tabm8',*order];labels=['原TabM8（同池）',*labels]
             for name,label in zip(order,labels):
                 values=[r for r in records if r['family']=='coordination' and r['regime']=='B' and r['method']==name]
                 if len(values)==1:self.rows.append((name,label,float(values[0]['expected_net_per_user'])))
     def draw(self):
         canvas=self.canv
         canvas.setFont(self.bold,11);canvas.setFillColor(NAVY)
-        canvas.drawString(0,self.height-13,'原V1主分析：时间协调 / 留出好友对 B')
+        canvas.drawString(0,self.height-13,'事后修复补充：时间协调 / 新事件 B' if self.is_guard else '原V1主分析：时间协调 / 留出好友对 B')
         if not self.rows:return
         canvas.setFont(self.regular,8.5);canvas.setFillColor(MUTED)
-        canvas.drawString(0,self.height-29,'期望净效用 / 用户机会。保留冻结运行数值，缺陷与补充研究另列。')
+        canvas.drawString(0,self.height-29,'期望净效用 / 用户机会。同一候选池，原模型与策略固定；同一模拟世界。' if self.is_guard else '期望净效用 / 用户机会。保留冻结运行数值，缺陷与补充研究另列。')
         left,right=106,self.width-60
         minimum=min(0,min(x[2] for x in self.rows));maximum=max(x[2] for x in self.rows)*1.12
         spread=max(maximum-minimum,1e-8)
@@ -178,8 +224,8 @@ class SummaryBars(Flowable):
             canvas.rect(min(zero,end),y,max(abs(end-zero),.3),11,stroke=0,fill=1)
             canvas.setFillColor(INK);canvas.setFont(self.regular,8.5);canvas.drawString(right+7,y+1,f'{value:.5f}')
         canvas.setFont(self.regular,7.7);canvas.setFillColor(MUTED)
-        canvas.drawString(0,13,'V1已发现训练覆盖和恒定列处理缺陷；图中差异不能作为纯架构收益证据。')
-        canvas.drawString(0,2,'来源：results/main_comparison.csv。合成共同体验，不代表真实Steam玩家满意度。')
+        canvas.drawString(0,13,'guard在V1缺陷发现后实施，不替代原主分析；不是独立世界或真实用户效果。' if self.is_guard else 'V1已发现训练覆盖和恒定列处理缺陷；图中差异不能作为纯架构收益证据。')
+        canvas.drawString(0,2,'来源：'+self.source+'。')
 
 
 class ResearchDoc(BaseDocTemplate):
@@ -241,7 +287,9 @@ def parse_markdown(lines,sty):
         match=re.match(r'^(#{1,4})\s+(.+)',line)
         if match:
             flush();level=len(match.group(1));name='h2' if level<=2 else 'h3' if level==3 else 'h4'
-            flow.append(CondPageBreak(58 if name=='h2' else 43));flow.append(Paragraph(inline(match.group(2)),sty[name]));i+=1;continue
+            # keepWithNext already joins headings to the following content.
+            # An intervening CondPageBreak would sever adjacent heading chains.
+            flow.append(Paragraph(inline(match.group(2)),sty[name]));i+=1;continue
         if re.match(r'^\s*[-*]\s+',line):
             flush();text=re.sub(r'^\s*[-*]\s+','- ',line)
             flow.append(Paragraph(inline(text),sty['body']));i+=1;continue
@@ -282,6 +330,7 @@ def render(source:Path,regular,bold,sty,add_chart:bool):
     reader=PdfReader(output)
     extracted=[page.extract_text() or '' for page in reader.pages]
     return {'source':str(source.relative_to(ROOT)),'pdf':str(output.relative_to(ROOT)),
+            'source_sha256':hashlib.sha256(source.read_bytes()).hexdigest(),
             'pages':len(reader.pages),'bytes':output.stat().st_size,
             'sha256':hashlib.sha256(output.read_bytes()).hexdigest(),
             'pages_with_text':sum(bool(x.strip()) for x in extracted),
@@ -301,10 +350,18 @@ def main(args):
         item=render(p,regular,bold,sty,p.name=='TECHNICAL_REPORT_zh.md');results.append(item)
         print(json.dumps(item,ensure_ascii=False),flush=True)
     if args.render:
-        renderer=shutil.which('pdftoppm')
-        if not renderer:raise RuntimeError('pdftoppm is required for rendered visual QA')
+        renderer=None
+        for candidate in [shutil.which('pdftoppm'),'/usr/bin/pdftoppm','/usr/local/bin/pdftoppm']:
+            if candidate and Path(candidate).is_file():
+                check=subprocess.run([candidate,'-v'],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL,check=False)
+                if check.returncode==0:
+                    renderer=candidate;break
+        if not renderer:raise RuntimeError('A working pdftoppm is required for rendered visual QA')
         for item in results:
             pdf=ROOT/item['pdf'];folder=ROOT/'audit'/'pdf_render'/pdf.stem;folder.mkdir(parents=True,exist_ok=True)
+            # Remove only generated page images so a shorter rerender cannot
+            # leave stale pages in the contact sheets or delivery manifest.
+            for stale in folder.glob('page-*.png'):stale.unlink()
             subprocess.run([renderer,'-png','-scale-to',str(args.scale),str(pdf),str(folder/'page')],check=True)
             item['rendered_pngs']=[str(p.relative_to(ROOT)) for p in sorted(folder.glob('page-*.png'))]
     manifest={'fonts':font_meta,'reports':results,'visual_review_passed':False,

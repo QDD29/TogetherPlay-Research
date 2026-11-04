@@ -1,0 +1,12 @@
+{
+  "timestamp_unix": 1793785532.70642,
+  "torch_version": "2.15.0+cpu",
+  "device": "cpu",
+  "tests_run": 19,
+  "failures": 0,
+  "errors": 0,
+  "success": true,
+  "seconds": 1.311758025999552,
+  "failure_details": [],
+  "command": "PYTHONPATH=src python tests/test_models.py"
+}

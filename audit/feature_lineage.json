@@ -1,0 +1,12 @@
+{
+  "user_stats": "positive_split=1 only, except known ownership count",
+  "profile": "mean of public genre vectors over positive_split=1",
+  "game_popularity": "positive_split=1 only",
+  "public_metadata": "game catalog: tags/reviews/price",
+  "excluded": [
+    "positive_games_audit_only",
+    "test playtime",
+    "hidden simulator traits",
+    "outcomes"
+  ]
+}

@@ -52,6 +52,13 @@ def performance_table(prefix):
          f"{float(r['speedup_vs_ordinary']):.3f}", f"{float(r['peak_rss_mib']):.2f}"] for r in rr]) if rr else '尚无该检查点的完整计时。'
 
 
+def recommendation_table(prefix):
+    rr = rows(prefix + '/recommendation.csv')
+    return table(['批大小', '模式', '市场数', '完整流程中位秒', '普通/当前耗时', '峰值RSS MiB'], [
+        [r['batch_size'], r['mode'], r['market_count'], f"{float(r['median_batch_seconds']):.4f}",
+         f"{float(r['speedup_vs_ordinary']):.3f}", f"{float(r['peak_rss_mib']):.2f}"] for r in rr]) if rr else '尚无完整推荐计时。'
+
+
 def main():
     text = f'''# 前沿创新验证报告：TabM式联合评分与因子化推理
 
@@ -93,7 +100,7 @@ def main():
 
 ## 四、实现与公平对照
 
-主场景比较普通MLP、等价角色对称MLP、TabM 1/4/8/16分支、参数量接近的四个独立MLP集成以及HGB。各模型共享反馈样本、输入和曝光预算；主场景每类只有两个预设width/lr组合，用验证好友市场选择，测试前冻结。主TabM8含14,080参数；普通/对称MLP含20,161，独立集成13,684，TabM16含17,744。
+主场景比较普通MLP、等价角色对称MLP、TabM 1/4/8/16分支、参数量接近的四个独立MLP集成以及HGB。各模型共享反馈样本、输入和曝光预算；主场景每类模型评估两个预设配置：神经网络采用width/lr配对，HGB采用最大叶子数/学习率配对，均用验证好友市场选择并在测试前冻结。主TabM8含14,080参数；普通/对称MLP含20,161，独立集成13,684，TabM16含17,744。
 
 超参数选择后的主模型宽度可能不同，因此另外保存固定宽度48的K=1和对称MLP对照。这两项在正式测试前从已训练检查点中加入，不是见测试后再训练。固定宽度和学习率仍不能消除V1恒定特征问题，因此分支归因还须看修复补充。
 
@@ -123,6 +130,8 @@ guard从训练有效样本及其角色交换同时识别零方差列，要求归
 
 {contrast_table('results/constant_guard')}
 
+guard TabM8相对HGB的主场景点差约+1.03%，95%区间为[-0.00000770, 0.00176103]并跨过0，因此不宣称可靠优于HGB。点估计高于同输入MLP与较少分支配置，是这次固定模型、固定世界补充研究中的探索性结果。
+
 修复消除了常数列的任意外推，但训练个人反馈仍只来自多人游戏；游戏内容/嵌入的更广泛分布变化仍然存在。上述结果是固定模拟世界和已训练模型下的补充证据，不是多种子稳健性结论。
 
 ## 七、因子化数值与性能
@@ -143,7 +152,13 @@ guard从训练有效样本及其角色交换同时识别零方差列，要求归
 
 {performance_table('results/constant_guard_performance')}
 
-完整推荐的24个好友市场计时和每次决策比对见对应 `recommendation.csv` 与 `inference_benchmark.json`。GPU、混合精度和8GB显存占用均未实测。
+修复版24个好友市场的完整候选构建、评分和分配结果如下：
+
+{recommendation_table('results/constant_guard_performance')}
+
+此次修复检查点独立性能运行已完成，数值最大误差5.96e-8，288次候选池与决策比对全部一致。100万候选、批8192的热缓存评分为1.881倍，峰值RSS从566.50MiB增至631.42MiB；但**完整推荐两种批大小的热缓存均更慢**（0.784倍/0.951倍），冷缓存也未取得加速。因此这里验证的是明确工作负载下的评分计算收益，不能宣称修复后的完整系统提速。
+
+三次重复的部分单元波动较大。尤其不能挑出10,000候选、批1024的4.606倍而忽略同规模批8192仅0.458倍；也不能将V1的正向完整流程数字转移到本次修复模型。原始三次时延和每次决策比对完整保留在对应 `inference_benchmark.json`。GPU、混合精度和8GB显存占用均未实测。
 
 ## 八、创新价值、负向结果与下一步证据需求
 

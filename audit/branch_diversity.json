@@ -1,0 +1,44 @@
+{
+  "plain_mlp": {
+    "branches": 1,
+    "parameters": 20161,
+    "mean_member_std": 0.0,
+    "max_member_range": 0.0
+  },
+  "symmetric_mlp": {
+    "branches": 1,
+    "parameters": 20161,
+    "mean_member_std": 0.0,
+    "max_member_range": 0.0
+  },
+  "tabm1": {
+    "branches": 1,
+    "parameters": 20570,
+    "mean_member_std": 0.0,
+    "max_member_range": 0.0
+  },
+  "tabm4": {
+    "branches": 4,
+    "parameters": 12248,
+    "mean_member_std": 0.01947638764977455,
+    "max_member_range": 0.16368749737739563
+  },
+  "tabm8": {
+    "branches": 8,
+    "parameters": 14080,
+    "mean_member_std": 0.02016351744532585,
+    "max_member_range": 0.16702716052532196
+  },
+  "tabm16": {
+    "branches": 16,
+    "parameters": 17744,
+    "mean_member_std": 0.021129585802555084,
+    "max_member_range": 0.18775910139083862
+  },
+  "independent_ensemble": {
+    "branches": 4,
+    "parameters": 13684,
+    "mean_member_std": 0.01997508481144905,
+    "max_member_range": 0.16082729399204254
+  }
+}

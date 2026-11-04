@@ -1,0 +1,107 @@
+{
+  "utc": "2026-11-03T07:44:21.449585+00:00",
+  "families": [
+    {
+      "family": "null",
+      "champion": "set_attention",
+      "validation_net": 0.13865830418136385,
+      "validation_gain_over_aggregate": 0.031536837625834674,
+      "validation_gain_over_raw": 0.0030963828580247155,
+      "validation_coordination_gain": 0.003931071609258652,
+      "validation_min_two_gains": 0.0030963828580247155
+    },
+    {
+      "family": "fixed",
+      "champion": "token_mlp",
+      "validation_net": 0.14086558462844956,
+      "validation_gain_over_aggregate": 0.030722482129931464,
+      "validation_gain_over_raw": 0.002947590624292701,
+      "validation_coordination_gain": 0.005719410048590778,
+      "validation_min_two_gains": 0.002947590624292701
+    },
+    {
+      "family": "similarity",
+      "champion": "token_mlp",
+      "validation_net": 0.1407179335753123,
+      "validation_gain_over_aggregate": 0.03577751252386305,
+      "validation_gain_over_raw": 0.004556480588184447,
+      "validation_coordination_gain": 0.005502879205677241,
+      "validation_min_two_gains": 0.004556480588184447
+    },
+    {
+      "family": "complement",
+      "champion": "token_mlp",
+      "validation_net": 0.1401276449776358,
+      "validation_gain_over_aggregate": 0.03323556048174699,
+      "validation_gain_over_raw": 0.004148658365011215,
+      "validation_coordination_gain": 0.007006510471304239,
+      "validation_min_two_gains": 0.004148658365011215
+    },
+    {
+      "family": "skill",
+      "champion": "token_mlp",
+      "validation_net": 0.13846241186062494,
+      "validation_gain_over_aggregate": 0.033339078331159205,
+      "validation_gain_over_raw": 0.0061349558333555765,
+      "validation_coordination_gain": 0.0034024796138207025,
+      "validation_min_two_gains": 0.0034024796138207025
+    },
+    {
+      "family": "coordination",
+      "champion": "token_mlp",
+      "validation_net": 0.14769427105784416,
+      "validation_gain_over_aggregate": 0.029400420685609177,
+      "validation_gain_over_raw": 0.006000822823908597,
+      "validation_coordination_gain": 0.015766984058750988,
+      "validation_min_two_gains": 0.006000822823908597
+    },
+    {
+      "family": "conflict",
+      "champion": "set_attention",
+      "validation_net": 0.1361836770342456,
+      "validation_gain_over_aggregate": 0.0337576876497931,
+      "validation_gain_over_raw": 0.003195656877424985,
+      "validation_coordination_gain": 0.0035431200845374156,
+      "validation_min_two_gains": 0.003195656877424985
+    },
+    {
+      "family": "threshold",
+      "champion": "token_mlp",
+      "validation_net": 0.13508286906613243,
+      "validation_gain_over_aggregate": 0.033746991823944764,
+      "validation_gain_over_raw": 0.003636149275634021,
+      "validation_coordination_gain": 9.618740942740622e-05,
+      "validation_min_two_gains": 9.618740942740622e-05
+    }
+  ],
+  "validation_selected_showcase": {
+    "family": "coordination",
+    "champion": "token_mlp",
+    "validation_net": 0.14769427105784416,
+    "validation_gain_over_aggregate": 0.029400420685609177,
+    "validation_gain_over_raw": 0.006000822823908597,
+    "validation_coordination_gain": 0.015766984058750988,
+    "validation_min_two_gains": 0.006000822823908597
+  },
+  "note": "Showcase family chosen before generating test outcomes. All eight families will be reported.",
+  "selection_sha256": {
+    "null": "6a2145402246ad62aeb467dd8ce218194bed9d4ae506066520c39bddf6f5e944",
+    "fixed": "f332730ad8966c4675bbaee2a1f25c8049035686780fc22522151ce65733b5e7",
+    "similarity": "5b9771a2b49fa5dc8a62aac3ed5b85e6f355822b746ba6053840013a5a9aac1f",
+    "complement": "341c794d66dbca0942a3e84e474274d582c89e2113e936ca601ad3ab60f0ec3a",
+    "skill": "f5cd34f0ebdc6b8655ca21a99770b01cc7c22184999590b5c92f26f4bb55ff9b",
+    "coordination": "836a2375a2ebf28a784dc5c18499cd2286ae179e82a19f4e00ca32d9d19a9291",
+    "conflict": "58616ddfc86e242dffb25e8f938d1dcd5a1f70d8f05595dbae254e5ca3fe1b30",
+    "threshold": "05dc0ffe2cc26ec28e62cbc1cf612d78b965887c3d8c2aa9416496d584a35a92"
+  },
+  "source_sha256": {
+    "src/core.py": "7242ae200160e7c021d5a3371506319d726a7441dee28551446d96c8af800dfa",
+    "src/models.py": "0105b5a30257131fb8af3e206ba91805e19cf428ad69b2c5aae87c9ad5310997",
+    "src/search.py": "c94b9cd03c56ea915a43d306bb6f482d57fd450c2ed379e571bcf926081dc0ae",
+    "src/fair_rescreen.py": "a68402d6841f7c56b6969e250c86a87172b0a7a0e8007871e4901d06f493535e",
+    "src/evaluate.py": "f1aa935949844b372103ba404e81846da459a3608bca5f682f7949ea64b5c4cc",
+    "src/supplements.py": "506e32eede372bdb1c7cb02a13fc5a6f0c57691ed25ae5dca1e3391e35b3a93f",
+    "configs/protocol.json": "ebff98d5aee53c6b2e872a13fa746941f0fa5d4a4fd5d357f72bd006199746bc",
+    "configs/worlds.json": "20f8feba849b355f91c9f67fc22fb168727576fd719e7bd82e8c0c5ad0e24ed1"
+  }
+}

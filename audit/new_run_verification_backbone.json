@@ -1,0 +1,61 @@
+{
+  "audit_utc": "2026-11-04T09:59:31.749397+00:00",
+  "phase": "backbone",
+  "status": "PASS",
+  "results": {
+    "backbone": {
+      "status": "PASS",
+      "scope": "Independent owned-catalog ranking from saved model parameters and direct dataset arrays; no production ranking function imported.",
+      "training_edges": 1363989,
+      "withheld_overlap": 0,
+      "embedding_replay_max_abs_error": 4.470348358154297e-08,
+      "user_metric_rows_recomputed": 26232,
+      "aggregate_rows_recomputed": 6,
+      "results": [
+        {
+          "model": "LightGCN",
+          "split": 2,
+          "users": 4372,
+          "recall20": 0.2412619836681626,
+          "ndcg20": 0.3367209323444507
+        },
+        {
+          "model": "LightGCN",
+          "split": 3,
+          "users": 4372,
+          "recall20": 0.2988739404357013,
+          "ndcg20": 0.4616859387060413
+        },
+        {
+          "model": "Popularity",
+          "split": 2,
+          "users": 4372,
+          "recall20": 0.241665984683004,
+          "ndcg20": 0.33896892980596577
+        },
+        {
+          "model": "Popularity",
+          "split": 3,
+          "users": 4372,
+          "recall20": 0.3036407994724734,
+          "ndcg20": 0.47233990370871626
+        },
+        {
+          "model": "TruncatedSVD",
+          "split": 2,
+          "users": 4372,
+          "recall20": 0.2924277436266543,
+          "ndcg20": 0.4188698779007407
+        },
+        {
+          "model": "TruncatedSVD",
+          "split": 3,
+          "users": 4372,
+          "recall20": 0.38651591693240017,
+          "ndcg20": 0.6447366204053127
+        }
+      ],
+      "elapsed_seconds": 3.994908679999753
+    }
+  }
+}

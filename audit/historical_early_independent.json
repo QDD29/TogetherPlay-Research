@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "scope": "Independent recomputation of existing simulated-pair historical records; these are not true Steam friends",
+  "saved_runs": 42,
+  "policy_rows": 462,
+  "decision_records": 739200,
+  "scalar_metrics_recomputed": 4620,
+  "constraint_checks": 5736,
+  "sessions_with_disjoint_members_checked": 4200,
+  "candidate_ownership_cells_checked": 1075200,
+  "training_logs_checked": 36,
+  "training_log_rows": 921600,
+  "nonparticipant_experience_cells_verified_missing": 1723218,
+  "max_metric_difference": 1.0658141036401503e-14,
+  "max_net_formula_difference": 0.0,
+  "seconds": 9.91503039700001,
+  "failures": []
+}

@@ -1,0 +1,97 @@
+{
+  "status": "PASS",
+  "primary_independent_verification": {
+    "status": "PASS",
+    "checks": 11623,
+    "selected_action_records_checked": 684336,
+    "unique_friend_game_candidates_checked": 44100,
+    "unique_user_game_candidates_checked": 106056,
+    "errors": [],
+    "seconds": 6.450392961502075,
+    "scope": "Full main-policy numerical reconstruction, budgets, participant conflicts, candidate ownership, friend endpoints and feedback masks. Does not itself validate simulator realism or parameter optimality."
+  },
+  "supplement_independent_verification": {
+    "status": "PASS",
+    "checks": 4303,
+    "cases": 282,
+    "selected_action_records": 175183,
+    "errors": [],
+    "seconds": 1.2770135402679443
+  },
+  "analysis_verification": {
+    "status": "PASS",
+    "checks": 358,
+    "mechanisms": 8,
+    "contrast_rows": 176,
+    "strategy_summary_rows": 384,
+    "market_strategy_rows": 30720,
+    "literal_null_label_preserved": true
+  },
+  "checkpoint_replay": {
+    "status": "PASS",
+    "checks": 112,
+    "replayed_actions": 7706,
+    "maximum_prediction_error": 1.4901161193847656e-08,
+    "seconds": 10.8427894115448,
+    "public_only_prediction_inputs": true
+  },
+  "frozen_configuration_refit": {
+    "status": "PASS",
+    "family": "coordination",
+    "method": "token_mlp",
+    "configuration": {
+      "method": "token_mlp",
+      "candidate_rank": 0,
+      "trial": 18,
+      "alpha": 0.0,
+      "pair_penalty": 0.03,
+      "validation_net": 0.14769427105784416,
+      "full_fit_seconds": 0.0,
+      "fresh_fit": false,
+      "candidate_matched_final_validation": true,
+      "params": {
+        "width": 128,
+        "depth": 3,
+        "lr": 0.0008881703643660576,
+        "weight_decay": 2.2647459824308613e-05,
+        "dropout": 0.042232871441332503,
+        "batch_size": 512
+      },
+      "budget": 24,
+      "parameter_count": 41345
+    },
+    "rows": 96000,
+    "observed_log_arrays_equal": true,
+    "maximum_validation_prediction_error": 0.0,
+    "seconds": 35.91698932647705,
+    "fresh_initialization": true,
+    "new_hyperparameter_search": false
+  },
+  "new_directory_restore": {
+    "status": "PASS",
+    "seconds": 14.643255233764648,
+    "copied_result_and_model_files": 136,
+    "new_directory": "/mnt/data/dense_replay_restore",
+    "same_installed_dependencies": true,
+    "entire_hpo_retrained": false,
+    "replay_checks": 112,
+    "replayed_actions": 7706
+  },
+  "visual_qa": {
+    "status": "PASS",
+    "pdf_pages": 12,
+    "rendered_pages": 12,
+    "inspection": "All twelve rendered pages reviewed in 3 contact sheets; charts and tables legible, no clipping/overlap observed.",
+    "report": "REPORT_zh.pdf",
+    "chart_files": [
+      "figures/01_controls.png",
+      "figures/02_observability.png",
+      "figures/03_search_trace.png",
+      "figures/04_learning_curve.png"
+    ],
+    "chat_chart_render": "python_user_visible infrastructure ClientError on two attempts; static matplotlib images generated in container and embedded in PDF instead."
+  },
+  "entire_hpo_repeated": false,
+  "real_player_validation": false,
+  "gpu_tested": false
+}

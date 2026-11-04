@@ -1,0 +1,67 @@
+{
+  "counts": {
+    "hpo_trials": 1280,
+    "hpo_complete": 114,
+    "hpo_pruned": 1166,
+    "hpo_failed": 0,
+    "hpo_pruned_at_full_resource": 149,
+    "hpo_early_pruned": 1017,
+    "confirmation_refits": 196,
+    "nominal_final_refits": 240,
+    "final_policy_rows": 1640,
+    "policy_search_settings": 1080,
+    "refit_stress_cases": 192,
+    "refit_stress_refits": 384,
+    "event_engines_cases": 72,
+    "event_engines_refits": 144,
+    "learning_curve_cases": 36,
+    "learning_curve_refits": 72,
+    "required_party_cases": 24,
+    "required_party_refits": 120,
+    "opportunity_cases": 80,
+    "retrieval_seed_cases": 40,
+    "retrieval_budget_conditions": 160,
+    "model_fit_runs_including_hpo_pruned": 2440
+  },
+  "stages": {
+    "stress_all_walltime": {
+      "seconds": 1422.3920885769999
+    },
+    "search_walltime": {
+      "seconds": 1121.7815722320001,
+      "completed_studies": 40,
+      "expected_studies": 40
+    },
+    "retrieval_walltime": {
+      "seconds": 16.234928447999664,
+      "world_seeds": 40,
+      "budget_conditions": 160
+    },
+    "final_test_walltime": {
+      "seconds": 913.1479254209999,
+      "runs": 40
+    },
+    "opportunity_walltime": {
+      "seconds": 25.243088729999727,
+      "cases": 80,
+      "refits": 0
+    },
+    "learning_curve_walltime": {
+      "seconds": 1710.0924217369998,
+      "cases": 36
+    },
+    "required_party_walltime": {
+      "seconds": 310.54967411600046,
+      "cases": 24,
+      "refits": 120
+    },
+    "event_engine_walltime": {
+      "seconds": 435.9611017139996,
+      "cases": 72
+    }
+  },
+  "hpo_trial_elapsed_seconds_sum": 4340.594120649002,
+  "hpo_study_elapsed_seconds_sum": 4353.348362382,
+  "nominal_fit_elapsed_seconds_sum": 3329.360799206999,
+  "note": "Per-fit or study elapsed times can overlap and are not total wall time or CPU time. Independent units are fixed-graph simulator/log/model seeds, not individual candidate rows."
+}

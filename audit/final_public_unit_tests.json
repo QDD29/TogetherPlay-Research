@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "command": "PYTHONPATH=<external installed dependency directory only> python3 run.py test",
+  "tests": 48,
+  "failures": 0,
+  "errors": 0,
+  "test_runtime_seconds": 1.862,
+  "project_src_in_environment_pythonpath": false,
+  "actual_root": "/workspace/scratch/7b7fa703260e/TogetherPlay-Research",
+  "log": "audit/final_public_unit_tests.log",
+  "harness_repair": "Added ROOT/src discovery to test_constant_guard.py before importing its helpers; no production or model code changed. Tests now run through public CLI without a project-specific PYTHONPATH.",
+  "test_source_sha256": {
+    "tests/test_constant_guard.py": "24cf5a2bde12ea01b24940a8a48131e291c0c38aa5e694dd9d30f8d0159ee7b4",
+    "tests/test_models.py": "e100b99261843a098c7d6139acfaf7c33b954e86bc34c6d4809f2ebade275f29",
+    "tests/test_protocol.py": "d3f7571636caa93b3cdbbb95876fd466a26b39b1d94e548ee493c400d48fe6a3"
+  }
+}

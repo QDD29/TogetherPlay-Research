@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "runtime_data_checkpoint_result_files_compared_with_successful_restore": 2822,
+  "changed": [],
+  "restoration_evidence": "audit/fresh_directory_restore.json",
+  "tested_manifest": "audit/restore_evidence/SHA256_tested.json",
+  "scope": "Previously restored source/config/data/checkpoints/formal result files and production runner/verifiers remain byte-identical. Later documents, new guard performance output, upload helper and a test-only import-path repair are separate additions or changes.",
+  "test_only_change_validation": "audit/final_public_unit_tests.json"
+}

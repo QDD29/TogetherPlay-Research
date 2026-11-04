@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "scalar_values_checked": 601,
+  "checked_tables": [
+    "backbone (6 rows)",
+    "eight families A/B including literal null (16 rows)",
+    "ten primary predictors",
+    "five fixed-width controls",
+    "all eighteen scoring cells",
+    "all six recommendation cells",
+    "confirmed V1 coverage defect and diagnostic probes (6 rows)",
+    "guard primary multiplayer/nonmultiplayer error groups (8 rows)",
+    "guard fresh-event model, fixed-width and all 16 family/regime tables (32 rows)",
+    "guard all eighteen scoring and six recommendation cells"
+  ],
+  "maximum_rounded_abs_difference": 0.49063797009876,
+  "maximum_difference_as_fraction_of_display_tolerance": 0.9980039920150604,
+  "rounding_note": "Absolute differences have different units; the largest absolute difference is candidate throughput rounded to an integer. Every cell is checked against its own displayed precision.",
+  "scope": "CSV/JSON numerical agreement at displayed rounding; does not claim PDF visual QA or completion of other audit stages."
+}

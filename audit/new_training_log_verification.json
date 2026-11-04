@@ -1,0 +1,53 @@
+{
+  "status": "PASS",
+  "families": [
+    {
+      "family": "null",
+      "training_events": 33820,
+      "complete_feedback_rows": 31086,
+      "observed_pairs": 5491
+    },
+    {
+      "family": "fixed",
+      "training_events": 33820,
+      "complete_feedback_rows": 31136,
+      "observed_pairs": 5491
+    },
+    {
+      "family": "similarity",
+      "training_events": 33820,
+      "complete_feedback_rows": 31060,
+      "observed_pairs": 5491
+    },
+    {
+      "family": "complement",
+      "training_events": 33820,
+      "complete_feedback_rows": 31055,
+      "observed_pairs": 5490
+    },
+    {
+      "family": "skill",
+      "training_events": 33820,
+      "complete_feedback_rows": 31016,
+      "observed_pairs": 5489
+    },
+    {
+      "family": "coordination",
+      "training_events": 33820,
+      "complete_feedback_rows": 31091,
+      "observed_pairs": 5490
+    },
+    {
+      "family": "conflict",
+      "training_events": 33820,
+      "complete_feedback_rows": 31069,
+      "observed_pairs": 5491
+    },
+    {
+      "family": "threshold",
+      "training_events": 33820,
+      "complete_feedback_rows": 31108,
+      "observed_pairs": 5490
+    }
+  ]
+}

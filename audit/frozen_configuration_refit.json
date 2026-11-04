@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "model": "tabm8",
+  "original_checkpoint": "checkpoints/coordination/tabm8_trial0.pt",
+  "rows": 8450,
+  "max_abs_error": 0.0,
+  "selected_epoch_original": 11,
+  "selected_epoch_refit": 11,
+  "training_seconds": 45.60943726700043,
+  "scope": "One frozen configuration retrained; full search not rerun"
+}

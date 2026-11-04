@@ -1,0 +1,133 @@
+{
+  "purpose": "Full-data controlled backbone comparison; historical studied split, exploratory not new independent confirmation.",
+  "created_before_training": true,
+  "backbones": [
+    "mf",
+    "lightgcn",
+    "xsimgcl",
+    "dimcl"
+  ],
+  "dimcl_meaning": "Released LightGCN+DimCL, not XSimGCL+DimCL; 2 propagation layers, no ego in DimCL/XSimGCL average per released code.",
+  "graph": "Only graph_train edges among warm items; per-user 5% warm validation + 5% warm test when n>=10. No cold edges, no ownership inputs. Cold evaluation cohort unchanged.",
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "hparam_pilot_seed": 17,
+  "pilot_configs": {
+    "mf": [
+      {
+        "lr": 0.003,
+        "cl_weight": 0
+      },
+      {
+        "lr": 0.01,
+        "cl_weight": 0
+      }
+    ],
+    "lightgcn": [
+      {
+        "lr": 0.003,
+        "cl_weight": 0
+      },
+      {
+        "lr": 0.01,
+        "cl_weight": 0
+      }
+    ],
+    "xsimgcl": [
+      {
+        "lr": 0.003,
+        "cl_weight": 0.05
+      },
+      {
+        "lr": 0.003,
+        "cl_weight": 0.2
+      },
+      {
+        "lr": 0.003,
+        "cl_weight": 0.001
+      },
+      {
+        "lr": 0.01,
+        "cl_weight": 0.001
+      }
+    ],
+    "dimcl": [
+      {
+        "lr": 0.003,
+        "cl_weight": 0.05
+      },
+      {
+        "lr": 0.003,
+        "cl_weight": 0.2
+      },
+      {
+        "lr": 0.003,
+        "cl_weight": 0.001
+      },
+      {
+        "lr": 0.01,
+        "cl_weight": 0.001
+      }
+    ]
+  },
+  "teacher": {
+    "dim": 64,
+    "epochs": 30,
+    "batch_size": 65536,
+    "negative_samples_per_positive": 1,
+    "all_training_edges_per_epoch": true,
+    "regularizer": 0.0001,
+    "layers": 2,
+    "eps": 0.2,
+    "temp": 0.2,
+    "dimcl_gumbel_taus": [
+      0.001,
+      0.001,
+      0.001
+    ],
+    "cl_max_distinct_nodes_per_side": 512,
+    "evaluation_epochs": [
+      5,
+      10,
+      15,
+      20,
+      25,
+      30
+    ],
+    "teacher_selection": "Best warm-validation NDCG@20 checkpoint/config on seed17; lock config for seeds29,43; each seed checkpoint selected on warm validation only."
+  },
+  "generation": {
+    "methods": [
+      "dm_content",
+      "dm_retrieval_direct",
+      "dm_reference_residual"
+    ],
+    "epochs": 100,
+    "batch_size": 256,
+    "steps": 200,
+    "dim": 64,
+    "keep_original_generator_hyperparameters": true,
+    "selection": "Checkpoint only on cold validation NDCG@20 at epochs20,40,60,80,100. Generators retrained separately for every backbone/seed. All hyperparams and checkpoints frozen before cold/warm test.",
+    "paired_generation_seed": "same as corresponding backbone seed; 3 end-to-end coupled seeds, not shared teacher",
+    "scaling": "item/=maxabs(warm_item), user*=maxabs(warm_item); preserve dot products; residual=(target-reference)/2 same as previous"
+  },
+  "baselines": [
+    "TFIDF_cosine",
+    "SVD128_cosine",
+    "nearest_warm_copy",
+    "ridge_content_mapping"
+  ],
+  "primary_decision": "cold-test NDCG@20 and Recall@20 for fixed residual pipeline; report warm task separately. Candidate rank by validation selected before test.",
+  "uncertainty": "Report seed SD and paired differences separately; user clustering bootstrap of seed-mean scores does not capture item-split sampling; no claim of universal best.",
+  "resources": "2 intraop CPU threads per worker, max2 concurrent workers; each worker process peak RSS10ms+HWM, CPU-only; record wall time and machine CPU, cgroup RAM.",
+  "deviations": "Common large BPR batches, 512-node CL subsamples, common raw-embedding squared-L2, 30 epoch budget, portable CPU CSR. DimCL factor1 exact algebraic reduction, autograd.grad instead of temporary backwards cleared upstream; preserve released factor pairing. Not full paper reproduction.",
+  "validation_only_search_amendment": {
+    "timestamp": 1793117568.5089998,
+    "reason": "DimCL first pilot ranking loss remained0.6907 after30 epochs, near initial log2. Before current test evaluation, expand both contrastive methods to smaller CL weight .001 at two learning rates. Keep all outcomes, including undertrained settings. No test selection.",
+    "original_protocol": "provenance/protocol_v1_before_learning_diagnostic.json",
+    "counts": "2 configs for MF/LightGCN;4 configs for XSimGCL/DimCL. Adaptive validation search, not equal hyperparameter opportunity."
+  }
+}

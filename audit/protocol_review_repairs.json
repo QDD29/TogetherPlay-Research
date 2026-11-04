@@ -1,0 +1,47 @@
+{
+  "scope": "Software and protocol issues found before final heldout joint evaluation; these are not failed model-search trials.",
+  "repairs": [
+    {
+      "issue": "Ranking with a catalog smaller than 20 items used a length-20 discount vector against a shorter hit vector.",
+      "discovery": "An actually executed independent unit test failed with ValueError: shapes (3,) and (20,) not aligned.",
+      "affected_file": "src/togetherplay/backbone.py",
+      "fix": "Slice discount to the actual ranked vector length.",
+      "verification": "The originally failing three-game test and the full protocol suite subsequently passed.",
+      "impact_on_already_recorded_backbone_metrics": "None: the actual game catalog contains 34088 items."
+    },
+    {
+      "issue": "run_evaluation constructed a dict with users=len(roster) and also unpacked a checked dict containing users=assigned participant count.",
+      "discovery": "Static independent review before the first joint test evaluation; no successful evaluation was claimed for this version.",
+      "affected_file": "src/togetherplay/experiment.py",
+      "fix": "Rename checked user count to assigned_users; users remains actual roster size for every policy denominator.",
+      "verification": "Independent saved-market audit separately checks users and assigned_users.",
+      "impact_on_reported_joint_test_metrics": "Fixed before their initial generation."
+    },
+    {
+      "issue": "No-op utility is deterministically zero, but a learned model is never trained on no-op rows.",
+      "discovery": "Independent review of the evaluation target before test generation.",
+      "affected_file": "src/togetherplay/experiment.py",
+      "fix": "Set every model's no-op prediction to zero and calculate prediction MAE/RMSE only on action>0 for every model.",
+      "verification": "Independent audit checks exact zero no-op predictions and the same active-action error denominator.",
+      "impact_on_validation_model_selection": "None: prediction-validation samples do not contain no-op rows and allocation already excluded no-op choices."
+    },
+    {
+      "issue": "Validation policy budget used a hardcoded 0.75 fraction.",
+      "discovery": "Static independent review.",
+      "affected_file": "src/togetherplay/experiment.py",
+      "fix": "Read the configured market.budget_fraction in validation as in testing.",
+      "impact_on_this_run": "None: the frozen configured fraction is 0.75."
+    },
+    {
+      "issue": "Pandas default CSV parsing interprets the literal mechanism identifier null as a missing value.",
+      "discovery": "The first full independent verification stopped with KeyError on null/A/market0; no model, label, candidate or score was changed.",
+      "affected_file": "scripts/verify_new_run.py",
+      "fix": "Read result tables with keep_default_na=False; explicitly parse MILP success flags.",
+      "verification": "The full independent audit then passed all 1280 markets and all 38 selected/auxiliary checkpoints.",
+      "preserved_failure_evidence": [
+        "audit/development/independent_verification_initial_failure.json",
+        "audit/development/independent_verification_initial_failure.log"
+      ]
+    }
+  ]
+}

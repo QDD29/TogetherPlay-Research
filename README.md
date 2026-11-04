@@ -53,6 +53,10 @@ python run.py restore --dest ../TogetherPlay-restored
 
 ## 从初始化重新训练
 
+完整重跑应使用下方 `full --dest` 建立新的研究目录。以下分步骤命令用于新研究副本，
+会写入训练结果，不应在保留正式交付证据的原目录执行。只验证一个已冻结配置时直接用 `refit`，
+它会把后续重跑结果写到 `audit/reruns/`。
+
 ```bash
 python run.py backbone
 python run.py train
@@ -74,6 +78,9 @@ python run.py refit
 # 新目录重跑全部训练和测试（与恢复权重是两种不同操作）
 python run.py full --dest ../TogetherPlay-full-retrain
 ```
+
+`full`说明针对打包的 `configs/cpu_rebuild.json`。当前入口不向子流程透传自定义 `--config`，
+因此不要用 `full --config custom.json` 期待自定义的全流水线。本次也没有执行第二遍完整搜索。
 
 需要在全新研究目录重新构建同一确定性guard补充时，在主流程完成后执行：
 
@@ -102,7 +109,7 @@ python run.py prepare --source /path/to/dense_friends_dataset
 - `checkpoints`：本次所有正式拟合检查点与超参数。
 - `results/predictions`：共同候选、每模型预测、选中动作和模拟结果。
 - `audit`：本次独立核验、模型选择冻结、回放、重训及恢复记录。
-- `historical_reference`：仅供对照的原报告与汇总，不是新模型效果证明。
+- `historical_reference`：仅供对照的原报告、汇总与38份历史源码及依赖文件快照，不是新模型效果证明；严格重跑03/04历史检查点仍需用户原始附件中的数据与权重。
 - `reports`：完整中文方法、对照、前沿验证和验收报告。
 
 个人候选覆盖每个可单独游玩的共同候选游戏；双人邀请占用双方参与名额。
@@ -111,3 +118,7 @@ B不代表好友关系未知或新用户冷启动。所有模拟反馈按明确�
 
 完整工程以SHA256清单和实际恢复记录为验收依据。GitHub状态以 `audit/github_delivery.json` 为准，
 仅有源码提交不等于大数据、模型及全部日志已上传GitHub Releases。
+
+`scripts/upload_github_release.py`供本地已认证GitHub CLI继续上传四个ZIP并回下载校验使用。
+本次只检查了该脚本的帮助入口，没有执行上传或下载；其回执的PASS范围是压缩包字节校验，
+不是远端标签关联提交的额外认证。

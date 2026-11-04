@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "destination": "/mnt/data/joint_study_restore_check",
+  "scope": "New directory, same machine and installed environment; restore existing weights and results; no model retraining or new HPO. No inherited temporary absolute path needed.",
+  "seconds": 46.982407602999956,
+  "independent_numeric_checks": 73857,
+  "models_reloaded": 240,
+  "prediction_max_abs_error": 0.0,
+  "commands": [
+    "python run.py verify",
+    "python run.py replay"
+  ],
+  "aggregation_note": "Maximum aggregated from the actual saved 240-check replay ledger."
+}

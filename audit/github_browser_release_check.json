@@ -1,0 +1,11 @@
+{
+  "status": "BLOCKED",
+  "requested_url": "https://github.com/QDD29/TogetherPlay-Research/releases",
+  "observed_title": "Page not found · GitHub · GitHub",
+  "observed_authentication": "Sign in and Sign up visible; cloud browser is not signed in",
+  "repository_exists_via_authorized_connector": true,
+  "connector_release_upload_capability_exposed": false,
+  "release_upload_attempted": false,
+  "large_artifacts_uploaded_to_github": false,
+  "reason": "Authenticated connector supports Git source operations but exposes no Releases asset upload; browser fallback cannot access the private repository without user authentication. No credentials were requested while other deliverables were still being prepared."
+}

@@ -1,0 +1,144 @@
+{
+  "reports": [
+    {
+      "pdf": "reports/TECHNICAL_REPORT_zh.pdf",
+      "sha256": "9b392d2bf9723038b7938ce0687beac9018331e7e6552e873fa3a8d63ebc5af2",
+      "pages": 28,
+      "contact_sheets": [
+        "audit/pdf_render/contact_sheets/TECHNICAL_REPORT_zh_01-02.png",
+        "audit/pdf_render/contact_sheets/TECHNICAL_REPORT_zh_03-04.png",
+        "audit/pdf_render/contact_sheets/TECHNICAL_REPORT_zh_05-06.png",
+        "audit/pdf_render/contact_sheets/TECHNICAL_REPORT_zh_07-08.png",
+        "audit/pdf_render/contact_sheets/TECHNICAL_REPORT_zh_09-10.png",
+        "audit/pdf_render/contact_sheets/TECHNICAL_REPORT_zh_11-12.png",
+        "audit/pdf_render/contact_sheets/TECHNICAL_REPORT_zh_13-14.png",
+        "audit/pdf_render/contact_sheets/TECHNICAL_REPORT_zh_15-16.png",
+        "audit/pdf_render/contact_sheets/TECHNICAL_REPORT_zh_17-18.png",
+        "audit/pdf_render/contact_sheets/TECHNICAL_REPORT_zh_19-20.png",
+        "audit/pdf_render/contact_sheets/TECHNICAL_REPORT_zh_21-22.png",
+        "audit/pdf_render/contact_sheets/TECHNICAL_REPORT_zh_23-24.png",
+        "audit/pdf_render/contact_sheets/TECHNICAL_REPORT_zh_25-26.png",
+        "audit/pdf_render/contact_sheets/TECHNICAL_REPORT_zh_27-28.png"
+      ],
+      "page_images": [
+        "audit/pdf_render/TECHNICAL_REPORT_zh/page-01.png",
+        "audit/pdf_render/TECHNICAL_REPORT_zh/page-02.png",
+        "audit/pdf_render/TECHNICAL_REPORT_zh/page-03.png",
+        "audit/pdf_render/TECHNICAL_REPORT_zh/page-04.png",
+        "audit/pdf_render/TECHNICAL_REPORT_zh/page-05.png",
+        "audit/pdf_render/TECHNICAL_REPORT_zh/page-06.png",
+        "audit/pdf_render/TECHNICAL_REPORT_zh/page-07.png",
+        "audit/pdf_render/TECHNICAL_REPORT_zh/page-08.png",
+        "audit/pdf_render/TECHNICAL_REPORT_zh/page-09.png",
+        "audit/pdf_render/TECHNICAL_REPORT_zh/page-10.png",
+        "audit/pdf_render/TECHNICAL_REPORT_zh/page-11.png",
+        "audit/pdf_render/TECHNICAL_REPORT_zh/page-12.png",
+        "audit/pdf_render/TECHNICAL_REPORT_zh/page-13.png",
+        "audit/pdf_render/TECHNICAL_REPORT_zh/page-14.png",
+        "audit/pdf_render/TECHNICAL_REPORT_zh/page-15.png",
+        "audit/pdf_render/TECHNICAL_REPORT_zh/page-16.png",
+        "audit/pdf_render/TECHNICAL_REPORT_zh/page-17.png",
+        "audit/pdf_render/TECHNICAL_REPORT_zh/page-18.png",
+        "audit/pdf_render/TECHNICAL_REPORT_zh/page-19.png",
+        "audit/pdf_render/TECHNICAL_REPORT_zh/page-20.png",
+        "audit/pdf_render/TECHNICAL_REPORT_zh/page-21.png",
+        "audit/pdf_render/TECHNICAL_REPORT_zh/page-22.png",
+        "audit/pdf_render/TECHNICAL_REPORT_zh/page-23.png",
+        "audit/pdf_render/TECHNICAL_REPORT_zh/page-24.png",
+        "audit/pdf_render/TECHNICAL_REPORT_zh/page-25.png",
+        "audit/pdf_render/TECHNICAL_REPORT_zh/page-26.png",
+        "audit/pdf_render/TECHNICAL_REPORT_zh/page-27.png",
+        "audit/pdf_render/TECHNICAL_REPORT_zh/page-28.png"
+      ]
+    },
+    {
+      "pdf": "reports/HISTORICAL_REPRODUCTION_zh.pdf",
+      "sha256": "bd154b054e28c2c629dfdbf5cd60fbb07867644eb923cae99b9751daf2cdc8e5",
+      "pages": 7,
+      "contact_sheets": [
+        "audit/pdf_render/contact_sheets/HISTORICAL_REPRODUCTION_zh_01-02.png",
+        "audit/pdf_render/contact_sheets/HISTORICAL_REPRODUCTION_zh_03-04.png",
+        "audit/pdf_render/contact_sheets/HISTORICAL_REPRODUCTION_zh_05-06.png",
+        "audit/pdf_render/contact_sheets/HISTORICAL_REPRODUCTION_zh_07-07.png"
+      ],
+      "page_images": [
+        "audit/pdf_render/HISTORICAL_REPRODUCTION_zh/page-1.png",
+        "audit/pdf_render/HISTORICAL_REPRODUCTION_zh/page-2.png",
+        "audit/pdf_render/HISTORICAL_REPRODUCTION_zh/page-3.png",
+        "audit/pdf_render/HISTORICAL_REPRODUCTION_zh/page-4.png",
+        "audit/pdf_render/HISTORICAL_REPRODUCTION_zh/page-5.png",
+        "audit/pdf_render/HISTORICAL_REPRODUCTION_zh/page-6.png",
+        "audit/pdf_render/HISTORICAL_REPRODUCTION_zh/page-7.png"
+      ]
+    },
+    {
+      "pdf": "reports/FRONTIER_VALIDATION_zh.pdf",
+      "sha256": "91fdeaf41e9b2db5bb1bc724744fe7b261a09a13e2f4d8c069ec1b0125184930",
+      "pages": 10,
+      "contact_sheets": [
+        "audit/pdf_render/contact_sheets/FRONTIER_VALIDATION_zh_01-02.png",
+        "audit/pdf_render/contact_sheets/FRONTIER_VALIDATION_zh_03-04.png",
+        "audit/pdf_render/contact_sheets/FRONTIER_VALIDATION_zh_05-06.png",
+        "audit/pdf_render/contact_sheets/FRONTIER_VALIDATION_zh_07-08.png",
+        "audit/pdf_render/contact_sheets/FRONTIER_VALIDATION_zh_09-10.png"
+      ],
+      "page_images": [
+        "audit/pdf_render/FRONTIER_VALIDATION_zh/page-01.png",
+        "audit/pdf_render/FRONTIER_VALIDATION_zh/page-02.png",
+        "audit/pdf_render/FRONTIER_VALIDATION_zh/page-03.png",
+        "audit/pdf_render/FRONTIER_VALIDATION_zh/page-04.png",
+        "audit/pdf_render/FRONTIER_VALIDATION_zh/page-05.png",
+        "audit/pdf_render/FRONTIER_VALIDATION_zh/page-06.png",
+        "audit/pdf_render/FRONTIER_VALIDATION_zh/page-07.png",
+        "audit/pdf_render/FRONTIER_VALIDATION_zh/page-08.png",
+        "audit/pdf_render/FRONTIER_VALIDATION_zh/page-09.png",
+        "audit/pdf_render/FRONTIER_VALIDATION_zh/page-10.png"
+      ]
+    },
+    {
+      "pdf": "reports/REPRODUCTION_GUIDE_zh.pdf",
+      "sha256": "b0bb7cd2c9d2b0e6483e971a576bb069e31845c789b976f130c0cfacd394c28d",
+      "pages": 8,
+      "contact_sheets": [
+        "audit/pdf_render/contact_sheets/REPRODUCTION_GUIDE_zh_01-02.png",
+        "audit/pdf_render/contact_sheets/REPRODUCTION_GUIDE_zh_03-04.png",
+        "audit/pdf_render/contact_sheets/REPRODUCTION_GUIDE_zh_05-06.png",
+        "audit/pdf_render/contact_sheets/REPRODUCTION_GUIDE_zh_07-08.png"
+      ],
+      "page_images": [
+        "audit/pdf_render/REPRODUCTION_GUIDE_zh/page-1.png",
+        "audit/pdf_render/REPRODUCTION_GUIDE_zh/page-2.png",
+        "audit/pdf_render/REPRODUCTION_GUIDE_zh/page-3.png",
+        "audit/pdf_render/REPRODUCTION_GUIDE_zh/page-4.png",
+        "audit/pdf_render/REPRODUCTION_GUIDE_zh/page-5.png",
+        "audit/pdf_render/REPRODUCTION_GUIDE_zh/page-6.png",
+        "audit/pdf_render/REPRODUCTION_GUIDE_zh/page-7.png",
+        "audit/pdf_render/REPRODUCTION_GUIDE_zh/page-8.png"
+      ]
+    },
+    {
+      "pdf": "reports/ACCEPTANCE_REPORT_zh.pdf",
+      "sha256": "af388ed17a5b127ad77917db19280579b55e9e69621c477698364b5267d2b694",
+      "pages": 9,
+      "contact_sheets": [
+        "audit/pdf_render/contact_sheets/ACCEPTANCE_REPORT_zh_01-02.png",
+        "audit/pdf_render/contact_sheets/ACCEPTANCE_REPORT_zh_03-04.png",
+        "audit/pdf_render/contact_sheets/ACCEPTANCE_REPORT_zh_05-06.png",
+        "audit/pdf_render/contact_sheets/ACCEPTANCE_REPORT_zh_07-08.png",
+        "audit/pdf_render/contact_sheets/ACCEPTANCE_REPORT_zh_09-09.png"
+      ],
+      "page_images": [
+        "audit/pdf_render/ACCEPTANCE_REPORT_zh/page-1.png",
+        "audit/pdf_render/ACCEPTANCE_REPORT_zh/page-2.png",
+        "audit/pdf_render/ACCEPTANCE_REPORT_zh/page-3.png",
+        "audit/pdf_render/ACCEPTANCE_REPORT_zh/page-4.png",
+        "audit/pdf_render/ACCEPTANCE_REPORT_zh/page-5.png",
+        "audit/pdf_render/ACCEPTANCE_REPORT_zh/page-6.png",
+        "audit/pdf_render/ACCEPTANCE_REPORT_zh/page-7.png",
+        "audit/pdf_render/ACCEPTANCE_REPORT_zh/page-8.png",
+        "audit/pdf_render/ACCEPTANCE_REPORT_zh/page-9.png"
+      ]
+    }
+  ],
+  "note": "Final contact sheets corresponding to visually reviewed PDFs; all 62 pages covered. See audit/pdf_visual_qa.json."
+}

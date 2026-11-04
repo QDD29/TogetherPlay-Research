@@ -1,0 +1,54 @@
+{
+  "real": [
+    "ownership",
+    "friendship",
+    "training playtime-derived statistics",
+    "public tags",
+    "LightGCN embeddings"
+  ],
+  "synthetic_observed": [
+    "noisy role/skill/pace/social measurements",
+    "noisy game requirements",
+    "availability",
+    "session context",
+    "two-person eligibility flag"
+  ],
+  "synthetic_hidden": [
+    "unperturbed taste",
+    "unperturbed role/skill/pace/social",
+    "unperturbed difficulty/synchronization",
+    "pair trust"
+  ],
+  "exclusions": "No hidden trait, expected utility, response probability or outcome appears in feature_matrix inputs.",
+  "caution": "Noisy questionnaire attributes are synthetic, not observed Steam fields.",
+  "user_dim": 50,
+  "game_dim": 54,
+  "context_dim": 9,
+  "action_names": [
+    "none",
+    "personal",
+    "invite_u",
+    "invite_v",
+    "independent",
+    "linked"
+  ],
+  "action_swap": [
+    0,
+    1,
+    3,
+    2,
+    4,
+    5
+  ],
+  "context_swap": [
+    1,
+    0,
+    3,
+    2,
+    4,
+    5,
+    6,
+    7,
+    8
+  ]
+}
