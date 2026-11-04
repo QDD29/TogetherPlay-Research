@@ -114,7 +114,12 @@ def run_training(config):
                 dump_json(ROOT/'results'/'all_training_trials.json',all_trials)
             if chosen is None:raise RuntimeError(f'All trials failed for {family}/{name}')
             selected[name]=chosen
-        tabm_names=[n for n in selected if n.startswith('tabm') and n!='tabm1']
+        # Keep width/lr fixed for an interpretable branch ablation in addition
+        # to the separately validation-selected primary comparators.
+        if family=='coordination':
+            for original,alias in [('tabm1','tabm1_width48'),('symmetric_mlp','symmetric_mlp_width48')]:
+                selected[alias]=next(r.copy() for r in run_summary if r['model']==original and r['trial']==0 and r['status']=='COMPLETE')
+        tabm_names=[n for n in ['tabm4','tabm8','tabm16'] if n in selected]
         tabm=max(tabm_names,key=lambda n:selected[n]['validation_policy']['value'])
         frozen=dict(family=family,models=selected,selected_tabm=tabm,training_events=len(cand['a']),complete_feedback_rows=len(x),training_pair_count=len(seen),test_generated=False,
             selection_basis='independent validation-friend markets only',config_sha256=sha256(ROOT/'configs/cpu_rebuild.json'))
@@ -129,7 +134,15 @@ def _bootstrap(a,b,den,repeats,seed=17):
     return np.quantile(delta,[.025,.975]).tolist()
 
 def run_evaluation(config):
+    evaluation_started=time.perf_counter()
     seed_everything(config['seed'],config['threads']);assert (ROOT/'audit'/'all_models_frozen_before_test.json').exists()
+    freeze_path=ROOT/'audit'/'all_models_frozen_before_test.json';freeze=read_json(freeze_path)
+    frozen_paths=['configs/cpu_rebuild.json','src/togetherplay/simulator.py','src/togetherplay/allocation.py','src/togetherplay/experiment.py','src/togetherplay/models.py','data/observable_features.npz','checkpoints/backbone/embeddings.npz']
+    current_hashes={p:sha256(ROOT/p) for p in frozen_paths}
+    if 'frozen_artifacts' in freeze:
+        assert freeze['frozen_artifacts']==current_hashes,'Frozen evaluation input changed; create a separately labelled new experiment.'
+    else:
+        freeze['frozen_artifacts']=current_hashes;dump_json(freeze_path,freeze)
     d=Dataset();w=World(d,config);rows=[];pred_rows=[];decisions=[];contrasts=[]
     out=ROOT/'results'/'predictions';out.mkdir(parents=True,exist_ok=True)
     for family in config['families']:
@@ -153,7 +166,7 @@ def run_evaluation(config):
                         scores=p[name].copy();scores[c['a']>=2]-=pol['penalty'];ids,metadata=exact(c,scores,budget)
                     elif solver=='oracle':ids,metadata=exact(c,truth['expected'],budget)
                     else:ids=greedy(c,p[name],budget,pol['alpha'],pol['penalty'],mode)
-                    checked=validate_allocation(c,ids,budget);archive['selected_'+method]=ids
+                    checked=validate_allocation(c,ids,budget);checked['assigned_users']=checked.pop('users');archive['selected_'+method]=ids
                     entry=dict(family=family,regime=regime,market=market_id,method=method,users=len(roster),candidates=len(c['a']),budget=budget,
                         expected_sum=float(truth['expected'][ids].sum(dtype=np.float64)),realized_sum=float(truth['realized'][ids].sum(dtype=np.float64)),joint_actions=int(np.sum(c['a'][ids]>=2)),
                         **checked,milp_gap=metadata.get('gap'),milp_success=metadata.get('success'))
@@ -182,4 +195,8 @@ def run_evaluation(config):
                 mean=a.expected_sum.sum()/a.users.sum();base=b.expected_sum.sum()/b.users.sum();ci=_bootstrap(a.expected_sum.to_numpy(),b.expected_sum.to_numpy(),a.users.to_numpy(),config['joint']['bootstrap_resamples'])
                 contrasts.append(dict(family=family,regime=regime,method=chosen,baseline=baseline,value=mean,baseline_value=base,difference=mean-base,relative_percent=100*(mean-base)/base if base else None,ci_low=ci[0],ci_high=ci[1],scope='Conditional paired-market bootstrap; fixed world/model seed, overlapping user rosters, not independent-user or multi-seed evidence'))
     pd.DataFrame(contrasts).to_csv(ROOT/'results'/'paired_contrasts.csv',index=False)
+    dump_json(ROOT/'audit'/'evaluation_complete.json',dict(status='COMPLETED',test_generated=True,
+        markets=len(config['families'])*2*config['market']['test_markets_per_regime'],method_market_rows=len(rows),model_market_prediction_rows=len(pred_rows),
+        elapsed_seconds=time.perf_counter()-evaluation_started,selection_manifest_sha256=sha256(ROOT/'audit'/'all_models_frozen_before_test.json'),
+        primary_analysis='coordination/B fixed before test',unit='synthetic expected net utility per all roster-user opportunities',prediction_metrics='active actions a>0; deterministic no-op values fixed at zero'))
     return outrows

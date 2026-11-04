@@ -1,0 +1,106 @@
+{
+  "status": "PASS",
+  "source_outer_archive": "TogetherPlay_02_Dense_Friends_Dataset.zip",
+  "source_inner_archive": "Steam_Dense_Friends_2026-11-03.zip",
+  "source_archive_prefix": "dense_friends_dataset/",
+  "raw_source_archive_sha256": "10d6e40c124ccaf41f2dd38a1b7093a41a61b78b4e97a825f4d6c092f5130256",
+  "copied_files": [
+    {
+      "path": "run.py",
+      "archive_member": "dense_friends_dataset/run.py",
+      "bytes": 2122,
+      "sha256": "8dc59fdb7b75a8b8e9600c2167fe49761fbb01864fcdc7ff42deab1bbf4f61f9",
+      "copied_sha256": "8dc59fdb7b75a8b8e9600c2167fe49761fbb01864fcdc7ff42deab1bbf4f61f9",
+      "byte_identical": true
+    },
+    {
+      "path": "requirements.txt",
+      "archive_member": "dense_friends_dataset/requirements.txt",
+      "bytes": 57,
+      "sha256": "6436ccdc8139d810863ea533097d65fc5700c2b63d7e0ede2af9e9ff8a44d3ad",
+      "copied_sha256": "6436ccdc8139d810863ea533097d65fc5700c2b63d7e0ede2af9e9ff8a44d3ad",
+      "byte_identical": true
+    },
+    {
+      "path": "README_zh.md",
+      "archive_member": "dense_friends_dataset/README_zh.md",
+      "bytes": 10543,
+      "sha256": "c0910b35332599067a19da46ba5096d7e69efc8231f25e5d04abf28d9bdd29b0",
+      "copied_sha256": "c0910b35332599067a19da46ba5096d7e69efc8231f25e5d04abf28d9bdd29b0",
+      "byte_identical": true
+    },
+    {
+      "path": "docs/SOURCE_README.md",
+      "archive_member": "dense_friends_dataset/docs/SOURCE_README.md",
+      "bytes": 2980,
+      "sha256": "c2fae15425b575a1b9bdfa5946c0758a84abcc3b446af73c3b86c2a4f5fd396d",
+      "copied_sha256": "c2fae15425b575a1b9bdfa5946c0758a84abcc3b446af73c3b86c2a4f5fd396d",
+      "byte_identical": true
+    },
+    {
+      "path": "configs/build.json",
+      "archive_member": "dense_friends_dataset/configs/build.json",
+      "bytes": 761,
+      "sha256": "4ec21240e38cfd3f9f8c3456e276d50e33fc917ceeab52608d46fbba9ff22e31",
+      "copied_sha256": "4ec21240e38cfd3f9f8c3456e276d50e33fc917ceeab52608d46fbba9ff22e31",
+      "byte_identical": true
+    },
+    {
+      "path": "src/build_dataset.py",
+      "archive_member": "dense_friends_dataset/src/build_dataset.py",
+      "bytes": 15522,
+      "sha256": "684cd0a83f6124e4abdc4ce0fd62b5a4a46f5919f8820da0a8cd41e2025cd185",
+      "copied_sha256": "684cd0a83f6124e4abdc4ce0fd62b5a4a46f5919f8820da0a8cd41e2025cd185",
+      "byte_identical": true
+    },
+    {
+      "path": "src/load_dataset.py",
+      "archive_member": "dense_friends_dataset/src/load_dataset.py",
+      "bytes": 3392,
+      "sha256": "878b7f111e5d9a3022196a7d347eabafd579dac07a09b1ac4223be781d679636",
+      "copied_sha256": "878b7f111e5d9a3022196a7d347eabafd579dac07a09b1ac4223be781d679636",
+      "byte_identical": true
+    },
+    {
+      "path": "src/prepare_source.py",
+      "archive_member": "dense_friends_dataset/src/prepare_source.py",
+      "bytes": 7880,
+      "sha256": "bafd97bb08ce1b177874e898986fb8a56d00d7a1003524998b3a3225d2ddd73d",
+      "copied_sha256": "bafd97bb08ce1b177874e898986fb8a56d00d7a1003524998b3a3225d2ddd73d",
+      "byte_identical": true
+    },
+    {
+      "path": "src/profile_bounded_cores.py",
+      "archive_member": "dense_friends_dataset/src/profile_bounded_cores.py",
+      "bytes": 1765,
+      "sha256": "f18cddac77d59d2d6104783cda242bc322eb792278c57119ae62d34ce8a0e275",
+      "copied_sha256": "f18cddac77d59d2d6104783cda242bc322eb792278c57119ae62d34ce8a0e275",
+      "byte_identical": true
+    },
+    {
+      "path": "src/verify_dataset.py",
+      "archive_member": "dense_friends_dataset/src/verify_dataset.py",
+      "bytes": 7544,
+      "sha256": "a28651bfce80a9f7d2971aee324d15068797211ca806217ff2643bb2c4a583e8",
+      "copied_sha256": "a28651bfce80a9f7d2971aee324d15068797211ca806217ff2643bb2c4a583e8",
+      "byte_identical": true
+    },
+    {
+      "path": "src/write_readme.py",
+      "archive_member": "dense_friends_dataset/src/write_readme.py",
+      "bytes": 11040,
+      "sha256": "fac833fa9f777c4817ca535b737bc1f34b7f5f67a2fbc4b0854a24a8a50e18f6",
+      "copied_sha256": "fac833fa9f777c4817ca535b737bc1f34b7f5f67a2fbc4b0854a24a8a50e18f6",
+      "byte_identical": true
+    }
+  ],
+  "copied_source_and_config_files": 11,
+  "python_sources_parsed": 7,
+  "original_builder_full_rerun_in_this_execution": false,
+  "new_verification_scope": "Full raw-source reconciliation of selected dense_capped2000 ownership/time and friendship/candidate records; see ../audit/data_restore.json",
+  "large_dataset_files_duplicated": false,
+  "source_outer_archive_sha256": "8ff61197784c37cf64358bef604e302ae4bf174b414fcb310449b78d30cc6493",
+  "license_text_sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+  "wrapper_readme": "README.md",
+  "cli_help_executed_successfully": true
+}

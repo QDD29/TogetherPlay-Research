@@ -1,0 +1,247 @@
+[
+  {
+    "path": "README_zh.md",
+    "bytes": 10543,
+    "sha256": "c0910b35332599067a19da46ba5096d7e69efc8231f25e5d04abf28d9bdd29b0"
+  },
+  {
+    "path": "audit/bounded_core_profiles.csv",
+    "bytes": 1470,
+    "sha256": "c1d0decfff9c15371a8e71b8d15d35dd5c3b0e3046337c9c7d85c590581b0e6e"
+  },
+  {
+    "path": "audit/build.log",
+    "bytes": 5223,
+    "sha256": "0e968f9ef19b33b469c2b84edb910aefda0d2ccaa5b1290f6e7da190a6cd8305"
+  },
+  {
+    "path": "audit/core_profiles.csv",
+    "bytes": 2207,
+    "sha256": "5b14dcda71f9bb66b56c60bf2d3b645d42cc3a53477a54e01bc32b0f481bb6fe"
+  },
+  {
+    "path": "audit/dataset_summary.json",
+    "bytes": 8605,
+    "sha256": "00ea0e4f15210c4fdd98666e30d6223a8d7630de3217d88bc71d2eafd4d66f03"
+  },
+  {
+    "path": "audit/environment.json",
+    "bytes": 288,
+    "sha256": "26bf804fc805190b3390e048e3e5500097f20572a7b8e3d4d303f87372922815"
+  },
+  {
+    "path": "audit/launcher_smoke_test.json",
+    "bytes": 176,
+    "sha256": "d8c2af17a9007708cf9f40ad7e7abdbb5ff151bdce17ad32d1cfb597b71332b9"
+  },
+  {
+    "path": "audit/playtime_anomalies.csv",
+    "bytes": 11797,
+    "sha256": "b3acd50b081088f402baa709ba625a96a750db59f9410e4a7ffcdca9db2663e5"
+  },
+  {
+    "path": "audit/population_baseline.json",
+    "bytes": 246,
+    "sha256": "7dc4476080abdfe7eeec0f0cd7664ccf479012030a43c68ace491aa89f01475c"
+  },
+  {
+    "path": "audit/preparation.log",
+    "bytes": 1410,
+    "sha256": "93a3923568e66c53ded57cb2fc77e0b4f0efae936a1514b0bbe5f27a3f7be792"
+  },
+  {
+    "path": "audit/source_audit.json",
+    "bytes": 941,
+    "sha256": "29f99741e8245903ff80d443671b7b7f211f21614125316a9b23fe6fdb9674dd"
+  },
+  {
+    "path": "audit/verification.json",
+    "bytes": 1483,
+    "sha256": "fc7181262f9060732cac3de24d1fc43ea38e430850f28be24777cdc9b0602f2d"
+  },
+  {
+    "path": "audit/verification.log",
+    "bytes": 1591,
+    "sha256": "d6a0e51c26564ae4d3cd7df5e30bc7cce6811c7e07e11813d7bee7cc33de3b6f"
+  },
+  {
+    "path": "audit/view_comparison.csv",
+    "bytes": 999,
+    "sha256": "c5ca96f863c56936ec0f93bd017edcb482a06645ba64d03338a58ae87a9c7860"
+  },
+  {
+    "path": "configs/build.json",
+    "bytes": 761,
+    "sha256": "4ec21240e38cfd3f9f8c3456e276d50e33fc917ceeab52608d46fbba9ff22e31"
+  },
+  {
+    "path": "data/dense_capped1000/audit.json",
+    "bytes": 1962,
+    "sha256": "c84845997674ae2ad158dfe6763cdb3e1cad1247ab7756202904ea190b89fd22"
+  },
+  {
+    "path": "data/dense_capped1000/constructed_markets.csv.gz",
+    "bytes": 469431,
+    "sha256": "874879198d4b26fddf82f6833f52d08c4abbdeaa00ad4aafc9237b34e1a94b9d"
+  },
+  {
+    "path": "data/dense_capped1000/friendships.csv.gz",
+    "bytes": 156220,
+    "sha256": "ab355cb59d629781089c3b242f14486315bf2353bdfbaff1f0f6570f82265651"
+  },
+  {
+    "path": "data/dense_capped1000/interactions.npz",
+    "bytes": 9208086,
+    "sha256": "ae3de2e77b0aaf450f0b91a9304d80b3f90dd3045796738587370bfa8789f7ed"
+  },
+  {
+    "path": "data/dense_capped1000/market_audit.csv",
+    "bytes": 78557,
+    "sha256": "645f1eefeda74a8e841c558fd315b7439885363e8ec92e596d9bcdb318ccd1be"
+  },
+  {
+    "path": "data/dense_capped1000/pair_games.npz",
+    "bytes": 3802366,
+    "sha256": "f6bfb96dda56ad810587088f12b13b884f3d9296ad2744bf3c311e631ae48a70"
+  },
+  {
+    "path": "data/dense_capped1000/users.csv",
+    "bytes": 64418,
+    "sha256": "4e6ef2e120efe333b99e974229c5adeb86e7a93a8a81532d8c33a30d0763c2f9"
+  },
+  {
+    "path": "data/dense_capped2000/audit.json",
+    "bytes": 1965,
+    "sha256": "c197cbed650710907592e5ce9e43ac99ce9201aef892943ad3a2f3bc17c423c0"
+  },
+  {
+    "path": "data/dense_capped2000/constructed_markets.csv.gz",
+    "bytes": 497301,
+    "sha256": "852b097b9f394982b7b666b6e7af5ae3184989c463927190c6c38dd78dc19d9c"
+  },
+  {
+    "path": "data/dense_capped2000/friendships.csv.gz",
+    "bytes": 554315,
+    "sha256": "7399e5cdf114a0d22421d69ecc66bac20afe8c29a695d4725731f0f2dc093201"
+  },
+  {
+    "path": "data/dense_capped2000/interactions.npz",
+    "bytes": 41069162,
+    "sha256": "1ac202e95961c12096e8dc6d1679eed3f4a0c5beffe2f5e96174c5334ac4b70a"
+  },
+  {
+    "path": "data/dense_capped2000/market_audit.csv",
+    "bytes": 78288,
+    "sha256": "ee910459165e17198d1a0ad5a5b6cc711bb662a05cc9f2836063a92fe4084d12"
+  },
+  {
+    "path": "data/dense_capped2000/pair_games.npz",
+    "bytes": 19657166,
+    "sha256": "0f838ebb4683c2354a9ca80d298f6a8eec59ce99971e49dd42115e81a14b975b"
+  },
+  {
+    "path": "data/dense_capped2000/users.csv",
+    "bytes": 176549,
+    "sha256": "43dad29fb99db5970c4122c738c5bfc56f14c501c609fa995301f38d507152b2"
+  },
+  {
+    "path": "data/dense_full/audit.json",
+    "bytes": 1960,
+    "sha256": "b5bfd86e71301e3a05867be4b0f6ba9d5d7a2a7b62b444d69d16bb3f945c44cb"
+  },
+  {
+    "path": "data/dense_full/constructed_markets.csv.gz",
+    "bytes": 516028,
+    "sha256": "7bff729690de7f9008cd64b8cc43e35f448b0a2c6f1c8481df6c44f9a5ace68f"
+  },
+  {
+    "path": "data/dense_full/friendships.csv.gz",
+    "bytes": 1743605,
+    "sha256": "104b4418f889143b4bfb2935fb5abb88dbd208792b153430455956b82c7fbe8c"
+  },
+  {
+    "path": "data/dense_full/interactions.npz",
+    "bytes": 206340744,
+    "sha256": "05c7ad6f3ae48c642ef2a7eff5edca34c8007e1fcdd4f44e1c289a0e061264ae"
+  },
+  {
+    "path": "data/dense_full/market_audit.csv",
+    "bytes": 78326,
+    "sha256": "3a2cfcb6364c971712fd45708c7880ceb7ae51836fa89b4eaf4485eb50fe402b"
+  },
+  {
+    "path": "data/dense_full/pair_games.npz",
+    "bytes": 197847726,
+    "sha256": "05e511abb5bdb32dd2b495cfab54e9dd03fbac3ad31f543f7f721876cecc86b7"
+  },
+  {
+    "path": "data/dense_full/users.csv",
+    "bytes": 347335,
+    "sha256": "a8d9bc2ca7b7c45fcc7b25a3f532aeb3f0e204a271f29f6cb0218a0552f026ca"
+  },
+  {
+    "path": "data/game_mapping.csv",
+    "bytes": 442308,
+    "sha256": "2e09079cd6c9e0c703b68d262d969b6928c076820f418d5171dcb543c9100cf1"
+  },
+  {
+    "path": "data/games.csv.gz",
+    "bytes": 6398586,
+    "sha256": "8182a572890f17652342db482cf6bcf283b60252595f659f44e011fbaae1d279"
+  },
+  {
+    "path": "docs/SOURCE_README.md",
+    "bytes": 2980,
+    "sha256": "c2fae15425b575a1b9bdfa5946c0758a84abcc3b446af73c3b86c2a4f5fd396d"
+  },
+  {
+    "path": "docs/coverage.png",
+    "bytes": 103639,
+    "sha256": "c6974ca36fd54f14303c70a4fe0d5e178a1ef6ccf2b8e151b06c765a30fe3bd8"
+  },
+  {
+    "path": "examples/loader_demo.json",
+    "bytes": 813,
+    "sha256": "27bd49bf992a5fe3ee76d524958e0f812c3ba86bfc08a85eb7222631fda98256"
+  },
+  {
+    "path": "requirements.txt",
+    "bytes": 57,
+    "sha256": "6436ccdc8139d810863ea533097d65fc5700c2b63d7e0ede2af9e9ff8a44d3ad"
+  },
+  {
+    "path": "run.py",
+    "bytes": 2122,
+    "sha256": "8dc59fdb7b75a8b8e9600c2167fe49761fbb01864fcdc7ff42deab1bbf4f61f9"
+  },
+  {
+    "path": "src/build_dataset.py",
+    "bytes": 15522,
+    "sha256": "684cd0a83f6124e4abdc4ce0fd62b5a4a46f5919f8820da0a8cd41e2025cd185"
+  },
+  {
+    "path": "src/load_dataset.py",
+    "bytes": 3392,
+    "sha256": "878b7f111e5d9a3022196a7d347eabafd579dac07a09b1ac4223be781d679636"
+  },
+  {
+    "path": "src/prepare_source.py",
+    "bytes": 7880,
+    "sha256": "bafd97bb08ce1b177874e898986fb8a56d00d7a1003524998b3a3225d2ddd73d"
+  },
+  {
+    "path": "src/profile_bounded_cores.py",
+    "bytes": 1765,
+    "sha256": "f18cddac77d59d2d6104783cda242bc322eb792278c57119ae62d34ce8a0e275"
+  },
+  {
+    "path": "src/verify_dataset.py",
+    "bytes": 7544,
+    "sha256": "a28651bfce80a9f7d2971aee324d15068797211ca806217ff2643bb2c4a583e8"
+  },
+  {
+    "path": "src/write_readme.py",
+    "bytes": 11040,
+    "sha256": "fac833fa9f777c4817ca535b737bc1f34b7f5f67a2fbc4b0854a24a8a50e18f6"
+  }
+]

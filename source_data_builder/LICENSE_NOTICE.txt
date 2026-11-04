@@ -1,0 +1,18 @@
+Source and license notice
+
+docs/SOURCE_README.md is copied byte-for-byte from the supplied dense dataset
+archive. It declares that the Steam Game Ownership and User Friendships Dataset
+is licensed under the GNU General Public License v3.0 and identifies the upstream
+project at https://github.com/GitHubNoskcaj211/ml-projects-project.
+
+GPL-3.0.txt is the standard GPL version 3 license text copied from this execution
+environment's /usr/share/common-licenses/GPL-3 distribution.
+
+The historical data-construction source, configuration and README files are
+preserved without edits. This notice does not invent an additional license grant
+or authorship claim for those historical project-specific construction files.
+
+The source dataset, the historical construction scripts and the newly written
+research implementation have distinct provenance. Consult source_provenance.json
+for the preserved source-file hashes and the main project documentation for the
+new implementation's scope.

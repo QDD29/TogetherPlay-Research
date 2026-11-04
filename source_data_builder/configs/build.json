@@ -1,0 +1,22 @@
+{
+  "version": "real-dense-v1",
+  "date": "2026-11-03",
+  "min_positive_history": 10,
+  "min_shared_multiplayer_tag_games": 5,
+  "minimum_internal_eligible_degree": 10,
+  "views": [
+    {"name": "dense_full", "max_owned_games": null},
+    {"name": "dense_capped2000", "max_owned_games": 2000},
+    {"name": "dense_capped1000", "max_owned_games": 1000}
+  ],
+  "positive_history_split": [0.8, 0.1, 0.1],
+  "friend_pair_split_target": [0.6, 0.2, 0.2],
+  "minimum_friend_degrees_by_split": [4, 2, 2],
+  "seed": 20261103,
+  "market_size_target": 64,
+  "market_seeds": [17, 29, 43, 71, 101],
+  "markets_per_seed_per_scheme": 100,
+  "no_outcome_based_filtering": true,
+  "synthetic_friend_edges": 0,
+  "candidate_eligibility_is_proxy_not_verified_concurrency": true
+}

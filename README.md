@@ -6,6 +6,11 @@
 这是2026-11-04新实现与新运行，原前沿工程没有找回，不能视为原2.87%结论的恢复。
 历史原件和本次结果分目录保存。最终验收结论见 `reports/ACCEPTANCE_REPORT_zh.md`。
 
+**已知缺陷与修复范围：**原V1训练只覆盖多人共有游戏，常数标记的标准化导致部分非多人个人候选异常外推。
+V1权重、结果和失败证据完整保留；`checkpoints/constant_guard/`是仅依据训练常数列进行确定性屏蔽的修复检查点。
+`results/constant_guard/`是一次明确标注的事后新活动验证，沿用原模型与策略，不是重新训练或独立世界盲测。
+回放PASS表示记录可恢复，不代表原V1缺陷不存在。当前研究演示优先检查修复结果，并同时保留原实验对照。
+
 ## 环境
 
 已实测CPU和Python 3.12。先创建虚拟环境，再安装CPU PyTorch及其余依赖：
@@ -24,19 +29,27 @@ python -m pip install -r requirements.txt
 
 ## 使用交付中的数据和权重
 
-将数据包、检查点结果包解压到本目录后，运行：
+完整ZIP可直接解压使用。若使用三个分包，请全部解压到**同一个父目录**；
+每个包自带相同的顶层 `TogetherPlay-Research/`，文件会合并。
+若已从GitHub克隆本项目，应把分包解压到克隆目录的父目录，避免重复嵌套。
+随后进入 `TogetherPlay-Research`，运行：
 
 ```bash
 python run.py integrity
 python run.py test
 python run.py verify
 python run.py replay
-python run.py demo --family coordination --regime B --market 0
+python run.py guard-replay
+python run.py guard-verify
+python run.py demo --study guard --family coordination --regime B --market 0
 python run.py restore --dest ../TogetherPlay-restored
 ```
 
 `restore`复制到全新目录，校验清单、重放模型并独立复算结果；它不重做训练。
 `verify`复算逐候选/逐市场结果和约束；`replay`从检查点重新预测并检查动作。
+`guard-replay`从原检查点重新构建训练常数列投影并核对修复权重；`guard-verify`独立检查补充结果。
+`demo --study guard`展示修复研究的保存市场；`--study v1`展示保留的原实验。
+修复研究的预测和选择保存在 `results/constant_guard/predictions/`。
 
 ## 从初始化重新训练
 
@@ -61,6 +74,19 @@ python run.py refit
 # 新目录重跑全部训练和测试（与恢复权重是两种不同操作）
 python run.py full --dest ../TogetherPlay-full-retrain
 ```
+
+需要在全新研究目录重新构建同一确定性guard补充时，在主流程完成后执行：
+
+```bash
+python run.py guard-prepare
+python run.py guard-apply
+python run.py guard-evaluate
+python run.py guard-verify
+```
+
+这些命令拒绝覆盖已存在的正式研究；交付原目录请使用只读回放/核验命令。
+恒定列依据训练样本及其玩家交换识别；训练和逐行预测验证输出不变，不代表策略验证市场的决策不变。
+修复未重新选参数或策略，也未补齐非多人个人游戏的训练反馈。
 
 如果仅持有原始02号包，先解开其中Steam_Dense_Friends_2026-11-03.zip，再运行：
 

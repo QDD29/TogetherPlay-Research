@@ -1,0 +1,48 @@
+[
+  {
+    "id": "tabm_iclr_2025",
+    "title": "TabM: Advancing Tabular Deep Learning with Parameter-Efficient Ensembling",
+    "authors": [
+      "Yury Gorishniy",
+      "Akim Kotelnikov",
+      "Artem Babenko"
+    ],
+    "year": 2025,
+    "status": "ICLR 2025 conference paper",
+    "primary_url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/c1ba41c694834aeef91ae161711d4939-Abstract-Conference.html",
+    "official_code": "https://github.com/yandex-research/tabm",
+    "verified_on": "2026-11-04",
+    "used_for": "Shared dense weights, branch-specific multiplicative scalings and biases; branch-wise loss, prediction averaging. Project-specific symmetry wrapper and utility regression are adaptations.",
+    "not_claimed": "Official package reproduction or reproduction of the paper benchmark results."
+  },
+  {
+    "id": "tabm_official_usage",
+    "title": "TabM official implementation and training guidance",
+    "year": 2026,
+    "status": "Live official project documentation inspected 2026-11-04",
+    "primary_url": "https://github.com/yandex-research/tabm",
+    "code_url": "https://github.com/yandex-research/tabm/blob/main/tabm.py",
+    "verified_on": "2026-11-04",
+    "used_for": "Mean of branch losses, not loss of the mean; conservative initialization with diverse first-layer scalings and identical later shared-layer scalings at initialization.",
+    "not_claimed": "Stable released version was installed."
+  },
+  {
+    "id": "inferf_2025_2026",
+    "title": "InferF: Declarative Factorization of AI/ML Inferences over Joins",
+    "authors": [
+      "Kanchan Chowdhury",
+      "Lixi Zhou",
+      "Lulu Xie",
+      "Xinwei Fu",
+      "Jia Zou"
+    ],
+    "year": 2026,
+    "preprint_date": "2025-11-25",
+    "status": "arXiv preprint; title and authors independently listed among SIGMOD 2026 accepted papers",
+    "primary_url": "https://arxiv.org/abs/2511.20489",
+    "venue_verification_url": "https://2026.sigmod.org/sigmod_papers.shtml",
+    "verified_on": "2026-11-04",
+    "used_for": "Motivation: repeated joined entities cause repeated inference work; push reusable projections to entity tables.",
+    "not_claimed": "Deployment of InferF, Velox integration, its optimizer, arbitrary-expression optimization, or any speedup from the original paper."
+  }
+]
