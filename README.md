@@ -19,6 +19,17 @@
 - [方法定义](experiments/dense_single_seed/METHODS_zh.md) — 模拟与模型边界。
 - [上传大文件的PowerShell脚本](scripts/publish_release.ps1) — **在已下载完整ZIP且安装了GitHub CLI的本机**运行。
 
+## GitHub 分卷上传／自动恢复（2026-11-04）
+
+**已提交工具与自动合并工作流，但ZIP字节尚未上传，Release仍为空。**
+
+- [分卷上传和合并操作指南](docs/分卷上传与GitHub合并指南.md)
+- [本机一键上传分卷](scripts/upload_parts.ps1)（需要GitHub CLI与本地34个分卷）
+- [GitHub Actions自动合并](.github/workflows/reassemble-togetherplay.yml)
+- [SHA256＋ZIP CRC重建程序](scripts/assemble_release_parts.py)
+
+恢复工具在GitHub服务器上运行；但GitHub无法从ChatGPT的临时沙箱直接下载原始分卷。必须先由可访问文件的本机上传附件。
+
 ## 分类材料（需要实际上传为Release附件）
 
 | 编号 | 文件 | 大小（约） |
