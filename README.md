@@ -1,54 +1,87 @@
-# TogetherPlay Research｜一起玩什么
+# 一起玩什么：CPU重建实验工程
 
-面向 **Steam 游戏—玩伴—推荐动作联合推荐** 的课程研究材料归档。
+本工程基于真实Steam好友和拥有记录，联合选择玩家、玩伴、游戏及推荐动作。
+邀请响应、共同参与和体验来自显式模拟器；它们不是Steam真实反馈。
 
-> **归档状态（2026-11-03）**：已提交文字交付说明、SHA256清单和现存实验文档。**大体积ZIP、模型权重和PDF尚未通过GitHub上传**；在仓库的 Releases 页面看到实际附件之前，不能视作归档完成。
+这是2026-11-04新实现与新运行，原前沿工程没有找回，不能视为原2.87%结论的恢复。
+历史原件和本次结果分目录保存。最终验收结论见 `reports/ACCEPTANCE_REPORT_zh.md`。
 
-## 研究任务
+## 环境
 
-从真实 Steam 用户—游戏拥有关系和真实好友图生成合法候选，学习个人兴趣；通过模拟器构造现实中不可直接观测的邀请接受、共同参与与活动体验，联合选择 **(玩家, 玩伴, 游戏, 推荐动作)**，并考虑预算、冲突和个人回退。
+已实测CPU和Python 3.12。先创建虚拟环境，再安装CPU PyTorch及其余依赖：
 
-真实好友不代表真实共同开局；报告中的模拟效用也不代表真实用户满意度。
+```bash
+python -m venv .venv
+# Linux/macOS:
+source .venv/bin/activate
+# Windows PowerShell:
+# .venv\Scripts\Activate.ps1
+python -m pip install torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu
+python -m pip install -r requirements.txt
+```
 
-## 文件与来源
+项目未实测GPU性能或8GB显存占用。XGBoost仅用于可选历史原型回放；新联合实验使用HGB。
 
-- [现存材料交付说明](docs/现存材料交付说明.md) — 六个分类包的来源、内容与缺口。
-- [六个包的SHA256](manifests/TogetherPlay_SHA256SUMS.txt) — 文件完整性校验标准。
-- [密集好友数据集说明](docs/密集好友数据集说明.md) — 构造口径与数据特征。
-- [密集好友单种子实验](experiments/dense_single_seed/README_zh.md) — 历史实验的使用范围。
-- [方法定义](experiments/dense_single_seed/METHODS_zh.md) — 模拟与模型边界。
-- [上传大文件的PowerShell脚本](scripts/publish_release.ps1) — **在已下载完整ZIP且安装了GitHub CLI的本机**运行。
+## 使用交付中的数据和权重
 
-## GitHub 分卷上传／自动恢复（2026-11-04）
+将数据包、检查点结果包解压到本目录后，运行：
 
-**已提交工具与自动合并工作流，但ZIP字节尚未上传，Release仍为空。**
+```bash
+python run.py integrity
+python run.py test
+python run.py verify
+python run.py replay
+python run.py demo --family coordination --regime B --market 0
+python run.py restore --dest ../TogetherPlay-restored
+```
 
-- [分卷上传和合并操作指南](docs/分卷上传与GitHub合并指南.md)
-- [本机一键上传分卷](scripts/upload_parts.ps1)（需要GitHub CLI与本地34个分卷）
-- [GitHub Actions自动合并](.github/workflows/reassemble-togetherplay.yml)
-- [SHA256＋ZIP CRC重建程序](scripts/assemble_release_parts.py)
+`restore`复制到全新目录，校验清单、重放模型并独立复算结果；它不重做训练。
+`verify`复算逐候选/逐市场结果和约束；`replay`从检查点重新预测并检查动作。
 
-恢复工具在GitHub服务器上运行；但GitHub无法从ChatGPT的临时沙箱直接下载原始分卷。必须先由可访问文件的本机上传附件。
+## 从初始化重新训练
 
-## 分类材料（需要实际上传为Release附件）
+```bash
+python run.py backbone
+python run.py train
+python run.py evaluate
+python run.py verify
+python run.py refit
+```
 
-| 编号 | 文件 | 大小（约） |
-|---|---|---:|
-| 00 | TogetherPlay_00_Reports_and_Code_Index.zip | 9.45 MB |
-| 01 | TogetherPlay_01_Raw_Steam_and_Provenance.zip | 177.25 MB |
-| 02 | TogetherPlay_02_Dense_Friends_Dataset.zip | 136.58 MB |
-| 03 | TogetherPlay_03_Backbone_Experiments.zip | 241.91 MB |
-| 04 | TogetherPlay_04_Early_Joint_Prototype.zip | 123.57 MB |
-| 05 | TogetherPlay_05_Later_Experiment_Records.zip | 1.77 MB |
+LightGCN训练图仅包含positive_split=1；本次每个抽样轮次做一次65536三元组的BPR更新，
+30次更新不等于30次完整遍历训练边。三种学习率只用验证集选择。
 
-**请勿将上述大ZIP直接提交到Git历史。** 对于大文件，使用私有仓库的 GitHub Releases；本连接器只能提交UTF-8文本，不能上传Release二进制附件。
+联合训练在时间协调场景对八类配置分别比较两个预设超参数组合，并以验证集选定参数；
+其余七种机制使用这些冻结参数重训四个模型。Optuna记录试验状态，不将两个预设组合称为TPE搜索。
+最终测试在全部模型和策略冻结后生成；不得根据测试结果改动主分析场景。
 
-## 核验与复现
+```bash
+# 只对一个已经冻结的TabM配置从初始化重训并比较验证预测
+python run.py refit
+# 新目录重跑全部训练和测试（与恢复权重是两种不同操作）
+python run.py full --dest ../TogetherPlay-full-retrain
+```
 
-必须先检查 SHA256，再按照对应分支README复现。不同匿名用户命名空间不可直接合并。原始权重只从可信、经哈希核验的归档载入。
+如果仅持有原始02号包，先解开其中Steam_Dense_Friends_2026-11-03.zip，再运行：
 
-## 未找到的材料
+```bash
+python run.py prepare --source /path/to/dense_friends_dataset
+```
 
-2026-11-02真实好友主实验全包、后续多模拟器与密集好友单种子轮次的完整代码/权重/逐条日志、以及最新前沿增强分支的完整工程及报告**当前均未找到**。仓库中的交付说明保留此限制，避免将旧原型混作最新实验成果。
+## 文件与边界
 
-*这是私有研究仓库；对外公开前还需逐项核查原始数据来源许可。*
+- `src/togetherplay`：数据、LightGCN、独立模拟器、评分器、因子化和分配实现。
+- `data/dense_capped2000`：真实映射、拥有关系、好友及合法游戏交集。
+- `data/simulation`：本次合成训练日志及独立验证输入。
+- `checkpoints`：本次所有正式拟合检查点与超参数。
+- `results/predictions`：共同候选、每模型预测、选中动作和模拟结果。
+- `audit`：本次独立核验、模型选择冻结、回放、重训及恢复记录。
+- `historical_reference`：仅供对照的原报告与汇总，不是新模型效果证明。
+- `reports`：完整中文方法、对照、前沿验证和验收报告。
+
+个人候选覆盖每个可单独游玩的共同候选游戏；双人邀请占用双方参与名额。
+A测试只保留本次训练日志实际观察过反馈的好友边，B测试保留原test好友边；
+B不代表好友关系未知或新用户冷启动。所有模拟反馈按明确概率缺失，未参与体验保留缺失。
+
+完整工程以SHA256清单和实际恢复记录为验收依据。GitHub状态以 `audit/github_delivery.json` 为准，
+仅有源码提交不等于大数据、模型及全部日志已上传GitHub Releases。

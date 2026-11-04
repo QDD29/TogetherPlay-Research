@@ -1,0 +1,14 @@
+# Tested with Python 3.12.14 on CPU. Install CPU torch using the README command.
+numpy==2.5.4
+scipy==1.18.1
+pandas==2.2.3
+scikit-learn==1.8.0
+torch==2.15.0
+joblib
+optuna==5.0.0
+psutil==7.2.2
+matplotlib
+reportlab
+pypdf
+# Only needed for optional historical 04 checkpoint replay:
+xgboost==3.1.3
