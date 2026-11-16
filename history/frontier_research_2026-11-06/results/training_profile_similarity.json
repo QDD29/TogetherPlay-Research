@@ -1,0 +1,28 @@
+{
+  "original": {
+    "rows": 31060,
+    "actions": {
+      "0": 0,
+      "1": 9230,
+      "2": 5479,
+      "3": 5503,
+      "4": 5456,
+      "5": 5392
+    },
+    "nonmultiplayer_personal": 0,
+    "effective_weighted_sample_size": 30715.369140625
+  },
+  "mixed": {
+    "rows": 31060,
+    "actions": {
+      "0": 0,
+      "1": 10259,
+      "2": 5212,
+      "3": 5333,
+      "4": 5126,
+      "5": 5130
+    },
+    "nonmultiplayer_personal": 1230,
+    "effective_weighted_sample_size": 30720.228515625
+  }
+}

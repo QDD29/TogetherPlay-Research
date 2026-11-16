@@ -1,0 +1,8 @@
+{
+  "reason": "User changed protocol to one fixed seed17; interrupted prior benchmark and retained all artifacts, including an unfinished final run directory.",
+  "completed": 77,
+  "status_counts": {
+    "PASS": 77
+  },
+  "excluded_from_current_comparisons": true
+}

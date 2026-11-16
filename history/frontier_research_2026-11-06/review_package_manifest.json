@@ -1,0 +1,10 @@
+{
+  "format": "lightweight review archive",
+  "full_local_study": "E:\\大数据技术导论台式\\frontier_research_2026-11-06",
+  "excluded": "Large candidate caches, model weights, checkpoints, .npy/.npz embeddings and predictions, and historical per-run artifacts remain locally; per-file inclusion flags and hashes are in file_manifest.json.",
+  "reproducibility": "Reviewable code, protocols, tabular outcomes, logs and self-contained demo; not a standalone training runtime or full-data distribution.",
+  "local_files": 1268,
+  "included_files": 274,
+  "local_bytes": 1138212916,
+  "included_bytes": 19601222
+}

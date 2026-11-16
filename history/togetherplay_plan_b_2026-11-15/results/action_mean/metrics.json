@@ -1,0 +1,24 @@
+{
+  "test_A": {
+    "n_rows": 168,
+    "n_contexts": 28,
+    "mae": 0.19337577101464723,
+    "rmse": 0.24037725493938134,
+    "context_macro_top1": 0.5357142857142857,
+    "context_macro_pairwise_accuracy": 0.7166666666666669,
+    "contexts_with_nontied_pairs": 28,
+    "context_macro_choice_regret": 0.0801149474805073,
+    "tie_policy": "truth ties excluded from pairwise; prediction ties half credit; top1 any true maximum"
+  },
+  "test_B": {
+    "n_rows": 168,
+    "n_contexts": 28,
+    "mae": 0.21011898596011816,
+    "rmse": 0.2612096788254952,
+    "context_macro_top1": 0.42857142857142855,
+    "context_macro_pairwise_accuracy": 0.5270408163265305,
+    "contexts_with_nontied_pairs": 28,
+    "context_macro_choice_regret": 0.09890645624339389,
+    "tie_policy": "truth ties excluded from pairwise; prediction ties half credit; top1 any true maximum"
+  }
+}

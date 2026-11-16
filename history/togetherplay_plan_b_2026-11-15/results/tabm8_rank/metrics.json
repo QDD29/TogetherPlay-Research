@@ -1,0 +1,37 @@
+{
+  "by_split": {
+    "test_A": {
+      "n_rows": 168,
+      "n_contexts": 28,
+      "mae": 0.13888307274477935,
+      "rmse": 0.19280052028898848,
+      "context_macro_top1": 0.5,
+      "context_macro_pairwise_accuracy": 0.7238095238095238,
+      "contexts_with_nontied_pairs": 28,
+      "context_macro_choice_regret": 0.08060808674701336,
+      "tie_policy": "truth ties excluded from pairwise; prediction ties half credit; top1 any true maximum"
+    },
+    "test_B": {
+      "n_rows": 168,
+      "n_contexts": 28,
+      "mae": 0.19277202466168025,
+      "rmse": 0.25248812086132455,
+      "context_macro_top1": 0.42857142857142855,
+      "context_macro_pairwise_accuracy": 0.5149659863945578,
+      "contexts_with_nontied_pairs": 28,
+      "context_macro_choice_regret": 0.09890645624339389,
+      "tie_policy": "truth ties excluded from pairwise; prediction ties half credit; top1 any true maximum"
+    }
+  },
+  "inference": {
+    "device": "cuda:0",
+    "rows": 336,
+    "batch_seconds": 0.0002093503952026367,
+    "rows_per_second": 1604964.7275553278,
+    "timer": "CUDA events",
+    "timing_repeats": 20,
+    "warmup_batches": 5,
+    "total_wall_seconds_including_preprocessing_and_timing": 0.03360610001254827
+  },
+  "scope": "single frozen synthetic teacher outcome, not expected real player satisfaction"
+}

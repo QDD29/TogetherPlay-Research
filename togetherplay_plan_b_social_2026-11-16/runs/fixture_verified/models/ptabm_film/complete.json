@@ -1,0 +1,22 @@
+{
+  "config": {
+    "seed": 17,
+    "kind": "ptabm_film",
+    "width": 48,
+    "branches": 8,
+    "editor_rank": 8,
+    "epochs": 500,
+    "patience": 60,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "paired": false
+  },
+  "parameters": 19178,
+  "best_epoch": 103,
+  "epochs_run": 163,
+  "training_seconds": 0.4877465000608936,
+  "gpu": "NVIDIA GeForce RTX 5070 Ti",
+  "torch": "2.13.0+cu132",
+  "best_validation_objective": 0.11472132056951523,
+  "checkpoint_hash": "7c74c0c4cc023d0dd2ee72d0c6583a482784b34275b81d6344f09c5345ab7d79"
+}

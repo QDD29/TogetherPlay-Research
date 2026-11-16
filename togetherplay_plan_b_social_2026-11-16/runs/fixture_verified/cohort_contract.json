@@ -1,0 +1,11 @@
+{
+  "source_dataset_hashes": {
+    "train": "05f316a227b7e065732fe3cdcc050b34e162cf6a33f13cc575704da287581759",
+    "validation": "13226fe9495720f3ddf5b3ea90d299c024fb289982052e5380b2ba89518de009",
+    "test": "e639007924fd6c989ca6145243fa6f1e61f0679d3ea99ea64f2cdf0937a34da7"
+  },
+  "official_categories_hash": "8b4c1c8fa76565126ff7e2cd8d51453184e0d788f572464ba4bea17e555ab52f",
+  "rule": "Official available categories must include both Single-player (2) and Multi-player (1) or Co-op (9); preserve complete blocks and original splits; never filter by responses or predictions.",
+  "source_provider": "fixture",
+  "new_llm_calls": 0
+}

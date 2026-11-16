@@ -1,0 +1,18 @@
+{
+  "declared_before_full_feedback_completed": true,
+  "seed": 17,
+  "primary": ["net_reward_rmse", "participation_brier", "matched_condition_top1", "global_allocation_net"],
+  "core_social_attribute_test": ["same_user_same_game_friend_a_b_difference_rmse", "friend_a_b_sign_accuracy_for_absolute_label_difference_at_least_0.10"],
+  "secondary": ["coop_tag_subset", "cost_and_outside_option_sensitivity_using_frozen_feedback"],
+  "tag_quality_issue": "Pilot shows noisy Multiplayer tags (e.g. Outlast). Treat eligibility as metadata proxy, not verified multiplayer game mode.",
+  "no_test_tuning": true,
+  "sensitivity_outside_options": [0.25, 0.35, 0.45],
+  "sensitivity_cost_scales": [0.5, 1.0, 1.5],
+  "extension_before_any_formal_model_metrics": {
+    "declared_utc": "2026-11-16T02:49:00Z",
+    "reason": "Official Steam categories confirmed material noise in original user-tag eligibility. First 57 audited games: 32 dual-mode, 23 available but not dual-mode, 2 unavailable.",
+    "principal_cohort": "All original matched blocks whose game has official Single-player and Multi-player or Co-op categories. Preserve original splits, all three conditions, and frozen labels. No filtering by LLM outcome or model prediction.",
+    "raw_tag_cohort": "Retain full 1080-row experiment as a separately labeled metadata-proxy cohort.",
+    "models": "Same six prespecified GPU architectures and seed17; no hyperparameter changes after viewing results."
+  }
+}

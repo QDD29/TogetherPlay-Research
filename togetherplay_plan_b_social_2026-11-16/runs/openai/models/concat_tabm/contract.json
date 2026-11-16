@@ -1,0 +1,17 @@
+{
+  "config": {
+    "seed": 17,
+    "kind": "concat_tabm",
+    "width": 48,
+    "branches": 8,
+    "editor_rank": 8,
+    "epochs": 500,
+    "patience": 60,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "paired": false
+  },
+  "train": "90ee84e6111ac681a049a209a102f1b934efd23fa83cdb6df55f3c8e93ac0a8c",
+  "validation": "9099d40a4c9581d5926f258ad4782ede835a108052cd76cca6cb6e167082889c",
+  "source": "0a80b1cc32817caaabc21b12361c389dc44dd597a455d7030b44236f60cd3f83"
+}

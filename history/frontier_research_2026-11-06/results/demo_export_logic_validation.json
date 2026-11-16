@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "allocation_cases": 2520,
+  "filter_cases": 768,
+  "dom_boot_and_navigation": true,
+  "all_model_switches": true,
+  "genre_normalization": true,
+  "no_gpu": true,
+  "real_browser_layout_verified": false,
+  "target": "export",
+  "models": 5,
+  "model_keys": [
+    "tabm",
+    "cross",
+    "attention",
+    "social",
+    "semantic"
+  ],
+  "markets": 6,
+  "exact_source_prediction_checks": 30,
+  "saved_numpy_selection_checks": 66,
+  "export_matches_current_template": true,
+  "html_sha256": "c4f350f97a760fa1a18da235ff6bb99cd80ddfdeab467d75a617c8295c4c690a",
+  "template_sha256": "9c420ec3d8a0be5c47c1c66bafe062377d36132ffb9f88656a20b1ea5efdfc67",
+  "validator_sha256": "83fc43e576796b55215db46dfd2662e66b4db8dcc03f210703c337ce8dcbe285",
+  "prediction_sha256": {
+    "tabm": "1fed0bfbe733d32477627ffcd924bac9e606388a7151c81bb9dc99f2bba75bb1",
+    "cross": "2b70cc3b3ea65ca8e212ea00be1ae654dfc02200414b8ffbe19677ce0ed8dda5",
+    "attention": "56879df92955c55e2e1a569a2c6fbe645bd601ed08b7d39ca1c85f734742bfee",
+    "social": "2e175ef606becf6254d4ad7973d6f19481c9402e558ec86af567e782d2395c9f",
+    "semantic": "ff2b84432d54336bbd696084627e5b31def4e7ef8113430ab50c1a2ef003f880"
+  },
+  "candidate_sha256": {
+    "B_000.npz": "0872d414937e4590e4dbf3d19cf28a38cf1cce7acd60d5f26c86b33f304b5f4b",
+    "B_001.npz": "2fbd896563cb3158ca6b840d379139e86d2448a1e1707e1a5da373aed192e1d0",
+    "B_002.npz": "509eef6ad3dc6d71dc6953d50a47c1cfa945f1eb62818a29972002957095f57b",
+    "B_003.npz": "a1978256275fd6e3708aabf9b43556e0bae3da09a66d25512709492ffc7b184a",
+    "B_004.npz": "42e7ec459e4fadb71b5d0b6e8168424e696479d4772e74e314b59bd8aa2a7fae",
+    "B_005.npz": "12818e6a47ee45cb7e009fa69e6b2120f5c81fcb54d67e9cd01f077f74d3b7c5"
+  },
+  "elapsed_seconds": 6.071521400008351,
+  "checked_utc": "2026-11-06T13:52:53.121085+00:00",
+  "scope": "CPU/Node logic audit of cached CUDA predictions, not a new model experiment or browser layout inspection",
+  "semantic_risk_scope": "Only risk0 has a frozen semantic experiment result; other lambdas are interactive replay logic checks",
+  "command": [
+    "E:\\大数据技术导论台式\\.togetherplay_env\\Scripts\\python.exe",
+    "./frontier_research_2026-11-06/code/validate_demo_logic.py"
+  ]
+}

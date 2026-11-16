@@ -1,0 +1,18 @@
+{
+  "provider": "openai",
+  "model": "gpt-6-luna",
+  "base_url": "https://api.openai.com/v1",
+  "api_key_env": "OPENAI_API_KEY",
+  "reasoning_effort": "low",
+  "max_output_tokens": 2048,
+  "max_input_tokens": 32768,
+  "timeout_seconds": 120,
+  "seed": 17,
+  "max_rounds": 2,
+  "max_repairs": 1,
+  "max_calls": 1200,
+  "max_total_tokens": 3000000,
+  "cache_only": true,
+  "allow_generate": false,
+  "allow_cloud": false
+}

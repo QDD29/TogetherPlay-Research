@@ -1,0 +1,45 @@
+{
+  "user": 3825,
+  "scope": "Three frozen study games and two real eligible friends per game; not a whole-catalog serving benchmark.",
+  "model": "friend_editor",
+  "trained_on": "openai_verified",
+  "new_llm_calls": 0,
+  "device": "cuda",
+  "warm_gpu_forward_seconds": 0.0007483999943360686,
+  "first_gpu_forward_seconds": 14.789374300045893,
+  "mode_filter": "Official Steam categories required; unknown or mode-ineligible alternatives excluded.",
+  "filtered_alternatives": 4,
+  "outside_choice": {
+    "description": "No recommendation",
+    "net_reward": 0.0
+  },
+  "alternatives": [
+    {
+      "game": "Pinball FX3",
+      "game_id": 7865,
+      "condition": "friend_a",
+      "friend": 113,
+      "predicted_net_reward": 0.3686050772666931,
+      "predicted_participation": 0.9347638487815857,
+      "friend_edit_norm": 1.1455448865890503
+    },
+    {
+      "game": "Pinball FX3",
+      "game_id": 7865,
+      "condition": "friend_b",
+      "friend": 2540,
+      "predicted_net_reward": 0.3541489839553833,
+      "predicted_participation": 0.9314500093460083,
+      "friend_edit_norm": 1.1480716466903687
+    },
+    {
+      "game": "Clicker Heroes",
+      "game_id": 5292,
+      "condition": "solo",
+      "friend": null,
+      "predicted_net_reward": 0.289573609828949,
+      "predicted_participation": 0.9009267687797546,
+      "friend_edit_norm": 0.0
+    }
+  ]
+}

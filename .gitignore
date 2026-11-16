@@ -1,0 +1,17 @@
+# Credentials must remain local
+.env
+.env.*
+!.env.example
+**/.togetherplay_secrets/
+**/*dpapi*
+**/credentials.json
+**/secrets.json
+*.key
+*.pem
+*.pfx
+*.p12
+__pycache__/
+*.pyc
+*.tmp
+node_modules/
+.venv/

@@ -1,0 +1,94 @@
+{
+  "history": [
+    {
+      "epoch": 1,
+      "train_mse": 0.025669361296735825,
+      "validation_rmse": 0.051265425980091095
+    },
+    {
+      "epoch": 2,
+      "train_mse": 0.022710898158247353,
+      "validation_rmse": 0.046781133860349655
+    },
+    {
+      "epoch": 3,
+      "train_mse": 0.021969559617706986,
+      "validation_rmse": 0.04511723667383194
+    },
+    {
+      "epoch": 4,
+      "train_mse": 0.021551686384883084,
+      "validation_rmse": 0.04431047663092613
+    },
+    {
+      "epoch": 5,
+      "train_mse": 0.021145120293634835,
+      "validation_rmse": 0.04257470741868019
+    },
+    {
+      "epoch": 6,
+      "train_mse": 0.020747669346508433,
+      "validation_rmse": 0.04362452030181885
+    },
+    {
+      "epoch": 7,
+      "train_mse": 0.020593775436282158,
+      "validation_rmse": 0.04411490634083748
+    },
+    {
+      "epoch": 8,
+      "train_mse": 0.02020660848891149,
+      "validation_rmse": 0.04473955184221268
+    },
+    {
+      "epoch": 9,
+      "train_mse": 0.020121375801133327,
+      "validation_rmse": 0.04625263810157776
+    },
+    {
+      "epoch": 10,
+      "train_mse": 0.019792856541691255,
+      "validation_rmse": 0.04506745561957359
+    },
+    {
+      "epoch": 11,
+      "train_mse": 0.019578112014493006,
+      "validation_rmse": 0.047793276607990265
+    },
+    {
+      "epoch": 12,
+      "train_mse": 0.01936442200399813,
+      "validation_rmse": 0.048590563237667084
+    },
+    {
+      "epoch": 13,
+      "train_mse": 0.019218278499167473,
+      "validation_rmse": 0.0484490767121315
+    },
+    {
+      "epoch": 14,
+      "train_mse": 0.019037555842126002,
+      "validation_rmse": 0.04995753988623619
+    },
+    {
+      "epoch": 15,
+      "train_mse": 0.018965815682513792,
+      "validation_rmse": 0.051531609147787094
+    },
+    {
+      "epoch": 16,
+      "train_mse": 0.018704538187775455,
+      "validation_rmse": 0.054745301604270935
+    }
+  ],
+  "selected_epoch": 5,
+  "validation_rmse": 0.04257470741868019,
+  "fit_seconds": 2.3715268000087235,
+  "parameters": 10561,
+  "mask": [
+    132,
+    154
+  ],
+  "swap_error": 0.0,
+  "peak_cuda_allocated_bytes": 102417920
+}

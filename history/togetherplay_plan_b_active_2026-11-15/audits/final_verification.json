@@ -1,0 +1,287 @@
+{
+  "status": "PASS_LOCAL_INTEGRATION_CLOUD_PENDING_KEY",
+  "seed": 17,
+  "original": {
+    "verified_files": 1331,
+    "unchanged": true,
+    "original_archive_unchanged": true
+  },
+  "pool": {
+    "contexts": 112,
+    "blocks": 56,
+    "markets": 28,
+    "split_counts": {
+      "train": 96,
+      "validation": 8,
+      "test": 8
+    },
+    "passed": true
+  },
+  "gpu_fits_verified": 18,
+  "gpu_fits": [
+    {
+      "path": "runs\\fixture_active_agent\\acquisition\\round_00\\mlp\\provenance.json",
+      "kind": "mlp",
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "seed": 17,
+      "seconds": 0.2944363000569865,
+      "parameters": 16708
+    },
+    {
+      "path": "runs\\fixture_active_agent\\acquisition\\round_00\\ptabm\\provenance.json",
+      "kind": "ptabm",
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "seed": 17,
+      "seconds": 14.286032299976796,
+      "parameters": 33299
+    },
+    {
+      "path": "runs\\fixture_active_agent\\acquisition\\round_01\\mlp\\provenance.json",
+      "kind": "mlp",
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "seed": 17,
+      "seconds": 0.17153499997220933,
+      "parameters": 16708
+    },
+    {
+      "path": "runs\\fixture_active_agent\\acquisition\\round_01\\ptabm\\provenance.json",
+      "kind": "ptabm",
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "seed": 17,
+      "seconds": 0.41961999994236976,
+      "parameters": 33299
+    },
+    {
+      "path": "runs\\fixture_active_agent\\models\\mlp\\provenance.json",
+      "kind": "mlp",
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "seed": 17,
+      "seconds": 0.17546719999518245,
+      "parameters": 16708
+    },
+    {
+      "path": "runs\\fixture_active_agent\\models\\ptabm\\provenance.json",
+      "kind": "ptabm",
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "seed": 17,
+      "seconds": 0.9408339000074193,
+      "parameters": 33299
+    },
+    {
+      "path": "runs\\fixture_active_agent\\models\\ptabm_no_behavior\\provenance.json",
+      "kind": "ptabm_no_behavior",
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "seed": 17,
+      "seconds": 0.40757200005464256,
+      "parameters": 33299
+    },
+    {
+      "path": "runs\\fixture_active_agent\\models\\ptabm_no_persona\\provenance.json",
+      "kind": "ptabm_no_persona",
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "seed": 17,
+      "seconds": 0.412595700006932,
+      "parameters": 33299
+    },
+    {
+      "path": "runs\\fixture_active_agent\\models\\tabm\\provenance.json",
+      "kind": "tabm",
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "seed": 17,
+      "seconds": 0.2594196000136435,
+      "parameters": 20051
+    },
+    {
+      "path": "runs\\fixture_random\\acquisition\\round_00\\mlp\\provenance.json",
+      "kind": "mlp",
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "seed": 17,
+      "seconds": 0.2915031999582425,
+      "parameters": 16708
+    },
+    {
+      "path": "runs\\fixture_random\\acquisition\\round_00\\ptabm\\provenance.json",
+      "kind": "ptabm",
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "seed": 17,
+      "seconds": 13.67514680000022,
+      "parameters": 33299
+    },
+    {
+      "path": "runs\\fixture_random\\acquisition\\round_01\\mlp\\provenance.json",
+      "kind": "mlp",
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "seed": 17,
+      "seconds": 0.17906500003300607,
+      "parameters": 16708
+    },
+    {
+      "path": "runs\\fixture_random\\acquisition\\round_01\\ptabm\\provenance.json",
+      "kind": "ptabm",
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "seed": 17,
+      "seconds": 0.6475882999366149,
+      "parameters": 33299
+    },
+    {
+      "path": "runs\\fixture_random\\models\\mlp\\provenance.json",
+      "kind": "mlp",
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "seed": 17,
+      "seconds": 0.17832589999306947,
+      "parameters": 16708
+    },
+    {
+      "path": "runs\\fixture_random\\models\\ptabm\\provenance.json",
+      "kind": "ptabm",
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "seed": 17,
+      "seconds": 0.28380689991172403,
+      "parameters": 33299
+    },
+    {
+      "path": "runs\\fixture_random\\models\\ptabm_no_behavior\\provenance.json",
+      "kind": "ptabm_no_behavior",
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "seed": 17,
+      "seconds": 0.20301369996741414,
+      "parameters": 33299
+    },
+    {
+      "path": "runs\\fixture_random\\models\\ptabm_no_persona\\provenance.json",
+      "kind": "ptabm_no_persona",
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "seed": 17,
+      "seconds": 0.388578400015831,
+      "parameters": 33299
+    },
+    {
+      "path": "runs\\fixture_random\\models\\tabm\\provenance.json",
+      "kind": "tabm",
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "seed": 17,
+      "seconds": 0.2518400000408292,
+      "parameters": 20051
+    }
+  ],
+  "runs": {
+    "active_agent": {
+      "rows": {
+        "train": 144,
+        "validation": 48,
+        "test": 48
+      },
+      "data_hashes": {
+        "train": "6038808bf7961623699934f7da9679ddcd017a537ad520e9e44d8e477eb9a18b",
+        "validation": "6c7c3bcbfb75f7cceeed7c6f29b95087987eef61f764f60ba17d3623124de2cb",
+        "test": "c0ee9446040d15b54253280dd4c6dc709626d9afca736aa5d22958eabcfce054"
+      },
+      "replay_new_calls": 0,
+      "label_source": "deterministic_non_llm_fixture",
+      "quality": {
+        "contexts": 40,
+        "rows": 240,
+        "exposed_responses": 342,
+        "first_response_counts": {
+          "accept": 280,
+          "counteroffer": 16,
+          "reject": 46
+        },
+        "observed_classes": 3,
+        "state_counts": {
+          "none": 62,
+          "u_only": 52,
+          "joint": 66,
+          "separate": 52,
+          "v_only": 8
+        },
+        "label_sources": [
+          "deterministic_non_llm_fixture"
+        ],
+        "meaning": "Protocol diversity check, not human calibration; no forced class quota."
+      },
+      "logical_cost": {
+        "player_calls_referenced": 374,
+        "player_tokens_referenced": 535947,
+        "planner_calls_referenced": 2,
+        "planner_tokens_referenced": 5484,
+        "total_calls_referenced": 376,
+        "total_tokens_referenced": 541431,
+        "label_source": "deterministic_non_llm_fixture",
+        "meaning": "Historical calls needed by this dataset, including cache reuse. Not new charges this process; fixture tokens are estimates."
+      }
+    },
+    "random": {
+      "rows": {
+        "train": 144,
+        "validation": 48,
+        "test": 48
+      },
+      "data_hashes": {
+        "train": "dc84ace8b45182c68fe834c0da8fcd5597d527b2a038554b137f97bb46aaef1a",
+        "validation": "6c7c3bcbfb75f7cceeed7c6f29b95087987eef61f764f60ba17d3623124de2cb",
+        "test": "c0ee9446040d15b54253280dd4c6dc709626d9afca736aa5d22958eabcfce054"
+      },
+      "replay_new_calls": 0,
+      "label_source": "deterministic_non_llm_fixture",
+      "quality": {
+        "contexts": 40,
+        "rows": 240,
+        "exposed_responses": 342,
+        "first_response_counts": {
+          "accept": 276,
+          "counteroffer": 16,
+          "reject": 50
+        },
+        "observed_classes": 3,
+        "state_counts": {
+          "none": 60,
+          "u_only": 56,
+          "joint": 62,
+          "separate": 50,
+          "v_only": 12
+        },
+        "label_sources": [
+          "deterministic_non_llm_fixture"
+        ],
+        "meaning": "Protocol diversity check, not human calibration; no forced class quota."
+      },
+      "logical_cost": {
+        "player_calls_referenced": 374,
+        "player_tokens_referenced": 536954,
+        "planner_calls_referenced": 0,
+        "planner_tokens_referenced": 0,
+        "total_calls_referenced": 374,
+        "total_tokens_referenced": 536954,
+        "label_source": "deterministic_non_llm_fixture",
+        "meaning": "Historical calls needed by this dataset, including cache reuse. Not new charges this process; fixture tokens are estimates."
+      }
+    }
+  },
+  "live_openai_calls": 0,
+  "openai_model": "gpt-6-luna",
+  "openai_transport": "Responses + strict JSON Schema",
+  "api_validation": "Mock HTTP contracts only; live credentials, availability and teacher behavior not yet tested.",
+  "no_openai_cache_created": true,
+  "teacher_fixture_warning": "Synthetic deterministic fixture and planner; no human or OpenAI model-quality claim.",
+  "optimizer": "CUDA exact enumeration of bounded binary MILP problem; not a generic MILP backend",
+  "test_transcript": "audits/tests.txt"
+}

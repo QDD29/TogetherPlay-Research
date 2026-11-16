@@ -1,0 +1,1415 @@
+[
+  {
+    "strategy": "active_agent",
+    "model": "ptabm",
+    "seed": 17,
+    "device": "cuda",
+    "rule": "argmax(log(p)-log(training_prior)); exponent fixed to 1",
+    "train_counts": [
+      493,
+      11,
+      71
+    ],
+    "train_prior": [
+      0.8573912978172302,
+      0.019130434840917587,
+      0.12347826361656189
+    ],
+    "checkpoint_sha256": "a646120cda41f2094fac7c3e311cc484952dbc1ace389019cd5e309fc39d879e",
+    "exploratory_after_primary_all_accept_observation": true,
+    "test_used_to_fit_rule": false,
+    "new_api_calls": 0,
+    "new_model_fits": 0,
+    "scores_are_calibrated_probabilities": false,
+    "splits": {
+      "validation": {
+        "original": {
+          "n": 283,
+          "accuracy": 0.833922266960144,
+          "balanced_accuracy_observed_classes": 0.3333333432674408,
+          "class_recall_accept_reject_counteroffer": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "predicted_counts": [
+            283,
+            0,
+            0
+          ],
+          "confusion": [
+            [
+              236,
+              0,
+              0
+            ],
+            [
+              15,
+              0,
+              0
+            ],
+            [
+              32,
+              0,
+              0
+            ]
+          ]
+        },
+        "train_prior_rule": {
+          "n": 283,
+          "accuracy": 0.565371036529541,
+          "balanced_accuracy_observed_classes": 0.440889835357666,
+          "class_recall_accept_reject_counteroffer": [
+            0.6101694703102112,
+            0.4000000059604645,
+            0.3125
+          ],
+          "predicted_counts": [
+            166,
+            69,
+            48
+          ],
+          "confusion": [
+            [
+              144,
+              57,
+              35
+            ],
+            [
+              6,
+              6,
+              3
+            ],
+            [
+              16,
+              6,
+              10
+            ]
+          ]
+        }
+      },
+      "test": {
+        "original": {
+          "n": 286,
+          "accuracy": 0.8216783404350281,
+          "balanced_accuracy_observed_classes": 0.3333333432674408,
+          "class_recall_accept_reject_counteroffer": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "predicted_counts": [
+            286,
+            0,
+            0
+          ],
+          "confusion": [
+            [
+              235,
+              0,
+              0
+            ],
+            [
+              8,
+              0,
+              0
+            ],
+            [
+              43,
+              0,
+              0
+            ]
+          ]
+        },
+        "train_prior_rule": {
+          "n": 286,
+          "accuracy": 0.5069929957389832,
+          "balanced_accuracy_observed_classes": 0.3495051860809326,
+          "class_recall_accept_reject_counteroffer": [
+            0.5659574270248413,
+            0.25,
+            0.23255814611911774
+          ],
+          "predicted_counts": [
+            149,
+            92,
+            45
+          ],
+          "confusion": [
+            [
+              133,
+              70,
+              32
+            ],
+            [
+              3,
+              2,
+              3
+            ],
+            [
+              13,
+              20,
+              10
+            ]
+          ]
+        }
+      }
+    }
+  },
+  {
+    "strategy": "active_agent",
+    "model": "tabm",
+    "seed": 17,
+    "device": "cuda",
+    "rule": "argmax(log(p)-log(training_prior)); exponent fixed to 1",
+    "train_counts": [
+      493,
+      11,
+      71
+    ],
+    "train_prior": [
+      0.8573912978172302,
+      0.019130434840917587,
+      0.12347826361656189
+    ],
+    "checkpoint_sha256": "85bb872089cd0e26db2ab976bca9c2dba2003dafcfd9bdad79f918187c7fa9e5",
+    "exploratory_after_primary_all_accept_observation": true,
+    "test_used_to_fit_rule": false,
+    "new_api_calls": 0,
+    "new_model_fits": 0,
+    "scores_are_calibrated_probabilities": false,
+    "splits": {
+      "validation": {
+        "original": {
+          "n": 283,
+          "accuracy": 0.833922266960144,
+          "balanced_accuracy_observed_classes": 0.3333333432674408,
+          "class_recall_accept_reject_counteroffer": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "predicted_counts": [
+            283,
+            0,
+            0
+          ],
+          "confusion": [
+            [
+              236,
+              0,
+              0
+            ],
+            [
+              15,
+              0,
+              0
+            ],
+            [
+              32,
+              0,
+              0
+            ]
+          ]
+        },
+        "train_prior_rule": {
+          "n": 283,
+          "accuracy": 0.6219081282615662,
+          "balanced_accuracy_observed_classes": 0.4066619575023651,
+          "class_recall_accept_reject_counteroffer": [
+            0.6991525292396545,
+            0.3333333432674408,
+            0.1875
+          ],
+          "predicted_counts": [
+            197,
+            46,
+            40
+          ],
+          "confusion": [
+            [
+              165,
+              38,
+              33
+            ],
+            [
+              9,
+              5,
+              1
+            ],
+            [
+              23,
+              3,
+              6
+            ]
+          ]
+        }
+      },
+      "test": {
+        "original": {
+          "n": 286,
+          "accuracy": 0.8216783404350281,
+          "balanced_accuracy_observed_classes": 0.3333333432674408,
+          "class_recall_accept_reject_counteroffer": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "predicted_counts": [
+            286,
+            0,
+            0
+          ],
+          "confusion": [
+            [
+              235,
+              0,
+              0
+            ],
+            [
+              8,
+              0,
+              0
+            ],
+            [
+              43,
+              0,
+              0
+            ]
+          ]
+        },
+        "train_prior_rule": {
+          "n": 286,
+          "accuracy": 0.6328670978546143,
+          "balanced_accuracy_observed_classes": 0.4978187680244446,
+          "class_recall_accept_reject_counteroffer": [
+            0.6765957474708557,
+            0.375,
+            0.44186046719551086
+          ],
+          "predicted_counts": [
+            176,
+            64,
+            46
+          ],
+          "confusion": [
+            [
+              159,
+              50,
+              26
+            ],
+            [
+              4,
+              3,
+              1
+            ],
+            [
+              13,
+              11,
+              19
+            ]
+          ]
+        }
+      }
+    }
+  },
+  {
+    "strategy": "active_agent",
+    "model": "mlp",
+    "seed": 17,
+    "device": "cuda",
+    "rule": "argmax(log(p)-log(training_prior)); exponent fixed to 1",
+    "train_counts": [
+      493,
+      11,
+      71
+    ],
+    "train_prior": [
+      0.8573912978172302,
+      0.019130434840917587,
+      0.12347826361656189
+    ],
+    "checkpoint_sha256": "2d06200fd4abc9037931f2e95f5724980cd2413c8b6d8a20073ca7f38979c683",
+    "exploratory_after_primary_all_accept_observation": true,
+    "test_used_to_fit_rule": false,
+    "new_api_calls": 0,
+    "new_model_fits": 0,
+    "scores_are_calibrated_probabilities": false,
+    "splits": {
+      "validation": {
+        "original": {
+          "n": 283,
+          "accuracy": 0.833922266960144,
+          "balanced_accuracy_observed_classes": 0.3333333432674408,
+          "class_recall_accept_reject_counteroffer": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "predicted_counts": [
+            283,
+            0,
+            0
+          ],
+          "confusion": [
+            [
+              236,
+              0,
+              0
+            ],
+            [
+              15,
+              0,
+              0
+            ],
+            [
+              32,
+              0,
+              0
+            ]
+          ]
+        },
+        "train_prior_rule": {
+          "n": 283,
+          "accuracy": 0.05300353467464447,
+          "balanced_accuracy_observed_classes": 0.3333333432674408,
+          "class_recall_accept_reject_counteroffer": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "predicted_counts": [
+            0,
+            283,
+            0
+          ],
+          "confusion": [
+            [
+              0,
+              236,
+              0
+            ],
+            [
+              0,
+              15,
+              0
+            ],
+            [
+              0,
+              32,
+              0
+            ]
+          ]
+        }
+      },
+      "test": {
+        "original": {
+          "n": 286,
+          "accuracy": 0.8216783404350281,
+          "balanced_accuracy_observed_classes": 0.3333333432674408,
+          "class_recall_accept_reject_counteroffer": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "predicted_counts": [
+            286,
+            0,
+            0
+          ],
+          "confusion": [
+            [
+              235,
+              0,
+              0
+            ],
+            [
+              8,
+              0,
+              0
+            ],
+            [
+              43,
+              0,
+              0
+            ]
+          ]
+        },
+        "train_prior_rule": {
+          "n": 286,
+          "accuracy": 0.0279720276594162,
+          "balanced_accuracy_observed_classes": 0.3333333432674408,
+          "class_recall_accept_reject_counteroffer": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "predicted_counts": [
+            0,
+            286,
+            0
+          ],
+          "confusion": [
+            [
+              0,
+              235,
+              0
+            ],
+            [
+              0,
+              8,
+              0
+            ],
+            [
+              0,
+              43,
+              0
+            ]
+          ]
+        }
+      }
+    }
+  },
+  {
+    "strategy": "active_score",
+    "model": "ptabm",
+    "seed": 17,
+    "device": "cuda",
+    "rule": "argmax(log(p)-log(training_prior)); exponent fixed to 1",
+    "train_counts": [
+      500,
+      12,
+      63
+    ],
+    "train_prior": [
+      0.8695651888847351,
+      0.02086956612765789,
+      0.10956522077322006
+    ],
+    "checkpoint_sha256": "0e64ff83cc36bfd47068256fc3ad18576750ef0ba769376bd078181048be6fb7",
+    "exploratory_after_primary_all_accept_observation": true,
+    "test_used_to_fit_rule": false,
+    "new_api_calls": 0,
+    "new_model_fits": 0,
+    "scores_are_calibrated_probabilities": false,
+    "splits": {
+      "validation": {
+        "original": {
+          "n": 283,
+          "accuracy": 0.833922266960144,
+          "balanced_accuracy_observed_classes": 0.3333333432674408,
+          "class_recall_accept_reject_counteroffer": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "predicted_counts": [
+            283,
+            0,
+            0
+          ],
+          "confusion": [
+            [
+              236,
+              0,
+              0
+            ],
+            [
+              15,
+              0,
+              0
+            ],
+            [
+              32,
+              0,
+              0
+            ]
+          ]
+        },
+        "train_prior_rule": {
+          "n": 283,
+          "accuracy": 0.6289752721786499,
+          "balanced_accuracy_observed_classes": 0.3526601195335388,
+          "class_recall_accept_reject_counteroffer": [
+            0.7288135886192322,
+            0.2666666805744171,
+            0.0625
+          ],
+          "predicted_counts": [
+            201,
+            57,
+            25
+          ],
+          "confusion": [
+            [
+              172,
+              43,
+              21
+            ],
+            [
+              9,
+              4,
+              2
+            ],
+            [
+              20,
+              10,
+              2
+            ]
+          ]
+        }
+      },
+      "test": {
+        "original": {
+          "n": 286,
+          "accuracy": 0.8181818127632141,
+          "balanced_accuracy_observed_classes": 0.3382483720779419,
+          "class_recall_accept_reject_counteroffer": [
+            0.9914893507957458,
+            0.0,
+            0.023255813866853714
+          ],
+          "predicted_counts": [
+            283,
+            0,
+            3
+          ],
+          "confusion": [
+            [
+              233,
+              0,
+              2
+            ],
+            [
+              8,
+              0,
+              0
+            ],
+            [
+              42,
+              0,
+              1
+            ]
+          ]
+        },
+        "train_prior_rule": {
+          "n": 286,
+          "accuracy": 0.6258741021156311,
+          "balanced_accuracy_observed_classes": 0.2982352077960968,
+          "class_recall_accept_reject_counteroffer": [
+            0.7319148778915405,
+            0.0,
+            0.1627907007932663
+          ],
+          "predicted_counts": [
+            195,
+            57,
+            34
+          ],
+          "confusion": [
+            [
+              172,
+              39,
+              24
+            ],
+            [
+              5,
+              0,
+              3
+            ],
+            [
+              18,
+              18,
+              7
+            ]
+          ]
+        }
+      }
+    }
+  },
+  {
+    "strategy": "active_score",
+    "model": "tabm",
+    "seed": 17,
+    "device": "cuda",
+    "rule": "argmax(log(p)-log(training_prior)); exponent fixed to 1",
+    "train_counts": [
+      500,
+      12,
+      63
+    ],
+    "train_prior": [
+      0.8695651888847351,
+      0.02086956612765789,
+      0.10956522077322006
+    ],
+    "checkpoint_sha256": "6186dd2a579455dfebd0704a00344b4232a91e9f00240dd45d73088f19829dd9",
+    "exploratory_after_primary_all_accept_observation": true,
+    "test_used_to_fit_rule": false,
+    "new_api_calls": 0,
+    "new_model_fits": 0,
+    "scores_are_calibrated_probabilities": false,
+    "splits": {
+      "validation": {
+        "original": {
+          "n": 283,
+          "accuracy": 0.8197879791259766,
+          "balanced_accuracy_observed_classes": 0.32768362760543823,
+          "class_recall_accept_reject_counteroffer": [
+            0.9830508232116699,
+            0.0,
+            0.0
+          ],
+          "predicted_counts": [
+            279,
+            1,
+            3
+          ],
+          "confusion": [
+            [
+              232,
+              1,
+              3
+            ],
+            [
+              15,
+              0,
+              0
+            ],
+            [
+              32,
+              0,
+              0
+            ]
+          ]
+        },
+        "train_prior_rule": {
+          "n": 283,
+          "accuracy": 0.6431095600128174,
+          "balanced_accuracy_observed_classes": 0.41513654589653015,
+          "class_recall_accept_reject_counteroffer": [
+            0.7245762944221497,
+            0.3333333432674408,
+            0.1875
+          ],
+          "predicted_counts": [
+            195,
+            53,
+            35
+          ],
+          "confusion": [
+            [
+              171,
+              37,
+              28
+            ],
+            [
+              9,
+              5,
+              1
+            ],
+            [
+              15,
+              11,
+              6
+            ]
+          ]
+        }
+      },
+      "test": {
+        "original": {
+          "n": 286,
+          "accuracy": 0.8216783404350281,
+          "balanced_accuracy_observed_classes": 0.3460003137588501,
+          "class_recall_accept_reject_counteroffer": [
+            0.9914893507957458,
+            0.0,
+            0.04651162773370743
+          ],
+          "predicted_counts": [
+            282,
+            0,
+            4
+          ],
+          "confusion": [
+            [
+              233,
+              0,
+              2
+            ],
+            [
+              8,
+              0,
+              0
+            ],
+            [
+              41,
+              0,
+              2
+            ]
+          ]
+        },
+        "train_prior_rule": {
+          "n": 286,
+          "accuracy": 0.6958041787147522,
+          "balanced_accuracy_observed_classes": 0.43243443965911865,
+          "class_recall_accept_reject_counteroffer": [
+            0.7914893627166748,
+            0.25,
+            0.25581395626068115
+          ],
+          "predicted_counts": [
+            210,
+            39,
+            37
+          ],
+          "confusion": [
+            [
+              186,
+              24,
+              25
+            ],
+            [
+              5,
+              2,
+              1
+            ],
+            [
+              19,
+              13,
+              11
+            ]
+          ]
+        }
+      }
+    }
+  },
+  {
+    "strategy": "active_score",
+    "model": "mlp",
+    "seed": 17,
+    "device": "cuda",
+    "rule": "argmax(log(p)-log(training_prior)); exponent fixed to 1",
+    "train_counts": [
+      500,
+      12,
+      63
+    ],
+    "train_prior": [
+      0.8695651888847351,
+      0.02086956612765789,
+      0.10956522077322006
+    ],
+    "checkpoint_sha256": "99db73c6a62ecf9e3e116d191f866a335cb72a9a7726ddf01e1f08e8f87a1baf",
+    "exploratory_after_primary_all_accept_observation": true,
+    "test_used_to_fit_rule": false,
+    "new_api_calls": 0,
+    "new_model_fits": 0,
+    "scores_are_calibrated_probabilities": false,
+    "splits": {
+      "validation": {
+        "original": {
+          "n": 283,
+          "accuracy": 0.833922266960144,
+          "balanced_accuracy_observed_classes": 0.3333333432674408,
+          "class_recall_accept_reject_counteroffer": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "predicted_counts": [
+            283,
+            0,
+            0
+          ],
+          "confusion": [
+            [
+              236,
+              0,
+              0
+            ],
+            [
+              15,
+              0,
+              0
+            ],
+            [
+              32,
+              0,
+              0
+            ]
+          ]
+        },
+        "train_prior_rule": {
+          "n": 283,
+          "accuracy": 0.05300353467464447,
+          "balanced_accuracy_observed_classes": 0.3333333432674408,
+          "class_recall_accept_reject_counteroffer": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "predicted_counts": [
+            0,
+            283,
+            0
+          ],
+          "confusion": [
+            [
+              0,
+              236,
+              0
+            ],
+            [
+              0,
+              15,
+              0
+            ],
+            [
+              0,
+              32,
+              0
+            ]
+          ]
+        }
+      },
+      "test": {
+        "original": {
+          "n": 286,
+          "accuracy": 0.8216783404350281,
+          "balanced_accuracy_observed_classes": 0.3333333432674408,
+          "class_recall_accept_reject_counteroffer": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "predicted_counts": [
+            286,
+            0,
+            0
+          ],
+          "confusion": [
+            [
+              235,
+              0,
+              0
+            ],
+            [
+              8,
+              0,
+              0
+            ],
+            [
+              43,
+              0,
+              0
+            ]
+          ]
+        },
+        "train_prior_rule": {
+          "n": 286,
+          "accuracy": 0.0279720276594162,
+          "balanced_accuracy_observed_classes": 0.3333333432674408,
+          "class_recall_accept_reject_counteroffer": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "predicted_counts": [
+            0,
+            286,
+            0
+          ],
+          "confusion": [
+            [
+              0,
+              235,
+              0
+            ],
+            [
+              0,
+              8,
+              0
+            ],
+            [
+              0,
+              43,
+              0
+            ]
+          ]
+        }
+      }
+    }
+  },
+  {
+    "strategy": "random",
+    "model": "ptabm",
+    "seed": 17,
+    "device": "cuda",
+    "rule": "argmax(log(p)-log(training_prior)); exponent fixed to 1",
+    "train_counts": [
+      513,
+      5,
+      57
+    ],
+    "train_prior": [
+      0.8921738862991333,
+      0.008695651777088642,
+      0.09913043677806854
+    ],
+    "checkpoint_sha256": "15dc1b2104e508ef253c65084c1696f0def441a8542c6ac48da956f460d996d9",
+    "exploratory_after_primary_all_accept_observation": true,
+    "test_used_to_fit_rule": false,
+    "new_api_calls": 0,
+    "new_model_fits": 0,
+    "scores_are_calibrated_probabilities": false,
+    "splits": {
+      "validation": {
+        "original": {
+          "n": 283,
+          "accuracy": 0.833922266960144,
+          "balanced_accuracy_observed_classes": 0.3333333432674408,
+          "class_recall_accept_reject_counteroffer": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "predicted_counts": [
+            283,
+            0,
+            0
+          ],
+          "confusion": [
+            [
+              236,
+              0,
+              0
+            ],
+            [
+              15,
+              0,
+              0
+            ],
+            [
+              32,
+              0,
+              0
+            ]
+          ]
+        },
+        "train_prior_rule": {
+          "n": 283,
+          "accuracy": 0.5229681730270386,
+          "balanced_accuracy_observed_classes": 0.32209277153015137,
+          "class_recall_accept_reject_counteroffer": [
+            0.6016949415206909,
+            0.3333333432674408,
+            0.03125
+          ],
+          "predicted_counts": [
+            171,
+            103,
+            9
+          ],
+          "confusion": [
+            [
+              142,
+              89,
+              5
+            ],
+            [
+              7,
+              5,
+              3
+            ],
+            [
+              22,
+              9,
+              1
+            ]
+          ]
+        }
+      },
+      "test": {
+        "original": {
+          "n": 286,
+          "accuracy": 0.8216783404350281,
+          "balanced_accuracy_observed_classes": 0.3333333432674408,
+          "class_recall_accept_reject_counteroffer": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "predicted_counts": [
+            286,
+            0,
+            0
+          ],
+          "confusion": [
+            [
+              235,
+              0,
+              0
+            ],
+            [
+              8,
+              0,
+              0
+            ],
+            [
+              43,
+              0,
+              0
+            ]
+          ]
+        },
+        "train_prior_rule": {
+          "n": 286,
+          "accuracy": 0.42657342553138733,
+          "balanced_accuracy_observed_classes": 0.28296637535095215,
+          "class_recall_accept_reject_counteroffer": [
+            0.4680851101875305,
+            0.125,
+            0.25581395626068115
+          ],
+          "predicted_counts": [
+            128,
+            120,
+            38
+          ],
+          "confusion": [
+            [
+              110,
+              101,
+              24
+            ],
+            [
+              4,
+              1,
+              3
+            ],
+            [
+              14,
+              18,
+              11
+            ]
+          ]
+        }
+      }
+    }
+  },
+  {
+    "strategy": "random",
+    "model": "tabm",
+    "seed": 17,
+    "device": "cuda",
+    "rule": "argmax(log(p)-log(training_prior)); exponent fixed to 1",
+    "train_counts": [
+      513,
+      5,
+      57
+    ],
+    "train_prior": [
+      0.8921738862991333,
+      0.008695651777088642,
+      0.09913043677806854
+    ],
+    "checkpoint_sha256": "858eec9e13d31b543956df1018366726e6adcd3d5edad22e72a30da9fa665021",
+    "exploratory_after_primary_all_accept_observation": true,
+    "test_used_to_fit_rule": false,
+    "new_api_calls": 0,
+    "new_model_fits": 0,
+    "scores_are_calibrated_probabilities": false,
+    "splits": {
+      "validation": {
+        "original": {
+          "n": 283,
+          "accuracy": 0.8233215808868408,
+          "balanced_accuracy_observed_classes": 0.347104549407959,
+          "class_recall_accept_reject_counteroffer": [
+            0.9788135886192322,
+            0.0,
+            0.0625
+          ],
+          "predicted_counts": [
+            276,
+            4,
+            3
+          ],
+          "confusion": [
+            [
+              231,
+              4,
+              1
+            ],
+            [
+              15,
+              0,
+              0
+            ],
+            [
+              30,
+              0,
+              2
+            ]
+          ]
+        },
+        "train_prior_rule": {
+          "n": 283,
+          "accuracy": 0.7102473378181458,
+          "balanced_accuracy_observed_classes": 0.35873353481292725,
+          "class_recall_accept_reject_counteroffer": [
+            0.8220338821411133,
+            0.06666667014360428,
+            0.1875
+          ],
+          "predicted_counts": [
+            230,
+            42,
+            11
+          ],
+          "confusion": [
+            [
+              194,
+              38,
+              4
+            ],
+            [
+              13,
+              1,
+              1
+            ],
+            [
+              23,
+              3,
+              6
+            ]
+          ]
+        }
+      },
+      "test": {
+        "original": {
+          "n": 286,
+          "accuracy": 0.8181818127632141,
+          "balanced_accuracy_observed_classes": 0.3382483720779419,
+          "class_recall_accept_reject_counteroffer": [
+            0.9914893507957458,
+            0.0,
+            0.023255813866853714
+          ],
+          "predicted_counts": [
+            283,
+            0,
+            3
+          ],
+          "confusion": [
+            [
+              233,
+              0,
+              2
+            ],
+            [
+              8,
+              0,
+              0
+            ],
+            [
+              42,
+              0,
+              1
+            ]
+          ]
+        },
+        "train_prior_rule": {
+          "n": 286,
+          "accuracy": 0.6958041787147522,
+          "balanced_accuracy_observed_classes": 0.40260598063468933,
+          "class_recall_accept_reject_counteroffer": [
+            0.7659574747085571,
+            0.0,
+            0.44186046719551086
+          ],
+          "predicted_counts": [
+            212,
+            23,
+            51
+          ],
+          "confusion": [
+            [
+              180,
+              23,
+              32
+            ],
+            [
+              8,
+              0,
+              0
+            ],
+            [
+              24,
+              0,
+              19
+            ]
+          ]
+        }
+      }
+    }
+  },
+  {
+    "strategy": "random",
+    "model": "mlp",
+    "seed": 17,
+    "device": "cuda",
+    "rule": "argmax(log(p)-log(training_prior)); exponent fixed to 1",
+    "train_counts": [
+      513,
+      5,
+      57
+    ],
+    "train_prior": [
+      0.8921738862991333,
+      0.008695651777088642,
+      0.09913043677806854
+    ],
+    "checkpoint_sha256": "dde3f0166c63e849a98732e63db3a068e602c9545ada7652373b7abfdc7be244",
+    "exploratory_after_primary_all_accept_observation": true,
+    "test_used_to_fit_rule": false,
+    "new_api_calls": 0,
+    "new_model_fits": 0,
+    "scores_are_calibrated_probabilities": false,
+    "splits": {
+      "validation": {
+        "original": {
+          "n": 283,
+          "accuracy": 0.833922266960144,
+          "balanced_accuracy_observed_classes": 0.3333333432674408,
+          "class_recall_accept_reject_counteroffer": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "predicted_counts": [
+            283,
+            0,
+            0
+          ],
+          "confusion": [
+            [
+              236,
+              0,
+              0
+            ],
+            [
+              15,
+              0,
+              0
+            ],
+            [
+              32,
+              0,
+              0
+            ]
+          ]
+        },
+        "train_prior_rule": {
+          "n": 283,
+          "accuracy": 0.0742049440741539,
+          "balanced_accuracy_observed_classes": 0.34180793166160583,
+          "class_recall_accept_reject_counteroffer": [
+            0.025423727929592133,
+            1.0,
+            0.0
+          ],
+          "predicted_counts": [
+            11,
+            272,
+            0
+          ],
+          "confusion": [
+            [
+              6,
+              230,
+              0
+            ],
+            [
+              0,
+              15,
+              0
+            ],
+            [
+              5,
+              27,
+              0
+            ]
+          ]
+        }
+      },
+      "test": {
+        "original": {
+          "n": 286,
+          "accuracy": 0.8216783404350281,
+          "balanced_accuracy_observed_classes": 0.3333333432674408,
+          "class_recall_accept_reject_counteroffer": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "predicted_counts": [
+            286,
+            0,
+            0
+          ],
+          "confusion": [
+            [
+              235,
+              0,
+              0
+            ],
+            [
+              8,
+              0,
+              0
+            ],
+            [
+              43,
+              0,
+              0
+            ]
+          ]
+        },
+        "train_prior_rule": {
+          "n": 286,
+          "accuracy": 0.0279720276594162,
+          "balanced_accuracy_observed_classes": 0.3333333432674408,
+          "class_recall_accept_reject_counteroffer": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "predicted_counts": [
+            0,
+            286,
+            0
+          ],
+          "confusion": [
+            [
+              0,
+              235,
+              0
+            ],
+            [
+              0,
+              8,
+              0
+            ],
+            [
+              0,
+              43,
+              0
+            ]
+          ]
+        }
+      }
+    }
+  }
+]

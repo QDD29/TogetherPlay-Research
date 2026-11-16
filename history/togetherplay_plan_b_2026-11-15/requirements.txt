@@ -1,0 +1,6 @@
+# Existing local runtime reused; use a CUDA-enabled torch build for formal fitting.
+# Actual run: torch 2.13.0+cu132 through the workspace GPU overlay.
+numpy==2.5.4
+pandas==2.2.3
+scipy==1.18.1
+# HTTP/JSON/SQLite use Python standard library. scikit-learn is not required.

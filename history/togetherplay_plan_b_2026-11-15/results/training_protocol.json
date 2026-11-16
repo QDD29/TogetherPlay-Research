@@ -1,0 +1,64 @@
+{
+  "seed": 17,
+  "labels_sha256": "b01039aad86a8f470ccbfb42475ace99857535dbb48452250e5fce3e06309fc4",
+  "experiments": {
+    "common": {
+      "width": 64,
+      "depth": 2,
+      "dropout": 0.0,
+      "epochs": 200,
+      "patience": 25,
+      "batch_size": 256,
+      "learning_rate": 0.001,
+      "weight_decay": 0.0001,
+      "device": "cuda",
+      "seed": 17
+    },
+    "variants": {
+      "mlp": {
+        "kind": "mlp",
+        "branches": 1
+      },
+      "tabm1": {
+        "kind": "tabm",
+        "branches": 1
+      },
+      "tabm8": {
+        "kind": "tabm",
+        "branches": 8
+      },
+      "tabm16": {
+        "kind": "tabm",
+        "branches": 16
+      },
+      "tabm8_no_memory": {
+        "kind": "tabm",
+        "branches": 8,
+        "ablation": "noMemory"
+      },
+      "tabm8_no_persona": {
+        "kind": "tabm",
+        "branches": 8,
+        "ablation": "noPersona"
+      },
+      "tabm8_rank": {
+        "kind": "tabm",
+        "branches": 8,
+        "rank_weight": 0.1
+      }
+    }
+  },
+  "code_sha256": {
+    "__init__.py": "b94e214bf3679c23a49d5fa495ee12b43a200c75f09a650dab0aafb3b8ca651b",
+    "data.py": "d33f9fc8513fb2547143732e8779d7f090abfafcfb79c1b6337d6231ef932255",
+    "environment.py": "3a009400fb3a4e307268e3745428e0da0932ce9204c1df42b605314e4fb130d6",
+    "evaluation.py": "09f7eb62f4195ac9cd1f27ce90729736f4217821c228bebc3f7e9be2118436e8",
+    "export_demo.py": "c4277c5b66c0dc4035023459e066bea5ac70c5b61caffcc3f77234bed971b0b1",
+    "optimizer.py": "7739bd20aff33710373ca928f1211d5edcda3a9d707d2c53de147d779f9c16ed",
+    "providers.py": "4b0f7e5b2f0b2e0eb3c2e6b11bea65ba5f21ab293548ab049edf5d69f213beaa",
+    "student.py": "f3533a061afbd9f0f33f08374c1ded26d02d847709ccaaf4a1f2523865992be2",
+    "teacher.py": "e162b4a0577ea2ccabf08158b366196eca74b56d529c729c25270899159db0af"
+  },
+  "device": "NVIDIA GeForce RTX 5070 Ti",
+  "torch": "2.13.0+cu132"
+}

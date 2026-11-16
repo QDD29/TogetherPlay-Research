@@ -1,0 +1,34 @@
+{
+  "selections": {
+    "social": {
+      "alpha": 0.5,
+      "validation_ndcg20": 0.33706113581038544,
+      "validation_recall20": 0.2411796905130154
+    },
+    "shuffled_17": {
+      "alpha": 0.25,
+      "validation_ndcg20": 0.33705749148464453,
+      "validation_recall20": 0.24121806678313434
+    }
+  },
+  "graph_details": {
+    "social": {
+      "permutation_seed": null,
+      "edges": 34533,
+      "isolated_users": 0,
+      "endpoint_sha256": "7acd6fd7a10156bd4f849e12ed8d6fc8e53c4c46a37d14325f08ef555a4463ca",
+      "degree_sha256": "097f9f1e028395cee6a01376afa442f70361237f89247ae0af7fa95eca4f8a3b"
+    },
+    "shuffled_17": {
+      "permutation_seed": 17,
+      "edges": 34533,
+      "isolated_users": 0,
+      "endpoint_sha256": "b2d498a815e40609cc3100b16140685715da07efe50d97d70a75046da836cb28",
+      "degree_sha256": "dbd406e72c8a37df687c91269e581b160d500c3145b3a1d11fce789b1062dab3"
+    }
+  },
+  "validation_metrics_sha256": "b446e10050ac3bebbb849be2cbee3a4b5f4eb02ad8f2d0d27186754bc506c609",
+  "frozen_before_test": true,
+  "alpha_zero_per_user_reference": "per_user/base_alpha0_split2.csv.gz",
+  "created_utc": "2026-11-06T13:42:49.745396+00:00"
+}

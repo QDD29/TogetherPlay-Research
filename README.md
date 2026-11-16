@@ -1,5 +1,11 @@
 # TogetherPlay Research｜一起玩什么
 
+## 2026-11-16 新分支交付
+
+本分支新增好友情境属性模型、Luna medium 模拟反馈、GPU 对照实验及完整 ZIP。请先阅读 [本轮交付索引](UPLOAD_INDEX.md) 和 [主结果汇总](togetherplay_plan_b_social_2026-11-16/reports/主结果汇总.md)。代码、模型与报告可直接浏览；完整数据和缓存见 [本轮存档](archives/TogetherPlay_PlanB_Social_2026-11-16.zip)。未包含 API key 或加密凭据。
+
+下方 2026-11-03 状态描述仅针对当时的历史材料，不代表本轮 ZIP 的上传状态。
+
 面向 **Steam 游戏—玩伴—推荐动作联合推荐** 的课程研究材料归档。
 
 > **归档状态（2026-11-03）**：已提交文字交付说明、SHA256清单和现存实验文档。**大体积ZIP、模型权重和PDF尚未通过GitHub上传**；在仓库的 Releases 页面看到实际附件之前，不能视作归档完成。

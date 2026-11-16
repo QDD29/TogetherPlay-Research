@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "new_fits": 2,
+  "reused_baseline_fits": 1,
+  "seed": 17,
+  "protocol_sha256": "5143b8e18090e2b0765619e30db285e6c33852cfa9f1b3d9649b04a5653379de",
+  "baseline_parameters": 14080,
+  "extended_parameters": 15872,
+  "trainable_parameter_delta": 1792,
+  "feature_cache_sha256": "59514f4c720b3dcd88cb5a67203ea2f96ef5c71b33a9d831bce12f190d34926c"
+}

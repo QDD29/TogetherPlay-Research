@@ -1,0 +1,149 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>一起玩什么 · 游戏—玩伴联合推荐</title>
+<style>
+:root{--bg:#0b1020;--panel:#141d32;--line:#293550;--ink:#edf3ff;--muted:#aab9d4;--mint:#70e9c5;--violet:#a8a0ff;--amber:#f3cb7d}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 system-ui,'Microsoft YaHei',sans-serif}main{max-width:1380px;margin:auto;padding:36px 38px 60px}header{display:flex;justify-content:space-between;gap:28px;align-items:center}.eyebrow{font-size:12px;color:var(--mint);letter-spacing:2px}h1{font-size:42px;line-height:1.2;margin:12px 0}h2{font-size:19px;margin:0 0 6px}p{margin:6px 0;color:var(--muted)}.tag{border:1px solid var(--line);padding:6px 12px;border-radius:30px;white-space:nowrap;font-size:12px;color:var(--muted)}.controls{display:grid;grid-template-columns:1fr 1.25fr 1fr 1fr;gap:22px;background:var(--panel);border:1px solid var(--line);padding:20px 24px;border-radius:16px;margin:26px 0 18px}label{font-size:13px;color:var(--muted);display:block}select{width:100%;background:#0d1527;border:1px solid var(--line);border-radius:8px;color:var(--ink);padding:9px;margin-top:7px;font:inherit}input[type=range]{width:100%;accent-color:var(--mint);margin:17px 0 0}.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:18px 0}.metric{border:1px solid var(--line);border-radius:12px;padding:17px 22px}.number{font-size:29px;font-weight:700;color:var(--mint)}.metric small{color:var(--muted)}.body{display:grid;grid-template-columns:1.05fr 1fr;gap:22px}.panel{border:1px solid var(--line);background:var(--panel);border-radius:16px;padding:24px}.sub{font-size:12px;color:var(--muted)}#network{width:100%;height:340px;display:block}svg text{fill:var(--ink);font-size:11px;pointer-events:none}.person{cursor:pointer}.person:hover circle{stroke:white;stroke-width:3}.legend{display:flex;gap:18px;font-size:12px;color:var(--muted)}.legend i{display:inline-block;width:9px;height:9px;background:var(--mint);border-radius:50%;margin-right:5px}.legend i.gray{background:#53617c}.legend i.purple{background:var(--violet)}.cards{max-height:440px;overflow:auto;padding-right:5px;margin-top:16px}.card{border:1px solid var(--line);border-radius:11px;padding:15px;margin-bottom:10px;background:#0e172a}.card .title{font-size:16px;font-weight:650}.card .who{color:var(--mint);font-size:13px}.card .meta{font-size:12px;color:var(--muted);margin-top:7px}.score{float:right;color:var(--amber);font-size:13px}.badge{display:inline-block;font-size:10px;border:1px solid #344a5f;color:var(--mint);padding:2px 7px;border-radius:4px;margin-right:4px}.why{margin-top:22px}table{border-collapse:collapse;width:100%;font-size:13px;margin-top:14px}td,th{text-align:left;border-bottom:1px solid var(--line);padding:10px 8px}th{font-weight:500;color:var(--muted)}.fine{font-size:12px;margin-top:22px;color:var(--muted)}.steps{display:flex;gap:10px;margin-top:20px;flex-wrap:wrap}.step{border:1px solid var(--line);padding:7px 12px;border-radius:8px;font-size:12px;color:var(--muted)}.step b{color:var(--ink)}.check{color:var(--mint)}details{margin-top:18px;font-size:12px;color:var(--muted)}summary{cursor:pointer}#audit{padding:12px 0}.empty{padding:32px;text-align:center;color:var(--muted)}@media(max-width:900px){main{padding:22px 18px}header{display:block}h1{font-size:34px}.controls{grid-template-columns:1fr 1fr}.body{grid-template-columns:1fr}.metrics{grid-template-columns:1fr 1fr}.tag{display:inline-block;margin-top:14px}}
+.browse-controls{display:grid;grid-template-columns:1fr 1.5fr 1.5fr 1fr;gap:14px;margin:16px 0}.browse-controls select:disabled{opacity:.5}.browse-note{display:flex;gap:18px;flex-wrap:wrap;align-items:center;margin:12px 0;font-size:12px;color:var(--muted)}.browse-note label{font-size:12px}.browse-note input{accent-color:var(--mint)}button{font:inherit;color:var(--mint);border:1px solid var(--line);background:#142438;border-radius:7px;padding:6px 10px;cursor:pointer}.card button{font-size:12px;margin-top:10px}.card button:hover,button:focus-visible{border-color:var(--mint)}.table-wrap{overflow-x:auto}.warning{color:var(--amber)}.fact-note{border-left:3px solid var(--mint);padding-left:12px;margin:12px 0}.person:focus{outline:none}.person:focus circle{stroke:white;stroke-width:3}@media(max-width:900px){.browse-controls{grid-template-columns:1fr 1fr}}@media(max-width:520px){.browse-controls{grid-template-columns:1fr}table{min-width:620px}}
+</style><main>
+<header><div><div class="eyebrow">TOGETHERPLAY / JOINT RECOMMENDATION LAB</div><h1>一起玩什么</h1><p>把共同兴趣变成一次合适的组队。联合决定：玩什么、和谁玩、如何发起。</p></div><span class="tag">固定种子 17 · GPU 评分缓存 · 本地可交互</span></header>
+<div class="steps"><span class="step"><b>01</b> 共同拥有与好友关系</span><span class="step"><b>02</b> 游戏 × 玩伴 × 动作联合评分</span><span class="step"><b>03</b> 预算与人员冲突约束</span><span class="step"><b>04</b> 可回放的推荐安排</span></div>
+<div class="controls"><div><label for="market">固定演示场景</label><select id="market"></select></div><div><label for="model">联合评分模块</label><select id="model"></select></div><div><label for="budget">曝光预算 <b id="budgetV"></b></label><input id="budget" type="range" min="0" max="32" value="24"></div><div><label for="risk">谨慎程度 λ = <b id="riskV">0</b></label><input id="risk" type="range" min="0" max="1" step="0.05" value="0"></div></div>
+<p class="sub fact-note" id="modelNote" aria-live="polite"></p>
+<div class="metrics"><div class="metric"><div class="number" id="groups">—</div><small>双人推荐 / 全部推荐</small></div><div class="metric"><div class="number" id="covered">—</div><small>推荐涉及玩家 / 场景玩家</small></div><div class="metric"><div class="number" id="spend">—</div><small>使用曝光 / 预算上限</small></div><div class="metric"><div class="number" id="value">—</div><small>预测总净效用 · 未减分歧惩罚</small></div></div>
+<div class="body"><section class="panel"><h2>这一次，推荐谁和谁一起玩</h2><p class="sub">点击玩家，查看其可选游戏—玩伴组合。每人最多进入一个推荐安排；连线表示双人候选被选中，不表示已经成功同玩。</p><svg id="network" viewBox="0 0 520 340" aria-label="玩家联合推荐关系图"></svg><div class="legend"><span><i></i>双人推荐</span><span><i class="purple"></i>个人备选</span><span><i class="gray"></i>本轮未安排</span></div><details><summary>查看实验边界与审计数值</summary><div id="audit"></div><p>邀请响应、可用性和体验效用由模拟器产生；并非真实邀请结果。原始游戏目录、拥有关系和好友关系来自项目数据，玩家编号为本地索引。分别向两人推荐不保证共同游玩；联动推荐仍需接受与协调。分支标准差只表示模型分歧，未经概率校准。单分支交互/注意力模型的分歧为0，谨慎滑块对它们不改变排序。</p></details></section>
+<section class="panel"><h2>游戏—玩伴推荐卡</h2><p class="sub">按联合分数与曝光成本排序，依次安排不冲突的候选。</p><div class="cards" id="cards"></div></section></div>
+<section class="panel why"><h2 id="whyTitle">为什么推荐这组搭配</h2><p class="sub">锁定一位玩家，分别比较“同一游戏换玩伴”和“同一玩伴换游戏”。筛选只浏览当前缓存候选，不重新打分，也不改变上方整体安排。</p>
+<div class="browse-controls"><div><label for="focalSelect">锁定玩家</label><select id="focalSelect"></select></div><div><label for="browseMode">想比较什么</label><select id="browseMode"><option value="all">全部游戏—玩伴组合</option><option value="partner">锁定游戏，换玩伴</option><option value="game">锁定玩伴，换游戏</option></select></div><div><label for="browseGame">锁定游戏</label><select id="browseGame"></select></div><div><label for="browsePartner">锁定玩伴</label><select id="browsePartner"></select></div></div>
+<div class="browse-note"><label><input id="allActions" type="checkbox"> 展开同一组合的全部行动方式</label><span id="browseCount" aria-live="polite"></span></div><p class="sub fact-note" id="candidateFacts"></p><div id="alternatives" class="table-wrap"></div></section>
+<p class="fine">证据：coordination 机制、mixed 训练条件、B 测试好友分区的前 6 个市场，按编号选取，未挑选获胜案例。默认 TabM 是预先固定的工程展示条件，不是按测试结果选出的赢家。各模块使用相同候选池与固定种子 17，均在 GPU 完成评分。浏览器只用缓存预测重放确定性分配，筛选不会为未缓存的游戏—玩伴组合补做预测。预算和 λ 调整属于交互探索，不能将本页试出的测试最优配置回称为验证集选定策略。语义增强的正式实验仅评估 λ=0，其他 λ 值不属于其冻结正式结论；本次语义增强未改善联合主指标。当前是机制原型，不主张各模块存在统一优劣顺序。</p>
+</main><script>
+'use strict';
+const D=__DEMO_DATA__;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const cost=[0,1,1,1,2,2];
+let focal=null,lockedGame=null,lockedPartner=null,lastResult=null;
+D.markets.forEach((m,i)=>$('market').add(new Option(`场景 ${i+1} · ${m.roster.length} 位玩家`,i)));
+D.models.forEach((m,i)=>$('model').add(new Option(m.label,i)));
+
+function actionText(c){
+ return ['不推荐','个人备选',`向 ${c[0]} 推荐，由其邀请 ${c[1]}`,`向 ${c[1]} 推荐，由其邀请 ${c[0]}`,'分别向两人推荐','联动向两人推荐'][c[3]];
+}
+function publicGenres(value){
+ if(Array.isArray(value))return value.join(' · ')||'未提供';
+ const s=String(value??'').trim();if(!s||/^(nan|null|none)$/i.test(s))return '未提供';
+ if(s.startsWith('[')&&s.endsWith(']')){
+  try{const parsed=JSON.parse(s);if(Array.isArray(parsed))return parsed.join(' · ')||'未提供'}catch{}
+  // Dataset stores Python-style list strings. Extract quoted labels without eval.
+  const parts=[...s.matchAll(/'((?:\\.|[^'\\])*)'|"((?:\\.|[^"\\])*)"/g)].map(m=>m[1]??m[2]);
+  if(parts.length)return parts.map(x=>x.replace(/\\(['"\\])/g,'$1')).join(' · ');
+  if(s==='[]')return '未提供';
+ }
+ return s;
+}
+function score(c,mi,lambda){
+ // Match NumPy float32: mean - float32(lambda)*std, then greedy uses float64.
+ const prediction=c[5+mi];return Math.fround(prediction[0]-Math.fround(Math.fround(lambda)*prediction[1]));
+}
+function allocate(candidates,mi,lambda,budget){
+ const taken=new Set(),chosen=[],reasons=new Map();let left=budget;
+ const order=candidates.map((c,i)=>{const s=score(c,mi,lambda);return {i,s,p:s/Math.max(cost[c[3]],1)}})
+  .sort((a,b)=>b.p-a.p||a.i-b.i);
+ for(const o of order){
+  const c=candidates[o.i],a=c[3],users=a>=2?[c[0],c[1]]:[c[0]];
+  if(!a){reasons.set(o.i,{kind:'noop'});continue}
+  if(!Number.isFinite(o.s)||o.s<=0){reasons.set(o.i,{kind:'nonpositive'});continue}
+  const occupied=users.filter(u=>taken.has(u));
+  if(occupied.length){reasons.set(o.i,{kind:'conflict',users:occupied});continue}
+  if(cost[a]>left){reasons.set(o.i,{kind:'budget',remaining:left});continue}
+  chosen.push(o.i);users.forEach(u=>taken.add(u));left-=cost[a];reasons.set(o.i,{kind:'selected'});
+ }
+ return {chosen,taken,spent:budget-left,reasons};
+}
+function allocationAudit(candidates,result,budget){
+ const counts=new Map();let exposures=0,invalid=0;
+ for(const i of result.chosen){const c=candidates[i];if(!c||c[3]<1){invalid++;continue}
+  exposures+=cost[c[3]];for(const u of c[3]>=2?[c[0],c[1]]:[c[0]])counts.set(u,(counts.get(u)||0)+1)}
+ return {conflicts:[...counts.values()].filter(n=>n>1).length,excess:Math.max(0,exposures-budget),invalid,exposures};
+}
+function priorityOrder(a,b){return b.s/Math.max(cost[b.c[3]],1)-a.s/Math.max(cost[a.c[3]],1)||a.i-b.i}
+function focalRows(m,mi,lambda,player){
+ return m.candidates.map((c,i)=>({c,i,s:score(c,mi,lambda)}))
+  .filter(o=>o.c[3]>0&&(o.c[0]===player||(o.c[3]>=2&&o.c[1]===player))).sort(priorityOrder);
+}
+function partnerOf(c,player){return c[3]>=2?(c[0]===player?c[1]:c[0]):null}
+function filterRows(rows,player,mode,game,partner,allActions){
+ const filtered=rows.filter(o=>mode==='partner'?(o.c[3]>=2&&o.c[2]===game):
+  mode==='game'?(o.c[3]>=2&&partnerOf(o.c,player)===partner):true);
+ if(allActions)return filtered;
+ const seen=new Set();return filtered.filter(o=>{const key=`${o.c[2]}:${partnerOf(o.c,player)??'solo'}`;if(seen.has(key))return false;seen.add(key);return true});
+}
+function setOptions(id,options,selected){
+ const el=$(id);el.innerHTML='';for(const [value,label] of options)el.add(new Option(label,String(value)));
+ if(selected!==null&&options.some(([v])=>v===selected))el.value=String(selected);
+}
+function setFocal(player){focal=player;lockedGame=null;lockedPartner=null;render()}
+function render(reset=false){
+ const m=D.markets[+$('market').value],mi=+$('model').value,lambda=+$('risk').value;
+ $('budget').max=m.roster.length;
+ if(reset){$('budget').value=Math.floor(.75*m.roster.length);focal=m.roster[0];lockedGame=null;lockedPartner=null}
+ const budget=+$('budget').value;$('budgetV').textContent=budget;$('riskV').textContent=lambda.toFixed(2);
+ $('modelNote').textContent=D.models[mi].key==='semantic'?
+  '语义增强是探索开关：本次完整 B 市场结果未显示联合收益提升。其正式实验只评估 λ=0；非零 λ 仅重放缓存分歧，不是新的正式实验结论。':
+  '当前模块只对这批冻结的游戏—玩伴候选重放推荐安排。切换模块不增加新候选，不重新训练，也不代表该模块优于其他方案。';
+ const r=allocate(m.candidates,mi,lambda,budget),audit=allocationAudit(m.candidates,r,budget);
+ lastResult={m,mi,lambda,budget,r,audit};
+ const groups=r.chosen.filter(i=>m.candidates[i][3]>=2).length;
+ $('groups').textContent=`${groups} / ${r.chosen.length}`;$('covered').textContent=`${r.taken.size} / ${m.roster.length}`;
+ $('spend').textContent=`${r.spent} / ${budget}`;$('value').textContent=r.chosen.reduce((s,i)=>s+m.candidates[i][5+mi][0],0).toFixed(3);
+ $('audit').textContent=`模拟器审计总期望净效用：${r.chosen.reduce((s,i)=>s+m.candidates[i][4],0).toFixed(3)}；模拟负效用动作：${r.chosen.filter(i=>m.candidates[i][4]<0).length}；重复安排玩家：${audit.conflicts}；超预算曝光：${audit.excess}；非法选项：${audit.invalid}。审计值不参与排序；此处为模拟单位。`;
+ $('audit').className=audit.conflicts||audit.excess||audit.invalid?'warning':'';
+ const coords=new Map(m.roster.map((u,i)=>[u,[260+144*Math.cos(i*2*Math.PI/m.roster.length-Math.PI/2),170+144*Math.sin(i*2*Math.PI/m.roster.length-Math.PI/2)]]));
+ let svg='';const paired=new Set();
+ for(const i of r.chosen){const c=m.candidates[i];if(c[3]<2)continue;paired.add(c[0]);paired.add(c[1]);
+  const [x,y]=coords.get(c[0]),[xx,yy]=coords.get(c[1]);svg+=`<line x1="${x}" y1="${y}" x2="${xx}" y2="${yy}" stroke="#70e9c5" stroke-width="2.5" opacity=".65"${c[3]===4?' stroke-dasharray="5 4"':''}/>`}
+ for(const u of m.roster){const [x,y]=coords.get(u),fill=paired.has(u)?'#70e9c5':r.taken.has(u)?'#a8a0ff':'#53617c';
+  svg+=`<g class="person" tabindex="0" role="button" aria-label="锁定玩家 ${u}" aria-pressed="${focal===u}" data-user="${u}"><circle cx="${x}" cy="${y}" r="${focal===u?8:6}" fill="${fill}" stroke="${focal===u?'white':fill}" stroke-width="2"/><text x="${x+(x>260?13:-13)}" y="${y+4}" text-anchor="${x>260?'start':'end'}">${u}</text></g>`}
+ $('network').innerHTML=svg;$('network').querySelectorAll('.person').forEach(el=>{
+  el.onclick=()=>setFocal(+el.dataset.user);el.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();setFocal(+el.dataset.user)}}});
+ $('cards').innerHTML=r.chosen.map(i=>{const c=m.candidates[i],g=D.games[c[2]],pair=c[3]>=2;
+  return `<article class="card"><span class="score">调整分 ${score(c,mi,lambda).toFixed(3)}</span><div class="who">玩家 ${c[0]}${pair?` ＋ 玩家 ${c[1]}`:''}</div><div class="title">${esc(g.name)}</div><div class="meta"><span class="badge">${esc(actionText(c))}</span><span class="badge">${pair?'双方拥有 · 好友':'本人拥有'}</span>曝光 ${cost[c[3]]}</div><div class="meta">公开分类：${esc(publicGenres(g.genres).slice(0,180))}</div>${pair?`<button type="button" data-candidate="${i}">锁定这款游戏，看看其他玩伴</button>`:''}</article>`}).join('')||
+  `<div class="empty">${budget===0?'曝光预算为 0，当前不安排推荐。':'当前缓存候选在此预算与调整分下没有被选中。'}可调整预算或 λ 查看变化。</div>`;
+ $('cards').querySelectorAll('[data-candidate]').forEach(el=>el.onclick=()=>{
+  const c=m.candidates[+el.dataset.candidate];if(focal!==c[0]&&focal!==c[1])focal=c[0];lockedGame=c[2];lockedPartner=partnerOf(c,focal);$('browseMode').value='partner';render()});
+ renderWhy();window.demoState=lastResult;
+}
+function renderWhy(){
+ const {m,mi,lambda,r}=lastResult;if(focal===null)focal=m.roster[0];$('whyTitle').textContent=`玩家 ${focal}：玩什么，和谁玩`;
+ setOptions('focalSelect',m.roster.map(u=>[u,`玩家 ${u}`]),focal);
+ const available=focalRows(m,mi,lambda,focal),joint=available.filter(o=>o.c[3]>=2);
+ const gameIds=[...new Set(joint.map(o=>o.c[2]))],partners=[...new Set(joint.map(o=>partnerOf(o.c,focal)))];
+ if(!gameIds.includes(lockedGame))lockedGame=gameIds[0]??null;
+ if(!partners.includes(lockedPartner))lockedPartner=partners[0]??null;
+ setOptions('browseGame',gameIds.map(g=>[g,D.games[g].name]),lockedGame);
+ setOptions('browsePartner',partners.map(u=>[u,`玩家 ${u}`]),lockedPartner);
+ const mode=$('browseMode').value;$('browseGame').disabled=mode!=='partner'||!gameIds.length;
+ $('browsePartner').disabled=mode!=='game'||!partners.length;
+ const filtered=filterRows(available,focal,mode,lockedGame,lockedPartner,$('allActions').checked),rows=filtered.slice(0,12);
+ $('browseCount').textContent=`本页展示 ${rows.length} / ${filtered.length} ${$('allActions').checked?'条缓存行动':'个候选组合'}。${$('allActions').checked?'':'每组显示曝光成本归一后的调整分最高行动。'}`;
+ $('candidateFacts').textContent=mode==='partner'?`固定游戏「${lockedGame===null?'无双人候选':D.games[lockedGame].name}」，仅比较当前玩家与场景内共同拥有该游戏的好友；不存在的组合不补预测。`:
+  mode==='game'?`固定玩家 ${focal} 与玩伴 ${lockedPartner??'无'}，仅比较该组合已缓存的共同游戏。`: '双人候选依据真实好友与共同拥有关系生成；个人备选只要求本人拥有。公开分类是游戏资料，不能单独证明两人适配；效用模型仍基于模拟反馈。';
+ if(!rows.length){$('alternatives').innerHTML='<div class="empty">当前条件下没有已缓存的合法联合候选。可更换玩家或筛选条件。</div>';return}
+ const selected=new Set(r.chosen),chosenCombination=new Set(r.chosen.filter(i=>{
+  const c=m.candidates[i];return c[0]===focal||(c[3]>=2&&c[1]===focal)
+ }).map(i=>`${m.candidates[i][2]}:${partnerOf(m.candidates[i],focal)??'solo'}`));
+ $('alternatives').innerHTML='<table><thead><tr><th>游戏</th><th>玩伴与方式</th><th>调整分 / 曝光</th><th>本轮结果</th></tr></thead><tbody>'+rows.map(({c,i,s})=>{
+  const reason=r.reasons.get(i);let state='未安排';
+  if(selected.has(i))state='<span class="check">已列入推荐安排</span>';
+  else if(chosenCombination.has(`${c[2]}:${partnerOf(c,focal)??'solo'}`))state='同组合采用另一行动；可展开查看';
+  else if(reason?.kind==='nonpositive')state='调整分非正或无效';
+  else if(reason?.kind==='conflict')state=`轮到此候选时玩家 ${reason.users.join('、')} 已被占用`;
+  else if(reason?.kind==='budget')state=`轮到此候选时仅余 ${reason.remaining} 曝光`;
+  return `<tr><td>${esc(D.games[c[2]].name)}</td><td>${c[3]>=2?'玩伴 '+partnerOf(c,focal):'个人备选'}<div class="sub">${esc(actionText(c))}</div></td><td>${s.toFixed(4)} / ${cost[c[3]]}<div class="sub">优先级 ${(s/cost[c[3]]).toFixed(4)}</div></td><td>${state}</td></tr>`}).join('')+'</tbody></table>';
+}
+$('market').onchange=()=>render(true);['model','budget','risk'].forEach(id=>$(id).oninput=()=>render());
+$('focalSelect').onchange=()=>setFocal(+$('focalSelect').value);
+$('browseMode').onchange=()=>renderWhy();$('allActions').onchange=()=>renderWhy();
+$('browseGame').onchange=()=>{lockedGame=+$('browseGame').value;renderWhy()};
+$('browsePartner').onchange=()=>{lockedPartner=+$('browsePartner').value;renderWhy()};
+window.demoApi={score,allocate,allocationAudit,focalRows,filterRows,publicGenres};render(true);
+</script></html>

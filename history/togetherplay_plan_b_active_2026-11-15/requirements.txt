@@ -1,0 +1,6 @@
+# Reuses the existing workspace environment; do not replace its CUDA torch with a CPU wheel.
+numpy
+pandas
+scipy
+torch
+# HTTP providers use Python's standard library; no OpenAI SDK or secret storage dependency.

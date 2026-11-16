@@ -1,0 +1,688 @@
+{
+  "tag_slices": {
+    "mlp": {
+      "cooperative_tag_blocks": 26,
+      "all_friend_a_b_difference_rmse": 0.3562951678474085,
+      "cooperative_tag_metrics": {
+        "rmse": 0.18512258175037266,
+        "participation_brier": 0.16977638096900885,
+        "participation_nll": 0.5084430201091567,
+        "participation_accuracy": 0.6923076923076923,
+        "participation_balanced_accuracy": 0.6967105263157896,
+        "rejection_recall": 0.525,
+        "paired_reward_difference_rmse": 0.2736509063047695,
+        "paired_probability_difference_rmse": 0.6213230110550158,
+        "paired_reward_sign_accuracy": 0.625,
+        "friend_a_b_difference_rmse": 0.36089864331160115,
+        "friend_a_b_sign_accuracy_at_least_point_one": 0.5833333333333334,
+        "friend_a_b_meaningful_difference_blocks": 12,
+        "matched_condition_top1": 0.38461538461538464,
+        "matched_condition_regret": 0.1595332670697826
+      }
+    },
+    "concat_tabm": {
+      "cooperative_tag_blocks": 26,
+      "all_friend_a_b_difference_rmse": 0.2851900883863812,
+      "cooperative_tag_metrics": {
+        "rmse": 0.14894747893839763,
+        "participation_brier": 0.14931863700584605,
+        "participation_nll": 0.46465355624838484,
+        "participation_accuracy": 0.8076923076923077,
+        "participation_balanced_accuracy": 0.8085526315789473,
+        "rejection_recall": 0.775,
+        "paired_reward_difference_rmse": 0.21130256856842197,
+        "paired_probability_difference_rmse": 0.5728659221618962,
+        "paired_reward_sign_accuracy": 0.75,
+        "friend_a_b_difference_rmse": 0.2670500298311766,
+        "friend_a_b_sign_accuracy_at_least_point_one": 0.75,
+        "friend_a_b_meaningful_difference_blocks": 12,
+        "matched_condition_top1": 0.5,
+        "matched_condition_regret": 0.09656480279524243
+      }
+    },
+    "ptabm_film": {
+      "cooperative_tag_blocks": 26,
+      "all_friend_a_b_difference_rmse": 0.29823452399678546,
+      "cooperative_tag_metrics": {
+        "rmse": 0.15221189124564177,
+        "participation_brier": 0.16448325483825066,
+        "participation_nll": 0.4936233808869137,
+        "participation_accuracy": 0.7307692307692307,
+        "participation_balanced_accuracy": 0.7342105263157894,
+        "rejection_recall": 0.6,
+        "paired_reward_difference_rmse": 0.22131704648693146,
+        "paired_probability_difference_rmse": 0.6102319083059974,
+        "paired_reward_sign_accuracy": 0.78125,
+        "friend_a_b_difference_rmse": 0.28734386819431423,
+        "friend_a_b_sign_accuracy_at_least_point_one": 0.75,
+        "friend_a_b_meaningful_difference_blocks": 12,
+        "matched_condition_top1": 0.5769230769230769,
+        "matched_condition_regret": 0.07790405601454514
+      }
+    },
+    "friend_editor": {
+      "cooperative_tag_blocks": 26,
+      "all_friend_a_b_difference_rmse": 0.2913919006960388,
+      "cooperative_tag_metrics": {
+        "rmse": 0.16988481272845354,
+        "participation_brier": 0.1991931012861179,
+        "participation_nll": 0.5880432605223511,
+        "participation_accuracy": 0.7564102564102564,
+        "participation_balanced_accuracy": 0.7598684210526316,
+        "rejection_recall": 0.625,
+        "paired_reward_difference_rmse": 0.22164783438989813,
+        "paired_probability_difference_rmse": 0.6666672790749596,
+        "paired_reward_sign_accuracy": 0.734375,
+        "friend_a_b_difference_rmse": 0.2877356299314852,
+        "friend_a_b_sign_accuracy_at_least_point_one": 0.75,
+        "friend_a_b_meaningful_difference_blocks": 12,
+        "matched_condition_top1": 0.46153846153846156,
+        "matched_condition_regret": 0.10093823306266111
+      }
+    },
+    "editor_no_pair": {
+      "cooperative_tag_blocks": 26,
+      "all_friend_a_b_difference_rmse": 0.2917874155879174,
+      "cooperative_tag_metrics": {
+        "rmse": 0.16313865812828654,
+        "participation_brier": 0.21373207820950968,
+        "participation_nll": 0.6163317696197944,
+        "participation_accuracy": 0.6923076923076923,
+        "participation_balanced_accuracy": 0.6980263157894737,
+        "rejection_recall": 0.475,
+        "paired_reward_difference_rmse": 0.22489429688242735,
+        "paired_probability_difference_rmse": 0.7061622702730037,
+        "paired_reward_sign_accuracy": 0.765625,
+        "friend_a_b_difference_rmse": 0.2885289624994752,
+        "friend_a_b_sign_accuracy_at_least_point_one": 0.75,
+        "friend_a_b_meaningful_difference_blocks": 12,
+        "matched_condition_top1": 0.5384615384615384,
+        "matched_condition_regret": 0.08143273472654086
+      }
+    },
+    "editor_no_friend": {
+      "cooperative_tag_blocks": 26,
+      "all_friend_a_b_difference_rmse": 0.29343449418802453,
+      "cooperative_tag_metrics": {
+        "rmse": 0.1565581328857734,
+        "participation_brier": 0.1770468763194318,
+        "participation_nll": 0.5314269674310259,
+        "participation_accuracy": 0.7435897435897436,
+        "participation_balanced_accuracy": 0.7460526315789473,
+        "rejection_recall": 0.65,
+        "paired_reward_difference_rmse": 0.22381966506984474,
+        "paired_probability_difference_rmse": 0.6431902940043039,
+        "paired_reward_sign_accuracy": 0.625,
+        "friend_a_b_difference_rmse": 0.29193078993266364,
+        "friend_a_b_sign_accuracy_at_least_point_one": 0.0,
+        "friend_a_b_meaningful_difference_blocks": 12,
+        "matched_condition_top1": 0.5384615384615384,
+        "matched_condition_regret": 0.08143273472654086
+      }
+    }
+  },
+  "sensitivity": [
+    {
+      "outside": 0.25,
+      "cost_scale": 0.5,
+      "fixed_editor_policy_actual_net": 4.587510139588703,
+      "oracle_all_net": 8.061501340349807,
+      "oracle_solo_net": 5.310465112925872
+    },
+    {
+      "outside": 0.25,
+      "cost_scale": 1.0,
+      "fixed_editor_policy_actual_net": 4.325510139588704,
+      "oracle_all_net": 7.670001340349806,
+      "oracle_solo_net": 5.0854651129258714
+    },
+    {
+      "outside": 0.25,
+      "cost_scale": 1.5,
+      "fixed_editor_policy_actual_net": 4.063510139588704,
+      "oracle_all_net": 7.278501340349807,
+      "oracle_solo_net": 4.860465112925873
+    },
+    {
+      "outside": 0.35,
+      "cost_scale": 0.5,
+      "fixed_editor_policy_actual_net": 2.987510139588704,
+      "oracle_all_net": 5.3615013403498075,
+      "oracle_solo_net": 3.510465112925872
+    },
+    {
+      "outside": 0.35,
+      "cost_scale": 1.0,
+      "fixed_editor_policy_actual_net": 2.725510139588704,
+      "oracle_all_net": 4.970001340349808,
+      "oracle_solo_net": 3.2854651129258725
+    },
+    {
+      "outside": 0.35,
+      "cost_scale": 1.5,
+      "fixed_editor_policy_actual_net": 2.463510139588704,
+      "oracle_all_net": 4.578501340349808,
+      "oracle_solo_net": 3.060465112925872
+    },
+    {
+      "outside": 0.45,
+      "cost_scale": 0.5,
+      "fixed_editor_policy_actual_net": 1.3875101395887037,
+      "oracle_all_net": 2.661501340349807,
+      "oracle_solo_net": 1.7104651129258717
+    },
+    {
+      "outside": 0.45,
+      "cost_scale": 1.0,
+      "fixed_editor_policy_actual_net": 1.1255101395887037,
+      "oracle_all_net": 2.2700013403498067,
+      "oracle_solo_net": 1.4854651129258718
+    },
+    {
+      "outside": 0.45,
+      "cost_scale": 1.5,
+      "fixed_editor_policy_actual_net": 0.8635101395887035,
+      "oracle_all_net": 1.8785013403498065,
+      "oracle_solo_net": 1.2604651129258715
+    }
+  ],
+  "largest_illustrative_examples": [
+    {
+      "block_id": "test_u1286_g1165",
+      "game": "Monaco: What's Yours Is Mine",
+      "u": 1286,
+      "a": {
+        "v": 534,
+        "participation": 1,
+        "net": 0.42917678152376754,
+        "focal_net": 0.231514235766237,
+        "decisions": [
+          {
+            "decision": "accept",
+            "difficulty": "easy",
+            "evidence": [
+              "game.name",
+              "game.genres"
+            ],
+            "preference_satisfaction": 0.612514235766237,
+            "reason": "Fixture: supplied preferences support this proposal.",
+            "role": "u",
+            "role_choice": "support"
+          },
+          {
+            "decision": "accept",
+            "difficulty": "easy",
+            "evidence": [
+              "game.name",
+              "game.genres"
+            ],
+            "preference_satisfaction": 0.5786625457575305,
+            "reason": "Fixture: supplied preferences support this proposal.",
+            "role": "v",
+            "role_choice": "lead"
+          }
+        ],
+        "student_prediction": {
+          "prediction": 0.13617649674415588,
+          "predicted_participation": 0.5550073981285095,
+          "editor_delta_norm": 0.5711984634399414
+        }
+      },
+      "b": {
+        "v": 3467,
+        "participation": 0,
+        "net": -0.062,
+        "focal_net": -0.031,
+        "decisions": [
+          {
+            "decision": "accept",
+            "difficulty": "easy",
+            "evidence": [
+              "game.name",
+              "game.genres"
+            ],
+            "preference_satisfaction": 0.612514235766237,
+            "reason": "Fixture: supplied preferences support this proposal.",
+            "role": "u",
+            "role_choice": "support"
+          },
+          {
+            "decision": "reject",
+            "difficulty": "easy",
+            "evidence": [
+              "game.name",
+              "game.genres"
+            ],
+            "preference_satisfaction": 0.5685059426594992,
+            "reason": "Fixture: supplied interest or social preference is low.",
+            "role": "v",
+            "role_choice": "lead"
+          }
+        ],
+        "student_prediction": {
+          "prediction": 0.1095915213227272,
+          "predicted_participation": 0.5126287937164307,
+          "editor_delta_norm": 0.3996787369251251
+        }
+      },
+      "absolute_net_difference": 0.49117678152376754
+    },
+    {
+      "block_id": "test_u2979_g20",
+      "game": "Left 4 Dead",
+      "u": 2979,
+      "a": {
+        "v": 2826,
+        "participation": 1,
+        "net": 0.40501969713683444,
+        "focal_net": 0.18889705163511952,
+        "decisions": [
+          {
+            "decision": "accept",
+            "difficulty": "easy",
+            "evidence": [
+              "game.name",
+              "game.genres"
+            ],
+            "preference_satisfaction": 0.5698970516351195,
+            "reason": "Fixture: supplied preferences support this proposal.",
+            "role": "u",
+            "role_choice": "flexible"
+          },
+          {
+            "decision": "accept",
+            "difficulty": "easy",
+            "evidence": [
+              "game.name",
+              "game.genres"
+            ],
+            "preference_satisfaction": 0.5971226455017149,
+            "reason": "Fixture: supplied preferences support this proposal.",
+            "role": "v",
+            "role_choice": "support"
+          }
+        ],
+        "student_prediction": {
+          "prediction": -0.07591579854488373,
+          "predicted_participation": 0.293932169675827,
+          "editor_delta_norm": 1.0000441074371338
+        }
+      },
+      "b": {
+        "v": 4079,
+        "participation": 0,
+        "net": -0.062,
+        "focal_net": -0.031,
+        "decisions": [
+          {
+            "decision": "accept",
+            "difficulty": "normal",
+            "evidence": [
+              "game.name",
+              "game.genres"
+            ],
+            "preference_satisfaction": 0.5698970516351195,
+            "reason": "Fixture: supplied preferences support this proposal.",
+            "role": "u",
+            "role_choice": "flexible"
+          },
+          {
+            "decision": "accept",
+            "difficulty": "easy",
+            "evidence": [
+              "game.name",
+              "game.genres"
+            ],
+            "preference_satisfaction": 0.547032395250868,
+            "reason": "Fixture: supplied preferences support this proposal.",
+            "role": "v",
+            "role_choice": "support"
+          }
+        ],
+        "student_prediction": {
+          "prediction": -0.009362520650029182,
+          "predicted_participation": 0.340932697057724,
+          "editor_delta_norm": 0.6464188694953918
+        }
+      },
+      "absolute_net_difference": 0.46701969713683444
+    },
+    {
+      "block_id": "test_u3262_g3340",
+      "game": "Unturned",
+      "u": 3262,
+      "a": {
+        "v": 3284,
+        "participation": 0,
+        "net": -0.062,
+        "focal_net": -0.031,
+        "decisions": [
+          {
+            "decision": "accept",
+            "difficulty": "normal",
+            "evidence": [
+              "game.name",
+              "game.genres"
+            ],
+            "preference_satisfaction": 0.5856167028705251,
+            "reason": "Fixture: supplied preferences support this proposal.",
+            "role": "u",
+            "role_choice": "flexible"
+          },
+          {
+            "decision": "reject",
+            "difficulty": "easy",
+            "evidence": [
+              "game.name",
+              "game.genres"
+            ],
+            "preference_satisfaction": 0.6178898273393422,
+            "reason": "Fixture: supplied interest or social preference is low.",
+            "role": "v",
+            "role_choice": "support"
+          }
+        ],
+        "student_prediction": {
+          "prediction": 0.2082856297492981,
+          "predicted_participation": 0.6550759673118591,
+          "editor_delta_norm": 0.6793131828308105
+        }
+      },
+      "b": {
+        "v": 3775,
+        "participation": 1,
+        "net": 0.40412968520966513,
+        "focal_net": 0.20461670287052516,
+        "decisions": [
+          {
+            "decision": "accept",
+            "difficulty": "normal",
+            "evidence": [
+              "game.name",
+              "game.genres"
+            ],
+            "preference_satisfaction": 0.5856167028705251,
+            "reason": "Fixture: supplied preferences support this proposal.",
+            "role": "u",
+            "role_choice": "flexible"
+          },
+          {
+            "decision": "accept",
+            "difficulty": "normal",
+            "evidence": [
+              "game.name",
+              "game.genres"
+            ],
+            "preference_satisfaction": 0.58051298233914,
+            "reason": "Fixture: supplied preferences support this proposal.",
+            "role": "v",
+            "role_choice": "support"
+          }
+        ],
+        "student_prediction": {
+          "prediction": 0.26169660687446594,
+          "predicted_participation": 0.7705271244049072,
+          "editor_delta_norm": 0.7997392416000366
+        }
+      },
+      "absolute_net_difference": 0.46612968520966513
+    },
+    {
+      "block_id": "test_u4051_g917",
+      "game": "Borderlands 2",
+      "u": 4051,
+      "a": {
+        "v": 1717,
+        "participation": 0,
+        "net": -0.062,
+        "focal_net": -0.031,
+        "decisions": [
+          {
+            "decision": "accept",
+            "difficulty": "normal",
+            "evidence": [
+              "game.name",
+              "game.genres"
+            ],
+            "preference_satisfaction": 0.5723172603288942,
+            "reason": "Fixture: supplied preferences support this proposal.",
+            "role": "u",
+            "role_choice": "flexible"
+          },
+          {
+            "decision": "reject",
+            "difficulty": "easy",
+            "evidence": [
+              "game.name",
+              "game.genres"
+            ],
+            "preference_satisfaction": 0.5845146432873962,
+            "reason": "Fixture: supplied interest or social preference is low.",
+            "role": "v",
+            "role_choice": "flexible"
+          }
+        ],
+        "student_prediction": {
+          "prediction": 0.28967833518981934,
+          "predicted_participation": 0.7835423350334167,
+          "editor_delta_norm": 0.5611587762832642
+        }
+      },
+      "b": {
+        "v": 3984,
+        "participation": 1,
+        "net": 0.39969401579532887,
+        "focal_net": 0.1913172603288942,
+        "decisions": [
+          {
+            "decision": "accept",
+            "difficulty": "normal",
+            "evidence": [
+              "game.name",
+              "game.genres"
+            ],
+            "preference_satisfaction": 0.5723172603288942,
+            "reason": "Fixture: supplied preferences support this proposal.",
+            "role": "u",
+            "role_choice": "flexible"
+          },
+          {
+            "decision": "accept",
+            "difficulty": "normal",
+            "evidence": [
+              "game.name",
+              "game.genres"
+            ],
+            "preference_satisfaction": 0.5893767554664346,
+            "reason": "Fixture: supplied preferences support this proposal.",
+            "role": "v",
+            "role_choice": "lead"
+          }
+        ],
+        "student_prediction": {
+          "prediction": 0.31159016489982605,
+          "predicted_participation": 0.8108148574829102,
+          "editor_delta_norm": 0.7384942173957825
+        }
+      },
+      "absolute_net_difference": 0.46169401579532887
+    },
+    {
+      "block_id": "test_u1581_g25170",
+      "game": "Titanfall® 2",
+      "u": 1581,
+      "a": {
+        "v": 1154,
+        "participation": 1,
+        "net": 0.39514281046146654,
+        "focal_net": 0.18945693241585163,
+        "decisions": [
+          {
+            "decision": "accept",
+            "difficulty": "easy",
+            "evidence": [
+              "game.name",
+              "game.genres"
+            ],
+            "preference_satisfaction": 0.5704569324158516,
+            "reason": "Fixture: supplied preferences support this proposal.",
+            "role": "u",
+            "role_choice": "flexible"
+          },
+          {
+            "decision": "accept",
+            "difficulty": "easy",
+            "evidence": [
+              "game.name",
+              "game.genres"
+            ],
+            "preference_satisfaction": 0.5866858780456149,
+            "reason": "Fixture: supplied preferences support this proposal.",
+            "role": "v",
+            "role_choice": "support"
+          }
+        ],
+        "student_prediction": {
+          "prediction": 0.07994180172681808,
+          "predicted_participation": 0.47679436206817627,
+          "editor_delta_norm": 0.7693676948547363
+        }
+      },
+      "b": {
+        "v": 1306,
+        "participation": 0,
+        "net": -0.062,
+        "focal_net": -0.031,
+        "decisions": [
+          {
+            "decision": "accept",
+            "difficulty": "normal",
+            "evidence": [
+              "game.name",
+              "game.genres"
+            ],
+            "preference_satisfaction": 0.5704569324158516,
+            "reason": "Fixture: supplied preferences support this proposal.",
+            "role": "u",
+            "role_choice": "flexible"
+          },
+          {
+            "decision": "accept",
+            "difficulty": "easy",
+            "evidence": [
+              "game.name",
+              "game.genres"
+            ],
+            "preference_satisfaction": 0.5443597255685687,
+            "reason": "Fixture: supplied preferences support this proposal.",
+            "role": "v",
+            "role_choice": "lead"
+          }
+        ],
+        "student_prediction": {
+          "prediction": 0.1389790028333664,
+          "predicted_participation": 0.5900853872299194,
+          "editor_delta_norm": 0.7291091680526733
+        }
+      },
+      "absolute_net_difference": 0.45714281046146654
+    },
+    {
+      "block_id": "test_u167_g1230",
+      "game": "Tomb Raider",
+      "u": 167,
+      "a": {
+        "v": 2054,
+        "participation": 0,
+        "net": -0.062,
+        "focal_net": -0.031,
+        "decisions": [
+          {
+            "decision": "counteroffer",
+            "difficulty": "easy",
+            "evidence": [
+              "game.name",
+              "game.genres"
+            ],
+            "preference_satisfaction": 0.5562094976251832,
+            "reason": "Fixture: propose the persona's preferred difficulty.",
+            "role": "u",
+            "role_choice": "support"
+          },
+          {
+            "decision": "reject",
+            "difficulty": "normal",
+            "evidence": [
+              "game.name",
+              "game.genres"
+            ],
+            "preference_satisfaction": 0.5783708252137506,
+            "reason": "Fixture: supplied interest or social preference is low.",
+            "role": "v",
+            "role_choice": "support"
+          }
+        ],
+        "student_prediction": {
+          "prediction": 0.07618243992328644,
+          "predicted_participation": 0.6002184152603149,
+          "editor_delta_norm": 0.6182177662849426
+        }
+      },
+      "b": {
+        "v": 4255,
+        "participation": 1,
+        "net": 0.37553485659906244,
+        "focal_net": 0.17520949762518326,
+        "decisions": [
+          {
+            "decision": "accept",
+            "difficulty": "easy",
+            "evidence": [
+              "game.name",
+              "game.genres"
+            ],
+            "preference_satisfaction": 0.5562094976251832,
+            "reason": "Fixture: supplied preferences support this proposal.",
+            "role": "u",
+            "role_choice": "support"
+          },
+          {
+            "decision": "accept",
+            "difficulty": "easy",
+            "evidence": [
+              "game.name",
+              "game.genres"
+            ],
+            "preference_satisfaction": 0.5813253589738792,
+            "reason": "Fixture: supplied preferences support this proposal.",
+            "role": "v",
+            "role_choice": "lead"
+          }
+        ],
+        "student_prediction": {
+          "prediction": 0.02919001132249832,
+          "predicted_participation": 0.5119146108627319,
+          "editor_delta_norm": 0.9178041815757751
+        }
+      },
+      "absolute_net_difference": 0.43753485659906244
+    }
+  ],
+  "example_selection": "Six largest absolute A/B net differences, illustrative only; all test cases remain in main metrics.",
+  "final_response_counts": {
+    "solo": {
+      "accept": 232
+    },
+    "friend_a": {
+      "reject": 139,
+      "accept": 313,
+      "counteroffer": 12
+    },
+    "friend_b": {
+      "counteroffer": 16,
+      "reject": 135,
+      "accept": 313
+    }
+  },
+  "no_new_api_calls": true
+}

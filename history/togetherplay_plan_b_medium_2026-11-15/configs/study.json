@@ -1,0 +1,44 @@
+{
+  "seed": 17,
+  "data": {
+    "blocks": {
+      "train": 64,
+      "validation": 16,
+      "test": 16
+    }
+  },
+  "experiment": {
+    "initial_blocks": 8,
+    "rounds": 3,
+    "blocks_per_round": 8,
+    "strategy": "active_agent",
+    "planner_shortlist": 12,
+    "label_workers": 4
+  },
+  "training": {
+    "width": 48,
+    "depth": 2,
+    "branches": 8,
+    "epochs": 160,
+    "patience": 20,
+    "batch_size": 256,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "behavior_weight": 0.2,
+    "device": "cuda",
+    "smoke": false,
+    "seed": 17
+  },
+  "models": [
+    "ptabm",
+    "tabm",
+    "mlp",
+    "ptabm_no_behavior",
+    "ptabm_no_persona"
+  ],
+  "quality": {
+    "require_multiple_behavior_classes": true,
+    "minimum_exposed_responses": 12
+  },
+  "interpretation": "Small offline study. Fixture results validate software only. Cloud labels require OPENAI_API_KEY and explicit generation."
+}

@@ -1,0 +1,1652 @@
+[
+  {
+    "strategy": "active_agent",
+    "training_blocks": 8,
+    "training_action_rows": 96,
+    "metrics": {
+      "rmse": 0.3603194057941437,
+      "context_top1": 0.5625,
+      "context_regret": 0.05732739716768265,
+      "contexts": 32,
+      "rows": 192,
+      "behavior": {
+        "n": 286,
+        "accuracy": 0.8216783404350281,
+        "nll": 0.6586772203445435,
+        "brier": 0.32863515615463257,
+        "class_counts": {
+          "accept": 235,
+          "counteroffer": 43,
+          "reject": 8
+        }
+      },
+      "behavior_by_action_role": {
+        "independent_u": {
+          "n": 32,
+          "accuracy": 0.96875,
+          "nll": 0.37389883399009705,
+          "brier": 0.14321690797805786,
+          "class_counts": {
+            "accept": 31,
+            "reject": 1
+          }
+        },
+        "independent_v": {
+          "n": 32,
+          "accuracy": 0.90625,
+          "nll": 0.4265561103820801,
+          "brier": 0.19017601013183594,
+          "class_counts": {
+            "accept": 29,
+            "reject": 2,
+            "counteroffer": 1
+          }
+        },
+        "invite_u_u": {
+          "n": 32,
+          "accuracy": 0.78125,
+          "nll": 0.7485398650169373,
+          "brier": 0.3679184317588806,
+          "class_counts": {
+            "accept": 25,
+            "counteroffer": 7
+          }
+        },
+        "invite_u_v": {
+          "n": 32,
+          "accuracy": 0.78125,
+          "nll": 0.7995954751968384,
+          "brier": 0.4058557152748108,
+          "class_counts": {
+            "counteroffer": 7,
+            "accept": 25
+          }
+        },
+        "invite_v_u": {
+          "n": 30,
+          "accuracy": 0.8333333730697632,
+          "nll": 0.5243431925773621,
+          "brier": 0.28626805543899536,
+          "class_counts": {
+            "accept": 25,
+            "counteroffer": 5
+          }
+        },
+        "invite_v_v": {
+          "n": 32,
+          "accuracy": 0.75,
+          "nll": 0.9002026319503784,
+          "brier": 0.4553144872188568,
+          "class_counts": {
+            "counteroffer": 6,
+            "accept": 24,
+            "reject": 2
+          }
+        },
+        "linked_u": {
+          "n": 32,
+          "accuracy": 0.75,
+          "nll": 0.7842912673950195,
+          "brier": 0.41173815727233887,
+          "class_counts": {
+            "counteroffer": 6,
+            "accept": 24,
+            "reject": 2
+          }
+        },
+        "linked_v": {
+          "n": 32,
+          "accuracy": 0.6875,
+          "nll": 0.9575047492980957,
+          "brier": 0.5250533819198608,
+          "class_counts": {
+            "counteroffer": 10,
+            "accept": 22
+          }
+        },
+        "personal_u": {
+          "n": 32,
+          "accuracy": 0.9375,
+          "nll": 0.4047664403915405,
+          "brier": 0.16952726244926453,
+          "class_counts": {
+            "accept": 30,
+            "reject": 1,
+            "counteroffer": 1
+          }
+        }
+      }
+    },
+    "timing": {
+      "device": "cuda:0",
+      "rows": 192,
+      "members": 8,
+      "batch_seconds": 0.21928429999388754,
+      "rows_per_second": 875.5756796330239,
+      "repeats": 1,
+      "warmup_batches": 3,
+      "total_wall_seconds": 0.6882387999212369,
+      "timer": "synchronized wall clock",
+      "behavior_head_trained": true,
+      "behavior_classes": [
+        "accept",
+        "reject",
+        "counteroffer"
+      ],
+      "cpu_smoke_only": false
+    },
+    "checkpoint": "runs\\openai_active_agent\\acquisition\\round_00\\ptabm",
+    "evaluation_scope": "post-hoc fixed test only; never used by acquisition"
+  },
+  {
+    "strategy": "active_agent",
+    "training_blocks": 16,
+    "training_action_rows": 192,
+    "metrics": {
+      "rmse": 0.22968655824661255,
+      "context_top1": 0.59375,
+      "context_regret": 0.04048364982008934,
+      "contexts": 32,
+      "rows": 192,
+      "behavior": {
+        "n": 286,
+        "accuracy": 0.8216783404350281,
+        "nll": 0.6782035827636719,
+        "brier": 0.31033721566200256,
+        "class_counts": {
+          "accept": 235,
+          "counteroffer": 43,
+          "reject": 8
+        }
+      },
+      "behavior_by_action_role": {
+        "independent_u": {
+          "n": 32,
+          "accuracy": 0.96875,
+          "nll": 0.21534910798072815,
+          "brier": 0.07761730998754501,
+          "class_counts": {
+            "accept": 31,
+            "reject": 1
+          }
+        },
+        "independent_v": {
+          "n": 32,
+          "accuracy": 0.90625,
+          "nll": 0.4558567404747009,
+          "brier": 0.180623397231102,
+          "class_counts": {
+            "accept": 29,
+            "reject": 2,
+            "counteroffer": 1
+          }
+        },
+        "invite_u_u": {
+          "n": 32,
+          "accuracy": 0.78125,
+          "nll": 0.8585422039031982,
+          "brier": 0.40122172236442566,
+          "class_counts": {
+            "accept": 25,
+            "counteroffer": 7
+          }
+        },
+        "invite_u_v": {
+          "n": 32,
+          "accuracy": 0.78125,
+          "nll": 0.8250843286514282,
+          "brier": 0.40561217069625854,
+          "class_counts": {
+            "counteroffer": 7,
+            "accept": 25
+          }
+        },
+        "invite_v_u": {
+          "n": 30,
+          "accuracy": 0.8333333730697632,
+          "nll": 0.614392101764679,
+          "brier": 0.29442963004112244,
+          "class_counts": {
+            "accept": 25,
+            "counteroffer": 5
+          }
+        },
+        "invite_v_v": {
+          "n": 32,
+          "accuracy": 0.75,
+          "nll": 0.9343623518943787,
+          "brier": 0.41891375184059143,
+          "class_counts": {
+            "counteroffer": 6,
+            "accept": 24,
+            "reject": 2
+          }
+        },
+        "linked_u": {
+          "n": 32,
+          "accuracy": 0.75,
+          "nll": 0.8897069692611694,
+          "brier": 0.4084930121898651,
+          "class_counts": {
+            "counteroffer": 6,
+            "accept": 24,
+            "reject": 2
+          }
+        },
+        "linked_v": {
+          "n": 32,
+          "accuracy": 0.6875,
+          "nll": 0.9704296588897705,
+          "brier": 0.4685802459716797,
+          "class_counts": {
+            "counteroffer": 10,
+            "accept": 22
+          }
+        },
+        "personal_u": {
+          "n": 32,
+          "accuracy": 0.9375,
+          "nll": 0.3361208736896515,
+          "brier": 0.13654972612857819,
+          "class_counts": {
+            "accept": 30,
+            "reject": 1,
+            "counteroffer": 1
+          }
+        }
+      }
+    },
+    "timing": {
+      "device": "cuda:0",
+      "rows": 192,
+      "members": 8,
+      "batch_seconds": 0.0012604999355971813,
+      "rows_per_second": 152320.51551754904,
+      "repeats": 1,
+      "warmup_batches": 3,
+      "total_wall_seconds": 0.021121600060723722,
+      "timer": "synchronized wall clock",
+      "behavior_head_trained": true,
+      "behavior_classes": [
+        "accept",
+        "reject",
+        "counteroffer"
+      ],
+      "cpu_smoke_only": false
+    },
+    "checkpoint": "runs\\openai_active_agent\\acquisition\\round_01\\ptabm",
+    "evaluation_scope": "post-hoc fixed test only; never used by acquisition"
+  },
+  {
+    "strategy": "active_agent",
+    "training_blocks": 24,
+    "training_action_rows": 288,
+    "metrics": {
+      "rmse": 0.1890796720981598,
+      "context_top1": 0.625,
+      "context_regret": 0.040671151131391525,
+      "contexts": 32,
+      "rows": 192,
+      "behavior": {
+        "n": 286,
+        "accuracy": 0.8216783404350281,
+        "nll": 0.5794915556907654,
+        "brier": 0.2977358400821686,
+        "class_counts": {
+          "accept": 235,
+          "counteroffer": 43,
+          "reject": 8
+        }
+      },
+      "behavior_by_action_role": {
+        "independent_u": {
+          "n": 32,
+          "accuracy": 0.96875,
+          "nll": 0.24678915739059448,
+          "brier": 0.08349756896495819,
+          "class_counts": {
+            "accept": 31,
+            "reject": 1
+          }
+        },
+        "independent_v": {
+          "n": 32,
+          "accuracy": 0.90625,
+          "nll": 0.4373476505279541,
+          "brier": 0.1860135942697525,
+          "class_counts": {
+            "accept": 29,
+            "reject": 2,
+            "counteroffer": 1
+          }
+        },
+        "invite_u_u": {
+          "n": 32,
+          "accuracy": 0.78125,
+          "nll": 0.730931282043457,
+          "brier": 0.37066638469696045,
+          "class_counts": {
+            "accept": 25,
+            "counteroffer": 7
+          }
+        },
+        "invite_u_v": {
+          "n": 32,
+          "accuracy": 0.78125,
+          "nll": 0.7818781137466431,
+          "brier": 0.4058542251586914,
+          "class_counts": {
+            "counteroffer": 7,
+            "accept": 25
+          }
+        },
+        "invite_v_u": {
+          "n": 30,
+          "accuracy": 0.8333333730697632,
+          "nll": 0.5550267696380615,
+          "brier": 0.3099065124988556,
+          "class_counts": {
+            "accept": 25,
+            "counteroffer": 5
+          }
+        },
+        "invite_v_v": {
+          "n": 32,
+          "accuracy": 0.75,
+          "nll": 0.7422300577163696,
+          "brier": 0.38219714164733887,
+          "class_counts": {
+            "counteroffer": 6,
+            "accept": 24,
+            "reject": 2
+          }
+        },
+        "linked_u": {
+          "n": 32,
+          "accuracy": 0.75,
+          "nll": 0.6786848902702332,
+          "brier": 0.36626020073890686,
+          "class_counts": {
+            "counteroffer": 6,
+            "accept": 24,
+            "reject": 2
+          }
+        },
+        "linked_v": {
+          "n": 32,
+          "accuracy": 0.6875,
+          "nll": 0.7333248853683472,
+          "brier": 0.44643089175224304,
+          "class_counts": {
+            "counteroffer": 10,
+            "accept": 22
+          }
+        },
+        "personal_u": {
+          "n": 32,
+          "accuracy": 0.9375,
+          "nll": 0.3076821267604828,
+          "brier": 0.1295565813779831,
+          "class_counts": {
+            "accept": 30,
+            "reject": 1,
+            "counteroffer": 1
+          }
+        }
+      }
+    },
+    "timing": {
+      "device": "cuda:0",
+      "rows": 192,
+      "members": 8,
+      "batch_seconds": 0.0012687999987974763,
+      "rows_per_second": 151324.08589373488,
+      "repeats": 1,
+      "warmup_batches": 3,
+      "total_wall_seconds": 0.020559700089506805,
+      "timer": "synchronized wall clock",
+      "behavior_head_trained": true,
+      "behavior_classes": [
+        "accept",
+        "reject",
+        "counteroffer"
+      ],
+      "cpu_smoke_only": false
+    },
+    "checkpoint": "runs\\openai_active_agent\\acquisition\\round_02\\ptabm",
+    "evaluation_scope": "post-hoc fixed test only; never used by acquisition"
+  },
+  {
+    "strategy": "active_agent",
+    "training_blocks": 32,
+    "training_action_rows": 384,
+    "metrics": {
+      "rmse": 0.19012285768985748,
+      "context_top1": 0.71875,
+      "context_regret": 0.009874999523162842,
+      "contexts": 32,
+      "rows": 192,
+      "behavior": {
+        "n": 286,
+        "accuracy": 0.8216783404350281,
+        "nll": 0.5374517440795898,
+        "brier": 0.2919294834136963,
+        "class_counts": {
+          "accept": 235,
+          "counteroffer": 43,
+          "reject": 8
+        }
+      },
+      "behavior_by_action_role": {
+        "independent_u": {
+          "n": 32,
+          "accuracy": 0.96875,
+          "nll": 0.24935005605220795,
+          "brier": 0.08515049517154694,
+          "class_counts": {
+            "accept": 31,
+            "reject": 1
+          }
+        },
+        "independent_v": {
+          "n": 32,
+          "accuracy": 0.90625,
+          "nll": 0.47587525844573975,
+          "brier": 0.20826861262321472,
+          "class_counts": {
+            "accept": 29,
+            "reject": 2,
+            "counteroffer": 1
+          }
+        },
+        "invite_u_u": {
+          "n": 32,
+          "accuracy": 0.78125,
+          "nll": 0.5789258480072021,
+          "brier": 0.35975271463394165,
+          "class_counts": {
+            "accept": 25,
+            "counteroffer": 7
+          }
+        },
+        "invite_u_v": {
+          "n": 32,
+          "accuracy": 0.78125,
+          "nll": 0.6668975353240967,
+          "brier": 0.3884260058403015,
+          "class_counts": {
+            "counteroffer": 7,
+            "accept": 25
+          }
+        },
+        "invite_v_u": {
+          "n": 30,
+          "accuracy": 0.8333333730697632,
+          "nll": 0.5733752250671387,
+          "brier": 0.3228299617767334,
+          "class_counts": {
+            "accept": 25,
+            "counteroffer": 5
+          }
+        },
+        "invite_v_v": {
+          "n": 32,
+          "accuracy": 0.75,
+          "nll": 0.676100492477417,
+          "brier": 0.3668738603591919,
+          "class_counts": {
+            "counteroffer": 6,
+            "accept": 24,
+            "reject": 2
+          }
+        },
+        "linked_u": {
+          "n": 32,
+          "accuracy": 0.75,
+          "nll": 0.6487206220626831,
+          "brier": 0.3511630892753601,
+          "class_counts": {
+            "counteroffer": 6,
+            "accept": 24,
+            "reject": 2
+          }
+        },
+        "linked_v": {
+          "n": 32,
+          "accuracy": 0.6875,
+          "nll": 0.6737653017044067,
+          "brier": 0.42337262630462646,
+          "class_counts": {
+            "counteroffer": 10,
+            "accept": 22
+          }
+        },
+        "personal_u": {
+          "n": 32,
+          "accuracy": 0.9375,
+          "nll": 0.2963005304336548,
+          "brier": 0.12345932424068451,
+          "class_counts": {
+            "accept": 30,
+            "reject": 1,
+            "counteroffer": 1
+          }
+        }
+      },
+      "allocation": {
+        "greedy": {
+          "actual_total": 13.746676480011768,
+          "oracle_total": 14.330113062098219,
+          "regret": 0.5834365820864502
+        },
+        "milp": {
+          "actual_total": 13.746676480011768,
+          "oracle_total": 14.330113062098219,
+          "regret": 0.5834365820864502
+        }
+      }
+    },
+    "checkpoint": "runs\\openai_active_agent\\models\\ptabm",
+    "evaluation_scope": "post-hoc final fixed test"
+  },
+  {
+    "strategy": "active_score",
+    "training_blocks": 8,
+    "training_action_rows": 96,
+    "metrics": {
+      "rmse": 0.3603194057941437,
+      "context_top1": 0.5625,
+      "context_regret": 0.05732739716768265,
+      "contexts": 32,
+      "rows": 192,
+      "behavior": {
+        "n": 286,
+        "accuracy": 0.8216783404350281,
+        "nll": 0.6586772203445435,
+        "brier": 0.32863515615463257,
+        "class_counts": {
+          "accept": 235,
+          "counteroffer": 43,
+          "reject": 8
+        }
+      },
+      "behavior_by_action_role": {
+        "independent_u": {
+          "n": 32,
+          "accuracy": 0.96875,
+          "nll": 0.37389883399009705,
+          "brier": 0.14321690797805786,
+          "class_counts": {
+            "accept": 31,
+            "reject": 1
+          }
+        },
+        "independent_v": {
+          "n": 32,
+          "accuracy": 0.90625,
+          "nll": 0.4265561103820801,
+          "brier": 0.19017601013183594,
+          "class_counts": {
+            "accept": 29,
+            "reject": 2,
+            "counteroffer": 1
+          }
+        },
+        "invite_u_u": {
+          "n": 32,
+          "accuracy": 0.78125,
+          "nll": 0.7485398650169373,
+          "brier": 0.3679184317588806,
+          "class_counts": {
+            "accept": 25,
+            "counteroffer": 7
+          }
+        },
+        "invite_u_v": {
+          "n": 32,
+          "accuracy": 0.78125,
+          "nll": 0.7995954751968384,
+          "brier": 0.4058557152748108,
+          "class_counts": {
+            "counteroffer": 7,
+            "accept": 25
+          }
+        },
+        "invite_v_u": {
+          "n": 30,
+          "accuracy": 0.8333333730697632,
+          "nll": 0.5243431925773621,
+          "brier": 0.28626805543899536,
+          "class_counts": {
+            "accept": 25,
+            "counteroffer": 5
+          }
+        },
+        "invite_v_v": {
+          "n": 32,
+          "accuracy": 0.75,
+          "nll": 0.9002026319503784,
+          "brier": 0.4553144872188568,
+          "class_counts": {
+            "counteroffer": 6,
+            "accept": 24,
+            "reject": 2
+          }
+        },
+        "linked_u": {
+          "n": 32,
+          "accuracy": 0.75,
+          "nll": 0.7842912673950195,
+          "brier": 0.41173815727233887,
+          "class_counts": {
+            "counteroffer": 6,
+            "accept": 24,
+            "reject": 2
+          }
+        },
+        "linked_v": {
+          "n": 32,
+          "accuracy": 0.6875,
+          "nll": 0.9575047492980957,
+          "brier": 0.5250533819198608,
+          "class_counts": {
+            "counteroffer": 10,
+            "accept": 22
+          }
+        },
+        "personal_u": {
+          "n": 32,
+          "accuracy": 0.9375,
+          "nll": 0.4047664403915405,
+          "brier": 0.16952726244926453,
+          "class_counts": {
+            "accept": 30,
+            "reject": 1,
+            "counteroffer": 1
+          }
+        }
+      }
+    },
+    "timing": {
+      "device": "cuda:0",
+      "rows": 192,
+      "members": 8,
+      "batch_seconds": 0.0012368999887257814,
+      "rows_per_second": 155226.77803384318,
+      "repeats": 1,
+      "warmup_batches": 3,
+      "total_wall_seconds": 0.020891100051812828,
+      "timer": "synchronized wall clock",
+      "behavior_head_trained": true,
+      "behavior_classes": [
+        "accept",
+        "reject",
+        "counteroffer"
+      ],
+      "cpu_smoke_only": false
+    },
+    "checkpoint": "runs\\openai_active_score\\acquisition\\round_00\\ptabm",
+    "evaluation_scope": "post-hoc fixed test only; never used by acquisition"
+  },
+  {
+    "strategy": "active_score",
+    "training_blocks": 16,
+    "training_action_rows": 192,
+    "metrics": {
+      "rmse": 0.2580970823764801,
+      "context_top1": 0.0625,
+      "context_regret": 0.11318838596343994,
+      "contexts": 32,
+      "rows": 192,
+      "behavior": {
+        "n": 286,
+        "accuracy": 0.8216783404350281,
+        "nll": 0.6503420472145081,
+        "brier": 0.34483763575553894,
+        "class_counts": {
+          "accept": 235,
+          "counteroffer": 43,
+          "reject": 8
+        }
+      },
+      "behavior_by_action_role": {
+        "independent_u": {
+          "n": 32,
+          "accuracy": 0.96875,
+          "nll": 0.5198754072189331,
+          "brier": 0.24972040951251984,
+          "class_counts": {
+            "accept": 31,
+            "reject": 1
+          }
+        },
+        "independent_v": {
+          "n": 32,
+          "accuracy": 0.90625,
+          "nll": 0.6106026768684387,
+          "brier": 0.31179893016815186,
+          "class_counts": {
+            "accept": 29,
+            "reject": 2,
+            "counteroffer": 1
+          }
+        },
+        "invite_u_u": {
+          "n": 32,
+          "accuracy": 0.78125,
+          "nll": 0.6699877977371216,
+          "brier": 0.3697558641433716,
+          "class_counts": {
+            "accept": 25,
+            "counteroffer": 7
+          }
+        },
+        "invite_u_v": {
+          "n": 32,
+          "accuracy": 0.78125,
+          "nll": 0.6940393447875977,
+          "brier": 0.3720938265323639,
+          "class_counts": {
+            "counteroffer": 7,
+            "accept": 25
+          }
+        },
+        "invite_v_u": {
+          "n": 30,
+          "accuracy": 0.8333333730697632,
+          "nll": 0.6357136368751526,
+          "brier": 0.3409207761287689,
+          "class_counts": {
+            "accept": 25,
+            "counteroffer": 5
+          }
+        },
+        "invite_v_v": {
+          "n": 32,
+          "accuracy": 0.75,
+          "nll": 0.6967762112617493,
+          "brier": 0.37794730067253113,
+          "class_counts": {
+            "counteroffer": 6,
+            "accept": 24,
+            "reject": 2
+          }
+        },
+        "linked_u": {
+          "n": 32,
+          "accuracy": 0.75,
+          "nll": 0.6847635507583618,
+          "brier": 0.3737295866012573,
+          "class_counts": {
+            "counteroffer": 6,
+            "accept": 24,
+            "reject": 2
+          }
+        },
+        "linked_v": {
+          "n": 32,
+          "accuracy": 0.6875,
+          "nll": 0.7956346273422241,
+          "brier": 0.4396602213382721,
+          "class_counts": {
+            "counteroffer": 10,
+            "accept": 22
+          }
+        },
+        "personal_u": {
+          "n": 32,
+          "accuracy": 0.9375,
+          "nll": 0.5447713136672974,
+          "brier": 0.2676670253276825,
+          "class_counts": {
+            "accept": 30,
+            "reject": 1,
+            "counteroffer": 1
+          }
+        }
+      }
+    },
+    "timing": {
+      "device": "cuda:0",
+      "rows": 192,
+      "members": 8,
+      "batch_seconds": 0.0011910999892279506,
+      "rows_per_second": 161195.5349982422,
+      "repeats": 1,
+      "warmup_batches": 3,
+      "total_wall_seconds": 0.02123170008417219,
+      "timer": "synchronized wall clock",
+      "behavior_head_trained": true,
+      "behavior_classes": [
+        "accept",
+        "reject",
+        "counteroffer"
+      ],
+      "cpu_smoke_only": false
+    },
+    "checkpoint": "runs\\openai_active_score\\acquisition\\round_01\\ptabm",
+    "evaluation_scope": "post-hoc fixed test only; never used by acquisition"
+  },
+  {
+    "strategy": "active_score",
+    "training_blocks": 24,
+    "training_action_rows": 288,
+    "metrics": {
+      "rmse": 0.18984796106815338,
+      "context_top1": 0.625,
+      "context_regret": 0.05256278067827225,
+      "contexts": 32,
+      "rows": 192,
+      "behavior": {
+        "n": 286,
+        "accuracy": 0.8181818127632141,
+        "nll": 0.5755864977836609,
+        "brier": 0.3001601994037628,
+        "class_counts": {
+          "accept": 235,
+          "counteroffer": 43,
+          "reject": 8
+        }
+      },
+      "behavior_by_action_role": {
+        "independent_u": {
+          "n": 32,
+          "accuracy": 0.96875,
+          "nll": 0.22402939200401306,
+          "brier": 0.07641638070344925,
+          "class_counts": {
+            "accept": 31,
+            "reject": 1
+          }
+        },
+        "independent_v": {
+          "n": 32,
+          "accuracy": 0.90625,
+          "nll": 0.4708528518676758,
+          "brier": 0.20018067955970764,
+          "class_counts": {
+            "accept": 29,
+            "reject": 2,
+            "counteroffer": 1
+          }
+        },
+        "invite_u_u": {
+          "n": 32,
+          "accuracy": 0.75,
+          "nll": 0.5598156452178955,
+          "brier": 0.3424687385559082,
+          "class_counts": {
+            "accept": 25,
+            "counteroffer": 7
+          }
+        },
+        "invite_u_v": {
+          "n": 32,
+          "accuracy": 0.78125,
+          "nll": 0.8285253047943115,
+          "brier": 0.42182374000549316,
+          "class_counts": {
+            "counteroffer": 7,
+            "accept": 25
+          }
+        },
+        "invite_v_u": {
+          "n": 30,
+          "accuracy": 0.8000000715255737,
+          "nll": 0.5937272310256958,
+          "brier": 0.32783713936805725,
+          "class_counts": {
+            "accept": 25,
+            "counteroffer": 5
+          }
+        },
+        "invite_v_v": {
+          "n": 32,
+          "accuracy": 0.75,
+          "nll": 0.7321337461471558,
+          "brier": 0.3921184241771698,
+          "class_counts": {
+            "counteroffer": 6,
+            "accept": 24,
+            "reject": 2
+          }
+        },
+        "linked_u": {
+          "n": 32,
+          "accuracy": 0.78125,
+          "nll": 0.6225957870483398,
+          "brier": 0.3346589505672455,
+          "class_counts": {
+            "counteroffer": 6,
+            "accept": 24,
+            "reject": 2
+          }
+        },
+        "linked_v": {
+          "n": 32,
+          "accuracy": 0.6875,
+          "nll": 0.8718664646148682,
+          "brier": 0.48949000239372253,
+          "class_counts": {
+            "counteroffer": 10,
+            "accept": 22
+          }
+        },
+        "personal_u": {
+          "n": 32,
+          "accuracy": 0.9375,
+          "nll": 0.27786576747894287,
+          "brier": 0.11817754060029984,
+          "class_counts": {
+            "accept": 30,
+            "reject": 1,
+            "counteroffer": 1
+          }
+        }
+      }
+    },
+    "timing": {
+      "device": "cuda:0",
+      "rows": 192,
+      "members": 8,
+      "batch_seconds": 0.0012311000609770417,
+      "rows_per_second": 155958.07853962938,
+      "repeats": 1,
+      "warmup_batches": 3,
+      "total_wall_seconds": 0.020583500037901103,
+      "timer": "synchronized wall clock",
+      "behavior_head_trained": true,
+      "behavior_classes": [
+        "accept",
+        "reject",
+        "counteroffer"
+      ],
+      "cpu_smoke_only": false
+    },
+    "checkpoint": "runs\\openai_active_score\\acquisition\\round_02\\ptabm",
+    "evaluation_scope": "post-hoc fixed test only; never used by acquisition"
+  },
+  {
+    "strategy": "active_score",
+    "training_blocks": 32,
+    "training_action_rows": 384,
+    "metrics": {
+      "rmse": 0.20169171690940857,
+      "context_top1": 0.625,
+      "context_regret": 0.013249998912215233,
+      "contexts": 32,
+      "rows": 192,
+      "behavior": {
+        "n": 286,
+        "accuracy": 0.8181818127632141,
+        "nll": 0.6630744338035583,
+        "brier": 0.30706340074539185,
+        "class_counts": {
+          "accept": 235,
+          "counteroffer": 43,
+          "reject": 8
+        }
+      },
+      "behavior_by_action_role": {
+        "independent_u": {
+          "n": 32,
+          "accuracy": 0.96875,
+          "nll": 0.18959033489227295,
+          "brier": 0.06277605891227722,
+          "class_counts": {
+            "accept": 31,
+            "reject": 1
+          }
+        },
+        "independent_v": {
+          "n": 32,
+          "accuracy": 0.90625,
+          "nll": 0.4732584059238434,
+          "brier": 0.19110456109046936,
+          "class_counts": {
+            "accept": 29,
+            "reject": 2,
+            "counteroffer": 1
+          }
+        },
+        "invite_u_u": {
+          "n": 32,
+          "accuracy": 0.75,
+          "nll": 0.670889139175415,
+          "brier": 0.3548368811607361,
+          "class_counts": {
+            "accept": 25,
+            "counteroffer": 7
+          }
+        },
+        "invite_u_v": {
+          "n": 32,
+          "accuracy": 0.78125,
+          "nll": 0.9848544597625732,
+          "brier": 0.4097183644771576,
+          "class_counts": {
+            "counteroffer": 7,
+            "accept": 25
+          }
+        },
+        "invite_v_u": {
+          "n": 30,
+          "accuracy": 0.8000000715255737,
+          "nll": 0.7075625658035278,
+          "brier": 0.34722578525543213,
+          "class_counts": {
+            "accept": 25,
+            "counteroffer": 5
+          }
+        },
+        "invite_v_v": {
+          "n": 32,
+          "accuracy": 0.75,
+          "nll": 0.8558081388473511,
+          "brier": 0.40509554743766785,
+          "class_counts": {
+            "counteroffer": 6,
+            "accept": 24,
+            "reject": 2
+          }
+        },
+        "linked_u": {
+          "n": 32,
+          "accuracy": 0.78125,
+          "nll": 0.7335058450698853,
+          "brier": 0.35967254638671875,
+          "class_counts": {
+            "counteroffer": 6,
+            "accept": 24,
+            "reject": 2
+          }
+        },
+        "linked_v": {
+          "n": 32,
+          "accuracy": 0.6875,
+          "nll": 1.0795907974243164,
+          "brier": 0.5195527672767639,
+          "class_counts": {
+            "counteroffer": 10,
+            "accept": 22
+          }
+        },
+        "personal_u": {
+          "n": 32,
+          "accuracy": 0.9375,
+          "nll": 0.27538996934890747,
+          "brier": 0.11609843373298645,
+          "class_counts": {
+            "accept": 30,
+            "reject": 1,
+            "counteroffer": 1
+          }
+        }
+      },
+      "allocation": {
+        "greedy": {
+          "actual_total": 13.79182464080181,
+          "oracle_total": 14.330113062098219,
+          "regret": 0.5382884212964085
+        },
+        "milp": {
+          "actual_total": 13.79182464080181,
+          "oracle_total": 14.330113062098219,
+          "regret": 0.5382884212964085
+        }
+      }
+    },
+    "checkpoint": "runs\\openai_active_score\\models\\ptabm",
+    "evaluation_scope": "post-hoc final fixed test"
+  },
+  {
+    "strategy": "random",
+    "training_blocks": 8,
+    "training_action_rows": 96,
+    "metrics": {
+      "rmse": 0.3603194057941437,
+      "context_top1": 0.5625,
+      "context_regret": 0.05732739716768265,
+      "contexts": 32,
+      "rows": 192,
+      "behavior": {
+        "n": 286,
+        "accuracy": 0.8216783404350281,
+        "nll": 0.6586772203445435,
+        "brier": 0.32863515615463257,
+        "class_counts": {
+          "accept": 235,
+          "counteroffer": 43,
+          "reject": 8
+        }
+      },
+      "behavior_by_action_role": {
+        "independent_u": {
+          "n": 32,
+          "accuracy": 0.96875,
+          "nll": 0.37389883399009705,
+          "brier": 0.14321690797805786,
+          "class_counts": {
+            "accept": 31,
+            "reject": 1
+          }
+        },
+        "independent_v": {
+          "n": 32,
+          "accuracy": 0.90625,
+          "nll": 0.4265561103820801,
+          "brier": 0.19017601013183594,
+          "class_counts": {
+            "accept": 29,
+            "reject": 2,
+            "counteroffer": 1
+          }
+        },
+        "invite_u_u": {
+          "n": 32,
+          "accuracy": 0.78125,
+          "nll": 0.7485398650169373,
+          "brier": 0.3679184317588806,
+          "class_counts": {
+            "accept": 25,
+            "counteroffer": 7
+          }
+        },
+        "invite_u_v": {
+          "n": 32,
+          "accuracy": 0.78125,
+          "nll": 0.7995954751968384,
+          "brier": 0.4058557152748108,
+          "class_counts": {
+            "counteroffer": 7,
+            "accept": 25
+          }
+        },
+        "invite_v_u": {
+          "n": 30,
+          "accuracy": 0.8333333730697632,
+          "nll": 0.5243431925773621,
+          "brier": 0.28626805543899536,
+          "class_counts": {
+            "accept": 25,
+            "counteroffer": 5
+          }
+        },
+        "invite_v_v": {
+          "n": 32,
+          "accuracy": 0.75,
+          "nll": 0.9002026319503784,
+          "brier": 0.4553144872188568,
+          "class_counts": {
+            "counteroffer": 6,
+            "accept": 24,
+            "reject": 2
+          }
+        },
+        "linked_u": {
+          "n": 32,
+          "accuracy": 0.75,
+          "nll": 0.7842912673950195,
+          "brier": 0.41173815727233887,
+          "class_counts": {
+            "counteroffer": 6,
+            "accept": 24,
+            "reject": 2
+          }
+        },
+        "linked_v": {
+          "n": 32,
+          "accuracy": 0.6875,
+          "nll": 0.9575047492980957,
+          "brier": 0.5250533819198608,
+          "class_counts": {
+            "counteroffer": 10,
+            "accept": 22
+          }
+        },
+        "personal_u": {
+          "n": 32,
+          "accuracy": 0.9375,
+          "nll": 0.4047664403915405,
+          "brier": 0.16952726244926453,
+          "class_counts": {
+            "accept": 30,
+            "reject": 1,
+            "counteroffer": 1
+          }
+        }
+      }
+    },
+    "timing": {
+      "device": "cuda:0",
+      "rows": 192,
+      "members": 8,
+      "batch_seconds": 0.0013050999259576201,
+      "rows_per_second": 147115.171935298,
+      "repeats": 1,
+      "warmup_batches": 3,
+      "total_wall_seconds": 0.021112299989908934,
+      "timer": "synchronized wall clock",
+      "behavior_head_trained": true,
+      "behavior_classes": [
+        "accept",
+        "reject",
+        "counteroffer"
+      ],
+      "cpu_smoke_only": false
+    },
+    "checkpoint": "runs\\openai_random\\acquisition\\round_00\\ptabm",
+    "evaluation_scope": "post-hoc fixed test only; never used by acquisition"
+  },
+  {
+    "strategy": "random",
+    "training_blocks": 16,
+    "training_action_rows": 192,
+    "metrics": {
+      "rmse": 0.3048446774482727,
+      "context_top1": 0.53125,
+      "context_regret": 0.06570515036582947,
+      "contexts": 32,
+      "rows": 192,
+      "behavior": {
+        "n": 286,
+        "accuracy": 0.8216783404350281,
+        "nll": 0.5849290490150452,
+        "brier": 0.307351291179657,
+        "class_counts": {
+          "accept": 235,
+          "counteroffer": 43,
+          "reject": 8
+        }
+      },
+      "behavior_by_action_role": {
+        "independent_u": {
+          "n": 32,
+          "accuracy": 0.96875,
+          "nll": 0.28235089778900146,
+          "brier": 0.10190169513225555,
+          "class_counts": {
+            "accept": 31,
+            "reject": 1
+          }
+        },
+        "independent_v": {
+          "n": 32,
+          "accuracy": 0.90625,
+          "nll": 0.4854784607887268,
+          "brier": 0.21735644340515137,
+          "class_counts": {
+            "accept": 29,
+            "reject": 2,
+            "counteroffer": 1
+          }
+        },
+        "invite_u_u": {
+          "n": 32,
+          "accuracy": 0.78125,
+          "nll": 0.5065222382545471,
+          "brier": 0.3188452422618866,
+          "class_counts": {
+            "accept": 25,
+            "counteroffer": 7
+          }
+        },
+        "invite_u_v": {
+          "n": 32,
+          "accuracy": 0.78125,
+          "nll": 0.7244092226028442,
+          "brier": 0.39492523670196533,
+          "class_counts": {
+            "counteroffer": 7,
+            "accept": 25
+          }
+        },
+        "invite_v_u": {
+          "n": 30,
+          "accuracy": 0.8333333730697632,
+          "nll": 0.5130971074104309,
+          "brier": 0.2910749614238739,
+          "class_counts": {
+            "accept": 25,
+            "counteroffer": 5
+          }
+        },
+        "invite_v_v": {
+          "n": 32,
+          "accuracy": 0.75,
+          "nll": 0.830467164516449,
+          "brier": 0.4198511242866516,
+          "class_counts": {
+            "counteroffer": 6,
+            "accept": 24,
+            "reject": 2
+          }
+        },
+        "linked_u": {
+          "n": 32,
+          "accuracy": 0.75,
+          "nll": 0.720288872718811,
+          "brier": 0.3871222138404846,
+          "class_counts": {
+            "counteroffer": 6,
+            "accept": 24,
+            "reject": 2
+          }
+        },
+        "linked_v": {
+          "n": 32,
+          "accuracy": 0.6875,
+          "nll": 0.8813701272010803,
+          "brier": 0.5036165714263916,
+          "class_counts": {
+            "counteroffer": 10,
+            "accept": 22
+          }
+        },
+        "personal_u": {
+          "n": 32,
+          "accuracy": 0.9375,
+          "nll": 0.3158878982067108,
+          "brier": 0.13045109808444977,
+          "class_counts": {
+            "accept": 30,
+            "reject": 1,
+            "counteroffer": 1
+          }
+        }
+      }
+    },
+    "timing": {
+      "device": "cuda:0",
+      "rows": 192,
+      "members": 8,
+      "batch_seconds": 0.0012256000190973282,
+      "rows_per_second": 156657.96100542715,
+      "repeats": 1,
+      "warmup_batches": 3,
+      "total_wall_seconds": 0.020625700009986758,
+      "timer": "synchronized wall clock",
+      "behavior_head_trained": true,
+      "behavior_classes": [
+        "accept",
+        "reject",
+        "counteroffer"
+      ],
+      "cpu_smoke_only": false
+    },
+    "checkpoint": "runs\\openai_random\\acquisition\\round_01\\ptabm",
+    "evaluation_scope": "post-hoc fixed test only; never used by acquisition"
+  },
+  {
+    "strategy": "random",
+    "training_blocks": 24,
+    "training_action_rows": 288,
+    "metrics": {
+      "rmse": 0.20302975177764893,
+      "context_top1": 0.59375,
+      "context_regret": 0.039346493780612946,
+      "contexts": 32,
+      "rows": 192,
+      "behavior": {
+        "n": 286,
+        "accuracy": 0.8216783404350281,
+        "nll": 0.5604711771011353,
+        "brier": 0.2942151725292206,
+        "class_counts": {
+          "accept": 235,
+          "counteroffer": 43,
+          "reject": 8
+        }
+      },
+      "behavior_by_action_role": {
+        "independent_u": {
+          "n": 32,
+          "accuracy": 0.96875,
+          "nll": 0.25306951999664307,
+          "brier": 0.08217368274927139,
+          "class_counts": {
+            "accept": 31,
+            "reject": 1
+          }
+        },
+        "independent_v": {
+          "n": 32,
+          "accuracy": 0.90625,
+          "nll": 0.5123151540756226,
+          "brier": 0.21012672781944275,
+          "class_counts": {
+            "accept": 29,
+            "reject": 2,
+            "counteroffer": 1
+          }
+        },
+        "invite_u_u": {
+          "n": 32,
+          "accuracy": 0.78125,
+          "nll": 0.43956172466278076,
+          "brier": 0.2871305048465729,
+          "class_counts": {
+            "accept": 25,
+            "counteroffer": 7
+          }
+        },
+        "invite_u_v": {
+          "n": 32,
+          "accuracy": 0.78125,
+          "nll": 0.7019295692443848,
+          "brier": 0.39871183037757874,
+          "class_counts": {
+            "counteroffer": 7,
+            "accept": 25
+          }
+        },
+        "invite_v_u": {
+          "n": 30,
+          "accuracy": 0.8333333730697632,
+          "nll": 0.5596932768821716,
+          "brier": 0.31641408801078796,
+          "class_counts": {
+            "accept": 25,
+            "counteroffer": 5
+          }
+        },
+        "invite_v_v": {
+          "n": 32,
+          "accuracy": 0.75,
+          "nll": 0.8125644326210022,
+          "brier": 0.40945595502853394,
+          "class_counts": {
+            "counteroffer": 6,
+            "accept": 24,
+            "reject": 2
+          }
+        },
+        "linked_u": {
+          "n": 32,
+          "accuracy": 0.75,
+          "nll": 0.7076395750045776,
+          "brier": 0.36256155371665955,
+          "class_counts": {
+            "counteroffer": 6,
+            "accept": 24,
+            "reject": 2
+          }
+        },
+        "linked_v": {
+          "n": 32,
+          "accuracy": 0.6875,
+          "nll": 0.7813032865524292,
+          "brier": 0.4777800440788269,
+          "class_counts": {
+            "counteroffer": 10,
+            "accept": 22
+          }
+        },
+        "personal_u": {
+          "n": 32,
+          "accuracy": 0.9375,
+          "nll": 0.276115357875824,
+          "brier": 0.10496963560581207,
+          "class_counts": {
+            "accept": 30,
+            "reject": 1,
+            "counteroffer": 1
+          }
+        }
+      }
+    },
+    "timing": {
+      "device": "cuda:0",
+      "rows": 192,
+      "members": 8,
+      "batch_seconds": 0.001131500001065433,
+      "rows_per_second": 169686.25702095506,
+      "repeats": 1,
+      "warmup_batches": 3,
+      "total_wall_seconds": 0.020409099990502,
+      "timer": "synchronized wall clock",
+      "behavior_head_trained": true,
+      "behavior_classes": [
+        "accept",
+        "reject",
+        "counteroffer"
+      ],
+      "cpu_smoke_only": false
+    },
+    "checkpoint": "runs\\openai_random\\acquisition\\round_02\\ptabm",
+    "evaluation_scope": "post-hoc fixed test only; never used by acquisition"
+  },
+  {
+    "strategy": "random",
+    "training_blocks": 32,
+    "training_action_rows": 384,
+    "metrics": {
+      "rmse": 0.1708269864320755,
+      "context_top1": 0.59375,
+      "context_regret": 0.03850274533033371,
+      "contexts": 32,
+      "rows": 192,
+      "behavior": {
+        "n": 286,
+        "accuracy": 0.8216783404350281,
+        "nll": 0.5470923185348511,
+        "brier": 0.28754109144210815,
+        "class_counts": {
+          "accept": 235,
+          "counteroffer": 43,
+          "reject": 8
+        }
+      },
+      "behavior_by_action_role": {
+        "independent_u": {
+          "n": 32,
+          "accuracy": 0.96875,
+          "nll": 0.258642315864563,
+          "brier": 0.08734296262264252,
+          "class_counts": {
+            "accept": 31,
+            "reject": 1
+          }
+        },
+        "independent_v": {
+          "n": 32,
+          "accuracy": 0.90625,
+          "nll": 0.5239176750183105,
+          "brier": 0.21953874826431274,
+          "class_counts": {
+            "accept": 29,
+            "reject": 2,
+            "counteroffer": 1
+          }
+        },
+        "invite_u_u": {
+          "n": 32,
+          "accuracy": 0.78125,
+          "nll": 0.4894756078720093,
+          "brier": 0.31108391284942627,
+          "class_counts": {
+            "accept": 25,
+            "counteroffer": 7
+          }
+        },
+        "invite_u_v": {
+          "n": 32,
+          "accuracy": 0.78125,
+          "nll": 0.6023488640785217,
+          "brier": 0.36981064081192017,
+          "class_counts": {
+            "counteroffer": 7,
+            "accept": 25
+          }
+        },
+        "invite_v_u": {
+          "n": 30,
+          "accuracy": 0.8333333730697632,
+          "nll": 0.5766724944114685,
+          "brier": 0.31550484895706177,
+          "class_counts": {
+            "accept": 25,
+            "counteroffer": 5
+          }
+        },
+        "invite_v_v": {
+          "n": 32,
+          "accuracy": 0.75,
+          "nll": 0.8045415878295898,
+          "brier": 0.4011863172054291,
+          "class_counts": {
+            "counteroffer": 6,
+            "accept": 24,
+            "reject": 2
+          }
+        },
+        "linked_u": {
+          "n": 32,
+          "accuracy": 0.75,
+          "nll": 0.6309002637863159,
+          "brier": 0.3030514121055603,
+          "class_counts": {
+            "counteroffer": 6,
+            "accept": 24,
+            "reject": 2
+          }
+        },
+        "linked_v": {
+          "n": 32,
+          "accuracy": 0.6875,
+          "nll": 0.768486499786377,
+          "brier": 0.48099589347839355,
+          "class_counts": {
+            "counteroffer": 10,
+            "accept": 22
+          }
+        },
+        "personal_u": {
+          "n": 32,
+          "accuracy": 0.9375,
+          "nll": 0.2706940174102783,
+          "brier": 0.10110277682542801,
+          "class_counts": {
+            "accept": 30,
+            "reject": 1,
+            "counteroffer": 1
+          }
+        }
+      },
+      "allocation": {
+        "greedy": {
+          "actual_total": 13.834692253556906,
+          "oracle_total": 14.330113062098219,
+          "regret": 0.49542080854131276
+        },
+        "milp": {
+          "actual_total": 13.834692253556906,
+          "oracle_total": 14.330113062098219,
+          "regret": 0.49542080854131276
+        }
+      }
+    },
+    "checkpoint": "runs\\openai_random\\models\\ptabm",
+    "evaluation_scope": "post-hoc final fixed test"
+  }
+]

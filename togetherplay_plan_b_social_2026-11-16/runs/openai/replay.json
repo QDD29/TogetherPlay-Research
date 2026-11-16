@@ -1,0 +1,29 @@
+{
+  "rows": 1080,
+  "new_calls": 0,
+  "session_usage": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "total_tokens": 0,
+    "seconds": 0.0,
+    "action_cache_hits": 1080,
+    "call_cache_hits": 0,
+    "request_cache_hits": 0
+  },
+  "budget": {
+    "calls": 2349,
+    "charged_tokens": 5261810,
+    "reserved_tokens": 86593536,
+    "uncertain_or_failed_calls": 7
+  },
+  "participation": {
+    "1": 907,
+    "0": 173
+  },
+  "first_decisions": {
+    "accept": 1394,
+    "reject": 101,
+    "counteroffer": 305
+  }
+}

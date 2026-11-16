@@ -1,0 +1,17 @@
+{
+  "config": {
+    "seed": 17,
+    "kind": "friend_editor",
+    "width": 48,
+    "branches": 8,
+    "editor_rank": 8,
+    "epochs": 500,
+    "patience": 60,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "paired": true
+  },
+  "train": "71aea5740ad491f5f67b2e8612698e553434c453ab4d3c39f218cf7a2fee169a",
+  "validation": "6e515f4ae86b3a71490d6c5b08e56a81a0b6818d80d0b18c79900d0769a2b3df",
+  "source": "0a80b1cc32817caaabc21b12361c389dc44dd597a455d7030b44236f60cd3f83"
+}

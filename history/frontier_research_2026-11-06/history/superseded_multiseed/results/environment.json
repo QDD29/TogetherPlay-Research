@@ -1,0 +1,16 @@
+{
+  "python": "3.12.14 (main, Sep 29 2026, 15:00:58) [MSC v.1944 64 bit (AMD64)]",
+  "torch": "2.13.0+cu132",
+  "cuda": "13.2",
+  "gpu": "NVIDIA GeForce RTX 5070 Ti",
+  "device": "cuda:0",
+  "numpy": "2.5.4",
+  "threads": 4,
+  "deterministic": true,
+  "precision": "ieee",
+  "protocol_sha256": "5acc5b171dafc0ffdf963d38cdf2f8606dcf13d7fa00f1dc7226707f75d96c38",
+  "code_sha256": {
+    "benchmark.py": "c1430474279d3817a85ab6e5f9eb3345fa3347f4933506db8b1fc49ab65b5d30",
+    "challengers.py": "4184826f4bbe02a46b6b7cc7c4a892c0cf5e99a4a961262a42088c27b8026e62"
+  }
+}

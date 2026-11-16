@@ -1,0 +1,78 @@
+{
+  "seed": 17,
+  "bootstrap": {
+    "replicates": 2000,
+    "seed": 17,
+    "unit": "paired market",
+    "interpretation": "Descriptive conditional interval at fixed world and optimization seed17, with overlapping users; no population or cross-seed confidence claim"
+  },
+  "comparisons": [
+    {
+      "treatment": "semantic32",
+      "control": "random32",
+      "regime": "B",
+      "delta_net_per_user": 8.80320749034299e-05,
+      "delta_joint_assignment_fraction": 0.0016019223067681217,
+      "descriptive_paired_market_interval95": [
+        -0.0006898734213716794,
+        0.0008827734760911899
+      ]
+    },
+    {
+      "treatment": "semantic32",
+      "control": "random32",
+      "regime": "A",
+      "delta_net_per_user": -0.00019587644420813134,
+      "delta_joint_assignment_fraction": -0.005544554455445544,
+      "descriptive_paired_market_interval95": [
+        -0.000973309750353935,
+        0.0005592728556346986
+      ]
+    },
+    {
+      "treatment": "semantic32",
+      "control": "base",
+      "regime": "B",
+      "delta_net_per_user": -0.0017018173902276315,
+      "delta_joint_assignment_fraction": 0.0,
+      "descriptive_paired_market_interval95": [
+        -0.0024423836977769085,
+        -0.0009626460055898626
+      ]
+    },
+    {
+      "treatment": "semantic32",
+      "control": "base",
+      "regime": "A",
+      "delta_net_per_user": -0.0016116895061620237,
+      "delta_joint_assignment_fraction": -0.010297029702970298,
+      "descriptive_paired_market_interval95": [
+        -0.0025498375604211033,
+        -0.0007194778607378169
+      ]
+    },
+    {
+      "treatment": "random32",
+      "control": "base",
+      "regime": "B",
+      "delta_net_per_user": -0.0017898494651310615,
+      "delta_joint_assignment_fraction": -0.0016019223067681217,
+      "descriptive_paired_market_interval95": [
+        -0.002517005293066178,
+        -0.0011087659276154914
+      ]
+    },
+    {
+      "treatment": "random32",
+      "control": "base",
+      "regime": "A",
+      "delta_net_per_user": -0.0014158130619538922,
+      "delta_joint_assignment_fraction": -0.004752475247524752,
+      "descriptive_paired_market_interval95": [
+        -0.0022291620351879864,
+        -0.0006054801016599862
+      ]
+    }
+  ],
+  "limitation": "Fixed-world proxy joint activity outcomes; market resampling is not a population or cross-seed confidence interval."
+}

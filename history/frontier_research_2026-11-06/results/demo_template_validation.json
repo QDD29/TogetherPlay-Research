@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "allocation_cases": 2016,
+  "filter_cases": 768,
+  "dom_boot_and_navigation": true,
+  "genre_normalization": true,
+  "no_gpu": true,
+  "scope": "Node DOM-stub and exact Python greedy comparison; no browser layout verification",
+  "saved_numpy_selection_checks": 60,
+  "template_sha256": "5f5a1b9efe0bc822d18a750bc9dc00c4ed876b3a2cd4a0f985036b131640277f",
+  "elapsed_seconds": 2.566724600008456
+}

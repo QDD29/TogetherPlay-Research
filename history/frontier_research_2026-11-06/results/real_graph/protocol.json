@@ -1,0 +1,50 @@
+{
+  "study": "Real played-label social residual inference ablation",
+  "evidence": "real Steam observed play labels; constructed random holdout, not future behavior",
+  "source_root": "E:\\大数据技术导论台式\\.togetherplay_work\\baseline",
+  "alphas": [
+    0.0,
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "experiment_seed": 17,
+  "permutation_seeds": [
+    17
+  ],
+  "selection": "Maximum validation split=2 NDCG@20; exact ties choose smaller alpha; freeze every graph before any test scoring",
+  "score": "((1-alpha)*frozen_user_embedding + alpha*mean_train_friend_embedding) @ frozen_game_embedding.T",
+  "candidate_rule": "owned games; exclude split1 for validation; exclude splits1,2 for test; retain split0 unplayed candidates",
+  "tie_rule": "Descending score, then ascending game_index",
+  "k": 20,
+  "zero_degree": "Fall back to user's frozen original embedding",
+  "retrained": false,
+  "social_graph": "Only pair_split=train; undirected mean; negative controls globally permute endpoint labels and preserve degree multiset, not each user's degree",
+  "test_rule": "One evaluation for baseline and each validation-selected graph; no test alpha sweep",
+  "baseline_absolute_tolerance": 1e-06,
+  "batch_users": 64,
+  "limitations": [
+    "Known users and owned catalog, not cold-start or full-catalog retrieval",
+    "Existing backbone already validation-selected",
+    "One frozen embedding checkpoint and fixed seed17 only, no multi-seed stability claim",
+    "One graph permutation is a negative control, not an independent dataset replication",
+    "No real invitation, joint enjoyment or causal social-effect evidence"
+  ],
+  "command": [
+    "E:\\大数据技术导论台式\\.togetherplay_env\\Scripts\\python.exe",
+    "./frontier_research_2026-11-06/code/real_graph_benchmark.py"
+  ],
+  "source_hashes": {
+    "data/dense_capped2000/interactions.npz": "1ac202e95961c12096e8dc6d1679eed3f4a0c5beffe2f5e96174c5334ac4b70a",
+    "data/dense_capped2000/friendships.csv.gz": "7399e5cdf114a0d22421d69ecc66bac20afe8c29a695d4725731f0f2dc093201",
+    "checkpoints/backbone/embeddings.npz": "f55b731fc20643e5c540812d54c5bf8d3298dc2b0c35345db8a4e5c3bb0c2915",
+    "results/backbone_metrics.csv": "795efba8eb768ae7158b9ec154571f4eb5328bb08223d4fd30fdfd22e88980e1",
+    "audit/backbone_selection_frozen.json": "a23e167d40dd3aba8f146e2a11db05ba672e6a6dd562e024ba4de8a90f04669d",
+    "scripts/verify_new_run.py": "b9b51b33b359a6748d65029d385be92b0dca9de7ae1a6cc119f055b61a69d2ca"
+  },
+  "gpu_runtime_sha256": "086cc780730d765a7d6daaec2648cdc541a4e82f954f9fc92ab350a25c8facdd",
+  "code_sha256": "0e23fc508ee73a20e4123cb2f1abecd5f27a73671ee5a892910dcd499935d20b",
+  "started_utc": "2026-11-06T13:42:25.469902+00:00"
+}

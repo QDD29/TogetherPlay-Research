@@ -1,0 +1,31 @@
+{
+  "source_rows": 1080,
+  "retained_rows": 696,
+  "split_counts": {
+    "train": {
+      "rows": 480,
+      "blocks": 160,
+      "focal_users": 76
+    },
+    "validation": {
+      "rows": 114,
+      "blocks": 38,
+      "focal_users": 19
+    },
+    "test": {
+      "rows": 102,
+      "blocks": 34,
+      "focal_users": 18
+    }
+  },
+  "checked_games": 277,
+  "dual_mode_games": 179,
+  "official_statuses": {
+    "available": 269,
+    "unavailable": 8
+  },
+  "sql": "SELECT b.block_id FROM candidate_blocks b JOIN official_modes m ON b.game_id=m.game_id WHERE m.status='available' AND m.single_player=1 AND m.multiplayer=1 ORDER BY b.block_id",
+  "new_llm_calls": 0,
+  "excluded_blocks": 128,
+  "interpretation": "Official categories improve mode eligibility, but do not certify every game supports exactly two players or the hypothetical difficulty/role vocabulary."
+}

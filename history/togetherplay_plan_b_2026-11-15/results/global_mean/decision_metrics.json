@@ -1,0 +1,1852 @@
+{
+  "markets": [
+    {
+      "market_id": "test_A_market_000",
+      "split": "test_A",
+      "actual_n_users": 4,
+      "methods": {
+        "greedy": {
+          "method": "greedy",
+          "status": "heuristic",
+          "predicted_total": 0.2543291381617931,
+          "actual_total": 0.6011990851771343,
+          "exposure_used": 1,
+          "budget": 2,
+          "actual_net_utility_per_market_user": 0.15029977129428357,
+          "mean_participant_synthetic_experience": 0.6670995425885671,
+          "mean_lower_side_experience_when_both_participate": 0.6448917740088088,
+          "selected": [
+            {
+              "context_id": "ctx_0ee62805227dbd6e91543b3a",
+              "action": "invite_u",
+              "y": 0.6011990851771343,
+              "prediction": 0.2543291381617931
+            }
+          ],
+          "gain_over_personal_actual_total": 0.2713073111683254,
+          "oracle_gap_total": 0.1762271645935225,
+          "oracle_gap_per_market_user": 0.044056791148380625
+        },
+        "milp": {
+          "method": "milp",
+          "status": "optimal",
+          "predicted_total": 0.2543291381617931,
+          "actual_total": 0.5204879138132841,
+          "exposure_used": 2,
+          "budget": 2,
+          "actual_net_utility_per_market_user": 0.13012197845332102,
+          "mean_participant_synthetic_experience": 0.641243956906642,
+          "mean_lower_side_experience_when_both_participate": 0.6375961398044753,
+          "selected": [
+            {
+              "context_id": "ctx_a5104a2cef8f5fe3e506f1f3",
+              "action": "linked",
+              "y": 0.5204879138132841,
+              "prediction": 0.2543291381617931
+            }
+          ],
+          "gain_over_personal_actual_total": 0.1905961398044752,
+          "oracle_gap_total": 0.2569383359573727,
+          "oracle_gap_per_market_user": 0.06423458398934317
+        },
+        "personal_only": {
+          "method": "milp",
+          "status": "optimal",
+          "predicted_total": 0.2543291381617931,
+          "actual_total": 0.32989177400880887,
+          "exposure_used": 1,
+          "budget": 2,
+          "actual_net_utility_per_market_user": 0.08247294350220222,
+          "mean_participant_synthetic_experience": 0.7048917740088089,
+          "mean_lower_side_experience_when_both_participate": null,
+          "selected": [
+            {
+              "context_id": "ctx_a5104a2cef8f5fe3e506f1f3",
+              "action": "personal",
+              "y": 0.32989177400880887,
+              "prediction": 0.2543291381617931
+            }
+          ],
+          "gain_over_personal_actual_total": 0.0,
+          "oracle_gap_total": 0.4475344757618479,
+          "oracle_gap_per_market_user": 0.11188361894046198
+        },
+        "one_sided_only": {
+          "method": "milp",
+          "status": "optimal",
+          "predicted_total": 0.2543291381617931,
+          "actual_total": 0.45697839172288357,
+          "exposure_used": 1,
+          "budget": 2,
+          "actual_net_utility_per_market_user": 0.11424459793072089,
+          "mean_participant_synthetic_experience": 0.5949891958614417,
+          "mean_lower_side_experience_when_both_participate": 0.5611370129636085,
+          "selected": [
+            {
+              "context_id": "ctx_a5104a2cef8f5fe3e506f1f3",
+              "action": "invite_v",
+              "y": 0.45697839172288357,
+              "prediction": 0.2543291381617931
+            }
+          ],
+          "gain_over_personal_actual_total": 0.1270866177140747,
+          "oracle_gap_total": 0.3204478580477732,
+          "oracle_gap_per_market_user": 0.0801119645119433
+        }
+      },
+      "oracle": {
+        "method": "full_frozen_teacher_oracle",
+        "status": "optimal",
+        "predicted_total": 0.7774262497706568,
+        "actual_total": 0.7774262497706568,
+        "exposure_used": 2,
+        "budget": 2,
+        "actual_net_utility_per_market_user": 0.1943565624426642,
+        "mean_participant_synthetic_experience": 0.7697131248853284,
+        "mean_lower_side_experience_when_both_participate": 0.7489125486377946,
+        "selected": [
+          {
+            "context_id": "ctx_601ae1849467d0a701841a11",
+            "action": "linked",
+            "y": 0.7774262497706568,
+            "prediction": 0.2543291381617931
+          }
+        ]
+      },
+      "oracle_unavailable_reason": null
+    },
+    {
+      "market_id": "test_A_market_001",
+      "split": "test_A",
+      "actual_n_users": 4,
+      "methods": {
+        "greedy": {
+          "method": "greedy",
+          "status": "heuristic",
+          "predicted_total": 0.5086582763235862,
+          "actual_total": -0.058,
+          "exposure_used": 2,
+          "budget": 2,
+          "actual_net_utility_per_market_user": -0.0145,
+          "mean_participant_synthetic_experience": null,
+          "mean_lower_side_experience_when_both_participate": null,
+          "selected": [
+            {
+              "context_id": "ctx_1c247b7048709db5f80c5f7c",
+              "action": "invite_u",
+              "y": -0.033,
+              "prediction": 0.2543291381617931
+            },
+            {
+              "context_id": "ctx_24f17ada177e48a9a09508d9",
+              "action": "personal",
+              "y": -0.025,
+              "prediction": 0.2543291381617931
+            }
+          ],
+          "gain_over_personal_actual_total": -0.3465136518540482,
+          "oracle_gap_total": 0.9214220132299772,
+          "oracle_gap_per_market_user": 0.2303555033074943
+        },
+        "milp": {
+          "method": "milp",
+          "status": "optimal",
+          "predicted_total": 0.5086582763235862,
+          "actual_total": 0.5249083613759289,
+          "exposure_used": 2,
+          "budget": 2,
+          "actual_net_utility_per_market_user": 0.13122709034398222,
+          "mean_participant_synthetic_experience": 0.6414541806879644,
+          "mean_lower_side_experience_when_both_participate": 0.614292175556454,
+          "selected": [
+            {
+              "context_id": "ctx_1c247b7048709db5f80c5f7c",
+              "action": "personal",
+              "y": -0.025,
+              "prediction": 0.2543291381617931
+            },
+            {
+              "context_id": "ctx_b4ec7ee16169e3692db7c858",
+              "action": "invite_v",
+              "y": 0.5499083613759289,
+              "prediction": 0.2543291381617931
+            }
+          ],
+          "gain_over_personal_actual_total": 0.23639470952188069,
+          "oracle_gap_total": 0.33851365185404825,
+          "oracle_gap_per_market_user": 0.08462841296351206
+        },
+        "personal_only": {
+          "method": "milp",
+          "status": "optimal",
+          "predicted_total": 0.5086582763235862,
+          "actual_total": 0.2885136518540482,
+          "exposure_used": 2,
+          "budget": 2,
+          "actual_net_utility_per_market_user": 0.07212841296351205,
+          "mean_participant_synthetic_experience": 0.6885136518540482,
+          "mean_lower_side_experience_when_both_participate": null,
+          "selected": [
+            {
+              "context_id": "ctx_1c247b7048709db5f80c5f7c",
+              "action": "personal",
+              "y": -0.025,
+              "prediction": 0.2543291381617931
+            },
+            {
+              "context_id": "ctx_a58d1b28b04bbad171952337",
+              "action": "personal",
+              "y": 0.3135136518540482,
+              "prediction": 0.2543291381617931
+            }
+          ],
+          "gain_over_personal_actual_total": 0.0,
+          "oracle_gap_total": 0.5749083613759289,
+          "oracle_gap_per_market_user": 0.14372709034398223
+        },
+        "one_sided_only": {
+          "method": "milp",
+          "status": "optimal",
+          "predicted_total": 0.2543291381617931,
+          "actual_total": -0.033,
+          "exposure_used": 1,
+          "budget": 2,
+          "actual_net_utility_per_market_user": -0.00825,
+          "mean_participant_synthetic_experience": null,
+          "mean_lower_side_experience_when_both_participate": null,
+          "selected": [
+            {
+              "context_id": "ctx_1c247b7048709db5f80c5f7c",
+              "action": "invite_u",
+              "y": -0.033,
+              "prediction": 0.2543291381617931
+            }
+          ],
+          "gain_over_personal_actual_total": -0.32151365185404823,
+          "oracle_gap_total": 0.8964220132299772,
+          "oracle_gap_per_market_user": 0.2241055033074943
+        }
+      },
+      "oracle": {
+        "method": "full_frozen_teacher_oracle",
+        "status": "optimal",
+        "predicted_total": 0.8634220132299771,
+        "actual_total": 0.8634220132299771,
+        "exposure_used": 2,
+        "budget": 2,
+        "actual_net_utility_per_market_user": 0.21585550330749428,
+        "mean_participant_synthetic_experience": 0.6571406710766591,
+        "mean_lower_side_experience_when_both_participate": 0.614292175556454,
+        "selected": [
+          {
+            "context_id": "ctx_a58d1b28b04bbad171952337",
+            "action": "personal",
+            "y": 0.3135136518540482,
+            "prediction": 0.2543291381617931
+          },
+          {
+            "context_id": "ctx_b4ec7ee16169e3692db7c858",
+            "action": "invite_v",
+            "y": 0.5499083613759289,
+            "prediction": 0.2543291381617931
+          }
+        ]
+      },
+      "oracle_unavailable_reason": null
+    },
+    {
+      "market_id": "test_A_market_002",
+      "split": "test_A",
+      "actual_n_users": 4,
+      "methods": {
+        "greedy": {
+          "method": "greedy",
+          "status": "heuristic",
+          "predicted_total": 0.2543291381617931,
+          "actual_total": -0.033,
+          "exposure_used": 1,
+          "budget": 2,
+          "actual_net_utility_per_market_user": -0.00825,
+          "mean_participant_synthetic_experience": null,
+          "mean_lower_side_experience_when_both_participate": null,
+          "selected": [
+            {
+              "context_id": "ctx_5408849657c949f97f04ffd5",
+              "action": "invite_u",
+              "y": -0.033,
+              "prediction": 0.2543291381617931
+            }
+          ],
+          "gain_over_personal_actual_total": -0.008,
+          "oracle_gap_total": 0.43609215424807257,
+          "oracle_gap_per_market_user": 0.10902303856201814
+        },
+        "milp": {
+          "method": "milp",
+          "status": "optimal",
+          "predicted_total": 0.2543291381617931,
+          "actual_total": 0.24806184494435873,
+          "exposure_used": 2,
+          "budget": 2,
+          "actual_net_utility_per_market_user": 0.06201546123608968,
+          "mean_participant_synthetic_experience": 0.6600618449443587,
+          "mean_lower_side_experience_when_both_participate": null,
+          "selected": [
+            {
+              "context_id": "ctx_e447a66722f9ec408a98e708",
+              "action": "linked",
+              "y": 0.24806184494435873,
+              "prediction": 0.2543291381617931
+            }
+          ],
+          "gain_over_personal_actual_total": 0.27306184494435876,
+          "oracle_gap_total": 0.15503030930371386,
+          "oracle_gap_per_market_user": 0.038757577325928466
+        },
+        "personal_only": {
+          "method": "milp",
+          "status": "optimal",
+          "predicted_total": 0.2543291381617931,
+          "actual_total": -0.025,
+          "exposure_used": 1,
+          "budget": 2,
+          "actual_net_utility_per_market_user": -0.00625,
+          "mean_participant_synthetic_experience": null,
+          "mean_lower_side_experience_when_both_participate": null,
+          "selected": [
+            {
+              "context_id": "ctx_e447a66722f9ec408a98e708",
+              "action": "personal",
+              "y": -0.025,
+              "prediction": 0.2543291381617931
+            }
+          ],
+          "gain_over_personal_actual_total": 0.0,
+          "oracle_gap_total": 0.4280921542480726,
+          "oracle_gap_per_market_user": 0.10702303856201816
+        },
+        "one_sided_only": {
+          "method": "milp",
+          "status": "optimal",
+          "predicted_total": 0.2543291381617931,
+          "actual_total": 0.3600921542480725,
+          "exposure_used": 1,
+          "budget": 2,
+          "actual_net_utility_per_market_user": 0.09002303856201813,
+          "mean_participant_synthetic_experience": 0.7430921542480725,
+          "mean_lower_side_experience_when_both_participate": null,
+          "selected": [
+            {
+              "context_id": "ctx_e447a66722f9ec408a98e708",
+              "action": "invite_v",
+              "y": 0.3600921542480725,
+              "prediction": 0.2543291381617931
+            }
+          ],
+          "gain_over_personal_actual_total": 0.3850921542480725,
+          "oracle_gap_total": 0.043000000000000094,
+          "oracle_gap_per_market_user": 0.010750000000000023
+        }
+      },
+      "oracle": {
+        "method": "full_frozen_teacher_oracle",
+        "status": "optimal",
+        "predicted_total": 0.4030921542480726,
+        "actual_total": 0.4030921542480726,
+        "exposure_used": 2,
+        "budget": 2,
+        "actual_net_utility_per_market_user": 0.10077303856201815,
+        "mean_participant_synthetic_experience": 0.8030921542480726,
+        "mean_lower_side_experience_when_both_participate": null,
+        "selected": [
+          {
+            "context_id": "ctx_e447a66722f9ec408a98e708",
+            "action": "independent",
+            "y": 0.4030921542480726,
+            "prediction": 0.2543291381617931
+          }
+        ]
+      },
+      "oracle_unavailable_reason": null
+    },
+    {
+      "market_id": "test_A_market_003",
+      "split": "test_A",
+      "actual_n_users": 2,
+      "methods": {
+        "greedy": {
+          "method": "greedy",
+          "status": "heuristic",
+          "predicted_total": 0.2543291381617931,
+          "actual_total": 0.6368905622697565,
+          "exposure_used": 1,
+          "budget": 2,
+          "actual_net_utility_per_market_user": 0.31844528113487824,
+          "mean_participant_synthetic_experience": 0.6849452811348782,
+          "mean_lower_side_experience_when_both_participate": 0.6563989098007378,
+          "selected": [
+            {
+              "context_id": "ctx_0c0973d441b2d507f088f384",
+              "action": "invite_u",
+              "y": 0.6368905622697565,
+              "prediction": 0.2543291381617931
+            }
+          ],
+          "gain_over_personal_actual_total": 0.3136668112005645,
+          "oracle_gap_total": 0.23694468025036597,
+          "oracle_gap_per_market_user": 0.11847234012518298
+        },
+        "milp": {
+          "method": "milp",
+          "status": "optimal",
+          "predicted_total": 0.2543291381617931,
+          "actual_total": 0.568996672311654,
+          "exposure_used": 2,
+          "budget": 2,
+          "actual_net_utility_per_market_user": 0.284498336155827,
+          "mean_participant_synthetic_experience": 0.6654983361558269,
+          "mean_lower_side_experience_when_both_participate": 0.6382237510691919,
+          "selected": [
+            {
+              "context_id": "ctx_b4192bf0435c8d555f39ecda",
+              "action": "linked",
+              "y": 0.568996672311654,
+              "prediction": 0.2543291381617931
+            }
+          ],
+          "gain_over_personal_actual_total": 0.24577292124246197,
+          "oracle_gap_total": 0.3048385702084685,
+          "oracle_gap_per_market_user": 0.15241928510423425
+        },
+        "personal_only": {
+          "method": "milp",
+          "status": "optimal",
+          "predicted_total": 0.2543291381617931,
+          "actual_total": 0.323223751069192,
+          "exposure_used": 1,
+          "budget": 2,
+          "actual_net_utility_per_market_user": 0.161611875534596,
+          "mean_participant_synthetic_experience": 0.698223751069192,
+          "mean_lower_side_experience_when_both_participate": null,
+          "selected": [
+            {
+              "context_id": "ctx_b4192bf0435c8d555f39ecda",
+              "action": "personal",
+              "y": 0.323223751069192,
+              "prediction": 0.2543291381617931
+            }
+          ],
+          "gain_over_personal_actual_total": 0.0,
+          "oracle_gap_total": 0.5506114914509305,
+          "oracle_gap_per_market_user": 0.27530574572546523
+        },
+        "one_sided_only": {
+          "method": "milp",
+          "status": "optimal",
+          "predicted_total": 0.2543291381617931,
+          "actual_total": 0.5004966723116538,
+          "exposure_used": 1,
+          "budget": 2,
+          "actual_net_utility_per_market_user": 0.2502483361558269,
+          "mean_participant_synthetic_experience": 0.6167483361558269,
+          "mean_lower_side_experience_when_both_participate": 0.6065229212424619,
+          "selected": [
+            {
+              "context_id": "ctx_b4192bf0435c8d555f39ecda",
+              "action": "invite_v",
+              "y": 0.5004966723116538,
+              "prediction": 0.2543291381617931
+            }
+          ],
+          "gain_over_personal_actual_total": 0.17727292124246186,
+          "oracle_gap_total": 0.3733385702084686,
+          "oracle_gap_per_market_user": 0.1866692851042343
+        }
+      },
+      "oracle": {
+        "method": "full_frozen_teacher_oracle",
+        "status": "optimal",
+        "predicted_total": 0.8738352425201225,
+        "actual_total": 0.8738352425201225,
+        "exposure_used": 1,
+        "budget": 2,
+        "actual_net_utility_per_market_user": 0.43691762126006123,
+        "mean_participant_synthetic_experience": 0.8034176212600612,
+        "mean_lower_side_experience_when_both_participate": 0.7742112807907247,
+        "selected": [
+          {
+            "context_id": "ctx_84a63590af8910ef845def57",
+            "action": "invite_u",
+            "y": 0.8738352425201225,
+            "prediction": 0.2543291381617931
+          }
+        ]
+      },
+      "oracle_unavailable_reason": null
+    },
+    {
+      "market_id": "test_A_market_004",
+      "split": "test_A",
+      "actual_n_users": 5,
+      "methods": {
+        "greedy": {
+          "method": "greedy",
+          "status": "heuristic",
+          "predicted_total": 0.5086582763235862,
+          "actual_total": 0.5281006409868637,
+          "exposure_used": 2,
+          "budget": 2,
+          "actual_net_utility_per_market_user": 0.10562012819737274,
+          "mean_participant_synthetic_experience": 0.6430503204934319,
+          "mean_lower_side_experience_when_both_participate": null,
+          "selected": [
+            {
+              "context_id": "ctx_312ea237772411278d39314d",
+              "action": "invite_u",
+              "y": 0.3085294426808418,
+              "prediction": 0.2543291381617931
+            },
+            {
+              "context_id": "ctx_772e19386c3aa171d34171f3",
+              "action": "personal",
+              "y": 0.21957119830602193,
+              "prediction": 0.2543291381617931
+            }
+          ],
+          "gain_over_personal_actual_total": 0.20912229910230662,
+          "oracle_gap_total": 0.19240714357853528,
+          "oracle_gap_per_market_user": 0.038481428715707054
+        },
+        "milp": {
+          "method": "milp",
+          "status": "optimal",
+          "predicted_total": 0.5086582763235862,
+          "actual_total": 0.563549540190579,
+          "exposure_used": 2,
+          "budget": 2,
+          "actual_net_utility_per_market_user": 0.1127099080381158,
+          "mean_participant_synthetic_experience": 0.6567747700952895,
+          "mean_lower_side_experience_when_both_participate": null,
+          "selected": [
+            {
+              "context_id": "ctx_772e19386c3aa171d34171f3",
+              "action": "personal",
+              "y": 0.21957119830602193,
+              "prediction": 0.2543291381617931
+            },
+            {
+              "context_id": "ctx_8d5b367834596b0814d4a74e",
+              "action": "personal",
+              "y": 0.3439783418845571,
+              "prediction": 0.2543291381617931
+            }
+          ],
+          "gain_over_personal_actual_total": 0.24457119830602192,
+          "oracle_gap_total": 0.15695824437481998,
+          "oracle_gap_per_market_user": 0.031391648874964
+        },
+        "personal_only": {
+          "method": "milp",
+          "status": "optimal",
+          "predicted_total": 0.5086582763235862,
+          "actual_total": 0.3189783418845571,
+          "exposure_used": 2,
+          "budget": 2,
+          "actual_net_utility_per_market_user": 0.06379566837691142,
+          "mean_participant_synthetic_experience": 0.7189783418845571,
+          "mean_lower_side_experience_when_both_participate": null,
+          "selected": [
+            {
+              "context_id": "ctx_8d5b367834596b0814d4a74e",
+              "action": "personal",
+              "y": 0.3439783418845571,
+              "prediction": 0.2543291381617931
+            },
+            {
+              "context_id": "ctx_a4e346b1600d876017eb4076",
+              "action": "personal",
+              "y": -0.025,
+              "prediction": 0.2543291381617931
+            }
+          ],
+          "gain_over_personal_actual_total": 0.0,
+          "oracle_gap_total": 0.4015294426808419,
+          "oracle_gap_per_market_user": 0.08030588853616838
+        },
+        "one_sided_only": {
+          "method": "milp",
+          "status": "optimal",
+          "predicted_total": 0.2543291381617931,
+          "actual_total": 0.2249224023457326,
+          "exposure_used": 1,
+          "budget": 2,
+          "actual_net_utility_per_market_user": 0.04498448046914652,
+          "mean_participant_synthetic_experience": 0.6079224023457326,
+          "mean_lower_side_experience_when_both_participate": null,
+          "selected": [
+            {
+              "context_id": "ctx_a4e346b1600d876017eb4076",
+              "action": "invite_v",
+              "y": 0.2249224023457326,
+              "prediction": 0.2543291381617931
+            }
+          ],
+          "gain_over_personal_actual_total": -0.09405593953882449,
+          "oracle_gap_total": 0.4955853822196664,
+          "oracle_gap_per_market_user": 0.09911707644393328
+        }
+      },
+      "oracle": {
+        "method": "full_frozen_teacher_oracle",
+        "status": "optimal",
+        "predicted_total": 0.720507784565399,
+        "actual_total": 0.720507784565399,
+        "exposure_used": 2,
+        "budget": 2,
+        "actual_net_utility_per_market_user": 0.1441015569130798,
+        "mean_participant_synthetic_experience": 0.7352538922826994,
+        "mean_lower_side_experience_when_both_participate": null,
+        "selected": [
+          {
+            "context_id": "ctx_312ea237772411278d39314d",
+            "action": "personal",
+            "y": 0.3765294426808419,
+            "prediction": 0.2543291381617931
+          },
+          {
+            "context_id": "ctx_8d5b367834596b0814d4a74e",
+            "action": "personal",
+            "y": 0.3439783418845571,
+            "prediction": 0.2543291381617931
+          }
+        ]
+      },
+      "oracle_unavailable_reason": null
+    },
+    {
+      "market_id": "test_A_market_005",
+      "split": "test_A",
+      "actual_n_users": 5,
+      "methods": {
+        "greedy": {
+          "method": "greedy",
+          "status": "heuristic",
+          "predicted_total": 0.5086582763235862,
+          "actual_total": 1.144662385096334,
+          "exposure_used": 2,
+          "budget": 2,
+          "actual_net_utility_per_market_user": 0.2289324770192668,
+          "mean_participant_synthetic_experience": 0.750887461698778,
+          "mean_lower_side_experience_when_both_participate": 0.7775107112174506,
+          "selected": [
+            {
+              "context_id": "ctx_18fc87907cd55339b0c99996",
+              "action": "invite_u",
+              "y": 0.827487387837171,
+              "prediction": 0.2543291381617931
+            },
+            {
+              "context_id": "ctx_430cddd7064458e0d9aae5f8",
+              "action": "personal",
+              "y": 0.317174997259163,
+              "prediction": 0.2543291381617931
+            }
+          ],
+          "gain_over_personal_actual_total": 0.47475570478921103,
+          "oracle_gap_total": 0.013118316965447185,
+          "oracle_gap_per_market_user": 0.002623663393089437
+        },
+        "milp": {
+          "method": "milp",
+          "status": "optimal",
+          "predicted_total": 0.5086582763235862,
+          "actual_total": 0.669906680307123,
+          "exposure_used": 2,
+          "budget": 2,
+          "actual_net_utility_per_market_user": 0.1339813360614246,
+          "mean_participant_synthetic_experience": 0.7099533401535615,
+          "mean_lower_side_experience_when_both_participate": null,
+          "selected": [
+            {
+              "context_id": "ctx_430cddd7064458e0d9aae5f8",
+              "action": "personal",
+              "y": 0.317174997259163,
+              "prediction": 0.2543291381617931
+            },
+            {
+              "context_id": "ctx_e19a11d2e8b4889e1a81f2ea",
+              "action": "personal",
+              "y": 0.35273168304796,
+              "prediction": 0.2543291381617931
+            }
+          ],
+          "gain_over_personal_actual_total": 0.0,
+          "oracle_gap_total": 0.4878740217546582,
+          "oracle_gap_per_market_user": 0.09757480435093165
+        },
+        "personal_only": {
+          "method": "milp",
+          "status": "optimal",
+          "predicted_total": 0.5086582763235862,
+          "actual_total": 0.669906680307123,
+          "exposure_used": 2,
+          "budget": 2,
+          "actual_net_utility_per_market_user": 0.1339813360614246,
+          "mean_participant_synthetic_experience": 0.7099533401535615,
+          "mean_lower_side_experience_when_both_participate": null,
+          "selected": [
+            {
+              "context_id": "ctx_430cddd7064458e0d9aae5f8",
+              "action": "personal",
+              "y": 0.317174997259163,
+              "prediction": 0.2543291381617931
+            },
+            {
+              "context_id": "ctx_e19a11d2e8b4889e1a81f2ea",
+              "action": "personal",
+              "y": 0.35273168304796,
+              "prediction": 0.2543291381617931
+            }
+          ],
+          "gain_over_personal_actual_total": 0.0,
+          "oracle_gap_total": 0.4878740217546582,
+          "oracle_gap_per_market_user": 0.09757480435093165
+        },
+        "one_sided_only": {
+          "method": "milp",
+          "status": "optimal",
+          "predicted_total": 0.2543291381617931,
+          "actual_total": -0.033,
+          "exposure_used": 1,
+          "budget": 2,
+          "actual_net_utility_per_market_user": -0.0066,
+          "mean_participant_synthetic_experience": null,
+          "mean_lower_side_experience_when_both_participate": null,
+          "selected": [
+            {
+              "context_id": "ctx_e19a11d2e8b4889e1a81f2ea",
+              "action": "invite_v",
+              "y": -0.033,
+              "prediction": 0.2543291381617931
+            }
+          ],
+          "gain_over_personal_actual_total": -0.702906680307123,
+          "oracle_gap_total": 1.190780702061781,
+          "oracle_gap_per_market_user": 0.23815614041235622
+        }
+      },
+      "oracle": {
+        "method": "full_frozen_teacher_oracle",
+        "status": "optimal",
+        "predicted_total": 1.1577807020617812,
+        "actual_total": 1.1577807020617812,
+        "exposure_used": 2,
+        "budget": 2,
+        "actual_net_utility_per_market_user": 0.23155614041235623,
+        "mean_participant_synthetic_experience": 0.7552602340205937,
+        "mean_lower_side_experience_when_both_participate": 0.7840698697001742,
+        "selected": [
+          {
+            "context_id": "ctx_18fc87907cd55339b0c99996",
+            "action": "invite_v",
+            "y": 0.8406057048026182,
+            "prediction": 0.2543291381617931
+          },
+          {
+            "context_id": "ctx_430cddd7064458e0d9aae5f8",
+            "action": "personal",
+            "y": 0.317174997259163,
+            "prediction": 0.2543291381617931
+          }
+        ]
+      },
+      "oracle_unavailable_reason": null
+    },
+    {
+      "market_id": "test_A_market_006",
+      "split": "test_A",
+      "actual_n_users": 4,
+      "methods": {
+        "greedy": {
+          "method": "greedy",
+          "status": "heuristic",
+          "predicted_total": 0.2543291381617931,
+          "actual_total": 0.6095564137564115,
+          "exposure_used": 1,
+          "budget": 2,
+          "actual_net_utility_per_market_user": 0.15238910343910286,
+          "mean_participant_synthetic_experience": 0.6712782068782057,
+          "mean_lower_side_experience_when_both_participate": 0.6688255360124143,
+          "selected": [
+            {
+              "context_id": "ctx_313d584c795ec11689193d54",
+              "action": "invite_u",
+              "y": 0.6095564137564115,
+              "prediction": 0.2543291381617931
+            }
+          ],
+          "gain_over_personal_actual_total": -0.11088673363847457,
+          "oracle_gap_total": 0.5438182344311068,
+          "oracle_gap_per_market_user": 0.1359545586077767
+        },
+        "milp": {
+          "method": "milp",
+          "status": "optimal",
+          "predicted_total": 0.5086582763235862,
+          "actual_total": 0.720443147394886,
+          "exposure_used": 2,
+          "budget": 2,
+          "actual_net_utility_per_market_user": 0.1801107868487215,
+          "mean_participant_synthetic_experience": 0.735221573697443,
+          "mean_lower_side_experience_when_both_participate": null,
+          "selected": [
+            {
+              "context_id": "ctx_313d584c795ec11689193d54",
+              "action": "personal",
+              "y": 0.3538255360124144,
+              "prediction": 0.2543291381617931
+            },
+            {
+              "context_id": "ctx_fa2c81e0180f62efba4aef1c",
+              "action": "personal",
+              "y": 0.3666176113824716,
+              "prediction": 0.2543291381617931
+            }
+          ],
+          "gain_over_personal_actual_total": 0.0,
+          "oracle_gap_total": 0.4329315007926322,
+          "oracle_gap_per_market_user": 0.10823287519815805
+        },
+        "personal_only": {
+          "method": "milp",
+          "status": "optimal",
+          "predicted_total": 0.5086582763235862,
+          "actual_total": 0.720443147394886,
+          "exposure_used": 2,
+          "budget": 2,
+          "actual_net_utility_per_market_user": 0.1801107868487215,
+          "mean_participant_synthetic_experience": 0.735221573697443,
+          "mean_lower_side_experience_when_both_participate": null,
+          "selected": [
+            {
+              "context_id": "ctx_313d584c795ec11689193d54",
+              "action": "personal",
+              "y": 0.3538255360124144,
+              "prediction": 0.2543291381617931
+            },
+            {
+              "context_id": "ctx_fa2c81e0180f62efba4aef1c",
+              "action": "personal",
+              "y": 0.3666176113824716,
+              "prediction": 0.2543291381617931
+            }
+          ],
+          "gain_over_personal_actual_total": 0.0,
+          "oracle_gap_total": 0.4329315007926322,
+          "oracle_gap_per_market_user": 0.10823287519815805
+        },
+        "one_sided_only": {
+          "method": "milp",
+          "status": "optimal",
+          "predicted_total": 0.2543291381617931,
+          "actual_total": 0.6095564137564115,
+          "exposure_used": 1,
+          "budget": 2,
+          "actual_net_utility_per_market_user": 0.15238910343910286,
+          "mean_participant_synthetic_experience": 0.6712782068782057,
+          "mean_lower_side_experience_when_both_participate": 0.6688255360124143,
+          "selected": [
+            {
+              "context_id": "ctx_313d584c795ec11689193d54",
+              "action": "invite_u",
+              "y": 0.6095564137564115,
+              "prediction": 0.2543291381617931
+            }
+          ],
+          "gain_over_personal_actual_total": -0.11088673363847457,
+          "oracle_gap_total": 0.5438182344311068,
+          "oracle_gap_per_market_user": 0.1359545586077767
+        }
+      },
+      "oracle": {
+        "method": "full_frozen_teacher_oracle",
+        "status": "optimal",
+        "predicted_total": 1.1533746481875182,
+        "actual_total": 1.1533746481875182,
+        "exposure_used": 2,
+        "budget": 2,
+        "actual_net_utility_per_market_user": 0.28834366204687956,
+        "mean_participant_synthetic_experience": 0.7537915493958395,
+        "mean_lower_side_experience_when_both_participate": 0.7635053647592658,
+        "selected": [
+          {
+            "context_id": "ctx_313d584c795ec11689193d54",
+            "action": "personal",
+            "y": 0.3538255360124144,
+            "prediction": 0.2543291381617931
+          },
+          {
+            "context_id": "ctx_672ce2e954cfc44a6974bf62",
+            "action": "invite_u",
+            "y": 0.7995491121751038,
+            "prediction": 0.2543291381617931
+          }
+        ]
+      },
+      "oracle_unavailable_reason": null
+    },
+    {
+      "market_id": "test_B_market_000",
+      "split": "test_B",
+      "actual_n_users": 4,
+      "methods": {
+        "greedy": {
+          "method": "greedy",
+          "status": "heuristic",
+          "predicted_total": 0.5086582763235862,
+          "actual_total": -0.058,
+          "exposure_used": 2,
+          "budget": 2,
+          "actual_net_utility_per_market_user": -0.0145,
+          "mean_participant_synthetic_experience": null,
+          "mean_lower_side_experience_when_both_participate": null,
+          "selected": [
+            {
+              "context_id": "ctx_479c6306a8b0e09a7683c084",
+              "action": "invite_u",
+              "y": -0.033,
+              "prediction": 0.2543291381617931
+            },
+            {
+              "context_id": "ctx_94c15ad949d7c1421b87741d",
+              "action": "personal",
+              "y": -0.025,
+              "prediction": 0.2543291381617931
+            }
+          ],
+          "gain_over_personal_actual_total": -0.008,
+          "oracle_gap_total": 0.39141814589563306,
+          "oracle_gap_per_market_user": 0.09785453647390827
+        },
+        "milp": {
+          "method": "milp",
+          "status": "optimal",
+          "predicted_total": 0.5086582763235862,
+          "actual_total": -0.058,
+          "exposure_used": 2,
+          "budget": 2,
+          "actual_net_utility_per_market_user": -0.0145,
+          "mean_participant_synthetic_experience": null,
+          "mean_lower_side_experience_when_both_participate": null,
+          "selected": [
+            {
+              "context_id": "ctx_94c15ad949d7c1421b87741d",
+              "action": "invite_u",
+              "y": -0.033,
+              "prediction": 0.2543291381617931
+            },
+            {
+              "context_id": "ctx_fdef8a8e07dbcc764d98e570",
+              "action": "personal",
+              "y": -0.025,
+              "prediction": 0.2543291381617931
+            }
+          ],
+          "gain_over_personal_actual_total": -0.008,
+          "oracle_gap_total": 0.39141814589563306,
+          "oracle_gap_per_market_user": 0.09785453647390827
+        },
+        "personal_only": {
+          "method": "milp",
+          "status": "optimal",
+          "predicted_total": 0.5086582763235862,
+          "actual_total": -0.05,
+          "exposure_used": 2,
+          "budget": 2,
+          "actual_net_utility_per_market_user": -0.0125,
+          "mean_participant_synthetic_experience": null,
+          "mean_lower_side_experience_when_both_participate": null,
+          "selected": [
+            {
+              "context_id": "ctx_94c15ad949d7c1421b87741d",
+              "action": "personal",
+              "y": -0.025,
+              "prediction": 0.2543291381617931
+            },
+            {
+              "context_id": "ctx_fdef8a8e07dbcc764d98e570",
+              "action": "personal",
+              "y": -0.025,
+              "prediction": 0.2543291381617931
+            }
+          ],
+          "gain_over_personal_actual_total": 0.0,
+          "oracle_gap_total": 0.38341814589563306,
+          "oracle_gap_per_market_user": 0.09585453647390826
+        },
+        "one_sided_only": {
+          "method": "milp",
+          "status": "optimal",
+          "predicted_total": 0.2543291381617931,
+          "actual_total": -0.033,
+          "exposure_used": 1,
+          "budget": 2,
+          "actual_net_utility_per_market_user": -0.00825,
+          "mean_participant_synthetic_experience": null,
+          "mean_lower_side_experience_when_both_participate": null,
+          "selected": [
+            {
+              "context_id": "ctx_fdef8a8e07dbcc764d98e570",
+              "action": "invite_u",
+              "y": -0.033,
+              "prediction": 0.2543291381617931
+            }
+          ],
+          "gain_over_personal_actual_total": 0.017,
+          "oracle_gap_total": 0.36641814589563304,
+          "oracle_gap_per_market_user": 0.09160453647390826
+        }
+      },
+      "oracle": {
+        "method": "full_frozen_teacher_oracle",
+        "status": "optimal",
+        "predicted_total": 0.33341814589563307,
+        "actual_total": 0.33341814589563307,
+        "exposure_used": 2,
+        "budget": 2,
+        "actual_net_utility_per_market_user": 0.08335453647390827,
+        "mean_participant_synthetic_experience": 0.733418145895633,
+        "mean_lower_side_experience_when_both_participate": null,
+        "selected": [
+          {
+            "context_id": "ctx_94c15ad949d7c1421b87741d",
+            "action": "independent",
+            "y": 0.33341814589563307,
+            "prediction": 0.2543291381617931
+          }
+        ]
+      },
+      "oracle_unavailable_reason": null
+    },
+    {
+      "market_id": "test_B_market_001",
+      "split": "test_B",
+      "actual_n_users": 4,
+      "methods": {
+        "greedy": {
+          "method": "greedy",
+          "status": "heuristic",
+          "predicted_total": 0.5086582763235862,
+          "actual_total": 0.8879993687212658,
+          "exposure_used": 2,
+          "budget": 2,
+          "actual_net_utility_per_market_user": 0.22199984218031646,
+          "mean_participant_synthetic_experience": 0.6653331229070886,
+          "mean_lower_side_experience_when_both_participate": 0.601026004273484,
+          "selected": [
+            {
+              "context_id": "ctx_805c0e5362a0323e1d23041e",
+              "action": "invite_u",
+              "y": 0.5621300736536553,
+              "prediction": 0.2543291381617931
+            },
+            {
+              "context_id": "ctx_d5985c382b3017bdff9c3086",
+              "action": "personal",
+              "y": 0.32586929506761053,
+              "prediction": 0.2543291381617931
+            }
+          ],
+          "gain_over_personal_actual_total": 0.5871300736536553,
+          "oracle_gap_total": 0.2752404727340646,
+          "oracle_gap_per_market_user": 0.06881011818351615
+        },
+        "milp": {
+          "method": "milp",
+          "status": "optimal",
+          "predicted_total": 0.5086582763235862,
+          "actual_total": 1.161358305801019,
+          "exposure_used": 2,
+          "budget": 2,
+          "actual_net_utility_per_market_user": 0.29033957645025477,
+          "mean_participant_synthetic_experience": 0.7564527686003396,
+          "mean_lower_side_experience_when_both_participate": 0.7408692950676106,
+          "selected": [
+            {
+              "context_id": "ctx_c7e2f532040d559fc212e062",
+              "action": "personal",
+              "y": 0.3772225337258599,
+              "prediction": 0.2543291381617931
+            },
+            {
+              "context_id": "ctx_d5985c382b3017bdff9c3086",
+              "action": "invite_u",
+              "y": 0.784135772075159,
+              "prediction": 0.2543291381617931
+            }
+          ],
+          "gain_over_personal_actual_total": 0.8604890107334086,
+          "oracle_gap_total": 0.0018815356543113726,
+          "oracle_gap_per_market_user": 0.00047038391357784315
+        },
+        "personal_only": {
+          "method": "milp",
+          "status": "optimal",
+          "predicted_total": 0.5086582763235862,
+          "actual_total": 0.3008692950676105,
+          "exposure_used": 2,
+          "budget": 2,
+          "actual_net_utility_per_market_user": 0.07521732376690263,
+          "mean_participant_synthetic_experience": 0.7008692950676105,
+          "mean_lower_side_experience_when_both_participate": null,
+          "selected": [
+            {
+              "context_id": "ctx_d5985c382b3017bdff9c3086",
+              "action": "personal",
+              "y": 0.32586929506761053,
+              "prediction": 0.2543291381617931
+            },
+            {
+              "context_id": "ctx_f665d88e0d513e1ec8d10448",
+              "action": "personal",
+              "y": -0.025,
+              "prediction": 0.2543291381617931
+            }
+          ],
+          "gain_over_personal_actual_total": 0.0,
+          "oracle_gap_total": 0.8623705463877199,
+          "oracle_gap_per_market_user": 0.21559263659692998
+        },
+        "one_sided_only": {
+          "method": "milp",
+          "status": "optimal",
+          "predicted_total": 0.2543291381617931,
+          "actual_total": -0.033,
+          "exposure_used": 1,
+          "budget": 2,
+          "actual_net_utility_per_market_user": -0.00825,
+          "mean_participant_synthetic_experience": null,
+          "mean_lower_side_experience_when_both_participate": null,
+          "selected": [
+            {
+              "context_id": "ctx_f665d88e0d513e1ec8d10448",
+              "action": "invite_u",
+              "y": -0.033,
+              "prediction": 0.2543291381617931
+            }
+          ],
+          "gain_over_personal_actual_total": -0.33386929506761054,
+          "oracle_gap_total": 1.1962398414553304,
+          "oracle_gap_per_market_user": 0.2990599603638326
+        }
+      },
+      "oracle": {
+        "method": "full_frozen_teacher_oracle",
+        "status": "optimal",
+        "predicted_total": 1.1632398414553304,
+        "actual_total": 1.1632398414553304,
+        "exposure_used": 2,
+        "budget": 2,
+        "actual_net_utility_per_market_user": 0.2908099603638326,
+        "mean_participant_synthetic_experience": 0.757079947151777,
+        "mean_lower_side_experience_when_both_participate": 0.7408692950676106,
+        "selected": [
+          {
+            "context_id": "ctx_805c0e5362a0323e1d23041e",
+            "action": "personal",
+            "y": 0.3791040693801714,
+            "prediction": 0.2543291381617931
+          },
+          {
+            "context_id": "ctx_d5985c382b3017bdff9c3086",
+            "action": "invite_u",
+            "y": 0.784135772075159,
+            "prediction": 0.2543291381617931
+          }
+        ]
+      },
+      "oracle_unavailable_reason": null
+    },
+    {
+      "market_id": "test_B_market_002",
+      "split": "test_B",
+      "actual_n_users": 2,
+      "methods": {
+        "greedy": {
+          "method": "greedy",
+          "status": "heuristic",
+          "predicted_total": 0.2543291381617931,
+          "actual_total": -0.033,
+          "exposure_used": 1,
+          "budget": 2,
+          "actual_net_utility_per_market_user": -0.0165,
+          "mean_participant_synthetic_experience": null,
+          "mean_lower_side_experience_when_both_participate": null,
+          "selected": [
+            {
+              "context_id": "ctx_2b29a18f0c50cbb00749a042",
+              "action": "invite_u",
+              "y": -0.033,
+              "prediction": 0.2543291381617931
+            }
+          ],
+          "gain_over_personal_actual_total": -0.008,
+          "oracle_gap_total": 0.033,
+          "oracle_gap_per_market_user": 0.0165
+        },
+        "milp": {
+          "method": "milp",
+          "status": "optimal",
+          "predicted_total": 0.2543291381617931,
+          "actual_total": -0.062,
+          "exposure_used": 2,
+          "budget": 2,
+          "actual_net_utility_per_market_user": -0.031,
+          "mean_participant_synthetic_experience": null,
+          "mean_lower_side_experience_when_both_participate": null,
+          "selected": [
+            {
+              "context_id": "ctx_f07eac9ce00214e7085be957",
+              "action": "linked",
+              "y": -0.062,
+              "prediction": 0.2543291381617931
+            }
+          ],
+          "gain_over_personal_actual_total": -0.037,
+          "oracle_gap_total": 0.062,
+          "oracle_gap_per_market_user": 0.031
+        },
+        "personal_only": {
+          "method": "milp",
+          "status": "optimal",
+          "predicted_total": 0.2543291381617931,
+          "actual_total": -0.025,
+          "exposure_used": 1,
+          "budget": 2,
+          "actual_net_utility_per_market_user": -0.0125,
+          "mean_participant_synthetic_experience": null,
+          "mean_lower_side_experience_when_both_participate": null,
+          "selected": [
+            {
+              "context_id": "ctx_f07eac9ce00214e7085be957",
+              "action": "personal",
+              "y": -0.025,
+              "prediction": 0.2543291381617931
+            }
+          ],
+          "gain_over_personal_actual_total": 0.0,
+          "oracle_gap_total": 0.025,
+          "oracle_gap_per_market_user": 0.0125
+        },
+        "one_sided_only": {
+          "method": "milp",
+          "status": "optimal",
+          "predicted_total": 0.2543291381617931,
+          "actual_total": -0.033,
+          "exposure_used": 1,
+          "budget": 2,
+          "actual_net_utility_per_market_user": -0.0165,
+          "mean_participant_synthetic_experience": null,
+          "mean_lower_side_experience_when_both_participate": null,
+          "selected": [
+            {
+              "context_id": "ctx_f07eac9ce00214e7085be957",
+              "action": "invite_v",
+              "y": -0.033,
+              "prediction": 0.2543291381617931
+            }
+          ],
+          "gain_over_personal_actual_total": -0.008,
+          "oracle_gap_total": 0.033,
+          "oracle_gap_per_market_user": 0.0165
+        }
+      },
+      "oracle": {
+        "method": "full_frozen_teacher_oracle",
+        "status": "optimal",
+        "predicted_total": 0,
+        "actual_total": 0,
+        "exposure_used": 0,
+        "budget": 2,
+        "actual_net_utility_per_market_user": 0.0,
+        "mean_participant_synthetic_experience": null,
+        "mean_lower_side_experience_when_both_participate": null,
+        "selected": []
+      },
+      "oracle_unavailable_reason": null
+    },
+    {
+      "market_id": "test_B_market_003",
+      "split": "test_B",
+      "actual_n_users": 4,
+      "methods": {
+        "greedy": {
+          "method": "greedy",
+          "status": "heuristic",
+          "predicted_total": 0.5086582763235862,
+          "actual_total": 0.8299316850332413,
+          "exposure_used": 2,
+          "budget": 2,
+          "actual_net_utility_per_market_user": 0.20748292125831033,
+          "mean_participant_synthetic_experience": 0.6459772283444138,
+          "mean_lower_side_experience_when_both_participate": 0.5865816574810094,
+          "selected": [
+            {
+              "context_id": "ctx_7d22fb8fed437ac516b2dd94",
+              "action": "invite_u",
+              "y": 0.5217007373605402,
+              "prediction": 0.2543291381617931
+            },
+            {
+              "context_id": "ctx_9bb7deaf1239be528aa1340f",
+              "action": "personal",
+              "y": 0.3082309476727011,
+              "prediction": 0.2543291381617931
+            }
+          ],
+          "gain_over_personal_actual_total": 0.16248945656981562,
+          "oracle_gap_total": 0.41369583223021433,
+          "oracle_gap_per_market_user": 0.10342395805755358
+        },
+        "milp": {
+          "method": "milp",
+          "status": "optimal",
+          "predicted_total": 0.5086582763235862,
+          "actual_total": 0.8855292916027627,
+          "exposure_used": 2,
+          "budget": 2,
+          "actual_net_utility_per_market_user": 0.22138232290069068,
+          "mean_participant_synthetic_experience": 0.6645097638675876,
+          "mean_lower_side_experience_when_both_participate": 0.5998498661404983,
+          "selected": [
+            {
+              "context_id": "ctx_9bb7deaf1239be528aa1340f",
+              "action": "invite_u",
+              "y": 0.49008081381319935,
+              "prediction": 0.2543291381617931
+            },
+            {
+              "context_id": "ctx_cce3012eeb6bbb2454ae6038",
+              "action": "personal",
+              "y": 0.3954484777895634,
+              "prediction": 0.2543291381617931
+            }
+          ],
+          "gain_over_personal_actual_total": 0.218087063139337,
+          "oracle_gap_total": 0.35809822566069294,
+          "oracle_gap_per_market_user": 0.08952455641517323
+        },
+        "personal_only": {
+          "method": "milp",
+          "status": "optimal",
+          "predicted_total": 0.5086582763235862,
+          "actual_total": 0.6674422284634257,
+          "exposure_used": 2,
+          "budget": 2,
+          "actual_net_utility_per_market_user": 0.16686055711585643,
+          "mean_participant_synthetic_experience": 0.7087211142317129,
+          "mean_lower_side_experience_when_both_participate": null,
+          "selected": [
+            {
+              "context_id": "ctx_9bb7deaf1239be528aa1340f",
+              "action": "personal",
+              "y": 0.3082309476727011,
+              "prediction": 0.2543291381617931
+            },
+            {
+              "context_id": "ctx_c86e924823e579c6e2e69463",
+              "action": "personal",
+              "y": 0.3592112807907246,
+              "prediction": 0.2543291381617931
+            }
+          ],
+          "gain_over_personal_actual_total": 0.0,
+          "oracle_gap_total": 0.57618528880003,
+          "oracle_gap_per_market_user": 0.1440463222000075
+        },
+        "one_sided_only": {
+          "method": "milp",
+          "status": "optimal",
+          "predicted_total": 0.2543291381617931,
+          "actual_total": 0.49008081381319935,
+          "exposure_used": 1,
+          "budget": 2,
+          "actual_net_utility_per_market_user": 0.12252020345329984,
+          "mean_participant_synthetic_experience": 0.6115404069065997,
+          "mean_lower_side_experience_when_both_participate": 0.5998498661404983,
+          "selected": [
+            {
+              "context_id": "ctx_9bb7deaf1239be528aa1340f",
+              "action": "invite_u",
+              "y": 0.49008081381319935,
+              "prediction": 0.2543291381617931
+            }
+          ],
+          "gain_over_personal_actual_total": -0.17736141465022637,
+          "oracle_gap_total": 0.7535467034502563,
+          "oracle_gap_per_market_user": 0.18838667586256408
+        }
+      },
+      "oracle": {
+        "method": "full_frozen_teacher_oracle",
+        "status": "optimal",
+        "predicted_total": 1.2436275172634557,
+        "actual_total": 1.2436275172634557,
+        "exposure_used": 2,
+        "budget": 2,
+        "actual_net_utility_per_market_user": 0.3109068793158639,
+        "mean_participant_synthetic_experience": 0.7838758390878185,
+        "mean_lower_side_experience_when_both_participate": 0.7742112807907247,
+        "selected": [
+          {
+            "context_id": "ctx_c86e924823e579c6e2e69463",
+            "action": "invite_u",
+            "y": 0.8481790394738923,
+            "prediction": 0.2543291381617931
+          },
+          {
+            "context_id": "ctx_cce3012eeb6bbb2454ae6038",
+            "action": "personal",
+            "y": 0.3954484777895634,
+            "prediction": 0.2543291381617931
+          }
+        ]
+      },
+      "oracle_unavailable_reason": null
+    },
+    {
+      "market_id": "test_B_market_004",
+      "split": "test_B",
+      "actual_n_users": 3,
+      "methods": {
+        "greedy": {
+          "method": "greedy",
+          "status": "heuristic",
+          "predicted_total": 0.2543291381617931,
+          "actual_total": -0.033,
+          "exposure_used": 1,
+          "budget": 2,
+          "actual_net_utility_per_market_user": -0.011000000000000001,
+          "mean_participant_synthetic_experience": null,
+          "mean_lower_side_experience_when_both_participate": null,
+          "selected": [
+            {
+              "context_id": "ctx_2830980b9cd43f2cf3d3ca5b",
+              "action": "invite_u",
+              "y": -0.033,
+              "prediction": 0.2543291381617931
+            }
+          ],
+          "gain_over_personal_actual_total": -0.008,
+          "oracle_gap_total": 0.3228711464924451,
+          "oracle_gap_per_market_user": 0.10762371549748169
+        },
+        "milp": {
+          "method": "milp",
+          "status": "optimal",
+          "predicted_total": 0.2543291381617931,
+          "actual_total": -0.062,
+          "exposure_used": 2,
+          "budget": 2,
+          "actual_net_utility_per_market_user": -0.020666666666666667,
+          "mean_participant_synthetic_experience": null,
+          "mean_lower_side_experience_when_both_participate": null,
+          "selected": [
+            {
+              "context_id": "ctx_f30dbd0905896a7900bcdfb4",
+              "action": "linked",
+              "y": -0.062,
+              "prediction": 0.2543291381617931
+            }
+          ],
+          "gain_over_personal_actual_total": -0.037,
+          "oracle_gap_total": 0.3518711464924451,
+          "oracle_gap_per_market_user": 0.11729038216414837
+        },
+        "personal_only": {
+          "method": "milp",
+          "status": "optimal",
+          "predicted_total": 0.2543291381617931,
+          "actual_total": -0.025,
+          "exposure_used": 1,
+          "budget": 2,
+          "actual_net_utility_per_market_user": -0.008333333333333333,
+          "mean_participant_synthetic_experience": null,
+          "mean_lower_side_experience_when_both_participate": null,
+          "selected": [
+            {
+              "context_id": "ctx_f30dbd0905896a7900bcdfb4",
+              "action": "personal",
+              "y": -0.025,
+              "prediction": 0.2543291381617931
+            }
+          ],
+          "gain_over_personal_actual_total": 0.0,
+          "oracle_gap_total": 0.31487114649244513,
+          "oracle_gap_per_market_user": 0.10495704883081504
+        },
+        "one_sided_only": {
+          "method": "milp",
+          "status": "optimal",
+          "predicted_total": 0.2543291381617931,
+          "actual_total": -0.033,
+          "exposure_used": 1,
+          "budget": 2,
+          "actual_net_utility_per_market_user": -0.011000000000000001,
+          "mean_participant_synthetic_experience": null,
+          "mean_lower_side_experience_when_both_participate": null,
+          "selected": [
+            {
+              "context_id": "ctx_2830980b9cd43f2cf3d3ca5b",
+              "action": "invite_u",
+              "y": -0.033,
+              "prediction": 0.2543291381617931
+            }
+          ],
+          "gain_over_personal_actual_total": -0.008,
+          "oracle_gap_total": 0.3228711464924451,
+          "oracle_gap_per_market_user": 0.10762371549748169
+        }
+      },
+      "oracle": {
+        "method": "full_frozen_teacher_oracle",
+        "status": "optimal",
+        "predicted_total": 0.2898711464924451,
+        "actual_total": 0.2898711464924451,
+        "exposure_used": 2,
+        "budget": 2,
+        "actual_net_utility_per_market_user": 0.09662371549748171,
+        "mean_participant_synthetic_experience": 0.6898711464924451,
+        "mean_lower_side_experience_when_both_participate": null,
+        "selected": [
+          {
+            "context_id": "ctx_f30dbd0905896a7900bcdfb4",
+            "action": "independent",
+            "y": 0.2898711464924451,
+            "prediction": 0.2543291381617931
+          }
+        ]
+      },
+      "oracle_unavailable_reason": null
+    },
+    {
+      "market_id": "test_B_market_005",
+      "split": "test_B",
+      "actual_n_users": 4,
+      "methods": {
+        "greedy": {
+          "method": "greedy",
+          "status": "heuristic",
+          "predicted_total": 0.5086582763235862,
+          "actual_total": -0.058,
+          "exposure_used": 2,
+          "budget": 2,
+          "actual_net_utility_per_market_user": -0.0145,
+          "mean_participant_synthetic_experience": null,
+          "mean_lower_side_experience_when_both_participate": null,
+          "selected": [
+            {
+              "context_id": "ctx_2a4c386582ed0c2bf1d0354d",
+              "action": "invite_u",
+              "y": -0.033,
+              "prediction": 0.2543291381617931
+            },
+            {
+              "context_id": "ctx_59c5bdff25364f4f7da588cf",
+              "action": "personal",
+              "y": -0.025,
+              "prediction": 0.2543291381617931
+            }
+          ],
+          "gain_over_personal_actual_total": -0.3931575536170763,
+          "oracle_gap_total": 0.8617817737125718,
+          "oracle_gap_per_market_user": 0.21544544342814295
+        },
+        "milp": {
+          "method": "milp",
+          "status": "optimal",
+          "predicted_total": 0.5086582763235862,
+          "actual_total": 0.2510877706070336,
+          "exposure_used": 2,
+          "budget": 2,
+          "actual_net_utility_per_market_user": 0.0627719426517584,
+          "mean_participant_synthetic_experience": 0.6590877706070336,
+          "mean_lower_side_experience_when_both_participate": null,
+          "selected": [
+            {
+              "context_id": "ctx_2a4c386582ed0c2bf1d0354d",
+              "action": "personal",
+              "y": -0.025,
+              "prediction": 0.2543291381617931
+            },
+            {
+              "context_id": "ctx_8f69a13b2ead52b8d45f2425",
+              "action": "invite_v",
+              "y": 0.2760877706070336,
+              "prediction": 0.2543291381617931
+            }
+          ],
+          "gain_over_personal_actual_total": -0.08406978301004275,
+          "oracle_gap_total": 0.5526940031055382,
+          "oracle_gap_per_market_user": 0.13817350077638454
+        },
+        "personal_only": {
+          "method": "milp",
+          "status": "optimal",
+          "predicted_total": 0.5086582763235862,
+          "actual_total": 0.33515755361707633,
+          "exposure_used": 2,
+          "budget": 2,
+          "actual_net_utility_per_market_user": 0.08378938840426908,
+          "mean_participant_synthetic_experience": 0.7351575536170764,
+          "mean_lower_side_experience_when_both_participate": null,
+          "selected": [
+            {
+              "context_id": "ctx_2a4c386582ed0c2bf1d0354d",
+              "action": "personal",
+              "y": -0.025,
+              "prediction": 0.2543291381617931
+            },
+            {
+              "context_id": "ctx_ddefc69c4356a2c80158bc94",
+              "action": "personal",
+              "y": 0.36015755361707635,
+              "prediction": 0.2543291381617931
+            }
+          ],
+          "gain_over_personal_actual_total": 0.0,
+          "oracle_gap_total": 0.4686242200954954,
+          "oracle_gap_per_market_user": 0.11715605502387386
+        },
+        "one_sided_only": {
+          "method": "milp",
+          "status": "optimal",
+          "predicted_total": 0.2543291381617931,
+          "actual_total": 0.8037817737125718,
+          "exposure_used": 1,
+          "budget": 2,
+          "actual_net_utility_per_market_user": 0.20094544342814294,
+          "mean_participant_synthetic_experience": 0.7683908868562859,
+          "mean_lower_side_experience_when_both_participate": 0.7616242200954955,
+          "selected": [
+            {
+              "context_id": "ctx_ddefc69c4356a2c80158bc94",
+              "action": "invite_u",
+              "y": 0.8037817737125718,
+              "prediction": 0.2543291381617931
+            }
+          ],
+          "gain_over_personal_actual_total": 0.4686242200954954,
+          "oracle_gap_total": 0.0,
+          "oracle_gap_per_market_user": 0.0
+        }
+      },
+      "oracle": {
+        "method": "full_frozen_teacher_oracle",
+        "status": "optimal",
+        "predicted_total": 0.8037817737125718,
+        "actual_total": 0.8037817737125718,
+        "exposure_used": 1,
+        "budget": 2,
+        "actual_net_utility_per_market_user": 0.20094544342814294,
+        "mean_participant_synthetic_experience": 0.7683908868562859,
+        "mean_lower_side_experience_when_both_participate": 0.7616242200954955,
+        "selected": [
+          {
+            "context_id": "ctx_ddefc69c4356a2c80158bc94",
+            "action": "invite_u",
+            "y": 0.8037817737125718,
+            "prediction": 0.2543291381617931
+          }
+        ]
+      },
+      "oracle_unavailable_reason": null
+    },
+    {
+      "market_id": "test_B_market_006",
+      "split": "test_B",
+      "actual_n_users": 4,
+      "methods": {
+        "greedy": {
+          "method": "greedy",
+          "status": "heuristic",
+          "predicted_total": 0.2543291381617931,
+          "actual_total": 0.17079101454838888,
+          "exposure_used": 1,
+          "budget": 2,
+          "actual_net_utility_per_market_user": 0.04269775363709722,
+          "mean_participant_synthetic_experience": 0.5537910145483889,
+          "mean_lower_side_experience_when_both_participate": null,
+          "selected": [
+            {
+              "context_id": "ctx_579dd268a222cd8afdbe7a62",
+              "action": "invite_u",
+              "y": 0.17079101454838888,
+              "prediction": 0.2543291381617931
+            }
+          ],
+          "gain_over_personal_actual_total": -0.14143639594750498,
+          "oracle_gap_total": 0.46738728479672953,
+          "oracle_gap_per_market_user": 0.11684682119918238
+        },
+        "milp": {
+          "method": "milp",
+          "status": "optimal",
+          "predicted_total": 0.2543291381617931,
+          "actual_total": 0.21522741049589383,
+          "exposure_used": 2,
+          "budget": 2,
+          "actual_net_utility_per_market_user": 0.05380685262397346,
+          "mean_participant_synthetic_experience": 0.6272274104958938,
+          "mean_lower_side_experience_when_both_participate": null,
+          "selected": [
+            {
+              "context_id": "ctx_f08d0a702b80cea8305f5761",
+              "action": "linked",
+              "y": 0.21522741049589383,
+              "prediction": 0.2543291381617931
+            }
+          ],
+          "gain_over_personal_actual_total": -0.09700000000000003,
+          "oracle_gap_total": 0.42295088884922455,
+          "oracle_gap_per_market_user": 0.10573772221230614
+        },
+        "personal_only": {
+          "method": "milp",
+          "status": "optimal",
+          "predicted_total": 0.2543291381617931,
+          "actual_total": 0.31222741049589386,
+          "exposure_used": 1,
+          "budget": 2,
+          "actual_net_utility_per_market_user": 0.07805685262397347,
+          "mean_participant_synthetic_experience": 0.6872274104958939,
+          "mean_lower_side_experience_when_both_participate": null,
+          "selected": [
+            {
+              "context_id": "ctx_f08d0a702b80cea8305f5761",
+              "action": "personal",
+              "y": 0.31222741049589386,
+              "prediction": 0.2543291381617931
+            }
+          ],
+          "gain_over_personal_actual_total": 0.0,
+          "oracle_gap_total": 0.3259508888492245,
+          "oracle_gap_per_market_user": 0.08148772221230613
+        },
+        "one_sided_only": {
+          "method": "milp",
+          "status": "optimal",
+          "predicted_total": 0.2543291381617931,
+          "actual_total": -0.033,
+          "exposure_used": 1,
+          "budget": 2,
+          "actual_net_utility_per_market_user": -0.00825,
+          "mean_participant_synthetic_experience": null,
+          "mean_lower_side_experience_when_both_participate": null,
+          "selected": [
+            {
+              "context_id": "ctx_f08d0a702b80cea8305f5761",
+              "action": "invite_v",
+              "y": -0.033,
+              "prediction": 0.2543291381617931
+            }
+          ],
+          "gain_over_personal_actual_total": -0.3452274104958939,
+          "oracle_gap_total": 0.6711782993451184,
+          "oracle_gap_per_market_user": 0.1677945748362796
+        }
+      },
+      "oracle": {
+        "method": "full_frozen_teacher_oracle",
+        "status": "optimal",
+        "predicted_total": 0.6381782993451184,
+        "actual_total": 0.6381782993451184,
+        "exposure_used": 2,
+        "budget": 2,
+        "actual_net_utility_per_market_user": 0.1595445748362796,
+        "mean_participant_synthetic_experience": 0.6940891496725592,
+        "mean_lower_side_experience_when_both_participate": 0.6872274104958939,
+        "selected": [
+          {
+            "context_id": "ctx_dd9a73681dee0a00046f9035",
+            "action": "independent",
+            "y": 0.6381782993451184,
+            "prediction": 0.2543291381617931
+          }
+        ]
+      },
+      "oracle_unavailable_reason": null
+    }
+  ],
+  "by_split": {
+    "test_A": {
+      "greedy": {
+        "n_markets": 7,
+        "mean_market_net_utility_per_user": 0.1332766801549863,
+        "market_bootstrap_95ci": [
+          0.05152398391331155,
+          0.21647961057588122
+        ]
+      },
+      "milp": {
+        "n_markets": 7,
+        "mean_market_net_utility_per_user": 0.14780927101964028,
+        "market_bootstrap_95ci": [
+          0.1058459693998622,
+          0.20139014577465766
+        ]
+      },
+      "personal_only": {
+        "n_markets": 7,
+        "mean_market_net_utility_per_user": 0.0982644318981954,
+        "market_bootstrap_95ci": [
+          0.0503093766745342,
+          0.14280836525242074
+        ]
+      },
+      "one_sided_only": {
+        "n_markets": 7,
+        "mean_market_net_utility_per_user": 0.0910056509366879,
+        "market_bootstrap_95ci": [
+          0.03229716869842172,
+          0.1605454312095982
+        ]
+      }
+    },
+    "test_B": {
+      "greedy": {
+        "n_markets": 7,
+        "mean_market_net_utility_per_user": 0.05938293101081771,
+        "market_bootstrap_95ci": [
+          -0.012791071428571428,
+          0.13337663673921382
+        ]
+      },
+      "milp": {
+        "n_markets": 7,
+        "mean_market_net_utility_per_user": 0.08030486113714438,
+        "market_bootstrap_95ci": [
+          0.00021544725744679214,
+          0.16978104964674087
+        ]
+      },
+      "personal_only": {
+        "n_markets": 7,
+        "mean_market_net_utility_per_user": 0.05294154122538118,
+        "market_bootstrap_95ci": [
+          0.013157330600067418,
+          0.10311955273643676
+        ]
+      },
+      "one_sided_only": {
+        "n_markets": 7,
+        "mean_market_net_utility_per_user": 0.038745092411634686,
+        "market_bootstrap_95ci": [
+          -0.011000000000000001,
+          0.10008664767681838
+        ]
+      }
+    }
+  },
+  "uncertainty_scope": "market bootstrap of frozen teacher labels; not LLM or human population uncertainty"
+}

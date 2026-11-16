@@ -1,0 +1,22 @@
+{
+  "config": {
+    "seed": 17,
+    "kind": "editor_no_friend",
+    "width": 48,
+    "branches": 8,
+    "editor_rank": 8,
+    "epochs": 500,
+    "patience": 60,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "paired": false
+  },
+  "parameters": 11306,
+  "best_epoch": 120,
+  "epochs_run": 180,
+  "training_seconds": 0.695245600072667,
+  "gpu": "NVIDIA GeForce RTX 5070 Ti",
+  "torch": "2.13.0+cu132",
+  "best_validation_objective": 0.12143422663211823,
+  "checkpoint_hash": "32120aef0fa88d8559871ab45c6e5b24d7ec5071d6780ba7493a028184e2a019"
+}

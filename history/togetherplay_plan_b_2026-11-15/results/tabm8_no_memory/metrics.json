@@ -1,0 +1,37 @@
+{
+  "by_split": {
+    "test_A": {
+      "n_rows": 168,
+      "n_contexts": 28,
+      "mae": 0.14056916861542534,
+      "rmse": 0.19147564876005443,
+      "context_macro_top1": 0.5357142857142857,
+      "context_macro_pairwise_accuracy": 0.7428571428571429,
+      "contexts_with_nontied_pairs": 28,
+      "context_macro_choice_regret": 0.0801149474805073,
+      "tie_policy": "truth ties excluded from pairwise; prediction ties half credit; top1 any true maximum"
+    },
+    "test_B": {
+      "n_rows": 168,
+      "n_contexts": 28,
+      "mae": 0.18762060645122483,
+      "rmse": 0.24470081631187166,
+      "context_macro_top1": 0.42857142857142855,
+      "context_macro_pairwise_accuracy": 0.5318027210884353,
+      "contexts_with_nontied_pairs": 28,
+      "context_macro_choice_regret": 0.09890645624339389,
+      "tie_policy": "truth ties excluded from pairwise; prediction ties half credit; top1 any true maximum"
+    }
+  },
+  "inference": {
+    "device": "cuda:0",
+    "rows": 336,
+    "batch_seconds": 0.00021781759262084962,
+    "rows_per_second": 1542575.1242456709,
+    "timer": "CUDA events",
+    "timing_repeats": 20,
+    "warmup_batches": 5,
+    "total_wall_seconds_including_preprocessing_and_timing": 0.034164999960921705
+  },
+  "scope": "single frozen synthetic teacher outcome, not expected real player satisfaction"
+}

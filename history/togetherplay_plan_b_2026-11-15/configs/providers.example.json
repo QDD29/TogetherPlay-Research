@@ -1,0 +1,43 @@
+{
+  "local_lmstudio": {
+    "provider": "lmstudio",
+    "base_url": "http://127.0.0.1:1234/v1",
+    "model": "togetherplay-qwen-0.6b",
+    "weights_sha256": "9465e63a22add5354d9bb4b99e90117043c7124007664907259bd16d043bb031",
+    "quantization": "Q8_0",
+    "backend_version": "REPLACE_WITH_INSTALLED_LMSTUDIO_VERSION",
+    "environment_version": "planb-env-v1",
+    "cache_only": true,
+    "response_format": "json_schema",
+    "supports_seed": true,
+    "seed": 17,
+    "temperature": 0,
+    "max_tokens": 256,
+    "max_rounds": 2,
+    "max_repairs": 1,
+    "timeout_seconds": 120,
+    "allow_cloud": false
+  },
+  "openai_reserved": {
+    "provider": "openai",
+    "base_url": "https://api.openai.com/v1",
+    "model": "REPLACE_WITH_PINNED_COMPATIBLE_MODEL",
+    "weights_sha256": "REPLACE_WITH_PINNED_CLOUD_DEPLOYMENT_VERSION",
+    "api_key_env": "OPENAI_API_KEY",
+    "response_format": "json_schema",
+    "supports_seed": true,
+    "cache_only": true,
+    "allow_cloud": false
+  },
+  "deepseek_reserved": {
+    "provider": "deepseek",
+    "base_url": "https://api.deepseek.com/v1",
+    "model": "REPLACE_WITH_COMPATIBLE_MODEL",
+    "weights_sha256": "REPLACE_WITH_PINNED_CLOUD_DEPLOYMENT_VERSION",
+    "api_key_env": "DEEPSEEK_API_KEY",
+    "response_format": "json_object",
+    "supports_seed": false,
+    "cache_only": true,
+    "allow_cloud": false
+  }
+}

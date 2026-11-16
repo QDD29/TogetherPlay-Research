@@ -1,0 +1,578 @@
+[
+  {
+    "user": 50,
+    "alternatives": [
+      {
+        "context_id": "ctx_f9d8361270db0121ad2c02b1",
+        "g": 2864,
+        "v": -1,
+        "condition": "solo",
+        "prediction": 0.22782684862613678,
+        "predicted_participation": 0.8638498187065125,
+        "y": 0.18966480963905188
+      },
+      {
+        "context_id": "ctx_b9666d8db01fc088a2716a90",
+        "g": 2396,
+        "v": -1,
+        "condition": "solo",
+        "prediction": 0.1657578945159912,
+        "predicted_participation": 0.7559248208999634,
+        "y": 0.17103372054386015
+      },
+      {
+        "context_id": "ctx_4e52f2207d911ab7a7c99f91",
+        "g": 2864,
+        "v": 41,
+        "condition": "friend_a",
+        "prediction": 0.146526038646698,
+        "predicted_participation": 0.62312912940979,
+        "y": -0.062
+      }
+    ]
+  },
+  {
+    "user": 167,
+    "alternatives": [
+      {
+        "context_id": "ctx_08cab207365941f10e3a8bcf",
+        "g": 1230,
+        "v": -1,
+        "condition": "solo",
+        "prediction": 0.1664322316646576,
+        "predicted_participation": 0.8059190511703491,
+        "y": 0.18120949762518326
+      },
+      {
+        "context_id": "ctx_44ae930b7756b4451d186e87",
+        "g": 16615,
+        "v": -1,
+        "condition": "solo",
+        "prediction": 0.15501812100410461,
+        "predicted_participation": 0.8277249336242676,
+        "y": 0.16245348831065923
+      },
+      {
+        "context_id": "ctx_8e21365c226ba361aa99f8fd",
+        "g": 1230,
+        "v": 2054,
+        "condition": "friend_a",
+        "prediction": 0.054964326322078705,
+        "predicted_participation": 0.5293533802032471,
+        "y": -0.062
+      }
+    ]
+  },
+  {
+    "user": 271,
+    "alternatives": [
+      {
+        "context_id": "ctx_19286bbed455a20b455137fd",
+        "g": 959,
+        "v": -1,
+        "condition": "solo",
+        "prediction": 0.19329378008842468,
+        "predicted_participation": 0.7313127517700195,
+        "y": 0.1610210410655303
+      },
+      {
+        "context_id": "ctx_54e47760408dc7bcec643c88",
+        "g": 2973,
+        "v": -1,
+        "condition": "solo",
+        "prediction": 0.1753990650177002,
+        "predicted_participation": 0.7274471521377563,
+        "y": 0.15706085656675708
+      },
+      {
+        "context_id": "ctx_d3ef032700c9c2d1ec87c7db",
+        "g": 959,
+        "v": 496,
+        "condition": "friend_a",
+        "prediction": 0.04072366654872894,
+        "predicted_participation": 0.3904944956302643,
+        "y": -0.062
+      }
+    ]
+  },
+  {
+    "user": 1286,
+    "alternatives": [
+      {
+        "context_id": "ctx_360383b4d8353fe8ba03f364",
+        "g": 1165,
+        "v": -1,
+        "condition": "solo",
+        "prediction": 0.20643660426139832,
+        "predicted_participation": 0.797648549079895,
+        "y": 0.237514235766237
+      },
+      {
+        "context_id": "ctx_0566a7bdc905015902749459",
+        "g": 1839,
+        "v": -1,
+        "condition": "solo",
+        "prediction": 0.17683632671833038,
+        "predicted_participation": 0.7554965019226074,
+        "y": 0.1960894882099853
+      },
+      {
+        "context_id": "ctx_3aecd3e7f013186e0bea8a3b",
+        "g": 1165,
+        "v": 534,
+        "condition": "friend_a",
+        "prediction": 0.12037554383277893,
+        "predicted_participation": 0.5513503551483154,
+        "y": 0.42917678152376754
+      }
+    ]
+  },
+  {
+    "user": 1581,
+    "alternatives": [
+      {
+        "context_id": "ctx_d18d108e6ccb4cc01d565eeb",
+        "g": 25170,
+        "v": -1,
+        "condition": "solo",
+        "prediction": 0.20400625467300415,
+        "predicted_participation": 0.8032880425453186,
+        "y": 0.19545693241585163
+      },
+      {
+        "context_id": "ctx_809b8424c87994940ce70ad4",
+        "g": 1733,
+        "v": -1,
+        "condition": "solo",
+        "prediction": 0.19843697547912598,
+        "predicted_participation": 0.8191222548484802,
+        "y": 0.17689601294548044
+      },
+      {
+        "context_id": "ctx_b63c6995c6cf56e1069cc213",
+        "g": 222,
+        "v": -1,
+        "condition": "solo",
+        "prediction": 0.13183069229125977,
+        "predicted_participation": 0.7930254936218262,
+        "y": 0.14638464532302345
+      }
+    ]
+  },
+  {
+    "user": 1593,
+    "alternatives": [
+      {
+        "context_id": "ctx_5ba4b964b3facecb27c5a210",
+        "g": 23390,
+        "v": -1,
+        "condition": "solo",
+        "prediction": 0.2332862913608551,
+        "predicted_participation": 0.8469731211662292,
+        "y": 0.16741966245266074
+      },
+      {
+        "context_id": "ctx_6f1dd7184551d9c235f81efc",
+        "g": 13046,
+        "v": -1,
+        "condition": "solo",
+        "prediction": 0.18488802015781403,
+        "predicted_participation": 0.8260846138000488,
+        "y": 0.15225897564885818
+      },
+      {
+        "context_id": "ctx_276089eb361df3fefb4e5c27",
+        "g": 23390,
+        "v": 2133,
+        "condition": "friend_a",
+        "prediction": 0.13610194623470306,
+        "predicted_participation": 0.5252171754837036,
+        "y": -0.062
+      }
+    ]
+  },
+  {
+    "user": 1831,
+    "alternatives": [
+      {
+        "context_id": "ctx_80fdf63df51d6d84fe4c8744",
+        "g": 2864,
+        "v": -1,
+        "condition": "solo",
+        "prediction": 0.25578922033309937,
+        "predicted_participation": 0.8469071388244629,
+        "y": 0.19347814710007474
+      },
+      {
+        "context_id": "ctx_1d14e791381ed9250108ccea",
+        "g": 2864,
+        "v": 3679,
+        "condition": "friend_a",
+        "prediction": 0.2001875787973404,
+        "predicted_participation": 0.6746411323547363,
+        "y": -0.062
+      },
+      {
+        "context_id": "ctx_3b7170b3299d4372cca8c0a9",
+        "g": 2864,
+        "v": 485,
+        "condition": "friend_b",
+        "prediction": 0.2001875787973404,
+        "predicted_participation": 0.6746411323547363,
+        "y": -0.062
+      }
+    ]
+  },
+  {
+    "user": 2861,
+    "alternatives": [
+      {
+        "context_id": "ctx_0bcf9535a19511cbf5f95333",
+        "g": 12429,
+        "v": -1,
+        "condition": "solo",
+        "prediction": 0.1838410496711731,
+        "predicted_participation": 0.8042787909507751,
+        "y": 0.17705305079661562
+      },
+      {
+        "context_id": "ctx_098dee9deaf4975f25b2892e",
+        "g": 30992,
+        "v": -1,
+        "condition": "solo",
+        "prediction": 0.15106694400310516,
+        "predicted_participation": 0.8057041168212891,
+        "y": 0.16658910417434816
+      },
+      {
+        "context_id": "ctx_18d759c54a14ad2d6694f7e1",
+        "g": 1013,
+        "v": -1,
+        "condition": "solo",
+        "prediction": 0.13666336238384247,
+        "predicted_participation": 0.8010278344154358,
+        "y": 0.14563592733749123
+      }
+    ]
+  },
+  {
+    "user": 2890,
+    "alternatives": [
+      {
+        "context_id": "ctx_477ad348ca33eab2211b58d8",
+        "g": 19256,
+        "v": -1,
+        "condition": "solo",
+        "prediction": 0.17286409437656403,
+        "predicted_participation": 0.8161770105361938,
+        "y": 0.1487460698759158
+      },
+      {
+        "context_id": "ctx_cb47028ca918d437b678f14b",
+        "g": 19256,
+        "v": 1380,
+        "condition": "friend_a",
+        "prediction": 0.043797340244054794,
+        "predicted_participation": 0.49387669563293457,
+        "y": -0.062
+      },
+      {
+        "context_id": "ctx_663ba275b65fa10421cbf837",
+        "g": 19256,
+        "v": 1496,
+        "condition": "friend_b",
+        "prediction": 0.043797340244054794,
+        "predicted_participation": 0.49387669563293457,
+        "y": 0.2921469286303861
+      }
+    ]
+  },
+  {
+    "user": 2979,
+    "alternatives": [
+      {
+        "context_id": "ctx_f3464fadf327b8e1bf548ff3",
+        "g": 20,
+        "v": -1,
+        "condition": "solo",
+        "prediction": 0.1747453510761261,
+        "predicted_participation": 0.744297444820404,
+        "y": 0.19489705163511953
+      },
+      {
+        "context_id": "ctx_dd1e342f543e3c59359467d8",
+        "g": 20,
+        "v": 2826,
+        "condition": "friend_a",
+        "prediction": 0.053944505751132965,
+        "predicted_participation": 0.38884806632995605,
+        "y": 0.40501969713683444
+      },
+      {
+        "context_id": "ctx_73307cd857330f3cb8612ec4",
+        "g": 20,
+        "v": 4079,
+        "condition": "friend_b",
+        "prediction": 0.053944505751132965,
+        "predicted_participation": 0.38884806632995605,
+        "y": -0.062
+      }
+    ]
+  },
+  {
+    "user": 3262,
+    "alternatives": [
+      {
+        "context_id": "ctx_43aa84af3f9fcde1a690d2cd",
+        "g": 3340,
+        "v": -1,
+        "condition": "solo",
+        "prediction": 0.2525419294834137,
+        "predicted_participation": 0.8490389585494995,
+        "y": 0.21061670287052517
+      },
+      {
+        "context_id": "ctx_d42bafdf15be45d545bf999c",
+        "g": 3340,
+        "v": 3284,
+        "condition": "friend_a",
+        "prediction": 0.18533651530742645,
+        "predicted_participation": 0.5898334980010986,
+        "y": -0.062
+      },
+      {
+        "context_id": "ctx_7c061a08cda34b7f78fc2622",
+        "g": 3340,
+        "v": 3775,
+        "condition": "friend_b",
+        "prediction": 0.18533651530742645,
+        "predicted_participation": 0.5898334980010986,
+        "y": 0.40412968520966513
+      }
+    ]
+  },
+  {
+    "user": 3326,
+    "alternatives": [
+      {
+        "context_id": "ctx_eb6e031fc151e929507df768",
+        "g": 1165,
+        "v": -1,
+        "condition": "solo",
+        "prediction": 0.19781741499900818,
+        "predicted_participation": 0.7622516751289368,
+        "y": 0.166342887520351
+      },
+      {
+        "context_id": "ctx_c2c85eb55dde9739d6f0dc10",
+        "g": 944,
+        "v": -1,
+        "condition": "solo",
+        "prediction": 0.18851014971733093,
+        "predicted_participation": 0.7387561798095703,
+        "y": 0.14729155846027023
+      },
+      {
+        "context_id": "ctx_831688bba91e0e08de7cd2e2",
+        "g": 944,
+        "v": 2728,
+        "condition": "friend_a",
+        "prediction": 0.11222660541534424,
+        "predicted_participation": 0.42710357904434204,
+        "y": -0.062
+      }
+    ]
+  },
+  {
+    "user": 3747,
+    "alternatives": [
+      {
+        "context_id": "ctx_7a89959bea276bdd60645267",
+        "g": 4926,
+        "v": -1,
+        "condition": "solo",
+        "prediction": 0.16397303342819214,
+        "predicted_participation": 0.7926722764968872,
+        "y": 0.1415437099674112
+      },
+      {
+        "context_id": "ctx_3da51fe866a1f8eb93328ba7",
+        "g": 1513,
+        "v": -1,
+        "condition": "solo",
+        "prediction": 0.16349747776985168,
+        "predicted_participation": 0.802023708820343,
+        "y": 0.17349657549229272
+      },
+      {
+        "context_id": "ctx_1d65332fa174e8bc1f8867bd",
+        "g": 2817,
+        "v": -1,
+        "condition": "solo",
+        "prediction": 0.1415180116891861,
+        "predicted_participation": 0.7270264625549316,
+        "y": 0.17396538518822804
+      }
+    ]
+  },
+  {
+    "user": 3821,
+    "alternatives": [
+      {
+        "context_id": "ctx_2c99916e5987bf9a3c193f73",
+        "g": 2102,
+        "v": -1,
+        "condition": "solo",
+        "prediction": 0.17954522371292114,
+        "predicted_participation": 0.7385904788970947,
+        "y": 0.16904807530492397
+      },
+      {
+        "context_id": "ctx_ac3208654119dd9141a5a011",
+        "g": 2102,
+        "v": 3823,
+        "condition": "friend_a",
+        "prediction": 0.049768008291721344,
+        "predicted_participation": 0.3998790979385376,
+        "y": -0.062
+      },
+      {
+        "context_id": "ctx_ba2f202be14c6df70fc7e204",
+        "g": 2102,
+        "v": 3814,
+        "condition": "friend_b",
+        "prediction": 0.049768008291721344,
+        "predicted_participation": 0.3998790979385376,
+        "y": -0.062
+      }
+    ]
+  },
+  {
+    "user": 3825,
+    "alternatives": [
+      {
+        "context_id": "ctx_7093a45083a44b36170e541d",
+        "g": 7865,
+        "v": -1,
+        "condition": "solo",
+        "prediction": 0.14356878399848938,
+        "predicted_participation": 0.7291555404663086,
+        "y": 0.15582443606620403
+      },
+      {
+        "context_id": "ctx_e14772def16d68c8d9db5838",
+        "g": 7865,
+        "v": 113,
+        "condition": "friend_a",
+        "prediction": 0.03434460610151291,
+        "predicted_participation": 0.3784775733947754,
+        "y": -0.062
+      },
+      {
+        "context_id": "ctx_d05e991a05326b1fe07720e6",
+        "g": 7865,
+        "v": 2540,
+        "condition": "friend_b",
+        "prediction": 0.03434460610151291,
+        "predicted_participation": 0.3784775733947754,
+        "y": 0.3018252924022838
+      }
+    ]
+  },
+  {
+    "user": 3990,
+    "alternatives": [
+      {
+        "context_id": "ctx_3f37ce078c0cf4d5d383e3ba",
+        "g": 1143,
+        "v": -1,
+        "condition": "solo",
+        "prediction": 0.2105770856142044,
+        "predicted_participation": 0.7809244394302368,
+        "y": 0.1898314972413833
+      },
+      {
+        "context_id": "ctx_8372f09875d2f363b749c7de",
+        "g": 1938,
+        "v": -1,
+        "condition": "solo",
+        "prediction": 0.20007294416427612,
+        "predicted_participation": 0.8177087306976318,
+        "y": 0.1787654036229456
+      },
+      {
+        "context_id": "ctx_8e856f32272489cc6f252074",
+        "g": 1938,
+        "v": 991,
+        "condition": "friend_a",
+        "prediction": 0.10715960711240768,
+        "predicted_participation": 0.5269403457641602,
+        "y": -0.062
+      }
+    ]
+  },
+  {
+    "user": 4051,
+    "alternatives": [
+      {
+        "context_id": "ctx_7c24fa7773a938722687634c",
+        "g": 917,
+        "v": -1,
+        "condition": "solo",
+        "prediction": 0.2767578363418579,
+        "predicted_participation": 0.8627870678901672,
+        "y": 0.1973172603288942
+      },
+      {
+        "context_id": "ctx_1241e3a97a7993c9db52c657",
+        "g": 1497,
+        "v": -1,
+        "condition": "solo",
+        "prediction": 0.2197529822587967,
+        "predicted_participation": 0.7958598136901855,
+        "y": 0.1662230072385548
+      },
+      {
+        "context_id": "ctx_58d7e9b8e5fa4b1aa03826e3",
+        "g": 917,
+        "v": 1717,
+        "condition": "friend_a",
+        "prediction": 0.18413148820400238,
+        "predicted_participation": 0.5853445529937744,
+        "y": -0.062
+      }
+    ]
+  },
+  {
+    "user": 4189,
+    "alternatives": [
+      {
+        "context_id": "ctx_614f694442a21a6bfe541262",
+        "g": 1816,
+        "v": -1,
+        "condition": "solo",
+        "prediction": 0.18809571862220764,
+        "predicted_participation": 0.8257306814193726,
+        "y": 0.1760583700331221
+      },
+      {
+        "context_id": "ctx_6897324d743d896cd79715ec",
+        "g": 1816,
+        "v": 1579,
+        "condition": "friend_a",
+        "prediction": 0.07411190122365952,
+        "predicted_participation": 0.4797638952732086,
+        "y": -0.062
+      },
+      {
+        "context_id": "ctx_c7e23bc9db1d7e589eec25c6",
+        "g": 1816,
+        "v": 2354,
+        "condition": "friend_b",
+        "prediction": 0.07411190122365952,
+        "predicted_participation": 0.4797638952732086,
+        "y": -0.062
+      }
+    ]
+  }
+]

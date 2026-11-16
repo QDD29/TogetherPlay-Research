@@ -1,0 +1,11 @@
+{
+  "python": "E:\\大数据技术导论台式\\.togetherplay_env\\Scripts\\python.exe",
+  "torch": "2.13.0+cu132",
+  "cuda_available": true,
+  "gpu": "NVIDIA GeForce RTX 5070 Ti",
+  "openai_key_present": true,
+  "openai_model": "gpt-6-luna",
+  "cloud_request_sent": false,
+  "original_present": true,
+  "cuda_tensor_check": true
+}

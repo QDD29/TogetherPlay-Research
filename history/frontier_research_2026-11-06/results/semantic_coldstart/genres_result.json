@@ -1,0 +1,50 @@
+{
+  "method": "genres",
+  "seed": 17,
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 5070 Ti",
+  "torch_runtime_version": "2.13.0+cu132",
+  "torch_module": "E:\\大数据技术导论台式\\.togetherplay_work\\gpu_torch_overlay\\torch\\__init__.py",
+  "dimensions": 6,
+  "cached": false,
+  "embedding_sha256": "d03631c492cad4335e6e6a88092afb46a945c8c4f7e8bae4647110513d20b0a1",
+  "embedding_file": "E:\\大数据技术导论台式\\frontier_research_2026-11-06\\results\\semantic_coldstart\\embeddings_genres_9eca943ea289ce36b71c.npy",
+  "embedding_row_order": "row i corresponds to game_index i",
+  "elapsed_seconds": 0.7562368999933824,
+  "peak_gpu_mib": 135.23291015625,
+  "protocol_sha256": "15970bff6e5044e2e3697b23ae103f6180eb1b262667f1daa3ece745c22abb68",
+  "code_sha256": "ad7818e3936dbce96ac21e7fe8ed342fef7b9c237e353cd4bd334746ff92dbcf",
+  "source_hashes": {
+    "interactions.npz": "1ac202e95961c12096e8dc6d1679eed3f4a0c5beffe2f5e96174c5334ac4b70a",
+    "games.csv.gz": "8182a572890f17652342db482cf6bcf283b60252595f659f44e011fbaae1d279"
+  },
+  "metrics": {
+    "owned_test_all": {
+      "users": 4372,
+      "recall10": 0.09972984813488064,
+      "ndcg10": 0.21708625200926268,
+      "recall20": 0.17885542660139306,
+      "ndcg20": 0.2320464605245287
+    },
+    "cold_positive_mixed_catalog": {
+      "users": 3744,
+      "recall10": 0.08550782634951981,
+      "ndcg10": 0.05083667431415019,
+      "recall20": 0.1501340383980782,
+      "ndcg20": 0.07244384768891553
+    },
+    "cold_only_catalog": {
+      "users": 3744,
+      "recall10": 0.5436384696273273,
+      "ndcg10": 0.38278785094394235,
+      "recall20": 0.7518672764414558,
+      "ndcg20": 0.4642480655199193
+    }
+  },
+  "versions": {
+    "torch": "2.13.0+cu132",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.8.0"
+  }
+}

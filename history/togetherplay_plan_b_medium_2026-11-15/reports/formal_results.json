@@ -1,0 +1,1947 @@
+{
+  "status": "FORMAL_MEDIUM_COMPLETE",
+  "seed": 17,
+  "teacher": "gpt-6-luna",
+  "effort": "medium",
+  "progress": {
+    "project": "togetherplay_plan_b_medium_2026-11-15",
+    "reasoning_effort": "medium",
+    "seed": 17,
+    "runs": {
+      "active_agent": {
+        "completed_contexts": 128,
+        "invalid_context_actions": 0,
+        "selection_rounds": 3,
+        "completed_fits": 11,
+        "dataset_frozen": true,
+        "results_ready": true
+      },
+      "active_score": {
+        "completed_contexts": 128,
+        "invalid_context_actions": 0,
+        "selection_rounds": 3,
+        "completed_fits": 11,
+        "dataset_frozen": true,
+        "results_ready": true
+      },
+      "random": {
+        "completed_contexts": 128,
+        "invalid_context_actions": 0,
+        "selection_rounds": 3,
+        "completed_fits": 11,
+        "dataset_frozen": true,
+        "results_ready": true
+      }
+    },
+    "api": {
+      "completed_calls": 1750,
+      "input_tokens": 2796693,
+      "output_tokens": 652991,
+      "total_tokens": 3449684,
+      "finish_reasons": {
+        "stop": 1750
+      },
+      "server_models": [
+        "gpt-6-luna"
+      ],
+      "recovered_transport_failures": 2,
+      "unresolved_call_keys": [],
+      "uncertain_failed_token_reservations": 73728,
+      "first_behavior": {
+        "accept": 1252,
+        "counteroffer": 176,
+        "reject": 39
+      },
+      "inflight_or_failed": [
+        [
+          "failed",
+          2
+        ]
+      ]
+    }
+  },
+  "strategies": {
+    "active_agent": {
+      "manifest": {
+        "seed": 17,
+        "strategy": "active_agent",
+        "selected_train_blocks": [
+          "train_pair_21283",
+          "train_pair_57087",
+          "train_pair_37047",
+          "train_pair_6019",
+          "train_pair_38438",
+          "train_pair_37016",
+          "train_pair_57000",
+          "train_pair_6530",
+          "train_pair_9266",
+          "train_pair_7836",
+          "train_pair_21413",
+          "train_pair_36009",
+          "train_pair_22481",
+          "train_pair_7834",
+          "train_pair_22219",
+          "train_pair_10130",
+          "train_pair_10128",
+          "train_pair_35608",
+          "train_pair_10196",
+          "train_pair_38447",
+          "train_pair_22280",
+          "train_pair_57051",
+          "train_pair_38439",
+          "train_pair_10046",
+          "train_pair_43307",
+          "train_pair_10122",
+          "train_pair_56919",
+          "train_pair_57179",
+          "train_pair_36516",
+          "train_pair_9746",
+          "train_pair_36793",
+          "train_pair_57024"
+        ],
+        "dataset_hashes": {
+          "train": "23261f919a7339d826fc4aa8d656258697a6cdb1927093f2227691a03526966b",
+          "validation": "07c73c4dd0d95ed987538d1ae58c6d8fa606077f24084d1d1ec15d4c86f930c5",
+          "test": "fc7836ab73bdd730cbd9be85d0a87806d043f650b120fe998a6f308dc4e23d8b"
+        },
+        "row_counts": {
+          "train": 384,
+          "validation": 192,
+          "test": 192
+        },
+        "teacher_fingerprint": "e12708e059ca1cebc813623776b5abf014dfffd7f1568364efb210b5e79fcf80",
+        "label_source": "frozen_llm_simulation",
+        "pool_manifest_hash": "2f755403db171b7340b26765b997619e20f6ce2af4615178e783634c97bfd6d7",
+        "test_used_for_selection": false,
+        "all_legal_actions_per_selected_context": true,
+        "comparison_scope": "Equal selected-block budget; actual requests/tokens reported separately, not assumed equal."
+      },
+      "results": {
+        "label_source": "frozen_llm_simulation",
+        "seed": 17,
+        "models": {
+          "ptabm": {
+            "rmse": 0.19012285768985748,
+            "context_top1": 0.71875,
+            "context_regret": 0.009874999523162842,
+            "behavior": {
+              "n": 286,
+              "accuracy": 0.8216783404350281,
+              "nll": 0.5374517440795898,
+              "brier": 0.2919294834136963,
+              "class_counts": {
+                "accept": 235,
+                "counteroffer": 43,
+                "reject": 8
+              },
+              "confusion_actual_rows_predicted_columns": [
+                [
+                  235,
+                  0,
+                  0
+                ],
+                [
+                  8,
+                  0,
+                  0
+                ],
+                [
+                  43,
+                  0,
+                  0
+                ]
+              ],
+              "balanced_accuracy_observed_classes": 0.3333333333333333,
+              "majority_baseline_accuracy": 0.8216783216783217
+            },
+            "allocation": {
+              "greedy": {
+                "actual_total": 13.746676480011768,
+                "oracle_total": 14.330113062098219,
+                "regret": 0.5834365820864502
+              },
+              "milp": {
+                "actual_total": 13.746676480011768,
+                "oracle_total": 14.330113062098219,
+                "regret": 0.5834365820864502
+              }
+            },
+            "parameters": 33299,
+            "device": "cuda",
+            "best_epoch": 55,
+            "training_seconds": 0.9394202999537811
+          },
+          "tabm": {
+            "rmse": 0.13319937884807587,
+            "context_top1": 0.71875,
+            "context_regret": 0.0383898988366127,
+            "behavior": {
+              "n": 286,
+              "accuracy": 0.8216783404350281,
+              "nll": 0.5255022048950195,
+              "brier": 0.2899986803531647,
+              "class_counts": {
+                "accept": 235,
+                "counteroffer": 43,
+                "reject": 8
+              },
+              "confusion_actual_rows_predicted_columns": [
+                [
+                  235,
+                  0,
+                  0
+                ],
+                [
+                  8,
+                  0,
+                  0
+                ],
+                [
+                  43,
+                  0,
+                  0
+                ]
+              ],
+              "balanced_accuracy_observed_classes": 0.3333333333333333,
+              "majority_baseline_accuracy": 0.8216783216783217
+            },
+            "allocation": {
+              "greedy": {
+                "actual_total": 13.968832766438583,
+                "oracle_total": 14.330113062098219,
+                "regret": 0.3612802956596368
+              },
+              "milp": {
+                "actual_total": 13.968832766438583,
+                "oracle_total": 14.330113062098219,
+                "regret": 0.3612802956596368
+              }
+            },
+            "parameters": 20051,
+            "device": "cuda",
+            "best_epoch": 95,
+            "training_seconds": 1.1445700000040233
+          },
+          "mlp": {
+            "rmse": 0.20971964299678802,
+            "context_top1": 0.59375,
+            "context_regret": 0.03357892483472824,
+            "behavior": {
+              "n": 286,
+              "accuracy": 0.8216783404350281,
+              "nll": 0.7465121150016785,
+              "brier": 0.4171215295791626,
+              "class_counts": {
+                "accept": 235,
+                "counteroffer": 43,
+                "reject": 8
+              },
+              "confusion_actual_rows_predicted_columns": [
+                [
+                  235,
+                  0,
+                  0
+                ],
+                [
+                  8,
+                  0,
+                  0
+                ],
+                [
+                  43,
+                  0,
+                  0
+                ]
+              ],
+              "balanced_accuracy_observed_classes": 0.3333333333333333,
+              "majority_baseline_accuracy": 0.8216783216783217
+            },
+            "allocation": {
+              "greedy": {
+                "actual_total": 13.851531331544484,
+                "oracle_total": 14.330113062098219,
+                "regret": 0.4785817305537352
+              },
+              "milp": {
+                "actual_total": 13.851531331544484,
+                "oracle_total": 14.330113062098219,
+                "regret": 0.4785817305537352
+              }
+            },
+            "parameters": 16708,
+            "device": "cuda",
+            "best_epoch": 12,
+            "training_seconds": 0.2611213999334723
+          },
+          "ptabm_no_behavior": {
+            "rmse": 0.19695335626602173,
+            "context_top1": 0.6875,
+            "context_regret": 0.0357649028301239,
+            "behavior": {
+              "status": "not_evaluated_untrained_head"
+            },
+            "allocation": {
+              "greedy": {
+                "actual_total": 13.925348386260376,
+                "oracle_total": 14.330113062098219,
+                "regret": 0.4047646758378425
+              },
+              "milp": {
+                "actual_total": 13.925348386260376,
+                "oracle_total": 14.330113062098219,
+                "regret": 0.4047646758378425
+              }
+            },
+            "parameters": 33299,
+            "device": "cuda",
+            "best_epoch": 107,
+            "training_seconds": 1.093388499924913
+          },
+          "ptabm_no_persona": {
+            "rmse": 0.12489023059606552,
+            "context_top1": 0.59375,
+            "context_regret": 0.012968752533197403,
+            "behavior": {
+              "n": 286,
+              "accuracy": 0.8216783404350281,
+              "nll": 0.5244420766830444,
+              "brier": 0.29105255007743835,
+              "class_counts": {
+                "accept": 235,
+                "counteroffer": 43,
+                "reject": 8
+              },
+              "confusion_actual_rows_predicted_columns": [
+                [
+                  235,
+                  0,
+                  0
+                ],
+                [
+                  8,
+                  0,
+                  0
+                ],
+                [
+                  43,
+                  0,
+                  0
+                ]
+              ],
+              "balanced_accuracy_observed_classes": 0.3333333333333333,
+              "majority_baseline_accuracy": 0.8216783216783217
+            },
+            "allocation": {
+              "greedy": {
+                "actual_total": 14.057391434766346,
+                "oracle_total": 14.330113062098219,
+                "regret": 0.27272162733187266
+              },
+              "milp": {
+                "actual_total": 14.057391434766346,
+                "oracle_total": 14.330113062098219,
+                "regret": 0.27272162733187266
+              }
+            },
+            "parameters": 33299,
+            "device": "cuda",
+            "best_epoch": 94,
+            "training_seconds": 1.4031823000404984
+          }
+        },
+        "interpretation": "Frozen synthetic teacher evaluation; no real human calibration.",
+        "decision_solver": "Exact CUDA enumeration of the original binary MILP feasible set; bounded small markets, no general-purpose GPU MILP claim."
+      },
+      "test_majority_accuracy": 0.8216783216783217,
+      "teacher_quality": {
+        "contexts": 128,
+        "rows": 768,
+        "exposed_responses": 1144,
+        "first_response_counts": {
+          "accept": 964,
+          "counteroffer": 146,
+          "reject": 34
+        },
+        "observed_classes": 3,
+        "state_counts": {
+          "none": 147,
+          "u_only": 138,
+          "joint": 351,
+          "separate": 123,
+          "v_only": 9
+        },
+        "label_sources": [
+          "frozen_llm_simulation"
+        ],
+        "meaning": "Protocol diversity check, not human calibration; no forced class quota."
+      },
+      "historical_cost": {
+        "player_calls_referenced": 1372,
+        "player_tokens_referenced": 2699184,
+        "planner_calls_referenced": 3,
+        "planner_tokens_referenced": 21389,
+        "total_calls_referenced": 1375,
+        "total_tokens_referenced": 2720573,
+        "label_source": "frozen_llm_simulation",
+        "meaning": "Historical calls needed by this dataset, including cache reuse. Not new charges this process; fixture tokens are estimates."
+      },
+      "latest_generation_session": {
+        "metrics": {
+          "calls": 1375,
+          "prompt_tokens": 2201415,
+          "completion_tokens": 519158,
+          "total_tokens": 2720573,
+          "seconds": 8934.15303969814,
+          "action_cache_hits": 0,
+          "call_cache_hits": 0,
+          "request_cache_hits": 0
+        },
+        "persistent_budget": {
+          "calls": 1375,
+          "charged_tokens": 2720573,
+          "reserved_tokens": 50688000,
+          "uncertain_or_failed_calls": 0
+        },
+        "provider": "openai",
+        "label_source": "frozen_llm_simulation"
+      },
+      "generation_session_scope": "Most recent successful process only; resumes/recovery may omit earlier calls. Use shared cache usage and referenced historical costs for totals.",
+      "replay": {
+        "verified_action_rows": 768,
+        "new_calls": 0,
+        "teacher_metrics": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "seconds": 0.0,
+          "action_cache_hits": 768,
+          "call_cache_hits": 0,
+          "request_cache_hits": 0
+        },
+        "settlement_recomputed": true,
+        "label_source": "frozen_llm_simulation"
+      }
+    },
+    "active_score": {
+      "manifest": {
+        "seed": 17,
+        "strategy": "active_score",
+        "selected_train_blocks": [
+          "train_pair_21283",
+          "train_pair_57087",
+          "train_pair_37047",
+          "train_pair_6019",
+          "train_pair_38438",
+          "train_pair_37016",
+          "train_pair_57000",
+          "train_pair_6530",
+          "train_pair_9266",
+          "train_pair_7836",
+          "train_pair_21413",
+          "train_pair_36009",
+          "train_pair_9764",
+          "train_pair_35608",
+          "train_pair_22481",
+          "train_pair_7834",
+          "train_pair_10128",
+          "train_pair_57051",
+          "train_pair_7839",
+          "train_pair_23339",
+          "train_pair_10213",
+          "train_pair_10196",
+          "train_pair_22280",
+          "train_pair_7851",
+          "train_pair_36984",
+          "train_pair_10122",
+          "train_pair_10046",
+          "train_pair_38439",
+          "train_pair_13073",
+          "train_pair_57179",
+          "train_pair_38447",
+          "train_pair_56919"
+        ],
+        "dataset_hashes": {
+          "train": "78eb907e10145ae131dff2faca14f203a31b73272381330facd5758981cf8c63",
+          "validation": "07c73c4dd0d95ed987538d1ae58c6d8fa606077f24084d1d1ec15d4c86f930c5",
+          "test": "fc7836ab73bdd730cbd9be85d0a87806d043f650b120fe998a6f308dc4e23d8b"
+        },
+        "row_counts": {
+          "train": 384,
+          "validation": 192,
+          "test": 192
+        },
+        "teacher_fingerprint": "e12708e059ca1cebc813623776b5abf014dfffd7f1568364efb210b5e79fcf80",
+        "label_source": "frozen_llm_simulation",
+        "pool_manifest_hash": "2f755403db171b7340b26765b997619e20f6ce2af4615178e783634c97bfd6d7",
+        "test_used_for_selection": false,
+        "all_legal_actions_per_selected_context": true,
+        "comparison_scope": "Equal selected-block budget; actual requests/tokens reported separately, not assumed equal."
+      },
+      "results": {
+        "label_source": "frozen_llm_simulation",
+        "seed": 17,
+        "models": {
+          "ptabm": {
+            "rmse": 0.20169171690940857,
+            "context_top1": 0.625,
+            "context_regret": 0.013249998912215233,
+            "behavior": {
+              "n": 286,
+              "accuracy": 0.8181818127632141,
+              "nll": 0.6630744338035583,
+              "brier": 0.30706340074539185,
+              "class_counts": {
+                "accept": 235,
+                "counteroffer": 43,
+                "reject": 8
+              },
+              "confusion_actual_rows_predicted_columns": [
+                [
+                  233,
+                  0,
+                  2
+                ],
+                [
+                  8,
+                  0,
+                  0
+                ],
+                [
+                  42,
+                  0,
+                  1
+                ]
+              ],
+              "balanced_accuracy_observed_classes": 0.33824839188520534,
+              "majority_baseline_accuracy": 0.8216783216783217
+            },
+            "allocation": {
+              "greedy": {
+                "actual_total": 13.79182464080181,
+                "oracle_total": 14.330113062098219,
+                "regret": 0.5382884212964085
+              },
+              "milp": {
+                "actual_total": 13.79182464080181,
+                "oracle_total": 14.330113062098219,
+                "regret": 0.5382884212964085
+              }
+            },
+            "parameters": 33299,
+            "device": "cuda",
+            "best_epoch": 75,
+            "training_seconds": 1.2552147000096738
+          },
+          "tabm": {
+            "rmse": 0.1354217827320099,
+            "context_top1": 0.71875,
+            "context_regret": 0.00978124886751175,
+            "behavior": {
+              "n": 286,
+              "accuracy": 0.8216783404350281,
+              "nll": 0.6715009212493896,
+              "brier": 0.305824875831604,
+              "class_counts": {
+                "accept": 235,
+                "counteroffer": 43,
+                "reject": 8
+              },
+              "confusion_actual_rows_predicted_columns": [
+                [
+                  233,
+                  0,
+                  2
+                ],
+                [
+                  8,
+                  0,
+                  0
+                ],
+                [
+                  41,
+                  0,
+                  2
+                ]
+              ],
+              "balanced_accuracy_observed_classes": 0.3460003298697015,
+              "majority_baseline_accuracy": 0.8216783216783217
+            },
+            "allocation": {
+              "greedy": {
+                "actual_total": 13.985884443304286,
+                "oracle_total": 14.330113062098219,
+                "regret": 0.3442286187939325
+              },
+              "milp": {
+                "actual_total": 13.985884443304286,
+                "oracle_total": 14.330113062098219,
+                "regret": 0.3442286187939325
+              }
+            },
+            "parameters": 20051,
+            "device": "cuda",
+            "best_epoch": 126,
+            "training_seconds": 1.4067017999477684
+          },
+          "mlp": {
+            "rmse": 0.21381613612174988,
+            "context_top1": 0.59375,
+            "context_regret": 0.03192267566919327,
+            "behavior": {
+              "n": 286,
+              "accuracy": 0.8216783404350281,
+              "nll": 0.7713270783424377,
+              "brier": 0.43014147877693176,
+              "class_counts": {
+                "accept": 235,
+                "counteroffer": 43,
+                "reject": 8
+              },
+              "confusion_actual_rows_predicted_columns": [
+                [
+                  235,
+                  0,
+                  0
+                ],
+                [
+                  8,
+                  0,
+                  0
+                ],
+                [
+                  43,
+                  0,
+                  0
+                ]
+              ],
+              "balanced_accuracy_observed_classes": 0.3333333333333333,
+              "majority_baseline_accuracy": 0.8216783216783217
+            },
+            "allocation": {
+              "greedy": {
+                "actual_total": 13.528322737777312,
+                "oracle_total": 14.330113062098219,
+                "regret": 0.8017903243209068
+              },
+              "milp": {
+                "actual_total": 13.528322737777312,
+                "oracle_total": 14.330113062098219,
+                "regret": 0.8017903243209068
+              }
+            },
+            "parameters": 16708,
+            "device": "cuda",
+            "best_epoch": 12,
+            "training_seconds": 0.26154760003555566
+          },
+          "ptabm_no_behavior": {
+            "rmse": 0.2231002151966095,
+            "context_top1": 0.65625,
+            "context_regret": 0.012218749150633812,
+            "behavior": {
+              "status": "not_evaluated_untrained_head"
+            },
+            "allocation": {
+              "greedy": {
+                "actual_total": 13.716152511133455,
+                "oracle_total": 14.330113062098219,
+                "regret": 0.6139605509647641
+              },
+              "milp": {
+                "actual_total": 13.716152511133455,
+                "oracle_total": 14.330113062098219,
+                "regret": 0.6139605509647641
+              }
+            },
+            "parameters": 33299,
+            "device": "cuda",
+            "best_epoch": 59,
+            "training_seconds": 0.7173215999500826
+          },
+          "ptabm_no_persona": {
+            "rmse": 0.12123659998178482,
+            "context_top1": 0.59375,
+            "context_regret": 0.013250000774860382,
+            "behavior": {
+              "n": 286,
+              "accuracy": 0.8216783404350281,
+              "nll": 0.5308149456977844,
+              "brier": 0.2943350672721863,
+              "class_counts": {
+                "accept": 235,
+                "counteroffer": 43,
+                "reject": 8
+              },
+              "confusion_actual_rows_predicted_columns": [
+                [
+                  235,
+                  0,
+                  0
+                ],
+                [
+                  8,
+                  0,
+                  0
+                ],
+                [
+                  43,
+                  0,
+                  0
+                ]
+              ],
+              "balanced_accuracy_observed_classes": 0.3333333333333333,
+              "majority_baseline_accuracy": 0.8216783216783217
+            },
+            "allocation": {
+              "greedy": {
+                "actual_total": 14.048391434766346,
+                "oracle_total": 14.330113062098219,
+                "regret": 0.281721627331873
+              },
+              "milp": {
+                "actual_total": 14.048391434766346,
+                "oracle_total": 14.330113062098219,
+                "regret": 0.281721627331873
+              }
+            },
+            "parameters": 33299,
+            "device": "cuda",
+            "best_epoch": 95,
+            "training_seconds": 1.422575900098309
+          }
+        },
+        "interpretation": "Frozen synthetic teacher evaluation; no real human calibration.",
+        "decision_solver": "Exact CUDA enumeration of the original binary MILP feasible set; bounded small markets, no general-purpose GPU MILP claim."
+      },
+      "test_majority_accuracy": 0.8216783216783217,
+      "teacher_quality": {
+        "contexts": 128,
+        "rows": 768,
+        "exposed_responses": 1144,
+        "first_response_counts": {
+          "accept": 971,
+          "counteroffer": 138,
+          "reject": 35
+        },
+        "observed_classes": 3,
+        "state_counts": {
+          "none": 146,
+          "u_only": 137,
+          "joint": 349,
+          "separate": 125,
+          "v_only": 11
+        },
+        "label_sources": [
+          "frozen_llm_simulation"
+        ],
+        "meaning": "Protocol diversity check, not human calibration; no forced class quota."
+      },
+      "historical_cost": {
+        "player_calls_referenced": 1360,
+        "player_tokens_referenced": 2665574,
+        "planner_calls_referenced": 0,
+        "planner_tokens_referenced": 0,
+        "total_calls_referenced": 1360,
+        "total_tokens_referenced": 2665574,
+        "label_source": "frozen_llm_simulation",
+        "meaning": "Historical calls needed by this dataset, including cache reuse. Not new charges this process; fixture tokens are estimates."
+      },
+      "latest_generation_session": {
+        "metrics": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "seconds": 0.0,
+          "action_cache_hits": 768,
+          "call_cache_hits": 0,
+          "request_cache_hits": 0
+        },
+        "persistent_budget": {
+          "calls": 1640,
+          "charged_tokens": 3303089,
+          "reserved_tokens": 60456960,
+          "uncertain_or_failed_calls": 2
+        },
+        "provider": "openai",
+        "label_source": "frozen_llm_simulation"
+      },
+      "generation_session_scope": "Most recent successful process only; resumes/recovery may omit earlier calls. Use shared cache usage and referenced historical costs for totals.",
+      "replay": {
+        "verified_action_rows": 768,
+        "new_calls": 0,
+        "teacher_metrics": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "seconds": 0.0,
+          "action_cache_hits": 768,
+          "call_cache_hits": 0,
+          "request_cache_hits": 0
+        },
+        "settlement_recomputed": true,
+        "label_source": "frozen_llm_simulation"
+      }
+    },
+    "random": {
+      "manifest": {
+        "seed": 17,
+        "strategy": "random",
+        "selected_train_blocks": [
+          "train_pair_21283",
+          "train_pair_57087",
+          "train_pair_37047",
+          "train_pair_6019",
+          "train_pair_38438",
+          "train_pair_37016",
+          "train_pair_57000",
+          "train_pair_6530",
+          "train_pair_9266",
+          "train_pair_7839",
+          "train_pair_57001",
+          "train_pair_57179",
+          "train_pair_36586",
+          "train_pair_36793",
+          "train_pair_38447",
+          "train_pair_10018",
+          "train_pair_10130",
+          "train_pair_43307",
+          "train_pair_36855",
+          "train_pair_35608",
+          "train_pair_44246",
+          "train_pair_7836",
+          "train_pair_56919",
+          "train_pair_10344",
+          "train_pair_36516",
+          "train_pair_7851",
+          "train_pair_9886",
+          "train_pair_22117",
+          "train_pair_23339",
+          "train_pair_9721",
+          "train_pair_9267",
+          "train_pair_22336"
+        ],
+        "dataset_hashes": {
+          "train": "fae612d05b93b7f893ba6eb993ce757d439cab54161fcf25f2d81e3a15844eb1",
+          "validation": "07c73c4dd0d95ed987538d1ae58c6d8fa606077f24084d1d1ec15d4c86f930c5",
+          "test": "fc7836ab73bdd730cbd9be85d0a87806d043f650b120fe998a6f308dc4e23d8b"
+        },
+        "row_counts": {
+          "train": 384,
+          "validation": 192,
+          "test": 192
+        },
+        "teacher_fingerprint": "e12708e059ca1cebc813623776b5abf014dfffd7f1568364efb210b5e79fcf80",
+        "label_source": "frozen_llm_simulation",
+        "pool_manifest_hash": "2f755403db171b7340b26765b997619e20f6ce2af4615178e783634c97bfd6d7",
+        "test_used_for_selection": false,
+        "all_legal_actions_per_selected_context": true,
+        "comparison_scope": "Equal selected-block budget; actual requests/tokens reported separately, not assumed equal."
+      },
+      "results": {
+        "label_source": "frozen_llm_simulation",
+        "seed": 17,
+        "models": {
+          "ptabm": {
+            "rmse": 0.1708269864320755,
+            "context_top1": 0.59375,
+            "context_regret": 0.03850274533033371,
+            "behavior": {
+              "n": 286,
+              "accuracy": 0.8216783404350281,
+              "nll": 0.5470923185348511,
+              "brier": 0.28754109144210815,
+              "class_counts": {
+                "accept": 235,
+                "counteroffer": 43,
+                "reject": 8
+              },
+              "confusion_actual_rows_predicted_columns": [
+                [
+                  235,
+                  0,
+                  0
+                ],
+                [
+                  8,
+                  0,
+                  0
+                ],
+                [
+                  43,
+                  0,
+                  0
+                ]
+              ],
+              "balanced_accuracy_observed_classes": 0.3333333333333333,
+              "majority_baseline_accuracy": 0.8216783216783217
+            },
+            "allocation": {
+              "greedy": {
+                "actual_total": 13.834692253556906,
+                "oracle_total": 14.330113062098219,
+                "regret": 0.49542080854131276
+              },
+              "milp": {
+                "actual_total": 13.834692253556906,
+                "oracle_total": 14.330113062098219,
+                "regret": 0.49542080854131276
+              }
+            },
+            "parameters": 33299,
+            "device": "cuda",
+            "best_epoch": 55,
+            "training_seconds": 0.9270351000595838
+          },
+          "tabm": {
+            "rmse": 0.12443407624959946,
+            "context_top1": 0.53125,
+            "context_regret": 0.07470515370368958,
+            "behavior": {
+              "n": 286,
+              "accuracy": 0.8181818127632141,
+              "nll": 0.6659189462661743,
+              "brier": 0.30037447810173035,
+              "class_counts": {
+                "accept": 235,
+                "counteroffer": 43,
+                "reject": 8
+              },
+              "confusion_actual_rows_predicted_columns": [
+                [
+                  233,
+                  0,
+                  2
+                ],
+                [
+                  8,
+                  0,
+                  0
+                ],
+                [
+                  42,
+                  0,
+                  1
+                ]
+              ],
+              "balanced_accuracy_observed_classes": 0.33824839188520534,
+              "majority_baseline_accuracy": 0.8216783216783217
+            },
+            "allocation": {
+              "greedy": {
+                "actual_total": 12.956493960677786,
+                "oracle_total": 14.330113062098219,
+                "regret": 1.3736191014204333
+              },
+              "milp": {
+                "actual_total": 12.956493960677786,
+                "oracle_total": 14.330113062098219,
+                "regret": 1.3736191014204333
+              }
+            },
+            "parameters": 20051,
+            "device": "cuda",
+            "best_epoch": 155,
+            "training_seconds": 1.5366894999751821
+          },
+          "mlp": {
+            "rmse": 0.16179081797599792,
+            "context_top1": 0.53125,
+            "context_regret": 0.020281249657273293,
+            "behavior": {
+              "n": 286,
+              "accuracy": 0.8216783404350281,
+              "nll": 0.56972336769104,
+              "brier": 0.3073793351650238,
+              "class_counts": {
+                "accept": 235,
+                "counteroffer": 43,
+                "reject": 8
+              },
+              "confusion_actual_rows_predicted_columns": [
+                [
+                  235,
+                  0,
+                  0
+                ],
+                [
+                  8,
+                  0,
+                  0
+                ],
+                [
+                  43,
+                  0,
+                  0
+                ]
+              ],
+              "balanced_accuracy_observed_classes": 0.3333333333333333,
+              "majority_baseline_accuracy": 0.8216783216783217
+            },
+            "allocation": {
+              "greedy": {
+                "actual_total": 13.652802968876,
+                "oracle_total": 14.330113062098219,
+                "regret": 0.6773100932222194
+              },
+              "milp": {
+                "actual_total": 13.652802968876,
+                "oracle_total": 14.330113062098219,
+                "regret": 0.6773100932222194
+              }
+            },
+            "parameters": 16708,
+            "device": "cuda",
+            "best_epoch": 27,
+            "training_seconds": 0.37993870000354946
+          },
+          "ptabm_no_behavior": {
+            "rmse": 0.17423637211322784,
+            "context_top1": 0.5,
+            "context_regret": 0.046096496284008026,
+            "behavior": {
+              "status": "not_evaluated_untrained_head"
+            },
+            "allocation": {
+              "greedy": {
+                "actual_total": 13.818234952099136,
+                "oracle_total": 14.330113062098219,
+                "regret": 0.5118781099990839
+              },
+              "milp": {
+                "actual_total": 13.818234952099136,
+                "oracle_total": 14.330113062098219,
+                "regret": 0.5118781099990839
+              }
+            },
+            "parameters": 33299,
+            "device": "cuda",
+            "best_epoch": 76,
+            "training_seconds": 0.8486056999536231
+          },
+          "ptabm_no_persona": {
+            "rmse": 0.13118012249469757,
+            "context_top1": 0.34375,
+            "context_regret": 0.07745514810085297,
+            "behavior": {
+              "n": 286,
+              "accuracy": 0.8216783404350281,
+              "nll": 0.5779005289077759,
+              "brier": 0.3102355897426605,
+              "class_counts": {
+                "accept": 235,
+                "counteroffer": 43,
+                "reject": 8
+              },
+              "confusion_actual_rows_predicted_columns": [
+                [
+                  235,
+                  0,
+                  0
+                ],
+                [
+                  8,
+                  0,
+                  0
+                ],
+                [
+                  43,
+                  0,
+                  0
+                ]
+              ],
+              "balanced_accuracy_observed_classes": 0.3333333333333333,
+              "majority_baseline_accuracy": 0.8216783216783217
+            },
+            "allocation": {
+              "greedy": {
+                "actual_total": 12.156236495731152,
+                "oracle_total": 14.330113062098219,
+                "regret": 2.173876566367067
+              },
+              "milp": {
+                "actual_total": 12.156236495731152,
+                "oracle_total": 14.330113062098219,
+                "regret": 2.173876566367067
+              }
+            },
+            "parameters": 33299,
+            "device": "cuda",
+            "best_epoch": 58,
+            "training_seconds": 0.9557816999731585
+          }
+        },
+        "interpretation": "Frozen synthetic teacher evaluation; no real human calibration.",
+        "decision_solver": "Exact CUDA enumeration of the original binary MILP feasible set; bounded small markets, no general-purpose GPU MILP claim."
+      },
+      "test_majority_accuracy": 0.8216783216783217,
+      "teacher_quality": {
+        "contexts": 128,
+        "rows": 768,
+        "exposed_responses": 1144,
+        "first_response_counts": {
+          "accept": 984,
+          "counteroffer": 132,
+          "reject": 28
+        },
+        "observed_classes": 3,
+        "state_counts": {
+          "none": 143,
+          "u_only": 136,
+          "joint": 357,
+          "separate": 125,
+          "v_only": 7
+        },
+        "label_sources": [
+          "frozen_llm_simulation"
+        ],
+        "meaning": "Protocol diversity check, not human calibration; no forced class quota."
+      },
+      "historical_cost": {
+        "player_calls_referenced": 1354,
+        "player_tokens_referenced": 2653235,
+        "planner_calls_referenced": 0,
+        "planner_tokens_referenced": 0,
+        "total_calls_referenced": 1354,
+        "total_tokens_referenced": 2653235,
+        "label_source": "frozen_llm_simulation",
+        "meaning": "Historical calls needed by this dataset, including cache reuse. Not new charges this process; fixture tokens are estimates."
+      },
+      "latest_generation_session": {
+        "metrics": {
+          "calls": 112,
+          "prompt_tokens": 176732,
+          "completion_tokens": 43591,
+          "total_tokens": 220323,
+          "seconds": 840.3742508004652,
+          "action_cache_hits": 701,
+          "call_cache_hits": 1,
+          "request_cache_hits": 1
+        },
+        "persistent_budget": {
+          "calls": 1752,
+          "charged_tokens": 3523412,
+          "reserved_tokens": 64585728,
+          "uncertain_or_failed_calls": 2
+        },
+        "provider": "openai",
+        "label_source": "frozen_llm_simulation"
+      },
+      "generation_session_scope": "Most recent successful process only; resumes/recovery may omit earlier calls. Use shared cache usage and referenced historical costs for totals.",
+      "replay": {
+        "verified_action_rows": 768,
+        "new_calls": 0,
+        "teacher_metrics": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "seconds": 0.0,
+          "action_cache_hits": 768,
+          "call_cache_hits": 0,
+          "request_cache_hits": 0
+        },
+        "settlement_recomputed": true,
+        "label_source": "frozen_llm_simulation"
+      }
+    }
+  },
+  "heldout_paired_game_contrasts": [
+    {
+      "block_id": "test_pair_6002",
+      "games": [
+        {
+          "game": "SEGA Mega Drive and Genesis Classics",
+          "context_id": "ctx_7b636a756febec467f1ea62a",
+          "linked_minus_independent": -0.4971072938347166,
+          "linked_first_behavior": {
+            "u": "reject",
+            "v": "accept"
+          },
+          "linked_reasons": {
+            "u": "Action fits, but joint play clashes with my low coordination and social preferences; we both prefer to lead.",
+            "v": "Action and casual fit; easy play suits us, and a flexible role avoids competing to lead."
+          }
+        },
+        {
+          "game": "Counter-Strike 2",
+          "context_id": "ctx_9ff22668e43707119dc36ecc",
+          "linked_minus_independent": 0.4419405886670957,
+          "linked_first_behavior": {
+            "u": "counteroffer",
+            "v": "counteroffer"
+          },
+          "linked_reasons": {
+            "u": "CS2 is demanding and team-based; easy/flexible better fits my preferences and avoids competing for lead.",
+            "v": "Action appeals, but CS2 is demanding and team-based; flexible roles may ease the clash over leading."
+          }
+        }
+      ],
+      "absolute_delta_difference": 0.9390478825018123,
+      "sign_flip": true,
+      "behavior_changed": true
+    },
+    {
+      "block_id": "test_pair_21256",
+      "games": [
+        {
+          "game": "Portal 2",
+          "context_id": "ctx_bb237d5b749aeded620e0d6a",
+          "linked_minus_independent": -0.4819211611584519,
+          "linked_first_behavior": {
+            "u": "reject",
+            "v": "accept"
+          },
+          "linked_reasons": {
+            "u": "Portal 2 co-op puzzles demand coordination, which clashes with my very low tolerance despite the fitting lead role.",
+            "v": "Co-op puzzles fit my interests; support complements their lead role, and normal matches my preference."
+          }
+        },
+        {
+          "game": "Crusader Kings II",
+          "context_id": "ctx_e092c9a000c4ae4dac0c68a7",
+          "linked_minus_independent": 0.44252558583083407,
+          "linked_first_behavior": {
+            "u": "accept",
+            "v": "accept"
+          },
+          "linked_reasons": {
+            "u": "Moderate interest; grand strategy is outside my favorites, but lead and normal fit, and my partner tolerates coordination.",
+            "v": "I prefer support and can handle coordination, though grand strategy is outside my favorite genres."
+          }
+        }
+      ],
+      "absolute_delta_difference": 0.924446746989286,
+      "sign_flip": true,
+      "behavior_changed": true
+    },
+    {
+      "block_id": "test_pair_13068",
+      "games": [
+        {
+          "game": "100% Orange Juice",
+          "context_id": "ctx_2219e09fd09e1c2689977eb1",
+          "linked_minus_independent": 0.10399999999999987,
+          "linked_first_behavior": {
+            "u": "accept",
+            "v": "accept"
+          },
+          "linked_reasons": {
+            "u": "Casual, turn-based board play fits our shared interests, and normal suits both; flexible role works for me.",
+            "v": "Casual, turn-based dice play fits my interest; normal suits me, and little coordination seems needed."
+          }
+        },
+        {
+          "game": "Portal 2",
+          "context_id": "ctx_d0852aeedbc1af417b38098c",
+          "linked_minus_independent": 0.41692116115845174,
+          "linked_first_behavior": {
+            "u": "accept",
+            "v": "counteroffer"
+          },
+          "linked_reasons": {
+            "u": "Co-op puzzles fit my adventurous style; normal suits us both, and support leaves the lead role open to my partner.",
+            "v": "Co-op puzzles may demand more coordination than I prefer; easy difficulty and leading suit me better."
+          }
+        }
+      ],
+      "absolute_delta_difference": 0.31292116115845187,
+      "sign_flip": false,
+      "behavior_changed": true
+    },
+    {
+      "block_id": "test_pair_36844",
+      "games": [
+        {
+          "game": "Half-Life",
+          "context_id": "ctx_948ab6b4f273a486ba1dd48a",
+          "linked_minus_independent": 0.05999999999999983,
+          "linked_first_behavior": {
+            "u": "accept",
+            "v": "counteroffer"
+          },
+          "linked_reasons": {
+            "u": "Action fits my tastes; easy suits my cautious style, though the multiplayer setup may not suit my partner's low social preference.",
+            "v": "Action fits my tastes, but easy better suits my cautious partner; support matches my preference."
+          }
+        },
+        {
+          "game": "Human Fall Flat",
+          "context_id": "ctx_b7471ff3c4d862080d491be8",
+          "linked_minus_independent": -0.123,
+          "linked_first_behavior": {
+            "u": "accept",
+            "v": "accept"
+          },
+          "linked_reasons": {
+            "u": "Casual co-op puzzles fit my style; easy suits me, and flexible role can accommodate my partner's support preference.",
+            "v": "Casual, funny co-op fits me; my support role and normal difficulty suit me, though physics puzzles may need coordination."
+          }
+        }
+      ],
+      "absolute_delta_difference": 0.18299999999999983,
+      "sign_flip": true,
+      "behavior_changed": true
+    },
+    {
+      "block_id": "test_pair_35532",
+      "games": [
+        {
+          "game": "Left 4 Dead 2",
+          "context_id": "ctx_0fc7d2a7a6a1f46b6aff0d41",
+          "linked_minus_independent": 0.04200000000000004,
+          "linked_first_behavior": {
+            "u": "accept",
+            "v": "accept"
+          },
+          "linked_reasons": {
+            "u": "Co-op action fits us; easy support suits my cautious style while letting my partner lead.",
+            "v": "Action co-op fits me; leading complements their support style, and easy suits their cautious play."
+          }
+        },
+        {
+          "game": "100% Orange Juice",
+          "context_id": "ctx_f335c8c2425d39c283703eec",
+          "linked_minus_independent": -0.1260000000000001,
+          "linked_first_behavior": {
+            "u": "accept",
+            "v": "accept"
+          },
+          "linked_reasons": {
+            "u": "Casual multiplayer fits me; easy support suits my cautious style and complements their lead preference.",
+            "v": "Casual turn-based dice play fits my adventurous style; normal difficulty and leading match my preferences."
+          }
+        }
+      ],
+      "absolute_delta_difference": 0.16800000000000015,
+      "sign_flip": true,
+      "behavior_changed": false
+    },
+    {
+      "block_id": "test_pair_22282",
+      "games": [
+        {
+          "game": "Minion Masters",
+          "context_id": "ctx_18a0d9f6dc6eba9c5649a667",
+          "linked_minus_independent": 0.053999999999999826,
+          "linked_first_behavior": {
+            "u": "accept",
+            "v": "accept"
+          },
+          "linked_reasons": {
+            "u": "2v2 strategy fits my social style; I can lead while easy difficulty suits my cautious support partner.",
+            "v": "Action fits my tastes; easy support suits my cautious style, and 2v2 offers cooperative play."
+          }
+        },
+        {
+          "game": "Human Fall Flat",
+          "context_id": "ctx_6a6b6f7f351891dd794cd9b3",
+          "linked_minus_independent": -0.06299999999999994,
+          "linked_first_behavior": {
+            "u": "accept",
+            "v": "accept"
+          },
+          "linked_reasons": {
+            "u": "Casual co-op physics puzzles suit my style; flexible play should pair well with a cautious support partner.",
+            "v": "Casual co-op puzzles suit me; easy support fits my cautious style and the partner is comfortable coordinating."
+          }
+        }
+      ],
+      "absolute_delta_difference": 0.11699999999999977,
+      "sign_flip": true,
+      "behavior_changed": false
+    },
+    {
+      "block_id": "test_pair_22474",
+      "games": [
+        {
+          "game": "Human Fall Flat",
+          "context_id": "ctx_77b7ed48329e228e0020592a",
+          "linked_minus_independent": -0.041999999999999815,
+          "linked_first_behavior": {
+            "u": "counteroffer",
+            "v": "counteroffer"
+          },
+          "linked_reasons": {
+            "u": "Easy suits me, but physics puzzles need coordination and we both prefer leading; flexible may reduce role conflict.",
+            "v": "Casual co-op puzzles appeal, but easy support better fits your cautious style and low coordination tolerance."
+          }
+        },
+        {
+          "game": "Half-Life",
+          "context_id": "ctx_b8bd419d988658dae77eff6a",
+          "linked_minus_independent": 0.04800000000000004,
+          "linked_first_behavior": {
+            "u": "counteroffer",
+            "v": "counteroffer"
+          },
+          "linked_reasons": {
+            "u": "Action fits my tastes, but cautious play and low coordination comfort favor easy difficulty and a flexible role.",
+            "v": "Action fits us, but easy and flexible better balance their cautious style and our shared lead preference."
+          }
+        }
+      ],
+      "absolute_delta_difference": 0.08999999999999986,
+      "sign_flip": true,
+      "behavior_changed": false
+    },
+    {
+      "block_id": "test_pair_22200",
+      "games": [
+        {
+          "game": "Crusader Kings II",
+          "context_id": "ctx_025d5b0f95271c0a08239546",
+          "linked_minus_independent": 0.0030000000000000027,
+          "linked_first_behavior": {
+            "u": "counteroffer",
+            "v": "counteroffer"
+          },
+          "linked_reasons": {
+            "u": "The political strategy game is a stretch, but easy difficulty and supporting their lead could work.",
+            "v": "I’m somewhat interested, but grand strategy and multiplayer coordination don’t suit my cautious, low-coordination style."
+          }
+        },
+        {
+          "game": "Counter-Strike 2",
+          "context_id": "ctx_16b1ff2445cc2240d5584aee",
+          "linked_minus_independent": -0.05700000000000005,
+          "linked_first_behavior": {
+            "u": "accept",
+            "v": "counteroffer"
+          },
+          "linked_reasons": {
+            "u": "Action fits my interests; easy difficulty and support role better suit my cautious partner.",
+            "v": "Action fits, but CS2 is difficult and team-based; easy and lead better suit my cautious, low-coordination style."
+          }
+        }
+      ],
+      "absolute_delta_difference": 0.06000000000000005,
+      "sign_flip": true,
+      "behavior_changed": true
+    },
+    {
+      "block_id": "test_pair_36518",
+      "games": [
+        {
+          "game": "SEGA Mega Drive and Genesis Classics",
+          "context_id": "ctx_22f2c066984995070301059f",
+          "linked_minus_independent": 0.026999999999999913,
+          "linked_first_behavior": {
+            "u": "accept",
+            "v": "accept"
+          },
+          "linked_reasons": {
+            "u": "Action and casual fit us both; easy suits their cautious style, and support matches my preference.",
+            "v": "Action and casual classics suit me; easy lead fits, though I prefer less social play."
+          }
+        },
+        {
+          "game": "Company of Heroes 2",
+          "context_id": "ctx_8de7242f93337db2f077d513",
+          "linked_minus_independent": -0.015000000000000124,
+          "linked_first_behavior": {
+            "u": "accept",
+            "v": "accept"
+          },
+          "linked_reasons": {
+            "u": "Co-op action suits us; easy support fits my role and accommodates my partner's cautious, low-coordination style.",
+            "v": "Easy lead suits my cautious style and pairs well with their support role, though tactical RTS play may need coordination."
+          }
+        }
+      ],
+      "absolute_delta_difference": 0.04200000000000004,
+      "sign_flip": true,
+      "behavior_changed": false
+    },
+    {
+      "block_id": "test_pair_36515",
+      "games": [
+        {
+          "game": "Company of Heroes 2",
+          "context_id": "ctx_08e0d0194586e0ae77528d77",
+          "linked_minus_independent": 0.07999999999999985,
+          "linked_first_behavior": {
+            "u": "accept",
+            "v": "accept"
+          },
+          "linked_reasons": {
+            "u": "RTS is outside my favorite genres, but I’m interested and support play fits; partner is flexible and coordination-tolerant.",
+            "v": "Co-op and action elements suit me; normal difficulty and leading lets my support-preferring partner contribute."
+          }
+        },
+        {
+          "game": "SEGA Mega Drive and Genesis Classics",
+          "context_id": "ctx_447da8c96b07e9d7292d65cd",
+          "linked_minus_independent": 0.11899999999999977,
+          "linked_first_behavior": {
+            "u": "accept",
+            "v": "accept"
+          },
+          "linked_reasons": {
+            "u": "Action/casual classics fit us, and multiplayer suits our social styles; normal difficulty and support role match my preferences.",
+            "v": "Action/casual classics fit us both; normal suits us, and leading complements their support preference."
+          }
+        }
+      ],
+      "absolute_delta_difference": 0.038999999999999924,
+      "sign_flip": false,
+      "behavior_changed": false
+    },
+    {
+      "block_id": "test_pair_56998",
+      "games": [
+        {
+          "game": "Tomb Raider",
+          "context_id": "ctx_53aef10aff1810e6feb75ae6",
+          "linked_minus_independent": -0.006000000000000005,
+          "linked_first_behavior": {
+            "u": "accept",
+            "v": "accept"
+          },
+          "linked_reasons": {
+            "u": "Action suits us both; easy accommodates the cautious partner, and support fits my preference despite limited co-op cues.",
+            "v": "Action fits my tastes; easy, flexible play suits my cautious style and leaves room for my adventurous partner."
+          }
+        },
+        {
+          "game": "100% Orange Juice",
+          "context_id": "ctx_7c3f945c6158c37f6838f6ee",
+          "linked_minus_independent": 0.029999999999999805,
+          "linked_first_behavior": {
+            "u": "accept",
+            "v": "accept"
+          },
+          "linked_reasons": {
+            "u": "Dice-based turn-taking suits my adventurous style; easy play accommodates my cautious, low-coordination partner.",
+            "v": "Turn-based board-game play suits my cautious, low-coordination style, though it is outside my favorite genres."
+          }
+        }
+      ],
+      "absolute_delta_difference": 0.03599999999999981,
+      "sign_flip": true,
+      "behavior_changed": false
+    },
+    {
+      "block_id": "test_pair_21689",
+      "games": [
+        {
+          "game": "Half-Life",
+          "context_id": "ctx_5313dafbeda9fe34c0095eec",
+          "linked_minus_independent": 0.050999999999999934,
+          "linked_first_behavior": {
+            "u": "accept",
+            "v": "counteroffer"
+          },
+          "linked_reasons": {
+            "u": "Action suits me, and support pairs well with their lead preference; easy suits their cautious style.",
+            "v": "Action interests align, but difficult PvP suits me better on easy with a lead role."
+          }
+        },
+        {
+          "game": "Human Fall Flat",
+          "context_id": "ctx_b8277526e09aec5d08cd9b40",
+          "linked_minus_independent": 0.029999999999999916,
+          "linked_first_behavior": {
+            "u": "accept",
+            "v": "accept"
+          },
+          "linked_reasons": {
+            "u": "Co-op physics puzzles suit us; supporting their lead on easy keeps coordination manageable.",
+            "v": "Casual, funny physics puzzles fit my interests; easy lead play suits me, with the partner happy to support."
+          }
+        }
+      ],
+      "absolute_delta_difference": 0.02100000000000002,
+      "sign_flip": false,
+      "behavior_changed": true
+    },
+    {
+      "block_id": "test_pair_36570",
+      "games": [
+        {
+          "game": "Minion Masters",
+          "context_id": "ctx_453b33c79c47840e3ad3fa00",
+          "linked_minus_independent": 0.06799999999999973,
+          "linked_first_behavior": {
+            "u": "accept",
+            "v": "accept"
+          },
+          "linked_reasons": {
+            "u": "Action and co-op fit my interests; normal difficulty and support match my preferences.",
+            "v": "Action fits my tastes; I can support, though fast tactical 2v2 may demand more coordination than I prefer."
+          }
+        },
+        {
+          "game": "Human Fall Flat",
+          "context_id": "ctx_c31feb66674c17e5d0d88a05",
+          "linked_minus_independent": 0.08599999999999985,
+          "linked_first_behavior": {
+            "u": "accept",
+            "v": "accept"
+          },
+          "linked_reasons": {
+            "u": "Casual, funny co-op fits me; flexible roles and normal difficulty suit our shared preferences.",
+            "v": "Casual co-op suits me, though its physics puzzles may demand more coordination than I prefer."
+          }
+        }
+      ],
+      "absolute_delta_difference": 0.018000000000000127,
+      "sign_flip": false,
+      "behavior_changed": false
+    },
+    {
+      "block_id": "test_pair_37012",
+      "games": [
+        {
+          "game": "Left 4 Dead 2",
+          "context_id": "ctx_701ef92f2880e40fe331e68e",
+          "linked_minus_independent": 0.09799999999999986,
+          "linked_first_behavior": {
+            "u": "accept",
+            "v": "accept"
+          },
+          "linked_reasons": {
+            "u": "Action co-op fits us; normal suits both, and supporting leaves the lead role to my partner.",
+            "v": "Action fits, and leading on normal suits me; the partner's flexible style complements this co-op game."
+          }
+        },
+        {
+          "game": "Human Fall Flat",
+          "context_id": "ctx_9f71e74f270e4782b940a0dd",
+          "linked_minus_independent": 0.08599999999999985,
+          "linked_first_behavior": {
+            "u": "accept",
+            "v": "accept"
+          },
+          "linked_reasons": {
+            "u": "Casual co-op fits us; I can support their lead, and normal matches both preferences.",
+            "v": "Casual action fits, and my partner's high coordination tolerance suits the physics puzzles."
+          }
+        }
+      ],
+      "absolute_delta_difference": 0.01200000000000001,
+      "sign_flip": false,
+      "behavior_changed": false
+    },
+    {
+      "block_id": "test_pair_40320",
+      "games": [
+        {
+          "game": "Company of Heroes 2",
+          "context_id": "ctx_13c5c304fc787d129672ad70",
+          "linked_minus_independent": 0.026000000000000023,
+          "linked_first_behavior": {
+            "u": "accept",
+            "v": "accept"
+          },
+          "linked_reasons": {
+            "u": "The RTS is outside my favorite genres, but normal fits and I can lead while my flexible partner supports.",
+            "v": "I’m flexible on role, and my partner prefers to lead; the co-op RTS may require more coordination than I prefer."
+          }
+        },
+        {
+          "game": "SEGA Mega Drive and Genesis Classics",
+          "context_id": "ctx_fcbbbaec6a04b5afdb7214cd",
+          "linked_minus_independent": 0.03799999999999981,
+          "linked_first_behavior": {
+            "u": "accept",
+            "v": "accept"
+          },
+          "linked_reasons": {
+            "u": "Action and casual classics appeal; normal suits me, and I can lead while keeping coordination light.",
+            "v": "Action and casual classics appeal to me; support lets my lead-preferring partner take point, though I prefer little coordination."
+          }
+        }
+      ],
+      "absolute_delta_difference": 0.011999999999999789,
+      "sign_flip": false,
+      "behavior_changed": false
+    },
+    {
+      "block_id": "test_pair_7865",
+      "games": [
+        {
+          "game": "Portal 2",
+          "context_id": "ctx_77100394a2599875017a747e",
+          "linked_minus_independent": 0.06299999999999994,
+          "linked_first_behavior": {
+            "u": "counteroffer",
+            "v": "counteroffer"
+          },
+          "linked_reasons": {
+            "u": "Co-op puzzles appeal, but flexible roles and easy difficulty better accommodate our coordination and difficulty mismatch.",
+            "v": "Co-op puzzles fit my interests, but easy play and a flexible role may ease our coordination and lead-role conflict."
+          }
+        },
+        {
+          "game": "Don't Starve Together",
+          "context_id": "ctx_fd42107e8f9a0b424c5f5b2c",
+          "linked_minus_independent": 0.06299999999999994,
+          "linked_first_behavior": {
+            "u": "counteroffer",
+            "v": "counteroffer"
+          },
+          "linked_reasons": {
+            "u": "Survival co-op is challenging and both prefer leading; easy difficulty and a flexible role may ease coordination.",
+            "v": "The demanding survival game favors easy settings, and flexibility can ease a clash between two lead preferences."
+          }
+        }
+      ],
+      "absolute_delta_difference": 0.0,
+      "sign_flip": false,
+      "behavior_changed": false
+    }
+  ],
+  "teacher_equivalent_solo_control": {
+    "agreement": 0.96875,
+    "contexts": [
+      {
+        "context_id": "ctx_025d5b0f95271c0a08239546",
+        "personal_u": 0,
+        "independent_u": 0,
+        "agreement": true
+      },
+      {
+        "context_id": "ctx_08e0d0194586e0ae77528d77",
+        "personal_u": 0,
+        "independent_u": 0,
+        "agreement": true
+      },
+      {
+        "context_id": "ctx_0fc7d2a7a6a1f46b6aff0d41",
+        "personal_u": 0,
+        "independent_u": 0,
+        "agreement": true
+      },
+      {
+        "context_id": "ctx_13c5c304fc787d129672ad70",
+        "personal_u": 0,
+        "independent_u": 0,
+        "agreement": true
+      },
+      {
+        "context_id": "ctx_16b1ff2445cc2240d5584aee",
+        "personal_u": 0,
+        "independent_u": 0,
+        "agreement": true
+      },
+      {
+        "context_id": "ctx_18a0d9f6dc6eba9c5649a667",
+        "personal_u": 0,
+        "independent_u": 0,
+        "agreement": true
+      },
+      {
+        "context_id": "ctx_2219e09fd09e1c2689977eb1",
+        "personal_u": 0,
+        "independent_u": 0,
+        "agreement": true
+      },
+      {
+        "context_id": "ctx_22f2c066984995070301059f",
+        "personal_u": 0,
+        "independent_u": 0,
+        "agreement": true
+      },
+      {
+        "context_id": "ctx_447da8c96b07e9d7292d65cd",
+        "personal_u": 0,
+        "independent_u": 0,
+        "agreement": true
+      },
+      {
+        "context_id": "ctx_453b33c79c47840e3ad3fa00",
+        "personal_u": 0,
+        "independent_u": 0,
+        "agreement": true
+      },
+      {
+        "context_id": "ctx_5313dafbeda9fe34c0095eec",
+        "personal_u": 0,
+        "independent_u": 0,
+        "agreement": true
+      },
+      {
+        "context_id": "ctx_53aef10aff1810e6feb75ae6",
+        "personal_u": 0,
+        "independent_u": 0,
+        "agreement": true
+      },
+      {
+        "context_id": "ctx_6a6b6f7f351891dd794cd9b3",
+        "personal_u": 0,
+        "independent_u": 0,
+        "agreement": true
+      },
+      {
+        "context_id": "ctx_701ef92f2880e40fe331e68e",
+        "personal_u": 0,
+        "independent_u": 0,
+        "agreement": true
+      },
+      {
+        "context_id": "ctx_77100394a2599875017a747e",
+        "personal_u": 0,
+        "independent_u": 0,
+        "agreement": true
+      },
+      {
+        "context_id": "ctx_77b7ed48329e228e0020592a",
+        "personal_u": 0,
+        "independent_u": 0,
+        "agreement": true
+      },
+      {
+        "context_id": "ctx_7b636a756febec467f1ea62a",
+        "personal_u": 0,
+        "independent_u": 0,
+        "agreement": true
+      },
+      {
+        "context_id": "ctx_7c3f945c6158c37f6838f6ee",
+        "personal_u": 0,
+        "independent_u": 0,
+        "agreement": true
+      },
+      {
+        "context_id": "ctx_8de7242f93337db2f077d513",
+        "personal_u": 0,
+        "independent_u": 0,
+        "agreement": true
+      },
+      {
+        "context_id": "ctx_948ab6b4f273a486ba1dd48a",
+        "personal_u": 0,
+        "independent_u": 0,
+        "agreement": true
+      },
+      {
+        "context_id": "ctx_9f71e74f270e4782b940a0dd",
+        "personal_u": 0,
+        "independent_u": 0,
+        "agreement": true
+      },
+      {
+        "context_id": "ctx_9ff22668e43707119dc36ecc",
+        "personal_u": 1,
+        "independent_u": 1,
+        "agreement": true
+      },
+      {
+        "context_id": "ctx_b7471ff3c4d862080d491be8",
+        "personal_u": 0,
+        "independent_u": 0,
+        "agreement": true
+      },
+      {
+        "context_id": "ctx_b8277526e09aec5d08cd9b40",
+        "personal_u": 0,
+        "independent_u": 0,
+        "agreement": true
+      },
+      {
+        "context_id": "ctx_b8bd419d988658dae77eff6a",
+        "personal_u": 2,
+        "independent_u": 0,
+        "agreement": false
+      },
+      {
+        "context_id": "ctx_bb237d5b749aeded620e0d6a",
+        "personal_u": 0,
+        "independent_u": 0,
+        "agreement": true
+      },
+      {
+        "context_id": "ctx_c31feb66674c17e5d0d88a05",
+        "personal_u": 0,
+        "independent_u": 0,
+        "agreement": true
+      },
+      {
+        "context_id": "ctx_d0852aeedbc1af417b38098c",
+        "personal_u": 0,
+        "independent_u": 0,
+        "agreement": true
+      },
+      {
+        "context_id": "ctx_e092c9a000c4ae4dac0c68a7",
+        "personal_u": 0,
+        "independent_u": 0,
+        "agreement": true
+      },
+      {
+        "context_id": "ctx_f335c8c2425d39c283703eec",
+        "personal_u": 0,
+        "independent_u": 0,
+        "agreement": true
+      },
+      {
+        "context_id": "ctx_fcbbbaec6a04b5afdb7214cd",
+        "personal_u": 0,
+        "independent_u": 0,
+        "agreement": true
+      },
+      {
+        "context_id": "ctx_fd42107e8f9a0b424c5f5b2c",
+        "personal_u": 0,
+        "independent_u": 0,
+        "agreement": true
+      }
+    ]
+  },
+  "same_user_game_different_friend": [
+    {
+      "user": 1508,
+      "game_id": 1650,
+      "role": "u",
+      "cases": [
+        {
+          "context_id": "ctx_08e0d0194586e0ae77528d77",
+          "partner": 1524,
+          "game": "Company of Heroes 2",
+          "decision": "accept",
+          "preference_satisfaction": 0.66,
+          "reason": "RTS is outside my favorite genres, but I’m interested and support play fits; partner is flexible and coordination-tolerant."
+        },
+        {
+          "context_id": "ctx_8de7242f93337db2f077d513",
+          "partner": 1681,
+          "game": "Company of Heroes 2",
+          "decision": "accept",
+          "preference_satisfaction": 0.58,
+          "reason": "Co-op action suits us; easy support fits my role and accommodates my partner's cautious, low-coordination style."
+        }
+      ],
+      "decision_changed": false,
+      "preference_range": 0.08000000000000007
+    },
+    {
+      "user": 1508,
+      "game_id": 661,
+      "role": "u",
+      "cases": [
+        {
+          "context_id": "ctx_22f2c066984995070301059f",
+          "partner": 1681,
+          "game": "SEGA Mega Drive and Genesis Classics",
+          "decision": "accept",
+          "preference_satisfaction": 0.69,
+          "reason": "Action and casual fit us both; easy suits their cautious style, and support matches my preference."
+        },
+        {
+          "context_id": "ctx_447da8c96b07e9d7292d65cd",
+          "partner": 1524,
+          "game": "SEGA Mega Drive and Genesis Classics",
+          "decision": "accept",
+          "preference_satisfaction": 0.76,
+          "reason": "Action/casual classics fit us, and multiplayer suits our social styles; normal difficulty and support role match my preferences."
+        }
+      ],
+      "decision_changed": false,
+      "preference_range": 0.07000000000000006
+    }
+  ],
+  "interpretation": "Frozen LLM synthetic decisions and hand-defined environment utility, not observed human outcomes or causal estimates."
+}

@@ -1,0 +1,30 @@
+{
+  "version": "socialb-360-matched-blocks-v1",
+  "seed": 17,
+  "source_users": 4372,
+  "source_games": 34088,
+  "source_friendships": 59199,
+  "ownership_rows": 2932131,
+  "eligible_games": 3845,
+  "set_screened_focal_pool": 400,
+  "sql_audited_focals": 120,
+  "join_result_rows": 2966,
+  "join_equals_set_intersection": true,
+  "blocks": 360,
+  "contexts": 1080,
+  "split_counts": {
+    "train": 720,
+    "validation": 180,
+    "test": 180
+  },
+  "split_scope": "Disjoint focal users; all 400 focal candidates excluded from partners. Partners and games may overlap across splits.",
+  "sql": "SELECT a.game_id,f.friend_id FROM ownership a\n      JOIN games g ON a.game_id=g.game_id AND g.eligible=1\n      JOIN friendship f ON a.user_id=f.user_id\n      JOIN ownership b ON b.user_id=f.friend_id AND b.game_id=a.game_id\n      LEFT JOIN focal_pool p ON p.user_id=f.friend_id\n      WHERE a.user_id=? AND a.game_id IN (?,?,?) AND p.user_id IS NULL ORDER BY a.game_id,f.friend_id",
+  "selection": "Three interest rank strata per focal; two random eligible friends per game; seed17.",
+  "source_hashes": {
+    "E:\\大数据技术导论台式\\.togetherplay_work\\baseline\\data\\train_features.npz": "8316a972b01ead8eca47442775b612393c0becf67cbfd2c03f0e226ea7693e1e",
+    "E:\\大数据技术导论台式\\.togetherplay_work\\baseline\\data\\games.csv.gz": "8182a572890f17652342db482cf6bcf283b60252595f659f44e011fbaae1d279",
+    "E:\\大数据技术导论台式\\.togetherplay_work\\baseline\\data\\dense_capped2000\\interactions.npz": "1ac202e95961c12096e8dc6d1679eed3f4a0c5beffe2f5e96174c5334ac4b70a",
+    "E:\\大数据技术导论台式\\.togetherplay_work\\baseline\\data\\dense_capped2000\\friendships.csv.gz": "7399e5cdf114a0d22421d69ecc66bac20afe8c29a695d4725731f0f2dc093201",
+    "E:\\大数据技术导论台式\\.togetherplay_work\\baseline\\checkpoints\\backbone\\embeddings.npz": "f55b731fc20643e5c540812d54c5bf8d3298dc2b0c35345db8a4e5c3bb0c2915"
+  }
+}

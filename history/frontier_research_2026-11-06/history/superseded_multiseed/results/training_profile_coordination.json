@@ -1,0 +1,41 @@
+{
+  "original": {
+    "rows": 31091,
+    "actions": {
+      "0": 0,
+      "1": 9226,
+      "2": 5539,
+      "3": 5526,
+      "4": 5406,
+      "5": 5394
+    },
+    "nonmultiplayer_personal": 0,
+    "effective_weighted_sample_size": 30734.60546875
+  },
+  "mixed": {
+    "rows": 31091,
+    "actions": {
+      "0": 0,
+      "1": 10096,
+      "2": 5299,
+      "3": 5271,
+      "4": 5207,
+      "5": 5218
+    },
+    "nonmultiplayer_personal": 1199,
+    "effective_weighted_sample_size": 30739.5546875
+  },
+  "resampled": {
+    "rows": 31091,
+    "actions": {
+      "0": 0,
+      "1": 9239,
+      "2": 5512,
+      "3": 5559,
+      "4": 5414,
+      "5": 5367
+    },
+    "nonmultiplayer_personal": 0,
+    "effective_weighted_sample_size": 30733.166015625
+  }
+}

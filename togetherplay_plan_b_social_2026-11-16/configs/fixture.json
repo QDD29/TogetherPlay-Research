@@ -1,0 +1,1 @@
+{"provider":"fixture","model":"fixture-v1","seed":17,"max_rounds":2,"max_repairs":2,"max_output_tokens":4096,"max_input_tokens":32768,"max_calls":5000,"max_total_tokens":20000000,"cache_only":true,"allow_generate":false,"allow_cloud":false,"reasoning_effort":"medium","retry_incomplete":true}

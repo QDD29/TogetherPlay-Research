@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "contexts": 200,
+  "rows": 1200,
+  "invalid": [],
+  "action_counts": {
+    "none": 200,
+    "personal": 200,
+    "invite_u": 200,
+    "invite_v": 200,
+    "independent": 200,
+    "linked": 200
+  },
+  "state_counts": {
+    "0": 492,
+    "1": 217,
+    "2": 205,
+    "4": 107,
+    "3": 179
+  },
+  "behavior_counts": {
+    "accept": 1800
+  },
+  "schema_repair_calls": 0,
+  "accepted_response_count": 1800,
+  "unavailable_accepts": 694,
+  "teacher_fingerprint": "183667c160a18c93f25af2a38e6a6de6be54dae5e155555b0cf6213fba9490ee",
+  "teacher_metrics": {
+    "calls": 1782,
+    "prompt_tokens": 1058632,
+    "completion_tokens": 140965,
+    "total_tokens": 1199597,
+    "seconds": 420.6520417020656,
+    "action_cache_hits": 12,
+    "call_cache_hits": 0
+  },
+  "frozen_generation_cost": {
+    "calls": 1800,
+    "tokens": 1211515,
+    "seconds": 425.0659898023587
+  },
+  "seconds": 621.9503765999107,
+  "seed": 17,
+  "context_file_sha256": "2b6ea69eb866b24c693897cdaaf450ee8d1aa46732d0ba985400315effac4e91",
+  "scope": "one frozen synthetic outcome per action; not calibrated human behavior",
+  "labels_sha256": "b01039aad86a8f470ccbfb42475ace99857535dbb48452250e5fce3e06309fc4"
+}

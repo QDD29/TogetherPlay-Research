@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-15",
+  "lmstudio_version": "0.4.28+2",
+  "model_path": "D:/.lmstudio/Qwen/Qwen3-0.6B-GGUF/Qwen3-0.6B-Q8_0.gguf",
+  "model_sha256": "9465e63a22add5354d9bb4b99e90117043c7124007664907259bd16d043bb031",
+  "gpu_offload": "max",
+  "context_length": 4096,
+  "parallel": 1,
+  "bind": "127.0.0.1",
+  "port": 1234,
+  "torch": "2.13.0+cu132",
+  "gpu": "NVIDIA GeForce RTX 5070 Ti",
+  "seed": 17,
+  "initial_startup_issues": [
+    "Default sandbox cannot connect native LM Studio session; resolved with authorized elevated local command",
+    "Unit tests initially invoked from workspace parent, import failed; corrected project working directory passed"
+  ],
+  "note": "Local tiny model pipeline validation; cache fingerprint backend label is stable study version, actual executable version recorded here",
+  "active_lmstudio_path": "D:/新建文件夹 (2)/LM Studio/LM Studio.exe"
+}

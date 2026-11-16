@@ -1,0 +1,11 @@
+{
+  "status": "STOPPED_ON_INCOMPLETE_OUTPUT",
+  "model": "gpt-6-luna",
+  "reasoning_effort": "low",
+  "calls": 20,
+  "tokens": 37707,
+  "incomplete_calls": 1,
+  "formal_models_trained": 0,
+  "superseded_by": "togetherplay_plan_b_medium_2026-11-15",
+  "authorization": "User authorized sending the described Steam-derived features and simulated contexts to OpenAI; subsequently requested medium effort and larger experiments."
+}

@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "cuda_fits": 83,
+  "master_seed": 17,
+  "archived_excluded": 77,
+  "frozen_candidate_files": 232,
+  "content_methods": 5,
+  "source_snapshot_verified": true,
+  "demo_export_cases": 30
+}

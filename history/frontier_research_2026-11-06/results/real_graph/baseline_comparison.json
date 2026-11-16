@@ -1,0 +1,38 @@
+[
+  {
+    "split": 2,
+    "metric": "recall20",
+    "actual": 0.24126198366816198,
+    "historical": 0.2412619836681619,
+    "absolute_difference": 8.326672684688674e-17,
+    "tolerance": 1e-06,
+    "passed": true
+  },
+  {
+    "split": 2,
+    "metric": "ndcg20",
+    "actual": 0.33672093234445055,
+    "historical": 0.3367209323444505,
+    "absolute_difference": 5.551115123125783e-17,
+    "tolerance": 1e-06,
+    "passed": true
+  },
+  {
+    "split": 3,
+    "metric": "recall20",
+    "actual": 0.29887394043570126,
+    "historical": 0.2988739404357012,
+    "absolute_difference": 5.551115123125783e-17,
+    "tolerance": 1e-06,
+    "passed": true
+  },
+  {
+    "split": 3,
+    "metric": "ndcg20",
+    "actual": 0.46168593870604224,
+    "historical": 0.4616859387060422,
+    "absolute_difference": 5.551115123125783e-17,
+    "tolerance": 1e-06,
+    "passed": true
+  }
+]

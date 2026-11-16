@@ -1,0 +1,9 @@
+{
+  "seed": 17,
+  "data": {"blocks": {"train": 48, "validation": 4, "test": 4}},
+  "experiment": {"initial_blocks": 4, "rounds": 2, "blocks_per_round": 4, "strategy": "active_agent", "planner_shortlist": 12},
+  "training": {"width": 48, "depth": 2, "branches": 8, "epochs": 160, "patience": 20, "batch_size": 256, "learning_rate": 0.001, "weight_decay": 0.0001, "behavior_weight": 0.2, "device": "cuda", "smoke": false, "seed": 17},
+  "models": ["ptabm", "tabm", "mlp", "ptabm_no_behavior", "ptabm_no_persona"],
+  "quality": {"require_multiple_behavior_classes": true, "minimum_exposed_responses": 12},
+  "interpretation": "Small offline study. Fixture results validate software only. Cloud labels require OPENAI_API_KEY and explicit generation."
+}

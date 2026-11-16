@@ -1,0 +1,38 @@
+{
+  "sql": "SELECT a.game_id,f.friend_id FROM ownership a\n      JOIN games g ON a.game_id=g.game_id AND g.eligible=1\n      JOIN friendship f ON a.user_id=f.user_id\n      JOIN ownership b ON b.user_id=f.friend_id AND b.game_id=a.game_id\n      LEFT JOIN focal_pool p ON p.user_id=f.friend_id\n      WHERE a.user_id=? AND a.game_id IN (?,?,?) AND p.user_id IS NULL ORDER BY a.game_id,f.friend_id",
+  "query_plan": [
+    [
+      7,
+      0,
+      56,
+      "SEARCH a USING COVERING INDEX sqlite_autoindex_ownership_1 (user_id=? AND game_id=?)"
+    ],
+    [
+      32,
+      0,
+      45,
+      "SEARCH g USING INTEGER PRIMARY KEY (rowid=?)"
+    ],
+    [
+      40,
+      0,
+      56,
+      "SEARCH f USING COVERING INDEX sqlite_autoindex_friendship_1 (user_id=?)"
+    ],
+    [
+      47,
+      0,
+      45,
+      "SEARCH b USING COVERING INDEX sqlite_autoindex_ownership_1 (user_id=? AND game_id=?)"
+    ],
+    [
+      61,
+      0,
+      45,
+      "SEARCH p USING INTEGER PRIMARY KEY (rowid=?) LEFT-JOIN"
+    ]
+  ],
+  "ownership_rows": 2932131,
+  "join_equals_set_intersection": true,
+  "cached_embeddings_loaded_once": true
+}

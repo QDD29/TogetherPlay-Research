@@ -1,0 +1,16 @@
+{
+  "kind": "CPU model-load/tokenization/two-text smoke only",
+  "passed": true,
+  "device": "cpu",
+  "seed": 17,
+  "shape": [
+    2,
+    384
+  ],
+  "model_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "weights_sha256": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db",
+  "strict_load_check": true,
+  "GPU_executed": false,
+  "torch_version": "2.15.0+cpu",
+  "code_sha256": "ad7818e3936dbce96ac21e7fe8ed342fef7b9c237e353cd4bd334746ff92dbcf"
+}

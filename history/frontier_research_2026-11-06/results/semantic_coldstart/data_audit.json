@@ -1,0 +1,43 @@
+{
+  "users": 4372,
+  "catalog_games": 34088,
+  "ownership_edges": 2932131,
+  "cold_games": 3408,
+  "warm_profile_edges": 1229600,
+  "profile_cold_overlap": 0,
+  "playtime_fields_read": false,
+  "users_without_warm_profile": 0,
+  "source_hashes": {
+    "interactions.npz": "1ac202e95961c12096e8dc6d1679eed3f4a0c5beffe2f5e96174c5334ac4b70a",
+    "games.csv.gz": "8182a572890f17652342db482cf6bcf283b60252595f659f44e011fbaae1d279"
+  },
+  "tasks": {
+    "owned_test_all": {
+      "eligible_users": 4372,
+      "coverage": 1.0,
+      "eligible_positive_edges": 168011,
+      "users_without_eligible_positive": 0,
+      "median_positives": 29.0,
+      "median_candidates": 231.5,
+      "positive_outside_candidate_pool": 0
+    },
+    "cold_positive_mixed_catalog": {
+      "eligible_users": 3744,
+      "coverage": 0.8563586459286368,
+      "eligible_positive_edges": 16466,
+      "users_without_eligible_positive": 628,
+      "median_positives": 3.0,
+      "median_candidates": 261.0,
+      "positive_outside_candidate_pool": 0
+    },
+    "cold_only_catalog": {
+      "eligible_users": 3744,
+      "coverage": 0.8563586459286368,
+      "eligible_positive_edges": 16466,
+      "users_without_eligible_positive": 628,
+      "median_positives": 3.0,
+      "median_candidates": 23.0,
+      "positive_outside_candidate_pool": 0
+    }
+  }
+}

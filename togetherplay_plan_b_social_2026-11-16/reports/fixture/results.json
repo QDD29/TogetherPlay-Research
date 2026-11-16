@@ -1,0 +1,927 @@
+{
+  "seed": 17,
+  "provider": "fixture",
+  "data": {
+    "train": {
+      "rows": 720,
+      "blocks": 240,
+      "focal_users": 80,
+      "by_condition": {
+        "solo": {
+          "n": 240,
+          "participation_rate": 1.0
+        },
+        "friend_a": {
+          "n": 240,
+          "participation_rate": 0.31666666666666665
+        },
+        "friend_b": {
+          "n": 240,
+          "participation_rate": 0.3
+        }
+      }
+    },
+    "validation": {
+      "rows": 180,
+      "blocks": 60,
+      "focal_users": 20,
+      "by_condition": {
+        "solo": {
+          "n": 60,
+          "participation_rate": 1.0
+        },
+        "friend_a": {
+          "n": 60,
+          "participation_rate": 0.48333333333333334
+        },
+        "friend_b": {
+          "n": 60,
+          "participation_rate": 0.4
+        }
+      }
+    },
+    "test": {
+      "rows": 180,
+      "blocks": 60,
+      "focal_users": 20,
+      "by_condition": {
+        "solo": {
+          "n": 60,
+          "participation_rate": 1.0
+        },
+        "friend_a": {
+          "n": 60,
+          "participation_rate": 0.23333333333333334
+        },
+        "friend_b": {
+          "n": 60,
+          "participation_rate": 0.36666666666666664
+        }
+      }
+    }
+  },
+  "models": {
+    "mlp": {
+      "rmse": 0.1811835774605736,
+      "participation_brier": 0.1728317198725049,
+      "participation_nll": 0.5101262845020671,
+      "participation_accuracy": 0.7166666666666667,
+      "participation_balanced_accuracy": 0.7150297619047619,
+      "rejection_recall": 0.6904761904761905,
+      "paired_reward_difference_rmse": 0.2690898163731309,
+      "paired_probability_difference_rmse": 0.5881845993965136,
+      "paired_reward_sign_accuracy": 0.5816993464052288,
+      "friend_a_b_difference_rmse": 0.3377939365757848,
+      "friend_a_b_sign_accuracy_at_least_point_one": 0.4666666666666667,
+      "friend_a_b_meaningful_difference_blocks": 30,
+      "matched_condition_top1": 0.36666666666666664,
+      "matched_condition_regret": 0.14184091817161174,
+      "inference_seconds": 0.0005601999582722783,
+      "warmup_forward_seconds": 10.103252499946393,
+      "inference_scope": "One CUDA forward after one warmup, with synchronization; excludes JSON IO, tensor construction and host-to-device transfer.",
+      "training": {
+        "config": {
+          "seed": 17,
+          "kind": "mlp",
+          "width": 48,
+          "branches": 8,
+          "editor_rank": 8,
+          "epochs": 500,
+          "patience": 60,
+          "lr": 0.001,
+          "weight_decay": 0.0001,
+          "paired": false
+        },
+        "parameters": 9845,
+        "best_epoch": 74,
+        "epochs_run": 134,
+        "training_seconds": 13.991706799948588,
+        "gpu": "NVIDIA GeForce RTX 5070 Ti",
+        "torch": "2.13.0+cu132",
+        "best_validation_objective": 0.12150289118289948,
+        "checkpoint_hash": "1b83cdab1e6417b164ca0b87e4fcf4332d5442df3e9699e0d806ef423b97f8ea"
+      },
+      "allocation": {
+        "exact": {
+          "actual_net": 2.923013362924041,
+          "focal_actual_net": 2.7440562224657112,
+          "seconds": 0.8871052003232762
+        },
+        "greedy": {
+          "actual_net": 3.655727920919934,
+          "focal_actual_net": 3.655727920919934,
+          "seconds": 0.014181099832057953
+        }
+      },
+      "solo_delta_max": 0.0
+    },
+    "concat_tabm": {
+      "rmse": 0.14156178930122687,
+      "participation_brier": 0.13108980519953875,
+      "participation_nll": 0.4131753488076837,
+      "participation_accuracy": 0.8,
+      "participation_balanced_accuracy": 0.8043154761904763,
+      "rejection_recall": 0.8690476190476191,
+      "paired_reward_difference_rmse": 0.20372818565794915,
+      "paired_probability_difference_rmse": 0.5224353347156118,
+      "paired_reward_sign_accuracy": 0.738562091503268,
+      "friend_a_b_difference_rmse": 0.2516465438956684,
+      "friend_a_b_sign_accuracy_at_least_point_one": 0.8,
+      "friend_a_b_meaningful_difference_blocks": 30,
+      "matched_condition_top1": 0.5,
+      "matched_condition_regret": 0.08738722792656387,
+      "inference_seconds": 0.00047119997907429934,
+      "warmup_forward_seconds": 0.000798200024291873,
+      "inference_scope": "One CUDA forward after one warmup, with synchronization; excludes JSON IO, tensor construction and host-to-device transfer.",
+      "training": {
+        "config": {
+          "seed": 17,
+          "kind": "concat_tabm",
+          "width": 48,
+          "branches": 8,
+          "editor_rank": 8,
+          "epochs": 500,
+          "patience": 60,
+          "lr": 0.001,
+          "weight_decay": 0.0001,
+          "paired": false
+        },
+        "parameters": 12554,
+        "best_epoch": 111,
+        "epochs_run": 171,
+        "training_seconds": 0.5315269000129774,
+        "gpu": "NVIDIA GeForce RTX 5070 Ti",
+        "torch": "2.13.0+cu132",
+        "best_validation_objective": 0.11427991837263107,
+        "checkpoint_hash": "d4eab505c827acbefdfe8e19a83196874a84066b3c2adc9c73e0dcc2186e732b"
+      },
+      "allocation": {
+        "exact": {
+          "actual_net": 3.330992773518649,
+          "focal_actual_net": 3.2197390386921443,
+          "seconds": 0.005092899780720472
+        },
+        "greedy": {
+          "actual_net": 3.5960516382179444,
+          "focal_actual_net": 3.5960516382179444,
+          "seconds": 0.013734499923884869
+        }
+      },
+      "solo_delta_max": 0.0
+    },
+    "ptabm_film": {
+      "rmse": 0.16660327811285627,
+      "participation_brier": 0.16425466573066108,
+      "participation_nll": 0.49752926710027323,
+      "participation_accuracy": 0.75,
+      "participation_balanced_accuracy": 0.7522321428571428,
+      "rejection_recall": 0.7857142857142857,
+      "paired_reward_difference_rmse": 0.23557005627303082,
+      "paired_probability_difference_rmse": 0.5941179290941679,
+      "paired_reward_sign_accuracy": 0.6405228758169934,
+      "friend_a_b_difference_rmse": 0.2956615440546919,
+      "friend_a_b_sign_accuracy_at_least_point_one": 0.5,
+      "friend_a_b_meaningful_difference_blocks": 30,
+      "matched_condition_top1": 0.43333333333333335,
+      "matched_condition_regret": 0.09719357313145943,
+      "inference_seconds": 0.0006210000719875097,
+      "warmup_forward_seconds": 0.006830699974671006,
+      "inference_scope": "One CUDA forward after one warmup, with synchronization; excludes JSON IO, tensor construction and host-to-device transfer.",
+      "training": {
+        "config": {
+          "seed": 17,
+          "kind": "ptabm_film",
+          "width": 48,
+          "branches": 8,
+          "editor_rank": 8,
+          "epochs": 500,
+          "patience": 60,
+          "lr": 0.001,
+          "weight_decay": 0.0001,
+          "paired": false
+        },
+        "parameters": 19178,
+        "best_epoch": 105,
+        "epochs_run": 165,
+        "training_seconds": 0.7340091000078246,
+        "gpu": "NVIDIA GeForce RTX 5070 Ti",
+        "torch": "2.13.0+cu132",
+        "best_validation_objective": 0.11634954810142517,
+        "checkpoint_hash": "68d2b237012eea7b839e9c7e3fbf4e450a626f42d2ffb7e7ba06e6e1fd4c2e16"
+      },
+      "allocation": {
+        "exact": {
+          "actual_net": 3.495845183907141,
+          "focal_actual_net": 3.526845183907141,
+          "seconds": 0.005137200001627207
+        },
+        "greedy": {
+          "actual_net": 3.70107087021033,
+          "focal_actual_net": 3.70107087021033,
+          "seconds": 0.013885300373658538
+        }
+      },
+      "solo_delta_max": 0.0
+    },
+    "friend_editor": {
+      "rmse": 0.16658124531332252,
+      "participation_brier": 0.17842965756029716,
+      "participation_nll": 0.5331352042434195,
+      "participation_accuracy": 0.7055555555555556,
+      "participation_balanced_accuracy": 0.703125,
+      "rejection_recall": 0.6666666666666666,
+      "paired_reward_difference_rmse": 0.22632662128613873,
+      "paired_probability_difference_rmse": 0.6165770524044013,
+      "paired_reward_sign_accuracy": 0.6797385620915033,
+      "friend_a_b_difference_rmse": 0.28402759895543583,
+      "friend_a_b_sign_accuracy_at_least_point_one": 0.6333333333333333,
+      "friend_a_b_meaningful_difference_blocks": 30,
+      "matched_condition_top1": 0.45,
+      "matched_condition_regret": 0.09299915963747524,
+      "inference_seconds": 0.0012314999476075172,
+      "warmup_forward_seconds": 0.0024930000072345138,
+      "inference_scope": "One CUDA forward after one warmup, with synchronization; excludes JSON IO, tensor construction and host-to-device transfer.",
+      "training": {
+        "config": {
+          "seed": 17,
+          "kind": "friend_editor",
+          "width": 48,
+          "branches": 8,
+          "editor_rank": 8,
+          "epochs": 500,
+          "patience": 60,
+          "lr": 0.001,
+          "weight_decay": 0.0001,
+          "paired": true
+        },
+        "parameters": 11306,
+        "best_epoch": 107,
+        "epochs_run": 167,
+        "training_seconds": 1.7861132000107318,
+        "gpu": "NVIDIA GeForce RTX 5070 Ti",
+        "torch": "2.13.0+cu132",
+        "best_validation_objective": 0.15295816957950592,
+        "checkpoint_hash": "be032f8723ea00bb249a1058159412b6a9822564ecfe2891bd8c53357e9b8b75"
+      },
+      "allocation": {
+        "exact": {
+          "actual_net": 3.666263713548237,
+          "focal_actual_net": 3.666263713548237,
+          "seconds": 0.00518509978428483
+        },
+        "greedy": {
+          "actual_net": 3.666263713548237,
+          "focal_actual_net": 3.666263713548237,
+          "seconds": 0.014220899902284145
+        }
+      },
+      "solo_delta_max": 0.0
+    },
+    "editor_no_pair": {
+      "rmse": 0.1633264362404002,
+      "participation_brier": 0.18614059500576627,
+      "participation_nll": 0.5542094091762416,
+      "participation_accuracy": 0.6777777777777778,
+      "participation_balanced_accuracy": 0.6726190476190477,
+      "rejection_recall": 0.5952380952380952,
+      "paired_reward_difference_rmse": 0.2256890238088058,
+      "paired_probability_difference_rmse": 0.6442670790444428,
+      "paired_reward_sign_accuracy": 0.6797385620915033,
+      "friend_a_b_difference_rmse": 0.2850105140665001,
+      "friend_a_b_sign_accuracy_at_least_point_one": 0.6333333333333333,
+      "friend_a_b_meaningful_difference_blocks": 30,
+      "matched_condition_top1": 0.45,
+      "matched_condition_regret": 0.09299915963747524,
+      "inference_seconds": 0.0007421000627800822,
+      "warmup_forward_seconds": 0.0007637999951839447,
+      "inference_scope": "One CUDA forward after one warmup, with synchronization; excludes JSON IO, tensor construction and host-to-device transfer.",
+      "training": {
+        "config": {
+          "seed": 17,
+          "kind": "editor_no_pair",
+          "width": 48,
+          "branches": 8,
+          "editor_rank": 8,
+          "epochs": 500,
+          "patience": 60,
+          "lr": 0.001,
+          "weight_decay": 0.0001,
+          "paired": false
+        },
+        "parameters": 11306,
+        "best_epoch": 104,
+        "epochs_run": 164,
+        "training_seconds": 0.6135859000496566,
+        "gpu": "NVIDIA GeForce RTX 5070 Ti",
+        "torch": "2.13.0+cu132",
+        "best_validation_objective": 0.12132114171981812,
+        "checkpoint_hash": "51c2b71ed393f6cb6c7eee5165bba845452d71d63f6db135835b296e3ac6ce5f"
+      },
+      "allocation": {
+        "exact": {
+          "actual_net": 3.7247411124393,
+          "focal_actual_net": 3.7247411124393,
+          "seconds": 0.0051028000889346
+        },
+        "greedy": {
+          "actual_net": 3.7247411124393,
+          "focal_actual_net": 3.7247411124393,
+          "seconds": 0.013767000171355903
+        }
+      },
+      "solo_delta_max": 0.0
+    },
+    "editor_no_friend": {
+      "rmse": 0.16015600268365815,
+      "participation_brier": 0.16866372140357638,
+      "participation_nll": 0.511805145447949,
+      "participation_accuracy": 0.7444444444444445,
+      "participation_balanced_accuracy": 0.7485119047619048,
+      "rejection_recall": 0.8095238095238095,
+      "paired_reward_difference_rmse": 0.22795655840741896,
+      "paired_probability_difference_rmse": 0.6159499614005698,
+      "paired_reward_sign_accuracy": 0.5490196078431373,
+      "friend_a_b_difference_rmse": 0.28983097061032853,
+      "friend_a_b_sign_accuracy_at_least_point_one": 0.0,
+      "friend_a_b_meaningful_difference_blocks": 30,
+      "matched_condition_top1": 0.45,
+      "matched_condition_regret": 0.09299915963747524,
+      "inference_seconds": 0.0007527000270783901,
+      "warmup_forward_seconds": 0.0007549000438302755,
+      "inference_scope": "One CUDA forward after one warmup, with synchronization; excludes JSON IO, tensor construction and host-to-device transfer.",
+      "training": {
+        "config": {
+          "seed": 17,
+          "kind": "editor_no_friend",
+          "width": 48,
+          "branches": 8,
+          "editor_rank": 8,
+          "epochs": 500,
+          "patience": 60,
+          "lr": 0.001,
+          "weight_decay": 0.0001,
+          "paired": false
+        },
+        "parameters": 11306,
+        "best_epoch": 120,
+        "epochs_run": 180,
+        "training_seconds": 0.695245600072667,
+        "gpu": "NVIDIA GeForce RTX 5070 Ti",
+        "torch": "2.13.0+cu132",
+        "best_validation_objective": 0.12143422663211823,
+        "checkpoint_hash": "32120aef0fa88d8559871ab45c6e5b24d7ec5071d6780ba7493a028184e2a019"
+      },
+      "allocation": {
+        "exact": {
+          "actual_net": 3.7693791680307647,
+          "focal_actual_net": 3.7693791680307647,
+          "seconds": 0.005353499902412295
+        },
+        "greedy": {
+          "actual_net": 3.7693791680307647,
+          "focal_actual_net": 3.7693791680307647,
+          "seconds": 0.014481500256806612
+        }
+      },
+      "solo_delta_max": 0.0
+    }
+  },
+  "baselines": {
+    "oracle_all": {
+      "actual_net": 5.764654629960812,
+      "focal_actual_net": 3.7697744763616,
+      "allocations": [
+        {
+          "selected_ids": [
+            "ctx_60c27a1c1210e0d572c3096b",
+            "ctx_d853b3b0ba33a15b6f6f1364"
+          ],
+          "predicted_total": 0.5817622257521505,
+          "actual_total": 0.5817622257521505,
+          "focal_actual_total": 0.3760763477065356,
+          "seconds": 0.0006436000112444162,
+          "method": "exact",
+          "device": "cuda"
+        },
+        {
+          "selected_ids": [
+            "ctx_465f91673e7c2904a88627af",
+            "ctx_30700449b3ec64939c7a84b2"
+          ],
+          "predicted_total": 0.588352572173111,
+          "actual_total": 0.588352572173111,
+          "focal_actual_total": 0.356835309039037,
+          "seconds": 0.0004940000362694263,
+          "method": "exact",
+          "device": "cuda"
+        },
+        {
+          "selected_ids": [
+            "ctx_360383b4d8353fe8ba03f364",
+            "ctx_c15dc83fd1c426277c77ae52"
+          ],
+          "predicted_total": 0.6004306858417701,
+          "actual_total": 0.6004306858417701,
+          "focal_actual_total": 0.4027518784813218,
+          "seconds": 0.0004930999130010605,
+          "method": "exact",
+          "device": "cuda"
+        },
+        {
+          "selected_ids": [
+            "ctx_08dcfb95d441770793450c23",
+            "ctx_ed88b98919c9b476bed45bb5"
+          ],
+          "predicted_total": 0.5679934538008399,
+          "actual_total": 0.5679934538008399,
+          "focal_actual_total": 0.36766809482696067,
+          "seconds": 0.000547099974937737,
+          "method": "exact",
+          "device": "cuda"
+        },
+        {
+          "selected_ids": [
+            "ctx_116a900a98bb1a5966ab7b8b",
+            "ctx_eb6e031fc151e929507df768"
+          ],
+          "predicted_total": 0.6362644488532799,
+          "actual_total": 0.6362644488532799,
+          "focal_actual_total": 0.4059459643911501,
+          "seconds": 0.0005295000737532973,
+          "method": "exact",
+          "device": "cuda"
+        },
+        {
+          "selected_ids": [
+            "ctx_dd1e342f543e3c59359467d8",
+            "ctx_3f37ce078c0cf4d5d383e3ba"
+          ],
+          "predicted_total": 0.5948511943782178,
+          "actual_total": 0.5948511943782178,
+          "focal_actual_total": 0.3787285488765028,
+          "seconds": 0.0005218000151216984,
+          "method": "exact",
+          "device": "cuda"
+        },
+        {
+          "selected_ids": [
+            "ctx_f9d8361270db0121ad2c02b1",
+            "ctx_7c061a08cda34b7f78fc2622"
+          ],
+          "predicted_total": 0.593794494848717,
+          "actual_total": 0.593794494848717,
+          "focal_actual_total": 0.39428151250957705,
+          "seconds": 0.0005428999429568648,
+          "method": "exact",
+          "device": "cuda"
+        },
+        {
+          "selected_ids": [
+            "ctx_80fdf63df51d6d84fe4c8744",
+            "ctx_75dfc873b36913cd68898ecc"
+          ],
+          "predicted_total": 0.5109539488103405,
+          "actual_total": 0.5109539488103405,
+          "focal_actual_total": 0.3586844176132807,
+          "seconds": 0.0004754000110551715,
+          "method": "exact",
+          "device": "cuda"
+        },
+        {
+          "selected_ids": [
+            "ctx_3c96b905cda89ba15fc75513",
+            "ctx_04e40b9de472e97bafc29832"
+          ],
+          "predicted_total": 0.5396491136201047,
+          "actual_total": 0.5396491136201047,
+          "focal_actual_total": 0.3575392911003908,
+          "seconds": 0.0004922000225633383,
+          "method": "exact",
+          "device": "cuda"
+        },
+        {
+          "selected_ids": [
+            "ctx_fda5e2542a743f9b6f11a73d",
+            "ctx_dfb78c7f16cd5bf29354af60"
+          ],
+          "predicted_total": 0.5506024918822803,
+          "actual_total": 0.5506024918822803,
+          "focal_actual_total": 0.3712631118168433,
+          "seconds": 0.0004986000712960958,
+          "method": "exact",
+          "device": "cuda"
+        }
+      ]
+    },
+    "oracle_solo": {
+      "actual_net": 3.8525306387002654,
+      "focal_actual_net": 3.8525306387002654,
+      "allocations": [
+        {
+          "selected_ids": [
+            "ctx_d18d108e6ccb4cc01d565eeb",
+            "ctx_d853b3b0ba33a15b6f6f1364"
+          ],
+          "predicted_total": 0.3820763477065356,
+          "actual_total": 0.3820763477065356,
+          "focal_actual_total": 0.3820763477065356,
+          "seconds": 0.0007356000132858753,
+          "method": "exact",
+          "device": "cuda"
+        },
+        {
+          "selected_ids": [
+            "ctx_7c24fa7773a938722687634c",
+            "ctx_30700449b3ec64939c7a84b2"
+          ],
+          "predicted_total": 0.3855914713777025,
+          "actual_total": 0.3855914713777025,
+          "focal_actual_total": 0.3855914713777025,
+          "seconds": 0.000394499977119267,
+          "method": "exact",
+          "device": "cuda"
+        },
+        {
+          "selected_ids": [
+            "ctx_360383b4d8353fe8ba03f364",
+            "ctx_11a3c585d4ea225fd258c1ad"
+          ],
+          "predicted_total": 0.40875187848132183,
+          "actual_total": 0.40875187848132183,
+          "focal_actual_total": 0.40875187848132183,
+          "seconds": 0.00037599995266646147,
+          "method": "exact",
+          "device": "cuda"
+        },
+        {
+          "selected_ids": [
+            "ctx_08cab207365941f10e3a8bcf",
+            "ctx_ed88b98919c9b476bed45bb5"
+          ],
+          "predicted_total": 0.3736680948269607,
+          "actual_total": 0.3736680948269607,
+          "focal_actual_total": 0.3736680948269607,
+          "seconds": 0.000368200009688735,
+          "method": "exact",
+          "device": "cuda"
+        },
+        {
+          "selected_ids": [
+            "ctx_7604499ed5f91892102e9dc7",
+            "ctx_eb6e031fc151e929507df768"
+          ],
+          "predicted_total": 0.4119459643911501,
+          "actual_total": 0.4119459643911501,
+          "focal_actual_total": 0.4119459643911501,
+          "seconds": 0.00037340004928410053,
+          "method": "exact",
+          "device": "cuda"
+        },
+        {
+          "selected_ids": [
+            "ctx_f3464fadf327b8e1bf548ff3",
+            "ctx_3f37ce078c0cf4d5d383e3ba"
+          ],
+          "predicted_total": 0.3847285488765028,
+          "actual_total": 0.3847285488765028,
+          "focal_actual_total": 0.3847285488765028,
+          "seconds": 0.0004005000228062272,
+          "method": "exact",
+          "device": "cuda"
+        },
+        {
+          "selected_ids": [
+            "ctx_f9d8361270db0121ad2c02b1",
+            "ctx_43aa84af3f9fcde1a690d2cd"
+          ],
+          "predicted_total": 0.40028151250957705,
+          "actual_total": 0.40028151250957705,
+          "focal_actual_total": 0.40028151250957705,
+          "seconds": 0.000372899929061532,
+          "method": "exact",
+          "device": "cuda"
+        },
+        {
+          "selected_ids": [
+            "ctx_80fdf63df51d6d84fe4c8744",
+            "ctx_cc54724958f7e6820b5f9b4a"
+          ],
+          "predicted_total": 0.3646844176132807,
+          "actual_total": 0.3646844176132807,
+          "focal_actual_total": 0.3646844176132807,
+          "seconds": 0.00036890001501888037,
+          "method": "exact",
+          "device": "cuda"
+        },
+        {
+          "selected_ids": [
+            "ctx_3c96b905cda89ba15fc75513",
+            "ctx_0bcf9535a19511cbf5f95333"
+          ],
+          "predicted_total": 0.3635392911003908,
+          "actual_total": 0.3635392911003908,
+          "focal_actual_total": 0.3635392911003908,
+          "seconds": 0.00036750000435858965,
+          "method": "exact",
+          "device": "cuda"
+        },
+        {
+          "selected_ids": [
+            "ctx_1d65332fa174e8bc1f8867bd",
+            "ctx_dfb78c7f16cd5bf29354af60"
+          ],
+          "predicted_total": 0.3772631118168433,
+          "actual_total": 0.3772631118168433,
+          "focal_actual_total": 0.3772631118168433,
+          "seconds": 0.00033299997448921204,
+          "method": "exact",
+          "device": "cuda"
+        }
+      ]
+    },
+    "editor_solo": {
+      "actual_net": 3.666263713548237,
+      "focal_actual_net": 3.666263713548237,
+      "allocations": [
+        {
+          "selected_ids": [
+            "ctx_809b8424c87994940ce70ad4",
+            "ctx_6c2e77bdaabdb423e6b10b8c"
+          ],
+          "predicted_total": 0.419613853096962,
+          "actual_total": 0.34874405488208987,
+          "focal_actual_total": 0.34874405488208987,
+          "seconds": 0.0003757999511435628,
+          "method": "exact",
+          "device": "cuda"
+        },
+        {
+          "selected_ids": [
+            "ctx_7c24fa7773a938722687634c",
+            "ctx_614f694442a21a6bfe541262"
+          ],
+          "predicted_total": 0.4423304349184036,
+          "actual_total": 0.3733756303620163,
+          "focal_actual_total": 0.3733756303620163,
+          "seconds": 0.000371999922208488,
+          "method": "exact",
+          "device": "cuda"
+        },
+        {
+          "selected_ids": [
+            "ctx_360383b4d8353fe8ba03f364",
+            "ctx_5ba4b964b3facecb27c5a210"
+          ],
+          "predicted_total": 0.43653231859207153,
+          "actual_total": 0.40493389821889775,
+          "focal_actual_total": 0.40493389821889775,
+          "seconds": 0.000368200009688735,
+          "method": "exact",
+          "device": "cuda"
+        },
+        {
+          "selected_ids": [
+            "ctx_08cab207365941f10e3a8bcf",
+            "ctx_860d0452c2b658dcdb96bd16"
+          ],
+          "predicted_total": 0.4127315282821655,
+          "actual_total": 0.3389722320938849,
+          "focal_actual_total": 0.3389722320938849,
+          "seconds": 0.0003579000476747751,
+          "method": "exact",
+          "device": "cuda"
+        },
+        {
+          "selected_ids": [
+            "ctx_7604499ed5f91892102e9dc7",
+            "ctx_5a87136c0156294796301012"
+          ],
+          "predicted_total": 0.42567139863967896,
+          "actual_total": 0.4045393713535524,
+          "focal_actual_total": 0.4045393713535524,
+          "seconds": 0.0003493999829515815,
+          "method": "exact",
+          "device": "cuda"
+        },
+        {
+          "selected_ids": [
+            "ctx_f3464fadf327b8e1bf548ff3",
+            "ctx_ac74aea65b017e7c23dff554"
+          ],
+          "predicted_total": 0.39799702167510986,
+          "actual_total": 0.34481206945581105,
+          "focal_actual_total": 0.34481206945581105,
+          "seconds": 0.0003912000684067607,
+          "method": "exact",
+          "device": "cuda"
+        },
+        {
+          "selected_ids": [
+            "ctx_f9d8361270db0121ad2c02b1",
+            "ctx_43aa84af3f9fcde1a690d2cd"
+          ],
+          "predicted_total": 0.48452988266944885,
+          "actual_total": 0.40028151250957705,
+          "focal_actual_total": 0.40028151250957705,
+          "seconds": 0.0004358000587671995,
+          "method": "exact",
+          "device": "cuda"
+        },
+        {
+          "selected_ids": [
+            "ctx_80fdf63df51d6d84fe4c8744",
+            "ctx_477ad348ca33eab2211b58d8"
+          ],
+          "predicted_total": 0.4053415209054947,
+          "actual_total": 0.34222421697599054,
+          "focal_actual_total": 0.34222421697599054,
+          "seconds": 0.0004553000908344984,
+          "method": "exact",
+          "device": "cuda"
+        },
+        {
+          "selected_ids": [
+            "ctx_3c96b905cda89ba15fc75513",
+            "ctx_0bcf9535a19511cbf5f95333"
+          ],
+          "predicted_total": 0.4205693006515503,
+          "actual_total": 0.3635392911003908,
+          "focal_actual_total": 0.3635392911003908,
+          "seconds": 0.0003906999481841922,
+          "method": "exact",
+          "device": "cuda"
+        },
+        {
+          "selected_ids": [
+            "ctx_7a89959bea276bdd60645267",
+            "ctx_dfb78c7f16cd5bf29354af60"
+          ],
+          "predicted_total": 0.4211582839488983,
+          "actual_total": 0.34484143659602645,
+          "focal_actual_total": 0.34484143659602645,
+          "seconds": 0.00035990006290376186,
+          "method": "exact",
+          "device": "cuda"
+        }
+      ]
+    },
+    "lightgcn_solo": {
+      "actual_net": 3.8525306387002654,
+      "focal_actual_net": 3.8525306387002654,
+      "allocations": [
+        {
+          "selected_ids": [
+            "ctx_d18d108e6ccb4cc01d565eeb",
+            "ctx_d853b3b0ba33a15b6f6f1364"
+          ],
+          "predicted_total": 1.1320763477065356,
+          "actual_total": 0.3820763477065356,
+          "focal_actual_total": 0.3820763477065356,
+          "seconds": 0.00041790003888309,
+          "method": "exact",
+          "device": "cuda"
+        },
+        {
+          "selected_ids": [
+            "ctx_7c24fa7773a938722687634c",
+            "ctx_30700449b3ec64939c7a84b2"
+          ],
+          "predicted_total": 1.1355914713777024,
+          "actual_total": 0.3855914713777025,
+          "focal_actual_total": 0.3855914713777025,
+          "seconds": 0.00037290004547685385,
+          "method": "exact",
+          "device": "cuda"
+        },
+        {
+          "selected_ids": [
+            "ctx_360383b4d8353fe8ba03f364",
+            "ctx_11a3c585d4ea225fd258c1ad"
+          ],
+          "predicted_total": 1.1587518784813218,
+          "actual_total": 0.40875187848132183,
+          "focal_actual_total": 0.40875187848132183,
+          "seconds": 0.00034899997990578413,
+          "method": "exact",
+          "device": "cuda"
+        },
+        {
+          "selected_ids": [
+            "ctx_08cab207365941f10e3a8bcf",
+            "ctx_ed88b98919c9b476bed45bb5"
+          ],
+          "predicted_total": 1.1236680948269606,
+          "actual_total": 0.3736680948269607,
+          "focal_actual_total": 0.3736680948269607,
+          "seconds": 0.00037869997322559357,
+          "method": "exact",
+          "device": "cuda"
+        },
+        {
+          "selected_ids": [
+            "ctx_7604499ed5f91892102e9dc7",
+            "ctx_eb6e031fc151e929507df768"
+          ],
+          "predicted_total": 1.16194596439115,
+          "actual_total": 0.4119459643911501,
+          "focal_actual_total": 0.4119459643911501,
+          "seconds": 0.0004061999497935176,
+          "method": "exact",
+          "device": "cuda"
+        },
+        {
+          "selected_ids": [
+            "ctx_f3464fadf327b8e1bf548ff3",
+            "ctx_3f37ce078c0cf4d5d383e3ba"
+          ],
+          "predicted_total": 1.1347285488765029,
+          "actual_total": 0.3847285488765028,
+          "focal_actual_total": 0.3847285488765028,
+          "seconds": 0.0003567999228835106,
+          "method": "exact",
+          "device": "cuda"
+        },
+        {
+          "selected_ids": [
+            "ctx_f9d8361270db0121ad2c02b1",
+            "ctx_43aa84af3f9fcde1a690d2cd"
+          ],
+          "predicted_total": 1.150281512509577,
+          "actual_total": 0.40028151250957705,
+          "focal_actual_total": 0.40028151250957705,
+          "seconds": 0.00035640003625303507,
+          "method": "exact",
+          "device": "cuda"
+        },
+        {
+          "selected_ids": [
+            "ctx_80fdf63df51d6d84fe4c8744",
+            "ctx_cc54724958f7e6820b5f9b4a"
+          ],
+          "predicted_total": 1.1146844176132806,
+          "actual_total": 0.3646844176132807,
+          "focal_actual_total": 0.3646844176132807,
+          "seconds": 0.00035560003016144037,
+          "method": "exact",
+          "device": "cuda"
+        },
+        {
+          "selected_ids": [
+            "ctx_3c96b905cda89ba15fc75513",
+            "ctx_0bcf9535a19511cbf5f95333"
+          ],
+          "predicted_total": 1.1135392911003907,
+          "actual_total": 0.3635392911003908,
+          "focal_actual_total": 0.3635392911003908,
+          "seconds": 0.00036919990088790655,
+          "method": "exact",
+          "device": "cuda"
+        },
+        {
+          "selected_ids": [
+            "ctx_1d65332fa174e8bc1f8867bd",
+            "ctx_dfb78c7f16cd5bf29354af60"
+          ],
+          "predicted_total": 1.1272631118168432,
+          "actual_total": 0.3772631118168433,
+          "focal_actual_total": 0.3772631118168433,
+          "seconds": 0.0003687000134959817,
+          "method": "exact",
+          "device": "cuda"
+        }
+      ]
+    }
+  },
+  "paired_findings": {
+    "matched_test_blocks": 60,
+    "friend_a_b_participation_changes": 30,
+    "mean_focal_user_net_gain": -0.14498103663015527,
+    "mean_total_net_difference": -0.11406622187137232
+  },
+  "api": {
+    "total_http_attempts": 2418,
+    "successful_calls": 2418,
+    "known_usage": {
+      "completion_tokens": 144107,
+      "prompt_tokens": 3820746,
+      "total_tokens": 3964853
+    },
+    "finish_reasons": {
+      "stop": 2418
+    },
+    "server_models": {
+      "fixture-v1": 2418
+    },
+    "failed_calls": [],
+    "recovered_failed_requests": 0,
+    "unresolved_failed_requests": 0,
+    "reservations": [
+      [
+        "complete",
+        2418,
+        3964853
+      ]
+    ],
+    "api_sampling_seed": "API has no seed parameter; seed17 controls local sampling/training. Frozen responses make replay deterministic."
+  }
+}

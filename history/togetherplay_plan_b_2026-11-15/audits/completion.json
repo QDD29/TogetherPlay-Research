@@ -1,0 +1,14 @@
+{
+  "source_pdf": "c7c3d5411f4f2fd48ec5340ba8111fc6056250c4cd28fe51c89b8e47ed74bdc5",
+  "labels": "b01039aad86a8f470ccbfb42475ace99857535dbb48452250e5fce3e06309fc4",
+  "date": "2026-11-15",
+  "seed": 17,
+  "status": "PASS",
+  "cache_replay_new_calls": 0,
+  "cuda_fits": 7,
+  "limitations": [
+    "tiny-model pipeline validation",
+    "single synthetic teacher world",
+    "cloud adapters reserved, not live tested"
+  ]
+}

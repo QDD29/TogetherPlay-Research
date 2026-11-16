@@ -1,0 +1,152 @@
+{
+  "complete": true,
+  "rows": 1080,
+  "train": 720,
+  "validation": 180,
+  "test": 180,
+  "models": [
+    "mlp",
+    "concat_tabm",
+    "ptabm_film",
+    "friend_editor",
+    "editor_no_pair",
+    "editor_no_friend"
+  ],
+  "label_source": "gpt-6-luna medium frozen LLM simulation",
+  "seed": 17,
+  "subagents_used": false,
+  "previous_version": {
+    "data_unchanged": true,
+    "previous_version_unchanged": true,
+    "verified_previous_files": 743,
+    "original_plan_b": {
+      "verified_files": 1331,
+      "unchanged": true,
+      "original_archive_unchanged": true
+    }
+  },
+  "cache_entries_verified": 5778,
+  "zero_new_call_replay": true,
+  "tests_passed": true,
+  "api": {
+    "total_http_attempts": 2349,
+    "successful_calls": 2342,
+    "known_usage": {
+      "completion_tokens": 965141,
+      "prompt_tokens": 4038621,
+      "total_tokens": 5003762
+    },
+    "finish_reasons": {
+      "stop": 2342
+    },
+    "server_models": {
+      "gpt-6-luna": 2342
+    },
+    "failed_calls": [
+      {
+        "status": "failed",
+        "http_status": null
+      },
+      {
+        "status": "failed",
+        "http_status": null
+      },
+      {
+        "status": "failed",
+        "http_status": null
+      },
+      {
+        "status": "failed",
+        "http_status": null
+      },
+      {
+        "status": "failed",
+        "http_status": null
+      },
+      {
+        "status": "failed",
+        "http_status": null
+      },
+      {
+        "status": "failed",
+        "http_status": null
+      }
+    ],
+    "recovered_failed_requests": 7,
+    "unresolved_failed_requests": 0,
+    "reservations": [
+      [
+        "complete",
+        2342,
+        5003762
+      ],
+      [
+        "failed",
+        7,
+        258048
+      ]
+    ],
+    "api_sampling_seed": "API has no seed parameter; seed17 controls local sampling/training. Frozen responses make replay deterministic."
+  },
+  "code_hashes": {
+    "audit_modes.py": "ee11a129692da4745d9f24a2edc98974736aae7b991977bfd7a297fa0a33e580",
+    "finalize.py": "f19878105c692ae56e9a90fdefb231131397b30acbf40a161429243efb84892c",
+    "probe.py": "16a5572c6b97565d7e7e26744fff6c55fca51e62264b2b6328584b5981a8c6fd",
+    "recommend.py": "3e903bb22183af4ca8854ed8a685df4c184785108c672f7cad06c78128a966f0",
+    "report_all.py": "ed2b95411e441620bfcc4b3dea678ff495641164b005526ca875907e7bacee65",
+    "run.py": "b65f52bccac2613d5ac11d9ba08bb7dcfa2f8088c4c7c44d8932ad5059624455",
+    "activeb\\common.py": "328909a88fe83f328b8df215a02f4c281cd4c0831e8cab0dd4dc3ffee8bea034",
+    "activeb\\data.py": "7305096130252e95866a2e3989a620fb3ffdd96afd3f5e53f1d3a5cdf0dbec9a",
+    "activeb\\environment.py": "77781b6b1c673f111d717278b4285607aeb9546335d94ac1cf6e583c9170eff7",
+    "activeb\\providers.py": "54231b90166eafa15bc4a08043bd0b08c866a052245356164222f6e2aea21081",
+    "activeb\\recovery.py": "bea31dee93835c85e255c3fc1538ea607ff0bf6edf42eb54d8addf13931c5ab1",
+    "activeb\\student.py": "41ffb3a65964f016cf0b03189a7ed315eb335df9696104922c05136edee4cd20",
+    "activeb\\teacher.py": "280467a34b1ad85ec65493295952ee55d77ed40d89e678331210b7b2741889f3",
+    "socialb\\data.py": "fdd2e852b7b03d445d7675b9b3e469e24999f2a4d9fb1e2e631a9a2f938c8bee",
+    "socialb\\diagnostics.py": "a989810659afa384b002a462c7bd79fd6e3762b4b316723abb1dfca0c0439a71",
+    "socialb\\environment.py": "41160f8f0ff923fec3a3a56220534132ba449686e2efafc34aa3672fd6ac98bd",
+    "socialb\\optimizer.py": "85fa21f7155358bc7a099b790add4a5540a7aafc65ad44dfffb269667874182a",
+    "socialb\\pipeline.py": "634e9330b8192d68af36924516418637e501d839e8c62ef1eb7c392ac5526bbf",
+    "socialb\\qualification.py": "06c7e9b448d5613fd8b7553ee5bbfeffb3dc2411a131f6eb67cb1d11a7b1fbbf",
+    "socialb\\student.py": "0a80b1cc32817caaabc21b12361c389dc44dd597a455d7030b44236f60cd3f83",
+    "tests\\test_common.py": "c66b9d2029ce3961aed9c871117332408495e8c7c8dc4e2c105736607ca2dc99",
+    "tests\\test_providers.py": "eb052493e3ed6d6a831b45889a341a39ebf1fe8f6b11e7e8f064d5267f010798",
+    "tests\\test_qualification.py": "90737661234943745cd158524acf46c0e3221ffcebe3b43b02cf2c3c99cbd2c9",
+    "tests\\test_social.py": "9e211054d6851bd97eb98f5f8c88936608222072d2d258626d85c904c3d1459c",
+    "tests\\test_teacher.py": "4665b375d513b0e380bc2bc626dbd5e130d08fb5f9cb82308d504af11191e351"
+  },
+  "principal_cohort": {
+    "source_rows": 1080,
+    "retained_rows": 696,
+    "split_counts": {
+      "train": {
+        "rows": 480,
+        "blocks": 160,
+        "focal_users": 76
+      },
+      "validation": {
+        "rows": 114,
+        "blocks": 38,
+        "focal_users": 19
+      },
+      "test": {
+        "rows": 102,
+        "blocks": 34,
+        "focal_users": 18
+      }
+    },
+    "checked_games": 277,
+    "dual_mode_games": 179,
+    "official_statuses": {
+      "available": 269,
+      "unavailable": 8
+    },
+    "sql": "SELECT b.block_id FROM candidate_blocks b JOIN official_modes m ON b.game_id=m.game_id WHERE m.status='available' AND m.single_player=1 AND m.multiplayer=1 ORDER BY b.block_id",
+    "new_llm_calls": 0,
+    "excluded_blocks": 128,
+    "interpretation": "Official categories improve mode eligibility, but do not certify every game supports exactly two players or the hypothetical difficulty/role vocabulary."
+  },
+  "formal_gpu_models": 12,
+  "principal_models": 6,
+  "derived_labels_identical_to_source": true
+}

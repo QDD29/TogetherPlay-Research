@@ -1,0 +1,65 @@
+{
+  "protocol_id": "togetherplay-semantic-cold-v1",
+  "frozen_date": "2026-11-06",
+  "seed": 17,
+  "cold_fraction": 0.1,
+  "cold_selection": "Sort SHA256(protocol_id|17|source_game_id) ascending and take floor(0.1 * catalog_size); no interaction or test outcome enters this selection.",
+  "profile": "Uniform mean of L2-normalized game vectors for positive_split==1 AND game not in frozen cold set, followed by L2 normalization; no playtime fields read.",
+  "candidate_pool": "Same across methods: known owned catalog excluding positive_split 1 and 2, exactly matching existing backbone test-owned evaluation.",
+  "truth": "positive_split==3; cold tasks additionally require game in frozen cold set.",
+  "tasks": ["owned_test_all", "cold_positive_mixed_catalog", "cold_only_catalog"],
+  "primary_task": "cold_positive_mixed_catalog",
+  "eligibility": "At least one warm training positive and at least one eligible task-specific test positive. Report exclusions and candidate/positive counts; never resample the cold set to improve coverage.",
+  "k": [10, 20],
+  "methods": ["genres", "tags", "tfidf", "random", "minilm"],
+  "optional_method": "e5",
+  "random_dimension": 384,
+  "tfidf_max_features": 4096,
+  "tfidf_and_tag_vocabulary_fit": "Warm catalog metadata only; cold metadata transformed with frozen vocabulary. No labels used.",
+  "text_fields": ["name", "tags", "description"],
+  "max_tokens": 256,
+  "encoder_batch_size": 64,
+  "ranking_batch_size": 64,
+  "precision": "float32; no AMP; CUDA required for formal encoding, profile construction and ranking",
+  "models": {
+    "minilm": {
+      "repo": "sentence-transformers/all-MiniLM-L6-v2",
+      "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "license": "Apache-2.0",
+      "dimension": 384,
+      "parameters_approx": 22700000,
+      "prefix": "",
+      "source": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2",
+      "version_source": "https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2"
+    },
+    "e5": {
+      "repo": "intfloat/e5-small-v2",
+      "revision": "ffb93f3bd4047442299a41ebb6fa998a38507c52",
+      "license": "MIT",
+      "dimension": 384,
+      "parameters_approx": 33400000,
+      "prefix": "query: ",
+      "prefix_rationale": "Symmetric item-item semantic features; use query prefix for every game per model card, not an asymmetric invented user query.",
+      "source": "https://huggingface.co/intfloat/e5-small-v2",
+      "version_source": "https://huggingface.co/intfloat/e5-small-v2/commit/ffb93f3bd4047442299a41ebb6fa998a38507c52"
+    }
+  },
+  "reuse": {
+    "python": "E:/大数据技术导论台式/.togetherplay_env/Scripts/python.exe",
+    "gpu_overlay": "E:/大数据技术导论台式/.togetherplay_work/gpu_torch_overlay",
+    "dependency_site": "D:/local-qwen-project/.venv/Lib/site-packages",
+    "versions_observed": {"transformers": "5.0.0", "tokenizers": "0.22.2", "huggingface_hub": "1.3.4", "safetensors": "0.7.0"},
+    "disabled_optional_backends": ["torchvision", "torchaudio", "librosa"],
+    "reason": "Text-only isolated process avoids importing unrelated Qwen-environment CUDA128 vision/audio binaries with current CUDA132 torch; no package is changed.",
+    "cpu_import_smoke": "BertModel and AutoTokenizer imports passed after optional backend isolation",
+    "weights_cache_status": "No MiniLM/E5 weights found in inspected user Hugging Face/ModelScope caches. Qwen2.5-7B cache is unrelated. No exhaustive whole-disk absence claim."
+  },
+  "limitations": [
+    "Ownership and cumulative-playtime-derived positive splits are not timestamped recommendation/exposure logs.",
+    "Unplayed owned games are unlabeled candidates, not verified dislikes; observed-positive Recall/NDCG are sparse implicit-feedback metrics.",
+    "Current task is real individual game retrieval, not evidence for real pair enjoyment or invitation acceptance.",
+    "Cold metadata is intentionally available, but all cold interactions are removed from user profiles; no original LightGCN model with cold interactions may enter this comparison.",
+    "Single seed 17 only; no across-seed robustness claim. The main task can have few cold positives per user, so publish coverage and per-user results.",
+    "Frozen general text encoder may have unknown catalog text overlap in pretraining; no claim of novel-content pretraining isolation."
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "protocol_id": "togetherplay-joint-semantic-v1",
+  "frozen_date": "2026-11-06",
+  "study_role": "Exploratory extension connecting frozen game text semantics to the game-partner joint utility scorer; separate from the 81-fit main protocol",
+  "declared_before_module_execution": true,
+  "seed": 17,
+  "family": "coordination",
+  "model": "tabm8",
+  "variants": [
+    "semantic32",
+    "random32"
+  ],
+  "planned_new_fits": 2,
+  "baseline_run": "coordination__tabm8__mixed__base__s17",
+  "training_cache": "cache/training_coordination_mixed.npz",
+  "embedding_manifest": "results/semantic_coldstart/minilm_result.json",
+  "encoder": {
+    "repo": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "input_dimension": 384
+  },
+  "semantic_feature": "Frozen catalog MiniLM vectors, row-aligned by game_index; CUDA Gaussian matrix 384x32 generated with seed17, multiplied on CUDA and row-L2-normalized. No labels enter the projection.",
+  "random_feature": "One fixed row-L2-normalized CUDA Gaussian 32-vector per game, seed17; same appended dimensions and scorer parameters as semantic32.",
+  "output_dimension": 32,
+  "feature_integration": "Append to the existing observed game feature block. Both player roles, game, action and context continue to enter the role-symmetric joint utility scorer. Existing context and ground-truth simulator are unchanged.",
+  "epochs": 16,
+  "batch_size": 512,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "gradient_clip": 5.0,
+  "dropout": 0.05,
+  "width": 48,
+  "depth": 2,
+  "branches": 8,
+  "training_data": "Exactly the cached coordination mixed observed-feedback rows, labels and missing-feedback IPW from the current fixed-seed17 main benchmark; no regeneration or new oracle training labels",
+  "validation": "Existing 24 validation-pair market caches, active actions only; epoch chosen by minimum simulator expected-utility RMSE",
+  "evaluation": "Existing 80 A and 80 B market candidate caches; risk0, alpha1, penalty0, budget_fraction0.75; no post-test tuning",
+  "risk_lambdas": [
+    0.0
+  ],
+  "primary_endpoint": "coordination/B sum expected joint-decision net utility / sum roster users",
+  "secondary_endpoints": [
+    "A net utility",
+    "active candidate RMSE/MAE",
+    "double-player assigned-user fraction",
+    "invitation and dual-exposure action counts",
+    "negative selected actions",
+    "constraints",
+    "parameters",
+    "GPU fit seconds"
+  ],
+  "comparisons": [
+    "semantic32 minus random32",
+    "semantic32 minus existing base",
+    "random32 minus existing base"
+  ],
+  "bootstrap": {
+    "replicates": 2000,
+    "seed": 17,
+    "unit": "paired market",
+    "interpretation": "Descriptive conditional interval at fixed world and optimization seed17, with overlapping users; no population or cross-seed confidence claim"
+  },
+  "hardware": "Formal projection, normalization, fitting and model inference require CUDA. CPU is used only for input checks, feature assembly, serialization and metric aggregation.",
+  "fairness": "Semantic32 and random32 have identical trainable parameter counts and training steps. Both have 32 more input columns than existing base; disclose parameter counts and times rather than claiming full compute matching.",
+  "interpretation_limits": [
+    "Proxy-simulated social outcomes, not real pair satisfaction",
+    "Frozen encoder pretraining overlap with catalog is unknown",
+    "Metadata semantics augment the joint scorer; the experiment is not an LLM generator or generative recommender",
+    "Negative and null results retained",
+    "No choice of projection dimension, seed, variant or risk coefficient after test evaluation"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "provider": "lmstudio",
+  "model": "togetherplay-qwen-0.6b",
+  "base_url": "http://127.0.0.1:1234/v1",
+  "weights_sha256": "9465e63a22add5354d9bb4b99e90117043c7124007664907259bd16d043bb031",
+  "backend_version": "lmstudio-local-2026-11-15",
+  "quantization": "Q8_0",
+  "environment_version": "planb-env-v1",
+  "response_format": "json_schema",
+  "temperature": 0,
+  "seed": 17,
+  "max_tokens": 512,
+  "max_repairs": 1,
+  "cache_only": true,
+  "extra_body": {"chat_template_kwargs": {"enable_thinking": false}},
+  "timeout_seconds": 120
+}

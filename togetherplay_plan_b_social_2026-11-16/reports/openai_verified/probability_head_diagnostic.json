@@ -1,0 +1,68 @@
+{
+  "mlp": {
+    "n": 102,
+    "nonparticipation_count": 14,
+    "training_positive_prior": 0.8958333333333334,
+    "constant_prior_test_brier": 0.11951082516339868,
+    "auc": 0.5219155844155844,
+    "predicted_positive_at_half": 102,
+    "probability_min": 0.6619504690170288,
+    "probability_max": 0.9755468368530273,
+    "note": "Post-result diagnostic only; no threshold tuning or model changes. Nonparticipation includes refusal and unresolved joint agreement."
+  },
+  "concat_tabm": {
+    "n": 102,
+    "nonparticipation_count": 14,
+    "training_positive_prior": 0.8958333333333334,
+    "constant_prior_test_brier": 0.11951082516339868,
+    "auc": 0.45211038961038963,
+    "predicted_positive_at_half": 102,
+    "probability_min": 0.8084737658500671,
+    "probability_max": 0.9301780462265015,
+    "note": "Post-result diagnostic only; no threshold tuning or model changes. Nonparticipation includes refusal and unresolved joint agreement."
+  },
+  "ptabm_film": {
+    "n": 102,
+    "nonparticipation_count": 14,
+    "training_positive_prior": 0.8958333333333334,
+    "constant_prior_test_brier": 0.11951082516339868,
+    "auc": 0.5625,
+    "predicted_positive_at_half": 102,
+    "probability_min": 0.7734288573265076,
+    "probability_max": 0.9720812439918518,
+    "note": "Post-result diagnostic only; no threshold tuning or model changes. Nonparticipation includes refusal and unresolved joint agreement."
+  },
+  "friend_editor": {
+    "n": 102,
+    "nonparticipation_count": 14,
+    "training_positive_prior": 0.8958333333333334,
+    "constant_prior_test_brier": 0.11951082516339868,
+    "auc": 0.5819805194805194,
+    "predicted_positive_at_half": 102,
+    "probability_min": 0.7823100090026855,
+    "probability_max": 0.9619306325912476,
+    "note": "Post-result diagnostic only; no threshold tuning or model changes. Nonparticipation includes refusal and unresolved joint agreement."
+  },
+  "editor_no_pair": {
+    "n": 102,
+    "nonparticipation_count": 14,
+    "training_positive_prior": 0.8958333333333334,
+    "constant_prior_test_brier": 0.11951082516339868,
+    "auc": 0.5949675324675324,
+    "predicted_positive_at_half": 102,
+    "probability_min": 0.7748781442642212,
+    "probability_max": 0.9638866186141968,
+    "note": "Post-result diagnostic only; no threshold tuning or model changes. Nonparticipation includes refusal and unresolved joint agreement."
+  },
+  "editor_no_friend": {
+    "n": 102,
+    "nonparticipation_count": 14,
+    "training_positive_prior": 0.8958333333333334,
+    "constant_prior_test_brier": 0.11951082516339868,
+    "auc": 0.6063311688311689,
+    "predicted_positive_at_half": 102,
+    "probability_min": 0.8006765246391296,
+    "probability_max": 0.9549691081047058,
+    "note": "Post-result diagnostic only; no threshold tuning or model changes. Nonparticipation includes refusal and unresolved joint agreement."
+  }
+}

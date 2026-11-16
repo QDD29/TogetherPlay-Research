@@ -1,0 +1,15 @@
+{
+  "people_with_fixed_profiles": 676,
+  "unique_games": 277,
+  "zero_focal_train_profiles": 0,
+  "synthetic_style_difficulty_counts": {
+    "cautious/easy": 110,
+    "adventurous/easy": 124,
+    "balanced/normal": 111,
+    "adventurous/normal": 110,
+    "balanced/easy": 104,
+    "cautious/normal": 117
+  },
+  "teacher_generation_is_not_seed_controlled": true,
+  "full_data_source": "Steam-derived frozen local records; tag eligibility proxy; simulated persona traits"
+}

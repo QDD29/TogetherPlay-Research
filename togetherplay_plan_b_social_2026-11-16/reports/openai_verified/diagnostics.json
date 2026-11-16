@@ -1,0 +1,795 @@
+{
+  "tag_slices": {
+    "mlp": {
+      "cooperative_tag_blocks": 26,
+      "all_friend_a_b_difference_rmse": 0.36071826394928846,
+      "cooperative_tag_metrics": {
+        "rmse": 0.22740607703254595,
+        "participation_brier": 0.1390022144859243,
+        "participation_nll": 0.4662303916036423,
+        "participation_accuracy": 0.8461538461538461,
+        "participation_balanced_accuracy": 0.5,
+        "rejection_recall": 0.0,
+        "paired_reward_difference_rmse": 0.310039557993139,
+        "paired_probability_difference_rmse": 0.5621627424527554,
+        "paired_reward_sign_accuracy": 0.7105263157894737,
+        "friend_a_b_difference_rmse": 0.381846123296925,
+        "friend_a_b_sign_accuracy_at_least_point_one": 0.7647058823529411,
+        "friend_a_b_meaningful_difference_blocks": 17,
+        "matched_condition_top1": 0.6538461538461539,
+        "matched_condition_regret": 0.08
+      }
+    },
+    "concat_tabm": {
+      "cooperative_tag_blocks": 26,
+      "all_friend_a_b_difference_rmse": 0.35738239416252177,
+      "cooperative_tag_metrics": {
+        "rmse": 0.22216699404683019,
+        "participation_brier": 0.13346433214474815,
+        "participation_nll": 0.4428058154073753,
+        "participation_accuracy": 0.8461538461538461,
+        "participation_balanced_accuracy": 0.5,
+        "rejection_recall": 0.0,
+        "paired_reward_difference_rmse": 0.30344546214086354,
+        "paired_probability_difference_rmse": 0.5612746776445846,
+        "paired_reward_sign_accuracy": 0.75,
+        "friend_a_b_difference_rmse": 0.3821659035372521,
+        "friend_a_b_sign_accuracy_at_least_point_one": 0.7647058823529411,
+        "friend_a_b_meaningful_difference_blocks": 17,
+        "matched_condition_top1": 0.7307692307692307,
+        "matched_condition_regret": 0.08884615384615382
+      }
+    },
+    "ptabm_film": {
+      "cooperative_tag_blocks": 26,
+      "all_friend_a_b_difference_rmse": 0.3652075669740607,
+      "cooperative_tag_metrics": {
+        "rmse": 0.2258764748749685,
+        "participation_brier": 0.13480222402385322,
+        "participation_nll": 0.45317923111897074,
+        "participation_accuracy": 0.8461538461538461,
+        "participation_balanced_accuracy": 0.5,
+        "rejection_recall": 0.0,
+        "paired_reward_difference_rmse": 0.303801702225536,
+        "paired_probability_difference_rmse": 0.5472948063847658,
+        "paired_reward_sign_accuracy": 0.6973684210526315,
+        "friend_a_b_difference_rmse": 0.3809219129454922,
+        "friend_a_b_sign_accuracy_at_least_point_one": 0.6470588235294118,
+        "friend_a_b_meaningful_difference_blocks": 17,
+        "matched_condition_top1": 0.6153846153846154,
+        "matched_condition_regret": 0.10269230769230771
+      }
+    },
+    "friend_editor": {
+      "cooperative_tag_blocks": 26,
+      "all_friend_a_b_difference_rmse": 0.36451567417050895,
+      "cooperative_tag_metrics": {
+        "rmse": 0.21606336522779887,
+        "participation_brier": 0.13223643832716261,
+        "participation_nll": 0.43931768526610737,
+        "participation_accuracy": 0.8461538461538461,
+        "participation_balanced_accuracy": 0.5,
+        "rejection_recall": 0.0,
+        "paired_reward_difference_rmse": 0.3029957985083289,
+        "paired_probability_difference_rmse": 0.5490886065044499,
+        "paired_reward_sign_accuracy": 0.7368421052631579,
+        "friend_a_b_difference_rmse": 0.38491169777896184,
+        "friend_a_b_sign_accuracy_at_least_point_one": 0.7647058823529411,
+        "friend_a_b_meaningful_difference_blocks": 17,
+        "matched_condition_top1": 0.6923076923076923,
+        "matched_condition_regret": 0.07615384615384616
+      }
+    },
+    "editor_no_pair": {
+      "cooperative_tag_blocks": 26,
+      "all_friend_a_b_difference_rmse": 0.36871843976118596,
+      "cooperative_tag_metrics": {
+        "rmse": 0.21657982187354052,
+        "participation_brier": 0.13247587792393908,
+        "participation_nll": 0.43966237670057406,
+        "participation_accuracy": 0.8461538461538461,
+        "participation_balanced_accuracy": 0.5,
+        "rejection_recall": 0.0,
+        "paired_reward_difference_rmse": 0.3092027171523296,
+        "paired_probability_difference_rmse": 0.5485222519366222,
+        "paired_reward_sign_accuracy": 0.6842105263157895,
+        "friend_a_b_difference_rmse": 0.38969776888267377,
+        "friend_a_b_sign_accuracy_at_least_point_one": 0.5294117647058824,
+        "friend_a_b_meaningful_difference_blocks": 17,
+        "matched_condition_top1": 0.5384615384615384,
+        "matched_condition_regret": 0.13615384615384615
+      }
+    },
+    "editor_no_friend": {
+      "cooperative_tag_blocks": 26,
+      "all_friend_a_b_difference_rmse": 0.37737483316443127,
+      "cooperative_tag_metrics": {
+        "rmse": 0.21704901769974103,
+        "participation_brier": 0.13208848415802235,
+        "participation_nll": 0.43693833211736544,
+        "participation_accuracy": 0.8461538461538461,
+        "participation_balanced_accuracy": 0.5,
+        "rejection_recall": 0.0,
+        "paired_reward_difference_rmse": 0.3119785799636081,
+        "paired_probability_difference_rmse": 0.5478341772176981,
+        "paired_reward_sign_accuracy": 0.5263157894736842,
+        "friend_a_b_difference_rmse": 0.3987673314294748,
+        "friend_a_b_sign_accuracy_at_least_point_one": 0.0,
+        "friend_a_b_meaningful_difference_blocks": 17,
+        "matched_condition_top1": 0.5384615384615384,
+        "matched_condition_regret": 0.21923076923076923
+      }
+    }
+  },
+  "sensitivity": [
+    {
+      "outside": 0.25,
+      "cost_scale": 0.5,
+      "fixed_editor_policy_actual_net": 9.11,
+      "oracle_all_net": 11.239999999999998,
+      "oracle_solo_net": 6.495
+    },
+    {
+      "outside": 0.25,
+      "cost_scale": 1.0,
+      "fixed_editor_policy_actual_net": 8.7,
+      "oracle_all_net": 10.83,
+      "oracle_solo_net": 6.27
+    },
+    {
+      "outside": 0.25,
+      "cost_scale": 1.5,
+      "fixed_editor_policy_actual_net": 8.290000000000001,
+      "oracle_all_net": 10.42,
+      "oracle_solo_net": 6.045
+    },
+    {
+      "outside": 0.35,
+      "cost_scale": 0.5,
+      "fixed_editor_policy_actual_net": 6.710000000000001,
+      "oracle_all_net": 8.44,
+      "oracle_solo_net": 4.695
+    },
+    {
+      "outside": 0.35,
+      "cost_scale": 1.0,
+      "fixed_editor_policy_actual_net": 6.300000000000001,
+      "oracle_all_net": 8.030000000000001,
+      "oracle_solo_net": 4.470000000000001
+    },
+    {
+      "outside": 0.35,
+      "cost_scale": 1.5,
+      "fixed_editor_policy_actual_net": 5.8900000000000015,
+      "oracle_all_net": 7.620000000000001,
+      "oracle_solo_net": 4.245
+    },
+    {
+      "outside": 0.45,
+      "cost_scale": 0.5,
+      "fixed_editor_policy_actual_net": 4.31,
+      "oracle_all_net": 5.639999999999999,
+      "oracle_solo_net": 2.8949999999999996
+    },
+    {
+      "outside": 0.45,
+      "cost_scale": 1.0,
+      "fixed_editor_policy_actual_net": 3.9,
+      "oracle_all_net": 5.2299999999999995,
+      "oracle_solo_net": 2.67
+    },
+    {
+      "outside": 0.45,
+      "cost_scale": 1.5,
+      "fixed_editor_policy_actual_net": 3.49,
+      "oracle_all_net": 4.819999999999999,
+      "oracle_solo_net": 2.445
+    }
+  ],
+  "largest_illustrative_examples": [
+    {
+      "block_id": "test_u3821_g2102",
+      "game": "Viscera Cleanup Detail: Shadow Warrior",
+      "u": 3821,
+      "a": {
+        "v": 3823,
+        "participation": 0,
+        "net": -0.062,
+        "focal_net": -0.031,
+        "decisions": [
+          {
+            "decision": "accept",
+            "difficulty": "normal",
+            "evidence": [
+              "game.tags",
+              "game.description",
+              "persona.u.favorite_genres",
+              "persona.u.preferred_difficulty",
+              "persona.u.role_preference",
+              "partner.v.preferred_difficulty",
+              "partner.v.role_preference"
+            ],
+            "preference_satisfaction": 0.62,
+            "reason": "Co-op and casual/action fit; normal is less ideal than easy, but flexible avoids competing lead preferences.",
+            "role": "u",
+            "role_choice": "flexible"
+          },
+          {
+            "decision": "accept",
+            "difficulty": "easy",
+            "evidence": [
+              "game.tags",
+              "game.description",
+              "persona.v.preferred_difficulty",
+              "partner.u.preferred_difficulty",
+              "persona.v.role_preference",
+              "partner.u.role_preference"
+            ],
+            "preference_satisfaction": 0.64,
+            "reason": "Co-op suits us; easy accommodates my partner, and flexible avoids competing lead preferences.",
+            "role": "v",
+            "role_choice": "flexible"
+          }
+        ],
+        "student_prediction": {
+          "prediction": 0.4916658401489258,
+          "predicted_participation": 0.9263258576393127,
+          "editor_delta_norm": 1.0874841213226318
+        }
+      },
+      "b": {
+        "v": 3814,
+        "participation": 1,
+        "net": 0.638,
+        "focal_net": 0.33899999999999997,
+        "decisions": [
+          {
+            "decision": "accept",
+            "difficulty": "easy",
+            "evidence": [
+              "game.tags",
+              "persona.u.favorite_genres",
+              "persona.u.preferred_difficulty",
+              "persona.u.role_preference",
+              "partner.v.favorite_genres",
+              "partner.v.role_preference"
+            ],
+            "preference_satisfaction": 0.72,
+            "reason": "Action and casual tags fit us both; easy and leading match my preferences, with my partner suited to support.",
+            "role": "u",
+            "role_choice": "lead"
+          },
+          {
+            "decision": "accept",
+            "difficulty": "easy",
+            "evidence": [
+              "game.tags",
+              "persona.v.favorite_genres",
+              "persona.v.role_preference",
+              "persona.v.preferred_difficulty",
+              "partner.u.role_preference",
+              "partner.u.preferred_difficulty"
+            ],
+            "preference_satisfaction": 0.68,
+            "reason": "Casual/action tags and compatible support/lead roles appeal, though easy is below my normal preference.",
+            "role": "v",
+            "role_choice": "support"
+          }
+        ],
+        "student_prediction": {
+          "prediction": 0.49301624298095703,
+          "predicted_participation": 0.9264463782310486,
+          "editor_delta_norm": 1.0726895332336426
+        }
+      },
+      "absolute_net_difference": 0.7
+    },
+    {
+      "block_id": "test_u4051_g917",
+      "game": "Borderlands 2",
+      "u": 4051,
+      "a": {
+        "v": 1717,
+        "participation": 0,
+        "net": -0.062,
+        "focal_net": -0.031,
+        "decisions": [
+          {
+            "decision": "counteroffer",
+            "difficulty": "easy",
+            "evidence": [
+              "game.genres",
+              "game.tags",
+              "persona.u.favorite_genres",
+              "persona.u.preferred_difficulty",
+              "persona.u.play_style",
+              "persona.u.role_preference",
+              "partner.v.preferred_difficulty"
+            ],
+            "preference_satisfaction": 0.62,
+            "reason": "Our proposals conflict; I propose easy to align with my partner, though normal is my preference.",
+            "role": "u",
+            "role_choice": "flexible"
+          },
+          {
+            "decision": "accept",
+            "difficulty": "normal",
+            "evidence": [
+              "game.genres",
+              "game.tags",
+              "persona.v.preferred_difficulty",
+              "persona.v.play_style",
+              "persona.v.role_preference",
+              "partner.u.preferred_difficulty",
+              "partner.u.play_style",
+              "partner.u.role_preference"
+            ],
+            "preference_satisfaction": 0.61,
+            "reason": "Normal differs from my easy preference, but matches my partner; Action co-op suits our adventurous styles.",
+            "role": "v",
+            "role_choice": "flexible"
+          }
+        ],
+        "student_prediction": {
+          "prediction": 0.45794329047203064,
+          "predicted_participation": 0.9242894053459167,
+          "editor_delta_norm": 0.8654007315635681
+        }
+      },
+      "b": {
+        "v": 3984,
+        "participation": 1,
+        "net": 0.638,
+        "focal_net": 0.29900000000000004,
+        "decisions": [
+          {
+            "decision": "accept",
+            "difficulty": "normal",
+            "evidence": [
+              "game.genres",
+              "game.tags",
+              "persona.u.favorite_genres",
+              "persona.u.play_style",
+              "persona.u.role_preference",
+              "persona.u.preferred_difficulty"
+            ],
+            "preference_satisfaction": 0.68,
+            "reason": "Action and co-op fit my adventurous style; normal difficulty and a flexible role suit me.",
+            "role": "u",
+            "role_choice": "flexible"
+          },
+          {
+            "decision": "accept",
+            "difficulty": "normal",
+            "evidence": [
+              "game.genres",
+              "game.tags",
+              "persona.v.favorite_genres",
+              "persona.v.preferred_difficulty",
+              "persona.v.role_preference"
+            ],
+            "preference_satisfaction": 0.72,
+            "reason": "Action co-op fits my genres; normal suits my preference, and leading gives me a comfortable role.",
+            "role": "v",
+            "role_choice": "lead"
+          }
+        ],
+        "student_prediction": {
+          "prediction": 0.4822576642036438,
+          "predicted_participation": 0.9235708117485046,
+          "editor_delta_norm": 0.5234559178352356
+        }
+      },
+      "absolute_net_difference": 0.7
+    },
+    {
+      "block_id": "test_u271_g959",
+      "game": "Duke Nukem Forever",
+      "u": 271,
+      "a": {
+        "v": 496,
+        "participation": 0,
+        "net": -0.062,
+        "focal_net": -0.031,
+        "decisions": [
+          {
+            "decision": "accept",
+            "difficulty": "normal",
+            "evidence": [
+              "game.genres",
+              "game.tags",
+              "persona.u.favorite_genres",
+              "persona.u.preferred_difficulty",
+              "persona.u.role_preference",
+              "partner.v.preferred_difficulty"
+            ],
+            "preference_satisfaction": 0.58,
+            "reason": "Action and support fit me; normal differs from my easy preference, but it matches the partner's proposal.",
+            "role": "u",
+            "role_choice": "support"
+          },
+          {
+            "decision": "accept",
+            "difficulty": "easy",
+            "evidence": [
+              "game.genres",
+              "persona.v.preferred_difficulty",
+              "persona.v.role_preference",
+              "partner.u.preferred_difficulty",
+              "partner.u.role_preference"
+            ],
+            "preference_satisfaction": 0.61,
+            "reason": "Action suits me; easy is a compromise, and my lead preference complements their support preference.",
+            "role": "v",
+            "role_choice": "lead"
+          }
+        ],
+        "student_prediction": {
+          "prediction": 0.5136632919311523,
+          "predicted_participation": 0.9298668503761292,
+          "editor_delta_norm": 0.3576275408267975
+        }
+      },
+      "b": {
+        "v": 407,
+        "participation": 1,
+        "net": 0.618,
+        "focal_net": 0.29900000000000004,
+        "decisions": [
+          {
+            "decision": "accept",
+            "difficulty": "easy",
+            "evidence": [
+              "game.genres",
+              "game.tags",
+              "persona.u.favorite_genres",
+              "persona.u.role_preference",
+              "persona.u.preferred_difficulty",
+              "partner.v.role_preference",
+              "partner.v.preferred_difficulty"
+            ],
+            "preference_satisfaction": 0.68,
+            "reason": "Action suits my tastes; easy matches us, and support fits my preference alongside their lead preference.",
+            "role": "u",
+            "role_choice": "support"
+          },
+          {
+            "decision": "accept",
+            "difficulty": "easy",
+            "evidence": [
+              "game.genres",
+              "persona.v.favorite_genres",
+              "persona.v.preferred_difficulty",
+              "persona.v.role_preference",
+              "partner.u.role_preference",
+              "partner.u.preferred_difficulty"
+            ],
+            "preference_satisfaction": 0.7,
+            "reason": "Action fits my interests; easy and lead suit me, and partner prefers support.",
+            "role": "v",
+            "role_choice": "lead"
+          }
+        ],
+        "student_prediction": {
+          "prediction": 0.5511025190353394,
+          "predicted_participation": 0.9323976635932922,
+          "editor_delta_norm": 0.7947999835014343
+        }
+      },
+      "absolute_net_difference": 0.6799999999999999
+    },
+    {
+      "block_id": "test_u3262_g17108",
+      "game": "Borderlands Game of the Year Enhanced",
+      "u": 3262,
+      "a": {
+        "v": 3659,
+        "participation": 0,
+        "net": -0.062,
+        "focal_net": -0.031,
+        "decisions": [
+          {
+            "decision": "accept",
+            "difficulty": "easy",
+            "evidence": [
+              "game.genres",
+              "game.tags",
+              "game.description",
+              "persona.u.favorite_genres",
+              "persona.u.play_style",
+              "persona.u.role_preference",
+              "persona.u.coordination_tolerance",
+              "persona.u.preferred_difficulty"
+            ],
+            "preference_satisfaction": 0.65,
+            "reason": "Easy may suit my cautious style and limit coordination demands; Action fits, though I prefer normal difficulty.",
+            "role": "u",
+            "role_choice": "flexible"
+          },
+          {
+            "decision": "accept",
+            "difficulty": "normal",
+            "evidence": [
+              "game.genres",
+              "game.tags",
+              "persona.v.favorite_genres",
+              "persona.v.preferred_difficulty",
+              "persona.v.role_preference",
+              "partner.u.preferred_difficulty",
+              "partner.u.play_style"
+            ],
+            "preference_satisfaction": 0.68,
+            "reason": "Action co-op appeals to me; I prefer easy, but matching the partner's normal proposal works with support.",
+            "role": "v",
+            "role_choice": "support"
+          }
+        ],
+        "student_prediction": {
+          "prediction": 0.37434452772140503,
+          "predicted_participation": 0.8732220530509949,
+          "editor_delta_norm": 0.9869447946548462
+        }
+      },
+      "b": {
+        "v": 3263,
+        "participation": 1,
+        "net": 0.578,
+        "focal_net": 0.23900000000000002,
+        "decisions": [
+          {
+            "decision": "accept",
+            "difficulty": "normal",
+            "evidence": [
+              "game.genres",
+              "game.tags",
+              "persona.u.favorite_genres",
+              "persona.u.preferred_difficulty",
+              "persona.u.coordination_tolerance",
+              "persona.u.play_style"
+            ],
+            "preference_satisfaction": 0.62,
+            "reason": "Action fits my tastes; normal suits me, though co-op shooting may demand more coordination than I prefer.",
+            "role": "u",
+            "role_choice": "flexible"
+          },
+          {
+            "decision": "accept",
+            "difficulty": "normal",
+            "evidence": [
+              "game.genres",
+              "game.tags",
+              "persona.v.favorite_genres",
+              "persona.v.role_preference",
+              "persona.v.preferred_difficulty",
+              "persona.v.coordination_tolerance",
+              "partner.u.play_style",
+              "partner.u.coordination_tolerance"
+            ],
+            "preference_satisfaction": 0.72,
+            "reason": "Action co-op fits my interests; normal and support suit my preferences, with manageable coordination for both.",
+            "role": "v",
+            "role_choice": "support"
+          }
+        ],
+        "student_prediction": {
+          "prediction": 0.377593994140625,
+          "predicted_participation": 0.8718616962432861,
+          "editor_delta_norm": 1.0530680418014526
+        }
+      },
+      "absolute_net_difference": 0.6399999999999999
+    },
+    {
+      "block_id": "test_u4051_g1497",
+      "game": "Far Cry 3",
+      "u": 4051,
+      "a": {
+        "v": 749,
+        "participation": 0,
+        "net": -0.062,
+        "focal_net": -0.031,
+        "decisions": [
+          {
+            "decision": "accept",
+            "difficulty": "easy",
+            "evidence": [
+              "game.genres",
+              "game.tags",
+              "persona.u.play_style",
+              "persona.u.preferred_difficulty",
+              "persona.u.role_preference",
+              "partner.v.role_preference",
+              "partner.v.preferred_difficulty"
+            ],
+            "preference_satisfaction": 0.69,
+            "reason": "Action-adventure fits my adventurous style; easy is a compromise, and support complements their lead.",
+            "role": "u",
+            "role_choice": "support"
+          },
+          {
+            "decision": "accept",
+            "difficulty": "normal",
+            "evidence": [
+              "game.genres",
+              "game.tags",
+              "persona.v.play_style",
+              "persona.v.role_preference",
+              "persona.v.preferred_difficulty",
+              "partner.u.preferred_difficulty",
+              "partner.u.role_preference"
+            ],
+            "preference_satisfaction": 0.68,
+            "reason": "Action co-op fits my adventurous style; normal meets their preference while I lead.",
+            "role": "v",
+            "role_choice": "lead"
+          }
+        ],
+        "student_prediction": {
+          "prediction": 0.40416041016578674,
+          "predicted_participation": 0.8684308528900146,
+          "editor_delta_norm": 0.49767541885375977
+        }
+      },
+      "b": {
+        "v": 1717,
+        "participation": 1,
+        "net": 0.5680000000000001,
+        "focal_net": 0.28900000000000003,
+        "decisions": [
+          {
+            "decision": "accept",
+            "difficulty": "easy",
+            "evidence": [
+              "game.genres",
+              "game.tags",
+              "persona.u.play_style",
+              "persona.u.role_preference",
+              "persona.u.preferred_difficulty",
+              "partner.v.preferred_difficulty"
+            ],
+            "preference_satisfaction": 0.67,
+            "reason": "Action and co-op fit my adventurous style; easy meets my partner halfway, and I’m flexible on roles.",
+            "role": "u",
+            "role_choice": "flexible"
+          },
+          {
+            "decision": "accept",
+            "difficulty": "easy",
+            "evidence": [
+              "game.genres",
+              "game.tags",
+              "persona.v.favorite_genres",
+              "persona.v.preferred_difficulty",
+              "persona.v.role_preference",
+              "partner.u.favorite_genres",
+              "partner.u.preferred_difficulty"
+            ],
+            "preference_satisfaction": 0.66,
+            "reason": "Action co-op fits our shared interests; easy suits me, though my partner prefers normal.",
+            "role": "v",
+            "role_choice": "flexible"
+          }
+        ],
+        "student_prediction": {
+          "prediction": 0.43686506152153015,
+          "predicted_participation": 0.8799020051956177,
+          "editor_delta_norm": 0.6936056613922119
+        }
+      },
+      "absolute_net_difference": 0.6300000000000001
+    },
+    {
+      "block_id": "test_u1581_g25170",
+      "game": "Titanfall® 2",
+      "u": 1581,
+      "a": {
+        "v": 1154,
+        "participation": 1,
+        "net": 0.558,
+        "focal_net": 0.29900000000000004,
+        "decisions": [
+          {
+            "decision": "accept",
+            "difficulty": "easy",
+            "evidence": [
+              "game.genres",
+              "game.tags",
+              "persona.u.favorite_genres",
+              "persona.u.preferred_difficulty",
+              "persona.u.role_preference",
+              "partner.v.play_style",
+              "partner.v.role_preference",
+              "partner.v.preferred_difficulty"
+            ],
+            "preference_satisfaction": 0.68,
+            "reason": "Action fits my tastes, and easy difficulty with a flexible role suits me and the cautious partner.",
+            "role": "u",
+            "role_choice": "flexible"
+          },
+          {
+            "decision": "accept",
+            "difficulty": "easy",
+            "evidence": [
+              "game.genres",
+              "game.tags",
+              "persona.v.favorite_genres",
+              "persona.v.play_style",
+              "persona.v.role_preference",
+              "persona.v.preferred_difficulty",
+              "partner.u.play_style"
+            ],
+            "preference_satisfaction": 0.64,
+            "reason": "Action appeals to me, and easy support suits my cautious style; the fast-paced shooter may still feel intense.",
+            "role": "v",
+            "role_choice": "support"
+          }
+        ],
+        "student_prediction": {
+          "prediction": 0.532202422618866,
+          "predicted_participation": 0.9144896864891052,
+          "editor_delta_norm": 0.9655443429946899
+        }
+      },
+      "b": {
+        "v": 1306,
+        "participation": 0,
+        "net": -0.062,
+        "focal_net": -0.031,
+        "decisions": [
+          {
+            "decision": "accept",
+            "difficulty": "normal",
+            "evidence": [
+              "game.tags",
+              "persona.u.preferred_difficulty",
+              "partner.v.preferred_difficulty",
+              "partner.v.role_preference"
+            ],
+            "preference_satisfaction": 0.61,
+            "reason": "Normal matches their proposal; support complements their lead, though easy is my preference.",
+            "role": "u",
+            "role_choice": "support"
+          },
+          {
+            "decision": "accept",
+            "difficulty": "easy",
+            "evidence": [
+              "partner.u.preferred_difficulty",
+              "partner.u.role_preference",
+              "persona.v.role_preference",
+              "persona.v.play_style",
+              "game.tags"
+            ],
+            "preference_satisfaction": 0.7,
+            "reason": "Easy matches their preference; I can lead, and fast-paced team action fits my adventurous style.",
+            "role": "v",
+            "role_choice": "lead"
+          }
+        ],
+        "student_prediction": {
+          "prediction": 0.42536264657974243,
+          "predicted_participation": 0.8837513327598572,
+          "editor_delta_norm": 0.8439137935638428
+        }
+      },
+      "absolute_net_difference": 0.6200000000000001
+    }
+  ],
+  "example_selection": "Six largest absolute A/B net differences, illustrative only; all test cases remain in main metrics.",
+  "final_response_counts": {
+    "solo": {
+      "accept": 232
+    },
+    "friend_a": {
+      "accept": 458,
+      "counteroffer": 5,
+      "reject": 1
+    },
+    "friend_b": {
+      "accept": 455,
+      "reject": 6,
+      "counteroffer": 3
+    }
+  },
+  "no_new_api_calls": true
+}

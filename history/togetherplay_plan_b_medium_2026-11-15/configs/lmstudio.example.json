@@ -1,0 +1,6 @@
+{
+  "provider": "lmstudio", "model": "togetherplay-qwen-0.6b", "base_url": "http://127.0.0.1:1234/v1",
+  "max_output_tokens": 1024, "max_input_tokens": 32768, "seed": 17, "max_rounds": 2,
+  "max_repairs": 1, "max_calls": 1200, "max_total_tokens": 3000000,
+  "cache_only": true, "allow_generate": false, "allow_cloud": false
+}

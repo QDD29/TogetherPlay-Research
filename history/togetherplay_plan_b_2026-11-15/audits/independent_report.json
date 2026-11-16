@@ -1,0 +1,106 @@
+{
+  "auditor": "independent arithmetic and metadata cross-check",
+  "seed": 17,
+  "generated_at_utc": "2026-11-15T07:13:29.229711+00:00",
+  "script_sha256": "62fb2370d4662a96c63768de26380b05c497d35743f8a36089cc143706092e9c",
+  "contexts": 200,
+  "action_rows": 1200,
+  "markets": 50,
+  "split_context_counts": {
+    "train": 120,
+    "validation": 24,
+    "test_A": 28,
+    "test_B": 28
+  },
+  "split_pair_counts": {
+    "train": 81,
+    "validation": 15,
+    "test_A": 18,
+    "test_B": 15
+  },
+  "verified_referenced_cache_calls": 1800,
+  "verified_cache_entries": 3000,
+  "context_sha256": "2b6ea69eb866b24c693897cdaaf450ee8d1aa46732d0ba985400315effac4e91",
+  "labels_sha256": "b01039aad86a8f470ccbfb42475ace99857535dbb48452250e5fce3e06309fc4",
+  "variants": {
+    "mlp": {
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "seed": 17,
+      "features": 167,
+      "scorer_parameters": 14977,
+      "best_epoch": 16,
+      "checkpoint_sha256": "b2edd5ba7d0d0ac5d9e44cbc1bd3ea91cf849333162af6dc79a6a0dc3e87eabe"
+    },
+    "tabm1": {
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "seed": 17,
+      "features": 167,
+      "scorer_parameters": 15336,
+      "best_epoch": 16,
+      "checkpoint_sha256": "f49171c013639d785e02ffbe7c1ac04307d9ab48ac3cf78e20c6727396df1596"
+    },
+    "tabm8": {
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "seed": 17,
+      "features": 167,
+      "scorer_parameters": 19200,
+      "best_epoch": 49,
+      "checkpoint_sha256": "7585fdcfed07069d235a7a392fec25312ad7272fc25f62b936b488c7d951c779"
+    },
+    "tabm16": {
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "seed": 17,
+      "features": 167,
+      "scorer_parameters": 23616,
+      "best_epoch": 28,
+      "checkpoint_sha256": "9baf55f3aebd019c00cf3109066fc101819a9dbb363178f4ef2ced4e0a6fd92f"
+    },
+    "tabm8_no_memory": {
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "seed": 17,
+      "features": 163,
+      "scorer_parameters": 18912,
+      "best_epoch": 52,
+      "checkpoint_sha256": "d9464c73a4cd7570b10df0a20257a54d64af50c7c159d1fd8a0e37fa600e2773"
+    },
+    "tabm8_no_persona": {
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "seed": 17,
+      "features": 137,
+      "scorer_parameters": 17040,
+      "best_epoch": 43,
+      "checkpoint_sha256": "901a3a1e1ff67f1e198ae550c3655a84f38ef2316103bde8425e5dc67ae9af44"
+    },
+    "tabm8_rank": {
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "seed": 17,
+      "features": 167,
+      "scorer_parameters": 19200,
+      "best_epoch": 59,
+      "checkpoint_sha256": "08002622c6ff197ff2c147ca8bbc1f2ec2e2cbd9d2120026e0eedf67fdd283bf"
+    }
+  },
+  "allocation_checks": {
+    "action_mean": 70,
+    "global_mean": 70,
+    "mlp": 70,
+    "rule_policy": 70,
+    "tabm1": 70,
+    "tabm16": 70,
+    "tabm8": 70,
+    "tabm8_no_memory": 70,
+    "tabm8_no_persona": 70,
+    "tabm8_rank": 70
+  },
+  "independently_enumerated_test_market_oracles": 14,
+  "checkpoint_verification_scope": "JSON provenance, existence and SHA256; binary weights not loaded",
+  "claims": "consistency and pipeline execution only; no claim of model-quality improvement or human calibration",
+  "status": "PASS"
+}

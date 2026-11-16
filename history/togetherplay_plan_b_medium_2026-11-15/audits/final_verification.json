@@ -1,0 +1,282 @@
+{
+  "status": "FORMAL_MEDIUM_COMPLETE",
+  "original": {
+    "verified_files": 1331,
+    "unchanged": true,
+    "original_archive_unchanged": true
+  },
+  "pool": {
+    "contexts": 192,
+    "blocks": 96,
+    "markets": 48,
+    "split_counts": {
+      "train": 128,
+      "validation": 32,
+      "test": 32
+    },
+    "passed": true
+  },
+  "gpu_fits_verified": 33,
+  "fits": [
+    {
+      "path": "runs\\openai_active_agent\\acquisition\\round_00\\mlp\\provenance.json",
+      "kind": "mlp",
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "seed": 17
+    },
+    {
+      "path": "runs\\openai_active_agent\\acquisition\\round_00\\ptabm\\provenance.json",
+      "kind": "ptabm",
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "seed": 17
+    },
+    {
+      "path": "runs\\openai_active_agent\\acquisition\\round_01\\mlp\\provenance.json",
+      "kind": "mlp",
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "seed": 17
+    },
+    {
+      "path": "runs\\openai_active_agent\\acquisition\\round_01\\ptabm\\provenance.json",
+      "kind": "ptabm",
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "seed": 17
+    },
+    {
+      "path": "runs\\openai_active_agent\\acquisition\\round_02\\mlp\\provenance.json",
+      "kind": "mlp",
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "seed": 17
+    },
+    {
+      "path": "runs\\openai_active_agent\\acquisition\\round_02\\ptabm\\provenance.json",
+      "kind": "ptabm",
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "seed": 17
+    },
+    {
+      "path": "runs\\openai_active_agent\\models\\mlp\\provenance.json",
+      "kind": "mlp",
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "seed": 17
+    },
+    {
+      "path": "runs\\openai_active_agent\\models\\ptabm\\provenance.json",
+      "kind": "ptabm",
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "seed": 17
+    },
+    {
+      "path": "runs\\openai_active_agent\\models\\ptabm_no_behavior\\provenance.json",
+      "kind": "ptabm_no_behavior",
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "seed": 17
+    },
+    {
+      "path": "runs\\openai_active_agent\\models\\ptabm_no_persona\\provenance.json",
+      "kind": "ptabm_no_persona",
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "seed": 17
+    },
+    {
+      "path": "runs\\openai_active_agent\\models\\tabm\\provenance.json",
+      "kind": "tabm",
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "seed": 17
+    },
+    {
+      "path": "runs\\openai_active_score\\acquisition\\round_00\\mlp\\provenance.json",
+      "kind": "mlp",
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "seed": 17
+    },
+    {
+      "path": "runs\\openai_active_score\\acquisition\\round_00\\ptabm\\provenance.json",
+      "kind": "ptabm",
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "seed": 17
+    },
+    {
+      "path": "runs\\openai_active_score\\acquisition\\round_01\\mlp\\provenance.json",
+      "kind": "mlp",
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "seed": 17
+    },
+    {
+      "path": "runs\\openai_active_score\\acquisition\\round_01\\ptabm\\provenance.json",
+      "kind": "ptabm",
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "seed": 17
+    },
+    {
+      "path": "runs\\openai_active_score\\acquisition\\round_02\\mlp\\provenance.json",
+      "kind": "mlp",
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "seed": 17
+    },
+    {
+      "path": "runs\\openai_active_score\\acquisition\\round_02\\ptabm\\provenance.json",
+      "kind": "ptabm",
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "seed": 17
+    },
+    {
+      "path": "runs\\openai_active_score\\models\\mlp\\provenance.json",
+      "kind": "mlp",
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "seed": 17
+    },
+    {
+      "path": "runs\\openai_active_score\\models\\ptabm\\provenance.json",
+      "kind": "ptabm",
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "seed": 17
+    },
+    {
+      "path": "runs\\openai_active_score\\models\\ptabm_no_behavior\\provenance.json",
+      "kind": "ptabm_no_behavior",
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "seed": 17
+    },
+    {
+      "path": "runs\\openai_active_score\\models\\ptabm_no_persona\\provenance.json",
+      "kind": "ptabm_no_persona",
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "seed": 17
+    },
+    {
+      "path": "runs\\openai_active_score\\models\\tabm\\provenance.json",
+      "kind": "tabm",
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "seed": 17
+    },
+    {
+      "path": "runs\\openai_random\\acquisition\\round_00\\mlp\\provenance.json",
+      "kind": "mlp",
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "seed": 17
+    },
+    {
+      "path": "runs\\openai_random\\acquisition\\round_00\\ptabm\\provenance.json",
+      "kind": "ptabm",
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "seed": 17
+    },
+    {
+      "path": "runs\\openai_random\\acquisition\\round_01\\mlp\\provenance.json",
+      "kind": "mlp",
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "seed": 17
+    },
+    {
+      "path": "runs\\openai_random\\acquisition\\round_01\\ptabm\\provenance.json",
+      "kind": "ptabm",
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "seed": 17
+    },
+    {
+      "path": "runs\\openai_random\\acquisition\\round_02\\mlp\\provenance.json",
+      "kind": "mlp",
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "seed": 17
+    },
+    {
+      "path": "runs\\openai_random\\acquisition\\round_02\\ptabm\\provenance.json",
+      "kind": "ptabm",
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "seed": 17
+    },
+    {
+      "path": "runs\\openai_random\\models\\mlp\\provenance.json",
+      "kind": "mlp",
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "seed": 17
+    },
+    {
+      "path": "runs\\openai_random\\models\\ptabm\\provenance.json",
+      "kind": "ptabm",
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "seed": 17
+    },
+    {
+      "path": "runs\\openai_random\\models\\ptabm_no_behavior\\provenance.json",
+      "kind": "ptabm_no_behavior",
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "seed": 17
+    },
+    {
+      "path": "runs\\openai_random\\models\\ptabm_no_persona\\provenance.json",
+      "kind": "ptabm_no_persona",
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "seed": 17
+    },
+    {
+      "path": "runs\\openai_random\\models\\tabm\\provenance.json",
+      "kind": "tabm",
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "seed": 17
+    }
+  ],
+  "api": {
+    "completed_calls": 1750,
+    "input_tokens": 2796693,
+    "output_tokens": 652991,
+    "total_tokens": 3449684,
+    "finish_reasons": {
+      "stop": 1750
+    },
+    "server_models": [
+      "gpt-6-luna"
+    ],
+    "recovered_transport_failures": 2,
+    "unresolved_call_keys": [],
+    "uncertain_failed_token_reservations": 73728,
+    "first_behavior": {
+      "accept": 1252,
+      "counteroffer": 176,
+      "reject": 39
+    },
+    "inflight_or_failed": [
+      [
+        "failed",
+        2
+      ]
+    ]
+  },
+  "test_log": "audits/tests.txt",
+  "user_authorized_external_experiment_data": true,
+  "teacher": "Frozen synthetic Luna outputs, not actual human outcomes"
+}
