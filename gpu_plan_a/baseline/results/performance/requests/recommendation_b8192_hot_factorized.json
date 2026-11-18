@@ -1,0 +1,16 @@
+{
+  "checkpoint": "/workspace/scratch/7b7fa703260e/TogetherPlay-Research/checkpoints/coordination/tabm8_trial0.pt",
+  "tables": "/workspace/scratch/7b7fa703260e/TogetherPlay-Research/data/observable_features.npz",
+  "threads": 4,
+  "repeats": 3,
+  "kind": "recommendation",
+  "mode": "hot_factorized",
+  "config": "/workspace/scratch/7b7fa703260e/TogetherPlay-Research/configs/cpu_rebuild.json",
+  "batch_size": 8192,
+  "markets": 24,
+  "pair_split": "validation",
+  "market_seed": 70017,
+  "alpha": 1.0,
+  "penalty": 0.0,
+  "result": "/workspace/scratch/7b7fa703260e/TogetherPlay-Research/results/performance/workers/recommendation_b8192_hot_factorized.json"
+}

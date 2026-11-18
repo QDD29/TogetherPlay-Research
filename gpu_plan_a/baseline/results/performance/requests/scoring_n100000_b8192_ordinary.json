@@ -1,0 +1,13 @@
+{
+  "checkpoint": "/workspace/scratch/7b7fa703260e/TogetherPlay-Research/checkpoints/coordination/tabm8_trial0.pt",
+  "tables": "/workspace/scratch/7b7fa703260e/TogetherPlay-Research/data/observable_features.npz",
+  "threads": 4,
+  "repeats": 3,
+  "kind": "scoring",
+  "mode": "ordinary",
+  "indices": "/workspace/scratch/7b7fa703260e/TogetherPlay-Research/results/performance/indices/source_indices_100000.npy",
+  "source_candidates": "/workspace/scratch/7b7fa703260e/TogetherPlay-Research/data/simulation/coordination/validation.npz",
+  "batch_size": 8192,
+  "predictions": "/workspace/scratch/7b7fa703260e/TogetherPlay-Research/results/performance/predictions/scoring_n100000_b8192_ordinary.npy",
+  "result": "/workspace/scratch/7b7fa703260e/TogetherPlay-Research/results/performance/workers/scoring_n100000_b8192_ordinary.json"
+}
