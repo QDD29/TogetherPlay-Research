@@ -148,3 +148,5 @@ if __name__=='__main__':
     if args.operation=='run':run()
     else:
         p,a,integrity=validate_inputs();print(json.dumps(dict(status='PASS',protocol_sha256=sha256(PROTOCOL),guard_identities=a['evaluation_identifiers'],integrity=integrity),ensure_ascii=False))
+
+# 用留出的数据检查修复结果
