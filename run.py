@@ -96,3 +96,4 @@ def main():
         print('Completed:',args.command,str(dst))
 
 if __name__=='__main__':main()
+# 实验入口支持数据核验、结果回放、演示和训练。
