@@ -88,3 +88,5 @@ def main() -> int:
 
 if __name__ == "__main__":
     sys.exit(main())
+
+# 合并 ZIP 分卷并检查文件
