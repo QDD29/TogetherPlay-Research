@@ -11,6 +11,6 @@
 - [CPU运行的方案A](https://github.com/QDD29/TogetherPlay-Research/tree/CPU%E8%BF%90%E8%A1%8C%E7%9A%84%E6%96%B9%E6%A1%88A) — 旧版复现与核验
 - [数据集](docs/README.md)
 - [实验方法和参数](experiments/README.md)
-- [旧的分卷合并流程](.github/README.md) — 依赖的脚本已移除
+- [旧的分卷合并流程](.github/分卷合并说明.md) — 依赖的脚本已移除
 
 [查看原版详细说明](https://github.com/QDD29/TogetherPlay-Research/blob/ce6e89432128d34ee646dd49a3fa800d7b024d12/README.md)
