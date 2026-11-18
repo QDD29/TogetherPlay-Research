@@ -22,3 +22,5 @@ def main():
     pd.DataFrame(rows).to_csv(ROOT/'results/model_inference_timing.csv',index=False);dump_json(ROOT/'audit/branch_diversity.json',diversity)
     print(pd.DataFrame(rows).to_string(index=False))
 if __name__=='__main__':main()
+
+# 比较模型表现
