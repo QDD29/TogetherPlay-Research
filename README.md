@@ -4,9 +4,9 @@
 
 基于 Steam 好友和游戏库，研究该推荐什么游戏、和谁一起玩。
 
-- [好友情境实验](https://github.com/QDD29/TogetherPlay-Research/blob/research/social-attribute-luna-medium-2026-11-16/UPLOAD_INDEX.md) — 代码、报告、GPU 结果和完整 ZIP
-- [综合实验归档](https://github.com/QDD29/TogetherPlay-Research/tree/research/comprehensive-experiments-2026-11-16) — 本轮实验与早期调研
-- [CPU 重建实验](https://github.com/QDD29/TogetherPlay-Research/tree/cpu-rebuild-2026-11-04) — 旧版复现与核验
+- [好友情境实验](https://github.com/QDD29/TogetherPlay-Research/blob/%E5%A5%BD%E5%8F%8B%E5%B1%9E%E6%80%A7/UPLOAD_INDEX.md) — 代码、报告、GPU 结果和完整 ZIP
+- [综合实验归档](https://github.com/QDD29/TogetherPlay-Research/tree/%E7%BB%BC%E5%90%88%E5%AE%9E%E9%AA%8C) — 本轮实验与早期调研
+- [CPU 重建实验](https://github.com/QDD29/TogetherPlay-Research/tree/CPU%E5%A4%8D%E7%8E%B0) — 旧版复现与核验
 - [项目文档](docs/README.md) — 数据和归档说明
 - [历史实验](experiments/README.md) — 方法和参数
 - [校验清单](manifests/README.md) — 归档 SHA256
