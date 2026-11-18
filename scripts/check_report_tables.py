@@ -135,3 +135,5 @@ result={'status':'PASS','scalar_values_checked':len(checks),'checked_tables':che
         'scope':'CSV/JSON numerical agreement at displayed rounding; does not claim PDF visual QA or completion of other audit stages.'}
 (ROOT/'audit/report_content_verification.json').write_text(json.dumps(result,ensure_ascii=False,indent=2))
 print(json.dumps(result,ensure_ascii=False))
+
+# 核对报告表格
