@@ -1,0 +1,77 @@
+{
+  "view": "dense_capped2000",
+  "max_owned_games": 2000,
+  "users": 4372,
+  "eligible_friend_pairs": 59199,
+  "mean_eligible_friends": 27.080969807868254,
+  "median_eligible_friends": 19.0,
+  "min_eligible_friends": 10,
+  "max_eligible_friends": 232,
+  "fraction_2plus_friends": 1.0,
+  "user_game_ownerships": 2932131,
+  "unique_owned_games": 25908,
+  "mean_owned_games": 670.661253430924,
+  "median_owned_games": 536.0,
+  "friend_game_candidates": 4795762,
+  "minimum_shared_multiplayer_games": 5,
+  "median_shared_multiplayer_games": 67.0,
+  "fraction_users_same_game_2plus_friends": 1.0,
+  "median_games_with_2plus_friends": 173.0,
+  "min_games_with_2plus_friends": 9,
+  "connected_components": 4,
+  "largest_component_users": 4322,
+  "source_both_directions_fraction": 0.998040507441004,
+  "synthetic_friend_edges": 0,
+  "pair_split": {
+    "attempt": 0,
+    "repair_moves": 1332,
+    "target": [
+      0.6,
+      0.2,
+      0.2
+    ],
+    "actual_counts": [
+      34533,
+      12329,
+      12337
+    ],
+    "minimum_degrees": [
+      4,
+      2,
+      2
+    ]
+  },
+  "constructed_market_summary": [
+    {
+      "scheme": "uniform_all",
+      "markets": 500,
+      "user_opportunities": 32000,
+      "fraction_two_plus": 0.073875,
+      "fraction_zero": 0.6914375,
+      "focal_fraction_two_plus": 0.056,
+      "min_roster_size": 64,
+      "max_roster_size": 64
+    },
+    {
+      "scheme": "neighborhood_all",
+      "markets": 500,
+      "user_opportunities": 31544,
+      "fraction_two_plus": 0.8694521937610956,
+      "fraction_zero": 0.0,
+      "focal_fraction_two_plus": 1.0,
+      "min_roster_size": 13,
+      "max_roster_size": 64
+    },
+    {
+      "scheme": "neighborhood_test",
+      "markets": 500,
+      "user_opportunities": 31409,
+      "fraction_two_plus": 0.46808239676525837,
+      "fraction_zero": 0.0,
+      "focal_fraction_two_plus": 1.0,
+      "min_roster_size": 11,
+      "max_roster_size": 64
+    }
+  ],
+  "recent_exceeds_forever": 31
+}
