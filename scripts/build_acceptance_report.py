@@ -265,3 +265,5 @@ GitHub目标是用户指定的私有仓库 `QDD29/TogetherPlay-Research`，工�
 
 if __name__ == '__main__':
     main()
+
+# 生成验收报告
