@@ -1,11 +1,11 @@
-# 一起玩什么
+# 一起玩什么 · 方案 A
 
 首页链接覆盖最新实验、CPU 重建和历史资料。
 
 基于 Steam 好友和游戏库，研究该推荐什么游戏、和谁一起玩。
 
 - [方案 B](https://github.com/QDD29/TogetherPlay-Research/blob/%E6%96%B9%E6%A1%88B/UPLOAD_INDEX.md) — 好友属性实验、历史调研和完整归档
-- [CPU 重建实验](https://github.com/QDD29/TogetherPlay-Research/tree/CPU%E5%A4%8D%E7%8E%B0) — 旧版复现与核验
+- [CPU运行的方案A](https://github.com/QDD29/TogetherPlay-Research/tree/CPU%E8%BF%90%E8%A1%8C%E7%9A%84%E6%96%B9%E6%A1%88A) — 旧版复现与核验
 - [项目文档](docs/README.md) — 数据和归档说明
 - [历史实验](experiments/README.md) — 方法和参数
 - [校验清单](manifests/README.md) — 归档 SHA256
