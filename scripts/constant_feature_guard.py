@@ -248,3 +248,5 @@ if __name__=='__main__':
     if args.operation=='prepare-protocol':prepare_protocol()
     elif args.operation=='apply':apply_guard()
     else:replay_guard()
+
+# 处理训练中不变的特征
