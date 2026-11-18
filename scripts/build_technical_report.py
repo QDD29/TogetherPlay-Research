@@ -1028,3 +1028,5 @@ if __name__ == '__main__':
     parser.add_argument('--root',type=Path,default=ROOT)
     args=parser.parse_args()
     build(args.root.resolve())
+
+# 生成技术报告
