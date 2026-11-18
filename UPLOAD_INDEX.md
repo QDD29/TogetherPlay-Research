@@ -1,5 +1,7 @@
 # 实验交付索引
 
+从主报告查看结论，从完整 ZIP 取回数据和缓存。
+
 本轮使用 Luna medium 生成模拟反馈，并以固定种子 17 完成 GPU 对照。
 
 - [运行说明](togetherplay_plan_b_social_2026-11-16/README.md) — 环境与运行命令
