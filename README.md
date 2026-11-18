@@ -4,8 +4,7 @@
 
 基于 Steam 好友和游戏库，研究该推荐什么游戏、和谁一起玩。
 
-- [好友情境实验](https://github.com/QDD29/TogetherPlay-Research/blob/%E5%A5%BD%E5%8F%8B%E5%B1%9E%E6%80%A7/UPLOAD_INDEX.md) — 代码、报告、GPU 结果和完整 ZIP
-- [综合实验归档](https://github.com/QDD29/TogetherPlay-Research/tree/%E7%BB%BC%E5%90%88%E5%AE%9E%E9%AA%8C) — 本轮实验与早期调研
+- [方案 B](https://github.com/QDD29/TogetherPlay-Research/blob/%E6%96%B9%E6%A1%88B/UPLOAD_INDEX.md) — 好友属性实验、历史调研和完整归档
 - [CPU 重建实验](https://github.com/QDD29/TogetherPlay-Research/tree/CPU%E5%A4%8D%E7%8E%B0) — 旧版复现与核验
 - [项目文档](docs/README.md) — 数据和归档说明
 - [历史实验](experiments/README.md) — 方法和参数
