@@ -376,3 +376,5 @@ if __name__=='__main__':
     p.add_argument('--render',action='store_true')
     p.add_argument('--scale',type=int,default=1300)
     main(p.parse_args())
+
+# 生成 PDF 技术报告
