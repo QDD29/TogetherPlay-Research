@@ -1,8 +1,6 @@
-# 上传测试
+# GitHub 上传测试样本
 
-两个样本分别用于检查字节回读和 ZIP 解压。
-
-此处存放早期二进制上传测试的小样本。
+这是用来试传的两个小文件。当时用它们检查 GitHub 能否把文件原样传回，以及下载的 ZIP 能否打开。
 
 - [192 字节测试片段](TogetherPlay_01_first_192_bytes.bin)
 - [小型测试压缩包](dense_data_audit_mini.zip)
