@@ -60,3 +60,5 @@ foreach ($name in $expected.Keys) {
 }
 Write-Host "已在GitHub检查到全部7个附件。"
 Write-Host "Release仍是草稿；请在网页检查后决定是否发布。"
+
+# 检查并发布 ZIP 文件
