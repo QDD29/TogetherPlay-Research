@@ -1,5 +1,7 @@
 # 一起玩什么
 
+首页链接覆盖最新实验、CPU 重建和历史资料。
+
 基于 Steam 好友和游戏库，研究该推荐什么游戏、和谁一起玩。
 
 - [好友情境实验](https://github.com/QDD29/TogetherPlay-Research/blob/research/social-attribute-luna-medium-2026-11-16/UPLOAD_INDEX.md) — 代码、报告、GPU 结果和完整 ZIP
