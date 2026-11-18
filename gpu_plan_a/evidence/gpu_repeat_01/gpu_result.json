@@ -1,0 +1,290 @@
+{
+  "status": "PASS",
+  "device": "cuda:0",
+  "environment": {
+    "python": "3.12.14 (main, Sep 29 2026, 15:00:58) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "cpu": "AMD64 Family 26 Model 68 Stepping 0, AuthenticAMD",
+    "logical_cpus": 16,
+    "torch": "2.13.0+cu132",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "sklearn": "1.8.0",
+    "pandas": "2.2.3",
+    "cuda_available": true,
+    "device": "cuda:0",
+    "threads": 4,
+    "max_rss_mib": 1041.15234375
+  },
+  "torch_path": "E:\\\u5927\u6570\u636e\u6280\u672f\u5bfc\u8bba\u53f0\u5f0f\\.togetherplay_work\\gpu_torch_overlay\\torch\\__init__.py",
+  "cuda": "13.2",
+  "gpu": "NVIDIA GeForce RTX 5070 Ti",
+  "capability": [
+    12,
+    0
+  ],
+  "wheel_arches": [
+    "sm_75",
+    "sm_80",
+    "sm_86",
+    "sm_90",
+    "sm_100",
+    "sm_120"
+  ],
+  "matmul_sum": 4096.0,
+  "matmul_grad": 32.0,
+  "fp32_precision": "ieee",
+  "cublas_workspace": ":4096:8",
+  "deterministic_algorithms": true,
+  "patch": {
+    "before": {
+      "path": "E:\\\u5927\u6570\u636e\u6280\u672f\u5bfc\u8bba\u53f0\u5f0f\\.togetherplay_work\\gpu_repeat_01\\src\\togetherplay\\experiment.py",
+      "sha256": "8df75377b278e4049abdbe1d7609fc2de5ef53cd6f09f83692ad48c9dd4d3b84"
+    },
+    "after": {
+      "path": "E:\\\u5927\u6570\u636e\u6280\u672f\u5bfc\u8bba\u53f0\u5f0f\\.togetherplay_work\\gpu_repeat_01\\src\\togetherplay\\experiment.py",
+      "sha256": "1168e4ab6a8d2489c55c3b687204834c637d492b75c66c97268a839c4ed68c9f"
+    }
+  },
+  "same_checkpoint_smoke_cpu_vs_gpu": {
+    "values": 256,
+    "exact": false,
+    "max_abs": 1.7695128917694092e-08,
+    "mean_abs": 4.458343028090894e-09,
+    "passes_1e_6": true
+  },
+  "delivered_checkpoint": {
+    "path": "E:\\\u5927\u6570\u636e\u6280\u672f\u5bfc\u8bba\u53f0\u5f0f\\.togetherplay_work\\gpu_repeat_01\\checkpoints\\coordination\\tabm8_trial0.pt",
+    "sha256": "dab47337757f8a9d20905badbcf03cf1cdb4c1478fcc65cf89465642c198201d"
+  },
+  "delivered_gpu_inference_seconds": 0.08578510000006645,
+  "seed": 17,
+  "training_spec": {
+    "width": 48,
+    "lr": 0.001,
+    "depth": 2,
+    "dropout": 0.05,
+    "epochs": 16,
+    "batch_size": 512,
+    "leaves": 15,
+    "hgb_lr": 0.05
+  },
+  "model": "tabm8",
+  "training_rows": 31091,
+  "validation_rows": 8450,
+  "training": {
+    "training_seconds": 5.47689550000041,
+    "fit_and_epoch_validation_seconds": 5.82821899999999,
+    "parameters": 14080,
+    "selected_epoch": 11,
+    "history": [
+      {
+        "epoch": 1,
+        "train_mse": 0.03567715773939109,
+        "validation_expected_rmse": 0.06531592458486557
+      },
+      {
+        "epoch": 2,
+        "train_mse": 0.03237929815029512,
+        "validation_expected_rmse": 0.047981053590774536
+      },
+      {
+        "epoch": 3,
+        "train_mse": 0.031200368873408584,
+        "validation_expected_rmse": 0.041733816266059875
+      },
+      {
+        "epoch": 4,
+        "train_mse": 0.030664720954220803,
+        "validation_expected_rmse": 0.040830131620168686
+      },
+      {
+        "epoch": 5,
+        "train_mse": 0.030315735453709226,
+        "validation_expected_rmse": 0.03860367089509964
+      },
+      {
+        "epoch": 6,
+        "train_mse": 0.030059356456164452,
+        "validation_expected_rmse": 0.037413060665130615
+      },
+      {
+        "epoch": 7,
+        "train_mse": 0.029905230051181356,
+        "validation_expected_rmse": 0.03781575709581375
+      },
+      {
+        "epoch": 8,
+        "train_mse": 0.02971427896838696,
+        "validation_expected_rmse": 0.03634103760123253
+      },
+      {
+        "epoch": 9,
+        "train_mse": 0.029611010806726627,
+        "validation_expected_rmse": 0.036359939724206924
+      },
+      {
+        "epoch": 10,
+        "train_mse": 0.029586674187515604,
+        "validation_expected_rmse": 0.038198087364435196
+      },
+      {
+        "epoch": 11,
+        "train_mse": 0.029437967927240936,
+        "validation_expected_rmse": 0.03546009212732315
+      },
+      {
+        "epoch": 12,
+        "train_mse": 0.029295212329655398,
+        "validation_expected_rmse": 0.03725874423980713
+      },
+      {
+        "epoch": 13,
+        "train_mse": 0.02933018288162888,
+        "validation_expected_rmse": 0.0363272987306118
+      },
+      {
+        "epoch": 14,
+        "train_mse": 0.029246191784250933,
+        "validation_expected_rmse": 0.036735422909259796
+      },
+      {
+        "epoch": 15,
+        "train_mse": 0.02914141860531002,
+        "validation_expected_rmse": 0.03569744899868965
+      },
+      {
+        "epoch": 16,
+        "train_mse": 0.029024297279901193,
+        "validation_expected_rmse": 0.036437273025512695
+      }
+    ]
+  },
+  "gpu_checkpoint": {
+    "path": "E:\\\u5927\u6570\u636e\u6280\u672f\u5bfc\u8bba\u53f0\u5f0f\\local_reproduction_results\\gpu_repeat_01\\refit_gpu.pt",
+    "sha256": "6cfbfbf82f5985da1a7571d094fa0f82a150f648bf6851a1302d76db1d0f8984"
+  },
+  "max_cuda_allocated_bytes": 123703808,
+  "max_cuda_reserved_bytes": 153092096,
+  "refit_gpu_vs_delivered": {
+    "values": 8450,
+    "exact": false,
+    "max_abs": 0.02870546095073223,
+    "mean_abs": 0.004107028951361422,
+    "passes_1e_6": false
+  },
+  "refit_gpu_vs_archived": {
+    "values": 8450,
+    "exact": false,
+    "max_abs": 0.028705462347716093,
+    "mean_abs": 0.004107029034436499,
+    "passes_1e_6": false
+  },
+  "gpu_vs_delivered_parameters": {
+    "tensor_count": 14,
+    "values": 14756,
+    "exact": false,
+    "max_abs": 0.1235395111143589,
+    "mean_abs": 0.010652833199371017,
+    "tensors": {
+      "input_mean": {
+        "values": 169,
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "passes_1e_6": true
+      },
+      "input_scale": {
+        "values": 169,
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "passes_1e_6": true
+      },
+      "swap_indices": {
+        "values": 169,
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "passes_1e_6": true
+      },
+      "swap_signs": {
+        "values": 169,
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "passes_1e_6": true
+      },
+      "core.head_weight": {
+        "values": 384,
+        "exact": false,
+        "max_abs": 0.06631700694561005,
+        "mean_abs": 0.007170939247468293,
+        "passes_1e_6": false
+      },
+      "core.head_bias": {
+        "values": 8,
+        "exact": false,
+        "max_abs": 0.0034683719277381897,
+        "mean_abs": 0.0020077237859368324,
+        "passes_1e_6": false
+      },
+      "core.layers.0.weight": {
+        "values": 8112,
+        "exact": false,
+        "max_abs": 0.08934248983860016,
+        "mean_abs": 0.010958550011402883,
+        "passes_1e_6": false
+      },
+      "core.layers.0.r": {
+        "values": 1352,
+        "exact": false,
+        "max_abs": 0.08721649646759033,
+        "mean_abs": 0.018578921108556218,
+        "passes_1e_6": false
+      },
+      "core.layers.0.s": {
+        "values": 384,
+        "exact": false,
+        "max_abs": 0.06237858533859253,
+        "mean_abs": 0.01275972214837869,
+        "passes_1e_6": false
+      },
+      "core.layers.0.bias": {
+        "values": 384,
+        "exact": false,
+        "max_abs": 0.0591665655374527,
+        "mean_abs": 0.013235202484622732,
+        "passes_1e_6": false
+      },
+      "core.layers.1.weight": {
+        "values": 2304,
+        "exact": false,
+        "max_abs": 0.1235395111143589,
+        "mean_abs": 0.008265693263706138,
+        "passes_1e_6": false
+      },
+      "core.layers.1.r": {
+        "values": 384,
+        "exact": false,
+        "max_abs": 0.061045825481414795,
+        "mean_abs": 0.012443846091628075,
+        "passes_1e_6": false
+      },
+      "core.layers.1.s": {
+        "values": 384,
+        "exact": false,
+        "max_abs": 0.052705585956573486,
+        "mean_abs": 0.008332218198726574,
+        "passes_1e_6": false
+      },
+      "core.layers.1.bias": {
+        "values": 384,
+        "exact": false,
+        "max_abs": 0.06358011590782553,
+        "mean_abs": 0.008866740029134235,
+        "passes_1e_6": false
+      }
+    }
+  }
+}
