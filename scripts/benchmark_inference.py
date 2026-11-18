@@ -359,3 +359,5 @@ def parse_args():
 if __name__ == "__main__":
     args = parse_args()
     worker_main(args.worker) if args.worker else main(args)
+
+# 测量模型预测速度
