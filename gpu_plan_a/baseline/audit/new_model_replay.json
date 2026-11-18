@@ -1,0 +1,313 @@
+{
+  "status": "PASS",
+  "root": "/workspace/scratch/7b7fa703260e/TogetherPlay-Research",
+  "checks": [
+    {
+      "family": "null",
+      "model": "symmetric_mlp",
+      "rows": 4144,
+      "max_abs_error": 0.0,
+      "actions_identical": true,
+      "passed": true
+    },
+    {
+      "family": "null",
+      "model": "tabm8",
+      "rows": 4144,
+      "max_abs_error": 0.0,
+      "actions_identical": true,
+      "passed": true
+    },
+    {
+      "family": "null",
+      "model": "independent_ensemble",
+      "rows": 4144,
+      "max_abs_error": 0.0,
+      "actions_identical": true,
+      "passed": true
+    },
+    {
+      "family": "null",
+      "model": "hgb",
+      "rows": 4144,
+      "max_abs_error": 0.0,
+      "actions_identical": true,
+      "passed": true
+    },
+    {
+      "family": "fixed",
+      "model": "symmetric_mlp",
+      "rows": 4144,
+      "max_abs_error": 0.0,
+      "actions_identical": true,
+      "passed": true
+    },
+    {
+      "family": "fixed",
+      "model": "tabm8",
+      "rows": 4144,
+      "max_abs_error": 0.0,
+      "actions_identical": true,
+      "passed": true
+    },
+    {
+      "family": "fixed",
+      "model": "independent_ensemble",
+      "rows": 4144,
+      "max_abs_error": 0.0,
+      "actions_identical": true,
+      "passed": true
+    },
+    {
+      "family": "fixed",
+      "model": "hgb",
+      "rows": 4144,
+      "max_abs_error": 0.0,
+      "actions_identical": true,
+      "passed": true
+    },
+    {
+      "family": "similarity",
+      "model": "symmetric_mlp",
+      "rows": 4144,
+      "max_abs_error": 0.0,
+      "actions_identical": true,
+      "passed": true
+    },
+    {
+      "family": "similarity",
+      "model": "tabm8",
+      "rows": 4144,
+      "max_abs_error": 0.0,
+      "actions_identical": true,
+      "passed": true
+    },
+    {
+      "family": "similarity",
+      "model": "independent_ensemble",
+      "rows": 4144,
+      "max_abs_error": 0.0,
+      "actions_identical": true,
+      "passed": true
+    },
+    {
+      "family": "similarity",
+      "model": "hgb",
+      "rows": 4144,
+      "max_abs_error": 0.0,
+      "actions_identical": true,
+      "passed": true
+    },
+    {
+      "family": "complement",
+      "model": "symmetric_mlp",
+      "rows": 4144,
+      "max_abs_error": 0.0,
+      "actions_identical": true,
+      "passed": true
+    },
+    {
+      "family": "complement",
+      "model": "tabm8",
+      "rows": 4144,
+      "max_abs_error": 0.0,
+      "actions_identical": true,
+      "passed": true
+    },
+    {
+      "family": "complement",
+      "model": "independent_ensemble",
+      "rows": 4144,
+      "max_abs_error": 0.0,
+      "actions_identical": true,
+      "passed": true
+    },
+    {
+      "family": "complement",
+      "model": "hgb",
+      "rows": 4144,
+      "max_abs_error": 0.0,
+      "actions_identical": true,
+      "passed": true
+    },
+    {
+      "family": "skill",
+      "model": "symmetric_mlp",
+      "rows": 4301,
+      "max_abs_error": 0.0,
+      "actions_identical": true,
+      "passed": true
+    },
+    {
+      "family": "skill",
+      "model": "tabm8",
+      "rows": 4301,
+      "max_abs_error": 0.0,
+      "actions_identical": true,
+      "passed": true
+    },
+    {
+      "family": "skill",
+      "model": "independent_ensemble",
+      "rows": 4301,
+      "max_abs_error": 0.0,
+      "actions_identical": true,
+      "passed": true
+    },
+    {
+      "family": "skill",
+      "model": "hgb",
+      "rows": 4301,
+      "max_abs_error": 0.0,
+      "actions_identical": true,
+      "passed": true
+    },
+    {
+      "family": "coordination",
+      "model": "plain_mlp",
+      "rows": 4144,
+      "max_abs_error": 0.0,
+      "actions_identical": true,
+      "passed": true
+    },
+    {
+      "family": "coordination",
+      "model": "symmetric_mlp",
+      "rows": 4144,
+      "max_abs_error": 0.0,
+      "actions_identical": true,
+      "passed": true
+    },
+    {
+      "family": "coordination",
+      "model": "tabm1",
+      "rows": 4144,
+      "max_abs_error": 0.0,
+      "actions_identical": true,
+      "passed": true
+    },
+    {
+      "family": "coordination",
+      "model": "tabm4",
+      "rows": 4144,
+      "max_abs_error": 0.0,
+      "actions_identical": true,
+      "passed": true
+    },
+    {
+      "family": "coordination",
+      "model": "tabm8",
+      "rows": 4144,
+      "max_abs_error": 0.0,
+      "actions_identical": true,
+      "passed": true
+    },
+    {
+      "family": "coordination",
+      "model": "tabm16",
+      "rows": 4144,
+      "max_abs_error": 0.0,
+      "actions_identical": true,
+      "passed": true
+    },
+    {
+      "family": "coordination",
+      "model": "independent_ensemble",
+      "rows": 4144,
+      "max_abs_error": 0.0,
+      "actions_identical": true,
+      "passed": true
+    },
+    {
+      "family": "coordination",
+      "model": "hgb",
+      "rows": 4144,
+      "max_abs_error": 0.0,
+      "actions_identical": true,
+      "passed": true
+    },
+    {
+      "family": "coordination",
+      "model": "tabm1_width48",
+      "rows": 4144,
+      "max_abs_error": 0.0,
+      "actions_identical": true,
+      "passed": true
+    },
+    {
+      "family": "coordination",
+      "model": "symmetric_mlp_width48",
+      "rows": 4144,
+      "max_abs_error": 0.0,
+      "actions_identical": true,
+      "passed": true
+    },
+    {
+      "family": "conflict",
+      "model": "symmetric_mlp",
+      "rows": 4144,
+      "max_abs_error": 0.0,
+      "actions_identical": true,
+      "passed": true
+    },
+    {
+      "family": "conflict",
+      "model": "tabm8",
+      "rows": 4144,
+      "max_abs_error": 0.0,
+      "actions_identical": true,
+      "passed": true
+    },
+    {
+      "family": "conflict",
+      "model": "independent_ensemble",
+      "rows": 4144,
+      "max_abs_error": 0.0,
+      "actions_identical": true,
+      "passed": true
+    },
+    {
+      "family": "conflict",
+      "model": "hgb",
+      "rows": 4144,
+      "max_abs_error": 0.0,
+      "actions_identical": true,
+      "passed": true
+    },
+    {
+      "family": "threshold",
+      "model": "symmetric_mlp",
+      "rows": 4144,
+      "max_abs_error": 0.0,
+      "actions_identical": true,
+      "passed": true
+    },
+    {
+      "family": "threshold",
+      "model": "tabm8",
+      "rows": 4144,
+      "max_abs_error": 0.0,
+      "actions_identical": true,
+      "passed": true
+    },
+    {
+      "family": "threshold",
+      "model": "independent_ensemble",
+      "rows": 4144,
+      "max_abs_error": 0.0,
+      "actions_identical": true,
+      "passed": true
+    },
+    {
+      "family": "threshold",
+      "model": "hgb",
+      "rows": 4144,
+      "max_abs_error": 0.0,
+      "actions_identical": true,
+      "passed": true
+    }
+  ],
+  "models": 38,
+  "rows": 158100,
+  "elapsed_seconds": 2.143374789000518
+}
