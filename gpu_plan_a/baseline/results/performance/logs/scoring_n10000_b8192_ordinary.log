@@ -1,0 +1,2 @@
+Error in cpuinfo: failed to parse processor information from /proc/cpuinfo
+{"kind": "scoring", "mode": "ordinary", "peak_rss_mib": 442.7421875}

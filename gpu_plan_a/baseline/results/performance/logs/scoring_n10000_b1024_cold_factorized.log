@@ -1,0 +1,2 @@
+Error in cpuinfo: failed to parse processor information from /proc/cpuinfo
+{"kind": "scoring", "mode": "cold_factorized", "peak_rss_mib": 434.98828125}

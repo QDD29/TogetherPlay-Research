@@ -1,0 +1,2 @@
+Error in cpuinfo: failed to parse processor information from /proc/cpuinfo
+{"kind": "recommendation", "mode": "hot_factorized", "peak_rss_mib": 617.80859375}
