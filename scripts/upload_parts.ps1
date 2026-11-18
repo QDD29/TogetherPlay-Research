@@ -56,3 +56,5 @@ if (-not $SkipWorkflow) {
   }
   Write-Host "Workflow dispatched. View the run in GitHub Actions and check the reconstructed ZIPs in Releases."
 }
+
+# 上传拆开的 ZIP 文件
