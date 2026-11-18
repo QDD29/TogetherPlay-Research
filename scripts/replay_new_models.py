@@ -28,3 +28,5 @@ def main():
     dump_json(report,result);print(result)
     if result['status']!='PASS':raise SystemExit(1)
 if __name__=='__main__':main()
+
+# 回放新模型结果
