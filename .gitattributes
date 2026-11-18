@@ -1,3 +1,4 @@
 archives/* -text -diff
 *.pt -text -diff
 *.jsonl -text
+# 压缩包和模型权重按二进制保存，JSONL 保留原始换行。
