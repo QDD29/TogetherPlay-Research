@@ -266,3 +266,5 @@ if target.exists():
 out['integrity']['only_project_file_written']=str(target.relative_to(ROOT))
 target.write_text(json.dumps(out,ensure_ascii=False,indent=2,allow_nan=False)+'\n')
 print(json.dumps({'status':out['status'],'output':str(target),'primary_summary':out['primary_summary'],'probe_summary':[dict(regime=r['regime'],model=r['model'],original_rmse=r['original_nonmp']['rmse'],probe_rmse=r['probe_nonmp']['rmse'],hypothetical_active_rmse=r['hypothetical_active_rmse'],max_abs_prediction_change=r['max_abs_prediction_change']) for r in probes if r['regime']=='B' and r['model'] in ['tabm8','tabm1_width48','plain_mlp','hgb']],'validation_market_counts':dict(validation_market_counts),'integrity':unchanged,'seconds':out['elapsed_seconds']},ensure_ascii=False,indent=2),flush=True)
+
+# 检查训练与使用时的数据差异
