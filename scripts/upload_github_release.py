@@ -93,3 +93,5 @@ all four archives; the internal manifests cover individual project files.
 
 if __name__ == '__main__':
     main()
+
+# 上传实验压缩包到 GitHub
