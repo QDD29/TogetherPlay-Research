@@ -1,0 +1,8 @@
+# Install CUDA-enabled torch separately.
+joblib==1.6.0
+numpy==2.5.4
+optuna==5.0.0
+pandas==2.2.3
+psutil==7.2.2
+scikit-learn==1.8.0
+scipy==1.18.1
