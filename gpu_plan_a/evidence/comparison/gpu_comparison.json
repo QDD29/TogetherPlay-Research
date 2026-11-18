@@ -1,0 +1,397 @@
+{
+  "threshold": 1e-06,
+  "selected_epochs": {
+    "delivered": 11,
+    "repeat_01": 11,
+    "repeat_02": 11
+  },
+  "training_specs_equal": true,
+  "parameters": {
+    "repeat_01_vs_delivered": {
+      "tensor_count": 14,
+      "values": 14756,
+      "exact": false,
+      "max_abs": 0.1235395111143589,
+      "mean_abs": 0.010652833199371017,
+      "tensors": {
+        "input_mean": {
+          "values": 169,
+          "exact": true,
+          "max_abs": 0.0,
+          "mean_abs": 0.0,
+          "passes_1e_6": true
+        },
+        "input_scale": {
+          "values": 169,
+          "exact": true,
+          "max_abs": 0.0,
+          "mean_abs": 0.0,
+          "passes_1e_6": true
+        },
+        "swap_indices": {
+          "values": 169,
+          "exact": true,
+          "max_abs": 0.0,
+          "mean_abs": 0.0,
+          "passes_1e_6": true
+        },
+        "swap_signs": {
+          "values": 169,
+          "exact": true,
+          "max_abs": 0.0,
+          "mean_abs": 0.0,
+          "passes_1e_6": true
+        },
+        "core.head_weight": {
+          "values": 384,
+          "exact": false,
+          "max_abs": 0.06631700694561005,
+          "mean_abs": 0.007170939247468293,
+          "passes_1e_6": false
+        },
+        "core.head_bias": {
+          "values": 8,
+          "exact": false,
+          "max_abs": 0.0034683719277381897,
+          "mean_abs": 0.0020077237859368324,
+          "passes_1e_6": false
+        },
+        "core.layers.0.weight": {
+          "values": 8112,
+          "exact": false,
+          "max_abs": 0.08934248983860016,
+          "mean_abs": 0.010958550011402883,
+          "passes_1e_6": false
+        },
+        "core.layers.0.r": {
+          "values": 1352,
+          "exact": false,
+          "max_abs": 0.08721649646759033,
+          "mean_abs": 0.018578921108556218,
+          "passes_1e_6": false
+        },
+        "core.layers.0.s": {
+          "values": 384,
+          "exact": false,
+          "max_abs": 0.06237858533859253,
+          "mean_abs": 0.01275972214837869,
+          "passes_1e_6": false
+        },
+        "core.layers.0.bias": {
+          "values": 384,
+          "exact": false,
+          "max_abs": 0.0591665655374527,
+          "mean_abs": 0.013235202484622732,
+          "passes_1e_6": false
+        },
+        "core.layers.1.weight": {
+          "values": 2304,
+          "exact": false,
+          "max_abs": 0.1235395111143589,
+          "mean_abs": 0.008265693263706138,
+          "passes_1e_6": false
+        },
+        "core.layers.1.r": {
+          "values": 384,
+          "exact": false,
+          "max_abs": 0.061045825481414795,
+          "mean_abs": 0.012443846091628075,
+          "passes_1e_6": false
+        },
+        "core.layers.1.s": {
+          "values": 384,
+          "exact": false,
+          "max_abs": 0.052705585956573486,
+          "mean_abs": 0.008332218198726574,
+          "passes_1e_6": false
+        },
+        "core.layers.1.bias": {
+          "values": 384,
+          "exact": false,
+          "max_abs": 0.06358011590782553,
+          "mean_abs": 0.008866740029134235,
+          "passes_1e_6": false
+        }
+      }
+    },
+    "repeat_02_vs_delivered": {
+      "tensor_count": 14,
+      "values": 14756,
+      "exact": false,
+      "max_abs": 0.1235395111143589,
+      "mean_abs": 0.010652833199371017,
+      "tensors": {
+        "input_mean": {
+          "values": 169,
+          "exact": true,
+          "max_abs": 0.0,
+          "mean_abs": 0.0,
+          "passes_1e_6": true
+        },
+        "input_scale": {
+          "values": 169,
+          "exact": true,
+          "max_abs": 0.0,
+          "mean_abs": 0.0,
+          "passes_1e_6": true
+        },
+        "swap_indices": {
+          "values": 169,
+          "exact": true,
+          "max_abs": 0.0,
+          "mean_abs": 0.0,
+          "passes_1e_6": true
+        },
+        "swap_signs": {
+          "values": 169,
+          "exact": true,
+          "max_abs": 0.0,
+          "mean_abs": 0.0,
+          "passes_1e_6": true
+        },
+        "core.head_weight": {
+          "values": 384,
+          "exact": false,
+          "max_abs": 0.06631700694561005,
+          "mean_abs": 0.007170939247468293,
+          "passes_1e_6": false
+        },
+        "core.head_bias": {
+          "values": 8,
+          "exact": false,
+          "max_abs": 0.0034683719277381897,
+          "mean_abs": 0.0020077237859368324,
+          "passes_1e_6": false
+        },
+        "core.layers.0.weight": {
+          "values": 8112,
+          "exact": false,
+          "max_abs": 0.08934248983860016,
+          "mean_abs": 0.010958550011402883,
+          "passes_1e_6": false
+        },
+        "core.layers.0.r": {
+          "values": 1352,
+          "exact": false,
+          "max_abs": 0.08721649646759033,
+          "mean_abs": 0.018578921108556218,
+          "passes_1e_6": false
+        },
+        "core.layers.0.s": {
+          "values": 384,
+          "exact": false,
+          "max_abs": 0.06237858533859253,
+          "mean_abs": 0.01275972214837869,
+          "passes_1e_6": false
+        },
+        "core.layers.0.bias": {
+          "values": 384,
+          "exact": false,
+          "max_abs": 0.0591665655374527,
+          "mean_abs": 0.013235202484622732,
+          "passes_1e_6": false
+        },
+        "core.layers.1.weight": {
+          "values": 2304,
+          "exact": false,
+          "max_abs": 0.1235395111143589,
+          "mean_abs": 0.008265693263706138,
+          "passes_1e_6": false
+        },
+        "core.layers.1.r": {
+          "values": 384,
+          "exact": false,
+          "max_abs": 0.061045825481414795,
+          "mean_abs": 0.012443846091628075,
+          "passes_1e_6": false
+        },
+        "core.layers.1.s": {
+          "values": 384,
+          "exact": false,
+          "max_abs": 0.052705585956573486,
+          "mean_abs": 0.008332218198726574,
+          "passes_1e_6": false
+        },
+        "core.layers.1.bias": {
+          "values": 384,
+          "exact": false,
+          "max_abs": 0.06358011590782553,
+          "mean_abs": 0.008866740029134235,
+          "passes_1e_6": false
+        }
+      }
+    },
+    "repeat_01_vs_repeat_02": {
+      "tensor_count": 14,
+      "values": 14756,
+      "exact": true,
+      "max_abs": 0.0,
+      "mean_abs": 0.0,
+      "tensors": {
+        "input_mean": {
+          "values": 169,
+          "exact": true,
+          "max_abs": 0.0,
+          "mean_abs": 0.0,
+          "passes_1e_6": true
+        },
+        "input_scale": {
+          "values": 169,
+          "exact": true,
+          "max_abs": 0.0,
+          "mean_abs": 0.0,
+          "passes_1e_6": true
+        },
+        "swap_indices": {
+          "values": 169,
+          "exact": true,
+          "max_abs": 0.0,
+          "mean_abs": 0.0,
+          "passes_1e_6": true
+        },
+        "swap_signs": {
+          "values": 169,
+          "exact": true,
+          "max_abs": 0.0,
+          "mean_abs": 0.0,
+          "passes_1e_6": true
+        },
+        "core.head_weight": {
+          "values": 384,
+          "exact": true,
+          "max_abs": 0.0,
+          "mean_abs": 0.0,
+          "passes_1e_6": true
+        },
+        "core.head_bias": {
+          "values": 8,
+          "exact": true,
+          "max_abs": 0.0,
+          "mean_abs": 0.0,
+          "passes_1e_6": true
+        },
+        "core.layers.0.weight": {
+          "values": 8112,
+          "exact": true,
+          "max_abs": 0.0,
+          "mean_abs": 0.0,
+          "passes_1e_6": true
+        },
+        "core.layers.0.r": {
+          "values": 1352,
+          "exact": true,
+          "max_abs": 0.0,
+          "mean_abs": 0.0,
+          "passes_1e_6": true
+        },
+        "core.layers.0.s": {
+          "values": 384,
+          "exact": true,
+          "max_abs": 0.0,
+          "mean_abs": 0.0,
+          "passes_1e_6": true
+        },
+        "core.layers.0.bias": {
+          "values": 384,
+          "exact": true,
+          "max_abs": 0.0,
+          "mean_abs": 0.0,
+          "passes_1e_6": true
+        },
+        "core.layers.1.weight": {
+          "values": 2304,
+          "exact": true,
+          "max_abs": 0.0,
+          "mean_abs": 0.0,
+          "passes_1e_6": true
+        },
+        "core.layers.1.r": {
+          "values": 384,
+          "exact": true,
+          "max_abs": 0.0,
+          "mean_abs": 0.0,
+          "passes_1e_6": true
+        },
+        "core.layers.1.s": {
+          "values": 384,
+          "exact": true,
+          "max_abs": 0.0,
+          "mean_abs": 0.0,
+          "passes_1e_6": true
+        },
+        "core.layers.1.bias": {
+          "values": 384,
+          "exact": true,
+          "max_abs": 0.0,
+          "mean_abs": 0.0,
+          "passes_1e_6": true
+        }
+      }
+    }
+  },
+  "predictions": {
+    "repeat_01_vs_delivered_on_gpu": {
+      "values": 8450,
+      "exact": false,
+      "max_abs": 0.02870546095073223,
+      "mean_abs": 0.004107028951361422,
+      "passes_1e_6": false
+    },
+    "repeat_02_vs_delivered_on_gpu": {
+      "values": 8450,
+      "exact": false,
+      "max_abs": 0.02870546095073223,
+      "mean_abs": 0.004107028951361422,
+      "passes_1e_6": false
+    },
+    "repeat_01_vs_archived_linux": {
+      "values": 8450,
+      "exact": false,
+      "max_abs": 0.028705462347716093,
+      "mean_abs": 0.004107029034436499,
+      "passes_1e_6": false
+    },
+    "repeat_02_vs_archived_linux": {
+      "values": 8450,
+      "exact": false,
+      "max_abs": 0.028705462347716093,
+      "mean_abs": 0.004107029034436499,
+      "passes_1e_6": false
+    },
+    "delivered_checkpoint_gpu_vs_archived_linux": {
+      "values": 8450,
+      "exact": false,
+      "max_abs": 5.960464477539063e-08,
+      "mean_abs": 3.7335840290820105e-09,
+      "passes_1e_6": true
+    },
+    "delivered_archived_refit_vs_original": {
+      "values": 8450,
+      "exact": true,
+      "max_abs": 0.0,
+      "mean_abs": 0.0,
+      "passes_1e_6": true
+    },
+    "repeat_01_vs_repeat_02": {
+      "values": 8450,
+      "exact": true,
+      "max_abs": 0.0,
+      "mean_abs": 0.0,
+      "passes_1e_6": true
+    }
+  },
+  "checkpoints": {
+    "delivered": {
+      "path": "E:\\\u5927\u6570\u636e\u6280\u672f\u5bfc\u8bba\u53f0\u5f0f\\.togetherplay_work\\baseline\\checkpoints\\coordination\\tabm8_trial0.pt",
+      "sha256": "dab47337757f8a9d20905badbcf03cf1cdb4c1478fcc65cf89465642c198201d"
+    },
+    "repeat_01": {
+      "path": "E:\\\u5927\u6570\u636e\u6280\u672f\u5bfc\u8bba\u53f0\u5f0f\\local_reproduction_results\\gpu_repeat_01\\refit_gpu.pt",
+      "sha256": "6cfbfbf82f5985da1a7571d094fa0f82a150f648bf6851a1302d76db1d0f8984"
+    },
+    "repeat_02": {
+      "path": "E:\\\u5927\u6570\u636e\u6280\u672f\u5bfc\u8bba\u53f0\u5f0f\\local_reproduction_results\\gpu_repeat_02\\refit_gpu.pt",
+      "sha256": "6f08526e2b12d94c96e15d4788ff9d8fff4b314c684294c081d15dd57f1d8007"
+    }
+  }
+}
