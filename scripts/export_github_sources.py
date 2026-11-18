@@ -63,3 +63,5 @@ def main():
 
 if __name__ == '__main__':
     main()
+
+# 导出要上传到 GitHub 的源码
