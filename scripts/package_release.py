@@ -44,3 +44,5 @@ def main():
     (args.out/'SHA256SUMS.txt').write_text(''.join(f'{x["sha256"]}  {x["file"]}\n' for x in info))
     (args.out/'release_inventory.json').write_text(json.dumps(info,indent=2))
 if __name__=='__main__':main()
+
+# 打包实验文件
