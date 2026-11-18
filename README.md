@@ -1,6 +1,9 @@
-# 一起玩什么 · 方案 A
+# 一起玩什么 · GPU 运行的方案 A
 
-首页链接覆盖最新实验、CPU 重建和历史资料。
+本分支包含方案 A 的 GPU 回放、固定配置重训及配套文件。
+
+- [GPU 源码与运行说明](gpu_plan_a/README.md)
+- [GPU 实测报告](gpu_plan_a/evidence/LOCAL_REPRODUCTION_REPORT_zh.md)
 
 基于 Steam 好友和游戏库，研究该推荐什么游戏、和谁一起玩。
 
