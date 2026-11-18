@@ -1,0 +1,3378 @@
+{
+  "togetherplay_plan_b_social_2026-11-16/audit_modes.py": {
+    "bytes": 2640,
+    "sha256": "ee11a129692da4745d9f24a2edc98974736aae7b991977bfd7a297fa0a33e580"
+  },
+  "togetherplay_plan_b_social_2026-11-16/finalize.py": {
+    "bytes": 5797,
+    "sha256": "f19878105c692ae56e9a90fdefb231131397b30acbf40a161429243efb84892c"
+  },
+  "togetherplay_plan_b_social_2026-11-16/probe.py": {
+    "bytes": 1100,
+    "sha256": "16a5572c6b97565d7e7e26744fff6c55fca51e62264b2b6328584b5981a8c6fd"
+  },
+  "togetherplay_plan_b_social_2026-11-16/README.md": {
+    "bytes": 10178,
+    "sha256": "8cb5b456d50bb4f659822cc71ba985a98d655cd6a1410ecbaf9fa091ca027a60"
+  },
+  "togetherplay_plan_b_social_2026-11-16/recommend.py": {
+    "bytes": 2796,
+    "sha256": "3e903bb22183af4ca8854ed8a685df4c184785108c672f7cad06c78128a966f0"
+  },
+  "togetherplay_plan_b_social_2026-11-16/report_all.py": {
+    "bytes": 7187,
+    "sha256": "ed2b95411e441620bfcc4b3dea678ff495641164b005526ca875907e7bacee65"
+  },
+  "togetherplay_plan_b_social_2026-11-16/Run-SocialB.ps1": {
+    "bytes": 2002,
+    "sha256": "f7a95312217ed3c514f163753f651a1814c03934ffd74967cc9e5318f078717f"
+  },
+  "togetherplay_plan_b_social_2026-11-16/run.py": {
+    "bytes": 4330,
+    "sha256": "b65f52bccac2613d5ac11d9ba08bb7dcfa2f8088c4c7c44d8932ad5059624455"
+  },
+  "togetherplay_plan_b_social_2026-11-16/WORKLOG.md": {
+    "bytes": 4752,
+    "sha256": "ace8c99b93f5849e36e3b61fddff908d4e4eb29dc2a92b0ac273e51fc72fa96d"
+  },
+  "togetherplay_plan_b_social_2026-11-16/activeb/common.py": {
+    "bytes": 3325,
+    "sha256": "328909a88fe83f328b8df215a02f4c281cd4c0831e8cab0dd4dc3ffee8bea034"
+  },
+  "togetherplay_plan_b_social_2026-11-16/activeb/data.py": {
+    "bytes": 13760,
+    "sha256": "7305096130252e95866a2e3989a620fb3ffdd96afd3f5e53f1d3a5cdf0dbec9a"
+  },
+  "togetherplay_plan_b_social_2026-11-16/activeb/environment.py": {
+    "bytes": 8768,
+    "sha256": "77781b6b1c673f111d717278b4285607aeb9546335d94ac1cf6e583c9170eff7"
+  },
+  "togetherplay_plan_b_social_2026-11-16/activeb/providers.py": {
+    "bytes": 11544,
+    "sha256": "54231b90166eafa15bc4a08043bd0b08c866a052245356164222f6e2aea21081"
+  },
+  "togetherplay_plan_b_social_2026-11-16/activeb/recovery.py": {
+    "bytes": 1965,
+    "sha256": "bea31dee93835c85e255c3fc1538ea607ff0bf6edf42eb54d8addf13931c5ab1"
+  },
+  "togetherplay_plan_b_social_2026-11-16/activeb/student.py": {
+    "bytes": 21410,
+    "sha256": "41ffb3a65964f016cf0b03189a7ed315eb335df9696104922c05136edee4cd20"
+  },
+  "togetherplay_plan_b_social_2026-11-16/activeb/teacher.py": {
+    "bytes": 27805,
+    "sha256": "280467a34b1ad85ec65493295952ee55d77ed40d89e678331210b7b2741889f3"
+  },
+  "togetherplay_plan_b_social_2026-11-16/audits/analysis_plan.json": {
+    "bytes": 1457,
+    "sha256": "cd94fc8c9e8c8a36dea44aafabe89ea8d3b69e80f49ff7d866ae069c27f7de39"
+  },
+  "togetherplay_plan_b_social_2026-11-16/audits/completion.json": {
+    "bytes": 5328,
+    "sha256": "3c04b011ee54603445cc75434258c3e365d851d3a79709e3a1ab0478be10b71b"
+  },
+  "togetherplay_plan_b_social_2026-11-16/audits/data_quality.json": {
+    "bytes": 472,
+    "sha256": "a24899496a47700afd962c53c3047ae196d64931a4970e7503f14b4288025755"
+  },
+  "togetherplay_plan_b_social_2026-11-16/audits/official_mode_checks.json": {
+    "bytes": 339907,
+    "sha256": "8b4c1c8fa76565126ff7e2cd8d51453184e0d788f572464ba4bea17e555ab52f"
+  },
+  "togetherplay_plan_b_social_2026-11-16/audits/previous_version.json": {
+    "bytes": 105386,
+    "sha256": "f9e19306db075c00fd1f61d4bb8c57915d4046b4de8a80db3df0f3b0630f371a"
+  },
+  "togetherplay_plan_b_social_2026-11-16/audits/query_plan.json": {
+    "bytes": 1123,
+    "sha256": "07865b8f64c148d967a0cdaacb19130dfb0178dcba4a701da71cc595140295aa"
+  },
+  "togetherplay_plan_b_social_2026-11-16/audits/zero_api_recommendation.json": {
+    "bytes": 1420,
+    "sha256": "f4e03390513b592473bff84fdba8977f5478ff4f163181af4de5946a89ee7f3a"
+  },
+  "togetherplay_plan_b_social_2026-11-16/configs/deepseek.json": {
+    "bytes": 457,
+    "sha256": "6587525019fe2a3221de1675aead326fe6be2c51d0a68482b281f01af35494f6"
+  },
+  "togetherplay_plan_b_social_2026-11-16/configs/fixture.json": {
+    "bytes": 293,
+    "sha256": "95df89b02588d30ec2840d66256fe3770e1c583e0655f83fa1c16ca0f6b880b4"
+  },
+  "togetherplay_plan_b_social_2026-11-16/configs/lmstudio.json": {
+    "bytes": 326,
+    "sha256": "96496ab51f85f7dcff4620c6f7d0b35b26f8d8a5dfb19aff8ae0933427dd3200"
+  },
+  "togetherplay_plan_b_social_2026-11-16/configs/openai.json": {
+    "bytes": 472,
+    "sha256": "7683c48b2580cebec182839d19508f5e4c675e517ff4dc44847cb6cd1ec69485"
+  },
+  "togetherplay_plan_b_social_2026-11-16/data/blocks.json": {
+    "bytes": 116193,
+    "sha256": "37813f62a507756b32471c28c2284243be6295089802a26910544caedadb7534"
+  },
+  "togetherplay_plan_b_social_2026-11-16/data/contexts.jsonl": {
+    "bytes": 4603375,
+    "sha256": "532af568d76076deba14fb2ffed6b4e688eb86c47e6d6826877c76443f6efcf4"
+  },
+  "togetherplay_plan_b_social_2026-11-16/data/manifest.json": {
+    "bytes": 445,
+    "sha256": "d86d0afe1af1e90c6e2aa31aed6b6c812e5f57228b91f28056f5c8bf9f3a6d4e"
+  },
+  "togetherplay_plan_b_social_2026-11-16/data/metadata.json": {
+    "bytes": 1965,
+    "sha256": "f6cb23e2eb54126839be23cb780ae8a191b9b99e7eb58900c553812d9e7467ab"
+  },
+  "togetherplay_plan_b_social_2026-11-16/data/personas.json": {
+    "bytes": 298288,
+    "sha256": "d8fb651802ed654b503e2a9016293354ef56232ee3f2057afefbb30a5412a876"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/summary.json": {
+    "bytes": 33098,
+    "sha256": "d530d66c092254eca1b3d59f408bfedc623760d2e0d0f70031d0991fae47a6b6"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/主结果汇总.md": {
+    "bytes": 3327,
+    "sha256": "f54184faf7b54f8ad622a7eac930ec79913d740df0dd97c64491525649b50caf"
+  },
+  "togetherplay_plan_b_social_2026-11-16/socialb/data.py": {
+    "bytes": 9679,
+    "sha256": "fdd2e852b7b03d445d7675b9b3e469e24999f2a4d9fb1e2e631a9a2f938c8bee"
+  },
+  "togetherplay_plan_b_social_2026-11-16/socialb/diagnostics.py": {
+    "bytes": 9001,
+    "sha256": "a989810659afa384b002a462c7bd79fd6e3762b4b316723abb1dfca0c0439a71"
+  },
+  "togetherplay_plan_b_social_2026-11-16/socialb/environment.py": {
+    "bytes": 1540,
+    "sha256": "41160f8f0ff923fec3a3a56220534132ba449686e2efafc34aa3672fd6ac98bd"
+  },
+  "togetherplay_plan_b_social_2026-11-16/socialb/optimizer.py": {
+    "bytes": 2629,
+    "sha256": "85fa21f7155358bc7a099b790add4a5540a7aafc65ad44dfffb269667874182a"
+  },
+  "togetherplay_plan_b_social_2026-11-16/socialb/pipeline.py": {
+    "bytes": 15465,
+    "sha256": "634e9330b8192d68af36924516418637e501d839e8c62ef1eb7c392ac5526bbf"
+  },
+  "togetherplay_plan_b_social_2026-11-16/socialb/qualification.py": {
+    "bytes": 3602,
+    "sha256": "06c7e9b448d5613fd8b7553ee5bbfeffb3dc2411a131f6eb67cb1d11a7b1fbbf"
+  },
+  "togetherplay_plan_b_social_2026-11-16/socialb/student.py": {
+    "bytes": 7661,
+    "sha256": "0a80b1cc32817caaabc21b12361c389dc44dd597a455d7030b44236f60cd3f83"
+  },
+  "togetherplay_plan_b_social_2026-11-16/tests/test_common.py": {
+    "bytes": 1276,
+    "sha256": "c66b9d2029ce3961aed9c871117332408495e8c7c8dc4e2c105736607ca2dc99"
+  },
+  "togetherplay_plan_b_social_2026-11-16/tests/test_providers.py": {
+    "bytes": 5412,
+    "sha256": "eb052493e3ed6d6a831b45889a341a39ebf1fe8f6b11e7e8f064d5267f010798"
+  },
+  "togetherplay_plan_b_social_2026-11-16/tests/test_qualification.py": {
+    "bytes": 1587,
+    "sha256": "90737661234943745cd158524acf46c0e3221ffcebe3b43b02cf2c3c99cbd2c9"
+  },
+  "togetherplay_plan_b_social_2026-11-16/tests/test_social.py": {
+    "bytes": 4559,
+    "sha256": "9e211054d6851bd97eb98f5f8c88936608222072d2d258626d85c904c3d1459c"
+  },
+  "togetherplay_plan_b_social_2026-11-16/tests/test_teacher.py": {
+    "bytes": 13578,
+    "sha256": "4665b375d513b0e380bc2bc626dbd5e130d08fb5f9cb82308d504af11191e351"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/fixture/concat_tabm_allocations.json": {
+    "bytes": 7045,
+    "sha256": "b0b8862f904d24c393ae8f654d4fae4d570dd2fdab7b13a3ecef6e1f110593d0"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/fixture/concat_tabm_predictions.jsonl": {
+    "bytes": 2054840,
+    "sha256": "e5faa457d23961b7eae31e1a2dcc5d2c705bc76d545bd6873e67584fdd630868"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/fixture/concat_tabm_top3.json": {
+    "bytes": 17068,
+    "sha256": "257008b513d10fb39d20e1161878d44067dd368d3729e8cd90777cbcf5a8fef7"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/fixture/diagnostics.json": {
+    "bytes": 22655,
+    "sha256": "8268fdc57241619268a959740a74de83187b95c5ee667242cd0261e2c274289d"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/fixture/editor_no_friend_allocations.json": {
+    "bytes": 7031,
+    "sha256": "0c8d151f080c010cf730e72e9b6d0ee6c8147199c80d3754d968fd5d5f174c78"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/fixture/editor_no_friend_predictions.jsonl": {
+    "bytes": 2054825,
+    "sha256": "6e7f683625df99d526fb22236b3ca49a0286a55ca686306df89fedf729004843"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/fixture/editor_no_friend_top3.json": {
+    "bytes": 17039,
+    "sha256": "ecdf2bdaf92751900d5d82b9021dbf8d3e07f975c6cceb0ed1540e7f6a474383"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/fixture/editor_no_pair_allocations.json": {
+    "bytes": 7039,
+    "sha256": "35963d8ec31bbcf0f6a88715e518cc2ec2edfc59e2513d44673db5ddcbbf463d"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/fixture/editor_no_pair_predictions.jsonl": {
+    "bytes": 2056619,
+    "sha256": "dd46f8e76c9f694a5fb6abe533fb4d0f53cd05347d9b7d0bb3632d2effbe28eb"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/fixture/editor_no_pair_top3.json": {
+    "bytes": 17040,
+    "sha256": "eb3f08592a84c7e7f11a2e7edab78938f212591775fe622c5438576115637b7d"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/fixture/friend_editor_allocations.json": {
+    "bytes": 7038,
+    "sha256": "27a11dcbefe7c269d997b23d028877650e80c92bffd8092262e1993b68ab991a"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/fixture/friend_editor_predictions.jsonl": {
+    "bytes": 2056614,
+    "sha256": "22728e764d5bb73452deef2389091e2fd75629545ca5c1777a6cfbe410f8f11e"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/fixture/friend_editor_top3.json": {
+    "bytes": 17013,
+    "sha256": "f030465bed9871ce5987b80eb9eeaa6d422ef62737e3254ce6b65b783b0e8a51"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/fixture/mlp_allocations.json": {
+    "bytes": 7021,
+    "sha256": "e2717f852633b069f2158208ee48753be6137f1284066e079b0d4ec4a3150cc0"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/fixture/mlp_predictions.jsonl": {
+    "bytes": 2054841,
+    "sha256": "8e174a7075cb8546c21172e4247a58089a47497eb662e47a3b085a190cb13921"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/fixture/mlp_top3.json": {
+    "bytes": 16971,
+    "sha256": "b9043a4dacbcbb61dc1a18f430f0302f40074b26fda52da2c5b505795ea1603e"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/fixture/paired_comparisons.json": {
+    "bytes": 32655,
+    "sha256": "1f12be891d8784e5498b54a98a323f2ee0ad5103249cd304592f724469da6a0c"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/fixture/ptabm_film_allocations.json": {
+    "bytes": 7036,
+    "sha256": "9c26389e7adc218b836f731853475767fdce92ca430cf2562cf95d7bbf3a90e3"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/fixture/ptabm_film_predictions.jsonl": {
+    "bytes": 2054831,
+    "sha256": "38c5832eec735cab2a3bd19c50e12327492dcc48c12dccae95031c11de4d4eaa"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/fixture/ptabm_film_top3.json": {
+    "bytes": 17028,
+    "sha256": "85736342c386a65481f196b6ff8758a95073992868a51f9eb9c42f458c2fcfce"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/fixture/results.json": {
+    "bytes": 31143,
+    "sha256": "7f1949a921b9e78d358c4ca3f5845ef47866ffff56ce546de5c6f4e315bc70ec"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/fixture/实验报告.md": {
+    "bytes": 2940,
+    "sha256": "41ecaf9e702fc749442ffad86725734d9b6659a0e55b31ffaee0346e06ff1eee"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/fixture/结论与建议.md": {
+    "bytes": 3011,
+    "sha256": "79039bf16377f8db5ecf8f7682cd44b8f5b4712eddf7d9f682126416276f24ab"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/fixture_verified/concat_tabm_allocations.json": {
+    "bytes": 6884,
+    "sha256": "66fcc3547d39504a513be40499ab8724a01b91cab5019bf051ea979317201ed5"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/fixture_verified/concat_tabm_predictions.jsonl": {
+    "bytes": 1162910,
+    "sha256": "b687467a1fbdd386c1266d05501cff23437cbc1bb00f8e0827c169e19eb2b83c"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/fixture_verified/concat_tabm_top3.json": {
+    "bytes": 15277,
+    "sha256": "018e0e159dc445a73d4639a3290d22ebac2a35e7209a663c173983ce5a1f70b4"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/fixture_verified/diagnostics.json": {
+    "bytes": 22440,
+    "sha256": "39413977edbdbb71ad9904223dec506769eb644bd01c97046caf6f17f3bbe347"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/fixture_verified/editor_no_friend_allocations.json": {
+    "bytes": 6879,
+    "sha256": "d5c648a8342df7f5653f45ea2310d433bc6f734ef8ffb3ecb305e5a920900142"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/fixture_verified/editor_no_friend_predictions.jsonl": {
+    "bytes": 1162917,
+    "sha256": "b66e2a2a5a459472943986b9e6cba89a11d0e5b495b256edad07008bc42c7cff"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/fixture_verified/editor_no_friend_top3.json": {
+    "bytes": 15267,
+    "sha256": "62d0a00a6072a0cd47e83252db4c898805dced8fbf26dc2fc699f99332548737"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/fixture_verified/editor_no_pair_allocations.json": {
+    "bytes": 6880,
+    "sha256": "240e6baea085c8bd175e39f05f29c1f70d987f8eebe546a0ed3ef97237577428"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/fixture_verified/editor_no_pair_predictions.jsonl": {
+    "bytes": 1163916,
+    "sha256": "32c58138696de05331d9dfa7be4cbc0eca9bd9773f184adc8eb4479b4f2b916e"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/fixture_verified/editor_no_pair_top3.json": {
+    "bytes": 15270,
+    "sha256": "c98f35dcc38d2caddb39530028293706936c30559460eac27af0d6b9d4f0eb8f"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/fixture_verified/friend_editor_allocations.json": {
+    "bytes": 6872,
+    "sha256": "f08cf2e83e7694d4c02d33ffc2848679f08cf83464f32106991cf93d34c6ca0c"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/fixture_verified/friend_editor_predictions.jsonl": {
+    "bytes": 1163925,
+    "sha256": "7707edaef88fbfd991a377aa03a9ef7bbed62c3f96d594987cc0e7ee0fb340b6"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/fixture_verified/friend_editor_top3.json": {
+    "bytes": 15258,
+    "sha256": "00d5874b9a2771cd7e8b6be79e2b57565e373edd51546829ff847b28f36d2cd7"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/fixture_verified/mlp_allocations.json": {
+    "bytes": 6831,
+    "sha256": "bce643cfecf053e594688b1f82e2cbca32e8d6cd4ac335439d2f1d9fbf047223"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/fixture_verified/mlp_predictions.jsonl": {
+    "bytes": 1162919,
+    "sha256": "cdfdfd4cc0323815eca5e2d6258fa9ad24c1628af6d63135e45e6df546b058eb"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/fixture_verified/mlp_top3.json": {
+    "bytes": 15251,
+    "sha256": "bce1be7d9ac02dde05b2e84bc07dc7b436d915da920850ddbf8ef431a56beab1"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/fixture_verified/paired_comparisons.json": {
+    "bytes": 18478,
+    "sha256": "03dae17671949d5a06b7fe8f0890d6d82f61a3cd55a5e213cb7ea43005e7edf3"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/fixture_verified/ptabm_film_allocations.json": {
+    "bytes": 6880,
+    "sha256": "9d57cc3ccf639d8a841d15c6450208e45bca6e58c003fedb0839f8ba3595ed52"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/fixture_verified/ptabm_film_predictions.jsonl": {
+    "bytes": 1162935,
+    "sha256": "fa462f664465b312d9c0a17dd29c60f737ea227794841aa74845697dd72beae5"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/fixture_verified/ptabm_film_top3.json": {
+    "bytes": 15285,
+    "sha256": "7002d97ac6f6b5251b9f52d6618fdb341fd4691b953389751bb6f33004a80e5a"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/fixture_verified/results.json": {
+    "bytes": 30924,
+    "sha256": "09eb4cc34472ca062c7a4377226046a3e8878a2cb4b521ff653f32d327dcdedf"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/fixture_verified/实验报告.md": {
+    "bytes": 2865,
+    "sha256": "560d7cf4916b8b5fa887a34753f6b4deca48a9303c6ce9c741aba0794cfcc494"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/fixture_verified/结论与建议.md": {
+    "bytes": 2950,
+    "sha256": "4e0c523170b7991c3dcd908be9dba2d246a3c5b4444a180766cb65b6b264cf05"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/openai/concat_tabm_allocations.json": {
+    "bytes": 6655,
+    "sha256": "92b38a11480221bdeff8cbaa9f34e6a9919bff852eba2930e3e96a3fd2df724b"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/openai/concat_tabm_predictions.jsonl": {
+    "bytes": 2203702,
+    "sha256": "87ed8ae9c9664a0fd24c039c56a683f92ae28f8c1882dcf1af0da0a479543aa4"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/openai/concat_tabm_top3.json": {
+    "bytes": 16891,
+    "sha256": "fb1711ef5314e40aeb08f1eaac3690c1c2b97f5dda8891262d138114cc62df29"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/openai/diagnostics.json": {
+    "bytes": 27841,
+    "sha256": "9a59459d2e0539d105ae9fa6130f730feaac0890e97ef2881b4f90222da5918c"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/openai/editor_no_friend_allocations.json": {
+    "bytes": 6757,
+    "sha256": "5ec16da8a07f8d5a47e8e16e54e7347a07b0b7d6ec4a991a3fac692baafbf4b5"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/openai/editor_no_friend_predictions.jsonl": {
+    "bytes": 2203719,
+    "sha256": "3dc1167c6435d2206c275d664f5b7b469ebfe7125e4e6969c220dfa4f4d26bb3"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/openai/editor_no_friend_top3.json": {
+    "bytes": 16844,
+    "sha256": "3cf23d7c71b06a14982e3886d71ea56c1e3a2d567e0871dac14b98d72dc4a2a0"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/openai/editor_no_pair_allocations.json": {
+    "bytes": 6764,
+    "sha256": "117536fec1a1df34124792b63125a3874690e33ed9a197e9b1417b9767c18404"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/openai/editor_no_pair_predictions.jsonl": {
+    "bytes": 2205510,
+    "sha256": "beea32a2aa039a55068e034c3cc0df0e9c669e1f2dc5fcb25d2a6b6bd3f6bcbd"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/openai/editor_no_pair_top3.json": {
+    "bytes": 16926,
+    "sha256": "e31c44374ce6af5ef1182277618d2e33dd9c02c2b2bd64e2b6a16a3a3d335a5b"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/openai/friend_editor_allocations.json": {
+    "bytes": 6712,
+    "sha256": "8631bf6e766ce048e7eddec70eb0481b88897ef2e7fee7142d311f13e674fb32"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/openai/friend_editor_predictions.jsonl": {
+    "bytes": 2205515,
+    "sha256": "92ce6661d4c446fdf989091da2b3daa52854ba714355a7f4ccdf4f6a5063171c"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/openai/friend_editor_top3.json": {
+    "bytes": 16945,
+    "sha256": "e3553fab9e805cc13b3df3e5ffcdc38ef91e1085d2593d74f27f717c35aafbce"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/openai/mlp_allocations.json": {
+    "bytes": 6761,
+    "sha256": "affb5915bf0106f2f5248febacd250bdf0638cc5bb152752bbbb50661c9b5a50"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/openai/mlp_predictions.jsonl": {
+    "bytes": 2203714,
+    "sha256": "9708e0209739d96065aa68cc9e039eab3282da590cb65fd13d22f604a98bda62"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/openai/mlp_top3.json": {
+    "bytes": 16842,
+    "sha256": "e648c426463b8ca2936704b16eb6ae0a428302ff1bb51b3e835f60c99dacb0a9"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/openai/paired_comparisons.json": {
+    "bytes": 31615,
+    "sha256": "d086093e6c71e3898eca7b0837b1909bf796dab89ae33a366d985231d5c99210"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/openai/ptabm_film_allocations.json": {
+    "bytes": 6770,
+    "sha256": "0c75af7534972fe65e3cf52f5a6a9cb828d3fed41e4462b1723499eaa5937412"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/openai/ptabm_film_predictions.jsonl": {
+    "bytes": 2203689,
+    "sha256": "bbd59c1fc62017ecf35708cb1ce4d66c9136377a0f4c8e69fd7584ae61e31a13"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/openai/ptabm_film_top3.json": {
+    "bytes": 16869,
+    "sha256": "3fe5978dd80c2201ab861526b6778cc3842325a3403b181c0c1c58904d577175"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/openai/results.json": {
+    "bytes": 30480,
+    "sha256": "7338711060565150413094d06b177d7429d7d1ad98b50fe4984fdb2d633b00ee"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/openai/实验报告.md": {
+    "bytes": 3446,
+    "sha256": "6e06fa1096ef8db4f67f458208100613451b7cc8ac591889ff0e42599dbd6573"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/openai/结论与建议.md": {
+    "bytes": 3011,
+    "sha256": "1317c506ad04143e4a700a9d03532c02051f102e2c0231961c2c084648ce947b"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/openai_verified/concat_tabm_allocations.json": {
+    "bytes": 6548,
+    "sha256": "cc911b0389400542ec851ee04646fbf3382f1a138cec22906b3f8d83b47e7e28"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/openai_verified/concat_tabm_predictions.jsonl": {
+    "bytes": 1258021,
+    "sha256": "bd70455fa00d8e8129dd344ff2983ebba75fc6c1882d7a75d1126e58736fb648"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/openai_verified/concat_tabm_top3.json": {
+    "bytes": 15164,
+    "sha256": "4d9fc4d04949e49cf676d7898f538012d5e5290b00f05c7eb0b40c5ff1cbfa3e"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/openai_verified/diagnostics.json": {
+    "bytes": 27820,
+    "sha256": "875a7a3da357fe387bbc6f11fbcf3442f17162db0fb1abfded23aa2e9eb065de"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/openai_verified/editor_no_friend_allocations.json": {
+    "bytes": 6609,
+    "sha256": "8a7828ae3bb98597c88bb2aa71e4a927be155470c39365d6750896adaade7913"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/openai_verified/editor_no_friend_predictions.jsonl": {
+    "bytes": 1258031,
+    "sha256": "ba3d7d1278bc994f6c51ab5125b849cabbe1b31160f9d0038b1bc4828b944f6e"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/openai_verified/editor_no_friend_top3.json": {
+    "bytes": 15173,
+    "sha256": "92b790a6b1cb9945d3ea10b6eba17baecd5b27084d09ed86d65bdfba36a245b9"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/openai_verified/editor_no_pair_allocations.json": {
+    "bytes": 6553,
+    "sha256": "54c4a568ab212e9e75b754042604414fbd87cdf473c421807e360fc5662e5498"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/openai_verified/editor_no_pair_predictions.jsonl": {
+    "bytes": 1259041,
+    "sha256": "228296ca0fead27e11bc5fc32fb88b37870d2a2b9310462a10b51fef620c40a8"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/openai_verified/editor_no_pair_top3.json": {
+    "bytes": 15200,
+    "sha256": "82165626cec3f1fee7891046244e410480a78cf60ce38eca36799c5b062ebd08"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/openai_verified/friend_editor_allocations.json": {
+    "bytes": 6543,
+    "sha256": "204f4a9853710c72f6e86e909bdc99a89079ac414bcbd9dadcec5a83f9af1b85"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/openai_verified/friend_editor_predictions.jsonl": {
+    "bytes": 1259039,
+    "sha256": "7369d826ed799815b363922ad712c228d01263b50d25f4619df95a7ddabe7229"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/openai_verified/friend_editor_top3.json": {
+    "bytes": 15189,
+    "sha256": "648e1b1ae77031ada2e3c0de1d729ff365e171084f9047e76c6f20cebb1ed3b1"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/openai_verified/mlp_allocations.json": {
+    "bytes": 6449,
+    "sha256": "daaf67be043bcbe4c43678ab50cbc9da6d2eedfb1b5b165af6a01a637020aa70"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/openai_verified/mlp_predictions.jsonl": {
+    "bytes": 1258020,
+    "sha256": "230523c62d3dfa78b0de4bee55d8d370ef8d23a6a8c468c083c085dbe76353f2"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/openai_verified/mlp_top3.json": {
+    "bytes": 15170,
+    "sha256": "6396937195c116129a7a24b7028fdd84bfc2f3fafb0b89e1793c9bb2cba43f32"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/openai_verified/paired_comparisons.json": {
+    "bytes": 17748,
+    "sha256": "8bd22c344fb43ccc87c2df89d561a053c83711aad809bee8977213d6e0b79c29"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/openai_verified/probability_head_diagnostic.json": {
+    "bytes": 2873,
+    "sha256": "d19f6870386e9bf8bf8d93f958058601d18b1f218989263521c39e77061d82a5"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/openai_verified/ptabm_film_allocations.json": {
+    "bytes": 6571,
+    "sha256": "e0fd566ff5034388cdce4b24cb6d56def3eb48ef307576d43c4a1e9925228e53"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/openai_verified/ptabm_film_predictions.jsonl": {
+    "bytes": 1258025,
+    "sha256": "b5e003ef580613de8824438f6b1973405362c6ca53b1e76e7835dce4b2e0b269"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/openai_verified/ptabm_film_top3.json": {
+    "bytes": 15184,
+    "sha256": "bbc92f0288919874c7467306f954b52836951df4feb6cd71c1281b80af40805d"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/openai_verified/results.json": {
+    "bytes": 30134,
+    "sha256": "a05f578c503447757be27c514689f6653bb291bfde01c8d1f88e586874074493"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/openai_verified/实验报告.md": {
+    "bytes": 3371,
+    "sha256": "a2bcaffe8c4e51ab1736557b210a0136876eabfa9815c0eef5d0c2e294fa05cd"
+  },
+  "togetherplay_plan_b_social_2026-11-16/reports/openai_verified/结论与建议.md": {
+    "bytes": 3333,
+    "sha256": "be845123dc0ab9b9da2e8cf6a9254acf0c878a81cef44bb13b6036ed4d504923"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/fixture/generation_contract.json": {
+    "bytes": 2960,
+    "sha256": "1e33e64472e6bed673cefeba3dff45bafc24b4341c7c3cbac7d6359065d9dae2"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/fixture/generation_status.json": {
+    "bytes": 560,
+    "sha256": "f4b1918d86e26122718f4ba2a484ff288c1482b7fc344bd5ec9bf01b390a04df"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/fixture/replay.json": {
+    "bytes": 540,
+    "sha256": "dd8cb563c016ca3857536294900fc70557bd2adf6d1ee86fa9387e50135a27df"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/fixture_verified/cohort_contract.json": {
+    "bytes": 637,
+    "sha256": "f656d10e97a7d4fed524013464e93335feaa3e7aef4d051d0374cd746b824b8e"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/fixture_verified/cohort_summary.json": {
+    "bytes": 869,
+    "sha256": "e30655b07600a6ccbfb6bf99b6398a3d56ec118cace8ccd2f7b8642a8990d010"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/openai/generation_contract.json": {
+    "bytes": 2974,
+    "sha256": "bbf6299584033f2b8c129ab1828ee2230058ef34eefa401736cf9d64b9e71e4a"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/openai/generation_failures.json": {
+    "bytes": 252,
+    "sha256": "c19e761c01b416acad8537b2b5a1ec207e371d2aea0fce526b7fb6de6ba4eb88"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/openai/generation_status.json": {
+    "bytes": 560,
+    "sha256": "31253638043bdea275dbbc2e2102506297ce8298bdde7e279b2f1a92d88b97e7"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/openai/replay.json": {
+    "bytes": 540,
+    "sha256": "dd2b8a48422a76873f65b9e2053d6baafc0258ccc0e040a54e42b11cff467279"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/openai_verified/cohort_contract.json": {
+    "bytes": 636,
+    "sha256": "6058ac59431842044812ab3107f251fa0fac439b20e3f657fb33d8f7d8fac029"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/openai_verified/cohort_summary.json": {
+    "bytes": 869,
+    "sha256": "e30655b07600a6ccbfb6bf99b6398a3d56ec118cace8ccd2f7b8642a8990d010"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/fixture/models/concat_tabm/complete.json": {
+    "bytes": 541,
+    "sha256": "b44e63e89d78ac7cd6f15615175636a97720b75681136f44cea8276849347336"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/fixture/models/concat_tabm/contract.json": {
+    "bytes": 470,
+    "sha256": "559df88c1d5e7c3d7428ad686ab5ab5a1179b5568d5af00609a16cdaa6afa28f"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/fixture/models/concat_tabm/history.json": {
+    "bytes": 20245,
+    "sha256": "510eda7ecbd8ce05a44b1855e5c08db337bf1a9e37967a3850eb352cf5e7d773"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/fixture/models/concat_tabm/model.pt": {
+    "bytes": 58291,
+    "sha256": "d4eab505c827acbefdfe8e19a83196874a84066b3c2adc9c73e0dcc2186e732b"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/fixture/models/editor_no_friend/complete.json": {
+    "bytes": 545,
+    "sha256": "c0cc893a40e00edb974bda64dd0ae92f102d2cd12d593d519e8320170c20222a"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/fixture/models/editor_no_friend/contract.json": {
+    "bytes": 475,
+    "sha256": "3dbb56ea79452a6f1a91a620674317ab8224cb79d27a59e6ff8f735aa537fef2"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/fixture/models/editor_no_friend/history.json": {
+    "bytes": 21260,
+    "sha256": "b741d715b8566ac604d29492b86e19b98d245338fb3b0262dc6db6d475cd5d25"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/fixture/models/editor_no_friend/model.pt": {
+    "bytes": 54186,
+    "sha256": "32120aef0fa88d8559871ab45c6e5b24d7ec5071d6780ba7493a028184e2a019"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/fixture/models/editor_no_pair/complete.json": {
+    "bytes": 544,
+    "sha256": "1d7aaa6d628a5cdd01f800138c87017111df68ffb902d5bf9fa578e994308da3"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/fixture/models/editor_no_pair/contract.json": {
+    "bytes": 473,
+    "sha256": "49a4083deb3b0bfb64481240df11fdd1a80910b55f79dbc0a3145e93d082696c"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/fixture/models/editor_no_pair/history.json": {
+    "bytes": 19341,
+    "sha256": "a2527a332da24c3f619692b99e4bb3bb1c1940a9bbd5e31c5063c9874732e486"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/fixture/models/editor_no_pair/model.pt": {
+    "bytes": 54186,
+    "sha256": "51c2b71ed393f6cb6c7eee5165bba845452d71d63f6db135835b296e3ac6ce5f"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/fixture/models/friend_editor/complete.json": {
+    "bytes": 542,
+    "sha256": "ddd642a1d8ceb27fe7628d2e25f4ce2b0f40bc4d3fde0bc4dad77f210be6aab0"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/fixture/models/friend_editor/contract.json": {
+    "bytes": 471,
+    "sha256": "1414086e4439e5c174ebaaaa335e0a039d2d492b8e44dc02f48d88905d96e34e"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/fixture/models/friend_editor/history.json": {
+    "bytes": 19690,
+    "sha256": "4dd8e7c540c5fad0a4323afd2ea3611f79f86e7e1ddaca3a65dc390865f0c4a2"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/fixture/models/friend_editor/model.pt": {
+    "bytes": 54186,
+    "sha256": "be032f8723ea00bb249a1058159412b6a9822564ecfe2891bd8c53357e9b8b75"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/fixture/models/mlp/complete.json": {
+    "bytes": 531,
+    "sha256": "30f1a9131c10ac0049cae4ecae0fc43cede05f7f0c5e05558f57ecb781419552"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/fixture/models/mlp/contract.json": {
+    "bytes": 462,
+    "sha256": "6592e6cacc24131bde48f6af5202c28b11d1db8898d510ebe5ac65d16e51575d"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/fixture/models/mlp/history.json": {
+    "bytes": 15852,
+    "sha256": "7c8b3e1a8c63c296083e59941cd47b0bf02c0948dd0ffdc0414873335ed097bb"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/fixture/models/mlp/model.pt": {
+    "bytes": 47475,
+    "sha256": "1b83cdab1e6417b164ca0b87e4fcf4332d5442df3e9699e0d806ef423b97f8ea"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/fixture/models/ptabm_film/complete.json": {
+    "bytes": 540,
+    "sha256": "2836b06f931f9585b4ef19ff1dc07339c65decf84060275dd01ec84f320f6946"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/fixture/models/ptabm_film/contract.json": {
+    "bytes": 469,
+    "sha256": "e64f2a733449261c6a021c15e4e645eea3244561aa4dc7cc6e0a4680b57abf5a"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/fixture/models/ptabm_film/history.json": {
+    "bytes": 19491,
+    "sha256": "8f427148ba8abf7682e1b18c1e6d495134f76356571dc463a615517d91365ac6"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/fixture/models/ptabm_film/model.pt": {
+    "bytes": 85293,
+    "sha256": "68d2b237012eea7b839e9c7e3fbf4e450a626f42d2ffb7e7ba06e6e1fd4c2e16"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/fixture_verified/models/concat_tabm/complete.json": {
+    "bytes": 540,
+    "sha256": "f2994e86971542358dd5f41728692d09b0e7b2e11886a76fc8062ca97d85a603"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/fixture_verified/models/concat_tabm/contract.json": {
+    "bytes": 470,
+    "sha256": "91ad5516d0b5c8f54f16dc839aaba98e6ccb047004ba143a43ad36f4349624a2"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/fixture_verified/models/concat_tabm/history.json": {
+    "bytes": 18198,
+    "sha256": "d4dd039a4d25b7d2f18be05f316216a0d4cdc6b8c2cc26a042a9e148e6604906"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/fixture_verified/models/concat_tabm/model.pt": {
+    "bytes": 58291,
+    "sha256": "92d1063e32348a32e0e9070381693845f325d9a4a1e60d972081a1f962018ab2"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/fixture_verified/models/editor_no_friend/complete.json": {
+    "bytes": 546,
+    "sha256": "ccc129b4442ce6e9cebd9ec2f3c564798349c44eceb4a7df582c63f482819c12"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/fixture_verified/models/editor_no_friend/contract.json": {
+    "bytes": 475,
+    "sha256": "132fed0c762cf4af23be6d72d3aadc5ca000a006e60116fe4ba8f298e7994f0a"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/fixture_verified/models/editor_no_friend/history.json": {
+    "bytes": 20410,
+    "sha256": "55573c76207cec79586268324f1a8f4175737be8b0668ebb1216909fe8b91ba3"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/fixture_verified/models/editor_no_friend/model.pt": {
+    "bytes": 54186,
+    "sha256": "b503a432468e99fcb0232b5c939346e206aded6a12ed46b9a92ad114e7ff212d"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/fixture_verified/models/editor_no_pair/complete.json": {
+    "bytes": 543,
+    "sha256": "8cb5dca1e9742f27741c669af93d9d25085f93fd8d331fa42d90652cc2b138d7"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/fixture_verified/models/editor_no_pair/contract.json": {
+    "bytes": 473,
+    "sha256": "c22ea8176701616117f3cd1ea3ec143a4516b1282b4c36ebbe5f25bcb9b9c975"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/fixture_verified/models/editor_no_pair/history.json": {
+    "bytes": 17921,
+    "sha256": "150e8ddefec3441bcec652bc5d6510015b7d7837444c3718089e42d0dafaaf3a"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/fixture_verified/models/editor_no_pair/model.pt": {
+    "bytes": 54186,
+    "sha256": "5a22f3ed72aeefffa511a34c026dee6ec1b4d38568026258dc219a2a246ba133"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/fixture_verified/models/friend_editor/complete.json": {
+    "bytes": 541,
+    "sha256": "a4752a9ca9c83186a79f6cbb7e3f44dd2b8cbcaa02f90855d56765768d34618c"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/fixture_verified/models/friend_editor/contract.json": {
+    "bytes": 471,
+    "sha256": "76b828265bab72902911bb41be1d29ba92be63918bab04c99e0cbfc802348602"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/fixture_verified/models/friend_editor/history.json": {
+    "bytes": 18510,
+    "sha256": "17deab923945e799a3cf955545e34d85eec1cc240e11ce80f78fea07182ba911"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/fixture_verified/models/friend_editor/model.pt": {
+    "bytes": 54186,
+    "sha256": "15856d9679d7cc2ae9c4a9f8c455d525c3b517388f86c55f0738e862c5a7ee92"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/fixture_verified/models/mlp/complete.json": {
+    "bytes": 530,
+    "sha256": "5594f7b6fd8616ff0baee6c451cc0face90b0f867b9d737fa3b3d6fbfc938437"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/fixture_verified/models/mlp/contract.json": {
+    "bytes": 462,
+    "sha256": "6965d04a8a7d81e31b798237775207553b3a911033669aeec299155ea2446d1e"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/fixture_verified/models/mlp/history.json": {
+    "bytes": 14426,
+    "sha256": "356121e24fd9efdb70b1cdf93e0dca8e0cca91ba41288c96ab0d00ee392982d9"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/fixture_verified/models/mlp/model.pt": {
+    "bytes": 47475,
+    "sha256": "d9d7b1af16164009a9f373e27209c97beaf93f9fdeec15cd90db76a639bfa76a"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/fixture_verified/models/ptabm_film/complete.json": {
+    "bytes": 540,
+    "sha256": "a076e48cc94c6857404d8f5f6785b3c721847767f4189600e3c10b77e007f912"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/fixture_verified/models/ptabm_film/contract.json": {
+    "bytes": 469,
+    "sha256": "cb298d55827f853cb3f54d9e174dd53aeffc22796a3ae37a9061a2823e150777"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/fixture_verified/models/ptabm_film/history.json": {
+    "bytes": 19255,
+    "sha256": "76dfe44d39ba7975033c2e29e849da652d1d31f49e664d0a7bc8d6571ec603a7"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/fixture_verified/models/ptabm_film/model.pt": {
+    "bytes": 85293,
+    "sha256": "7c74c0c4cc023d0dd2ee72d0c6583a482784b34275b81d6344f09c5345ab7d79"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/openai/models/concat_tabm/complete.json": {
+    "bytes": 541,
+    "sha256": "424c12d6209e9b7c3954b092cedef433e3d08fe80d1759d1f980ae2ed527fc6e"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/openai/models/concat_tabm/contract.json": {
+    "bytes": 470,
+    "sha256": "5fc701723578260718c5030a1be88c7354743ac974f99a52f61220bb11edba61"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/openai/models/concat_tabm/history.json": {
+    "bytes": 18053,
+    "sha256": "164a25e88298ab81fac981e01a99c598379301ac6d39eb940587eb2ccbd854e1"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/openai/models/concat_tabm/model.pt": {
+    "bytes": 58291,
+    "sha256": "3bf570e8df630d497b03781f38d15f57446eca4d3fd21926cdfdcc3dee2b06c9"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/openai/models/editor_no_friend/complete.json": {
+    "bytes": 546,
+    "sha256": "6ce6354a8065a6a626ad0f849fba539dee80f0482a8eda2b13e84dc90c2cfb7f"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/openai/models/editor_no_friend/contract.json": {
+    "bytes": 475,
+    "sha256": "8780e1467a0c9d866eab059a7ba6ff0e847e69d933c665797716e62ba02da66c"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/openai/models/editor_no_friend/history.json": {
+    "bytes": 19098,
+    "sha256": "f7a0b070e0573305f16a0b58d60245e3dbdb92188d776696511c4630a4df150b"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/openai/models/editor_no_friend/model.pt": {
+    "bytes": 54186,
+    "sha256": "c73d0d01f487c82428afc7f0498bc24953f1a375cd60d4a5c19e62a6d5e03e5f"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/openai/models/editor_no_pair/complete.json": {
+    "bytes": 544,
+    "sha256": "210512f615a401a231adc32d16ecf5fe5a69eb09241475853a79495ae79ee560"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/openai/models/editor_no_pair/contract.json": {
+    "bytes": 473,
+    "sha256": "fd32a0b1a242454f9ce51fdeb278cefa478b156339d9ace5c21137f62942861d"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/openai/models/editor_no_pair/history.json": {
+    "bytes": 17087,
+    "sha256": "1081a49edc38a0c232aa1c80c6fcb45cb4a85acdcd735a17e223245e31ecac3f"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/openai/models/editor_no_pair/model.pt": {
+    "bytes": 54186,
+    "sha256": "3c2c444ec957f6673a20db982cc2396daa4d38a5eb5e5b219cee86e1c9b7a5a3"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/openai/models/friend_editor/complete.json": {
+    "bytes": 541,
+    "sha256": "478ced691c2c5fa2e25832b64efbb9ba1e68a2d47696400e2b376d8aa402edcc"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/openai/models/friend_editor/contract.json": {
+    "bytes": 471,
+    "sha256": "739c3a6dfeb0138bcfd1fd1f3eccb7c818b02abe967b911a6a501551c4b14266"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/openai/models/friend_editor/history.json": {
+    "bytes": 17199,
+    "sha256": "9306d200e95870b04dd4acbbf5aef8ddb1d57f9fae123ef33273644de2886359"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/openai/models/friend_editor/model.pt": {
+    "bytes": 54186,
+    "sha256": "db87f9ddfc6447c11f56926348fe285a40bb35e7175d0538dffbc2b6b4e7e4fd"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/openai/models/mlp/complete.json": {
+    "bytes": 531,
+    "sha256": "22d5ceb8e1aedfdc56cf5ebada97578e0e42e7f494c57ef909bc45e89ec07aca"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/openai/models/mlp/contract.json": {
+    "bytes": 462,
+    "sha256": "ecfad904934f875bbd304293a0291aa3c6af791bfc6004f0eb33d83b2e0933c2"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/openai/models/mlp/history.json": {
+    "bytes": 20483,
+    "sha256": "37b9d4ea7f8a1160a15144b5a3106b9d2dc724abf01845e4bf0a9d7e64b5b4f8"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/openai/models/mlp/model.pt": {
+    "bytes": 47475,
+    "sha256": "a0385981fde0fe1d86007170663a842ccbb9acf0f768973a7612746d5b2ebe68"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/openai/models/ptabm_film/complete.json": {
+    "bytes": 540,
+    "sha256": "495c30ef4419e7daeb0caf4ac70578c770e64fef68bd10ce1a07993b52f46bd0"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/openai/models/ptabm_film/contract.json": {
+    "bytes": 469,
+    "sha256": "bbe0c8a1829c232bb84dc8db1255aacf8858488f68807b2f22475dd5cf24c0b4"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/openai/models/ptabm_film/history.json": {
+    "bytes": 19826,
+    "sha256": "ca7a4bd1e3b8a2fc69ac68ad401ae702d488419927494f0587a0c27a8ddb8759"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/openai/models/ptabm_film/model.pt": {
+    "bytes": 85293,
+    "sha256": "08d07e8be20fa7d4ae45654682ad0a67794593caeaf9caa1159ead3740cdef82"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/openai_verified/models/concat_tabm/complete.json": {
+    "bytes": 540,
+    "sha256": "a8bef3574cba743ba156cb78fe3fa1234a89dbeacacd704e10c495c2d62b3192"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/openai_verified/models/concat_tabm/contract.json": {
+    "bytes": 470,
+    "sha256": "a5c644e7323d7654871f9efd2b05fd99207be75308d96d3b782893d424eeb157"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/openai_verified/models/concat_tabm/history.json": {
+    "bytes": 16269,
+    "sha256": "ddd626ecb675966c227da0b5cccc56aa8793fdb89bc9473801ff90d720695e8e"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/openai_verified/models/concat_tabm/model.pt": {
+    "bytes": 58291,
+    "sha256": "a4429d7b273f03191e4ea25cb0e6d2a2978de67e055e526843cec62169ad35c6"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/openai_verified/models/editor_no_friend/complete.json": {
+    "bytes": 546,
+    "sha256": "5fa468ef8598077745058cc2c2702700f3c75cb29e5b6e5bab485252dc6c2f1f"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/openai_verified/models/editor_no_friend/contract.json": {
+    "bytes": 475,
+    "sha256": "499866245e158b080c946d70513ae0d6ff06d9fcfb6f032d9dc8c08d7d9d2461"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/openai_verified/models/editor_no_friend/history.json": {
+    "bytes": 21127,
+    "sha256": "0fcf40ae3bfcf47bea04be8b4e94fd44b0a4cbfe9c4d3eb1a5a532456cb161d7"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/openai_verified/models/editor_no_friend/model.pt": {
+    "bytes": 54186,
+    "sha256": "7e9b429062d07f5b44e503114c7a74951439f02f987963bb6f35252e86278775"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/openai_verified/models/editor_no_pair/complete.json": {
+    "bytes": 543,
+    "sha256": "da2803b246f844d5ce084ef2fdffe29ccf0313021ecc6e2984412621c89ade05"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/openai_verified/models/editor_no_pair/contract.json": {
+    "bytes": 473,
+    "sha256": "a02f1d6e6eed50c68c4f386eba72f3c2ed0e1554c9e6299ad9d8277557032bb0"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/openai_verified/models/editor_no_pair/history.json": {
+    "bytes": 19244,
+    "sha256": "5f88bcdbc8fdb900297f9b3f5b630d5d29a364916bf5afbf291d5af677929334"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/openai_verified/models/editor_no_pair/model.pt": {
+    "bytes": 54186,
+    "sha256": "866b3ff05e56a3b83e90239b52270223139dd1b8d345daf9e3d046f52fbdb8d8"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/openai_verified/models/friend_editor/complete.json": {
+    "bytes": 542,
+    "sha256": "f98ea866d7c333740d6f227ac0d6c2f86ade3ad5a53dc434d6b3ce4ad51b6ff3"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/openai_verified/models/friend_editor/contract.json": {
+    "bytes": 471,
+    "sha256": "b5fb2a6ff5a3c1a4fdfd29cd2f73a68e103efa9f0831fcb3482063f51d2cf129"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/openai_verified/models/friend_editor/history.json": {
+    "bytes": 18851,
+    "sha256": "be82f892e8e6e12ade581ed506d7eb3683315a77f03b46b7dd8829e0fbfc832c"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/openai_verified/models/friend_editor/model.pt": {
+    "bytes": 54186,
+    "sha256": "c137b2ac7fac0a5c6723eb4c73dd907e3931dd19a1db8d5224fd7b4e839301cd"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/openai_verified/models/mlp/complete.json": {
+    "bytes": 530,
+    "sha256": "7ec643259953e3a12ee68d142826b6f4a1331704d357f4c19d1fd516621f9089"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/openai_verified/models/mlp/contract.json": {
+    "bytes": 462,
+    "sha256": "b3593e3f2ad0b077eaad1f24c8968deb9d78ff47ac6ae19ab7d14ff1377311c2"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/openai_verified/models/mlp/history.json": {
+    "bytes": 14761,
+    "sha256": "feafe24432a489adcb4d60e0e3b40e2d9e0c4ad0f331abd2bfbe38e3766d9d77"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/openai_verified/models/mlp/model.pt": {
+    "bytes": 47475,
+    "sha256": "c19907d08113c2e8b7c9531514a9e27bbd5f89cfe26fefc5c918faca30f09f7f"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/openai_verified/models/ptabm_film/complete.json": {
+    "bytes": 540,
+    "sha256": "8d3c6f4c2d966848fdc609811d9dad9dc9e4c84d56ffdf8f5a52b1411fe15b69"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/openai_verified/models/ptabm_film/contract.json": {
+    "bytes": 469,
+    "sha256": "69c3508fb98a72be6c6985079ed8b1bcf4a2a4f458cc7b645eb7fdbe2550d91c"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/openai_verified/models/ptabm_film/history.json": {
+    "bytes": 20560,
+    "sha256": "5c8f65ebb6ded7d6ac3392829e453c3f3d38a640e0637534cff9cdc542a09c43"
+  },
+  "togetherplay_plan_b_social_2026-11-16/runs/openai_verified/models/ptabm_film/model.pt": {
+    "bytes": 85293,
+    "sha256": "ba88db44fab0e8b01baedcb80ebd7412bb3597c087974d4a51a183ab071de27d"
+  },
+  "history/togetherplay_plan_b_2026-11-15/file_manifest.json": {
+    "bytes": 273178,
+    "sha256": "388387804081dc4040abb0d587db54d757d3ac2c05835a9a559751a933f415aa"
+  },
+  "history/togetherplay_plan_b_2026-11-15/finalize.py": {
+    "bytes": 9694,
+    "sha256": "9707e16b4bc52303e35f1e0e67cdbce5ec34866c067591c9e3da86d4ce97f6cb"
+  },
+  "history/togetherplay_plan_b_2026-11-15/probe_teacher.py": {
+    "bytes": 1482,
+    "sha256": "da3e8008fa1b9b1f51da37d342513f6ef5f58ddf8b930aaf3d033e123cba21d7"
+  },
+  "history/togetherplay_plan_b_2026-11-15/README.md": {
+    "bytes": 7164,
+    "sha256": "b96fb225e60a5d2b381fa3f51b2158c100b4f3fec11ba304069a101f836226e0"
+  },
+  "history/togetherplay_plan_b_2026-11-15/requirements.txt": {
+    "bytes": 271,
+    "sha256": "bad51a8192659b20c1354fe05167cac55245d25f289a7d783f8a8ba6de2bc27b"
+  },
+  "history/togetherplay_plan_b_2026-11-15/Run-PlanB.ps1": {
+    "bytes": 926,
+    "sha256": "dd69f5782da2b53a30e1727608787baf7264e64b9493e75231eb3687a3de6c10"
+  },
+  "history/togetherplay_plan_b_2026-11-15/run.py": {
+    "bytes": 9369,
+    "sha256": "07543dfbe6594888a04c04060717c2a653496fb828c2df0a7bc920ee1628b866"
+  },
+  "history/togetherplay_plan_b_2026-11-15/audits/cache_replay.json": {
+    "bytes": 1212,
+    "sha256": "2d5089bbe872e6f70ed3a3abe159e062267fa1986eb5b59eed0b33e7c650c619"
+  },
+  "history/togetherplay_plan_b_2026-11-15/audits/check_preservation.py": {
+    "bytes": 1253,
+    "sha256": "44051dc1e11a08b56c2d3a4e3647d04556b23e88a847601eb6f34120fb15cb99"
+  },
+  "history/togetherplay_plan_b_2026-11-15/audits/completion.json": {
+    "bytes": 433,
+    "sha256": "ff996778219538ac2826eb4f2c43e3db4495e3de08504d006ccd32e86ac0b02a"
+  },
+  "history/togetherplay_plan_b_2026-11-15/audits/generation.json": {
+    "bytes": 1243,
+    "sha256": "2969d4224345bc7bd7fcbc78700b593405e110bd279a3c49c58dc626c0f0877d"
+  },
+  "history/togetherplay_plan_b_2026-11-15/audits/independent_check.py": {
+    "bytes": 20919,
+    "sha256": "62fb2370d4662a96c63768de26380b05c497d35743f8a36089cc143706092e9c"
+  },
+  "history/togetherplay_plan_b_2026-11-15/audits/independent_report.json": {
+    "bytes": 3406,
+    "sha256": "6b4b73fe97137fa53b4b28e91afdad18ff675d63319c83c79f53708edd714d93"
+  },
+  "history/togetherplay_plan_b_2026-11-15/audits/lmstudio_models.json": {
+    "bytes": 1068,
+    "sha256": "7680416d9430a714b26ac7d59113f34996563c906a4c974a4a6f9e992cf9110d"
+  },
+  "history/togetherplay_plan_b_2026-11-15/audits/original_preservation.json": {
+    "bytes": 159,
+    "sha256": "3dc074f96cb0d4b857c792b67735083d3fb761d969d34b469990dd8cd4a86dfb"
+  },
+  "history/togetherplay_plan_b_2026-11-15/audits/pilot_2.json": {
+    "bytes": 1084,
+    "sha256": "e3f7110f17c98b27db0bbcb02688961b4183641e2e396cdbf170a2163b7e5969"
+  },
+  "history/togetherplay_plan_b_2026-11-15/audits/runtime.json": {
+    "bytes": 914,
+    "sha256": "578f8f6a3e52b82a49ae57037015b5e607de52242d3469ed652a416402ea22e3"
+  },
+  "history/togetherplay_plan_b_2026-11-15/audits/teacher_probe.json": {
+    "bytes": 12583,
+    "sha256": "f4ff2e055f6f669b93b948a44316e7b38ebe1f4abef302d33b43df69b046a0f3"
+  },
+  "history/togetherplay_plan_b_2026-11-15/configs/experiments.json": {
+    "bytes": 576,
+    "sha256": "f1e460230772be2ba44a592920a13b9a3adf7525d4099d6a8a72b44f6cc3d532"
+  },
+  "history/togetherplay_plan_b_2026-11-15/configs/local.json": {
+    "bytes": 542,
+    "sha256": "ec87994bab75943bc015c51c8bda2276f9f194d8b2f4570ed7664cb98aa37acc"
+  },
+  "history/togetherplay_plan_b_2026-11-15/configs/providers.example.json": {
+    "bytes": 1362,
+    "sha256": "ab20973607064ca395528404fde44fcd51bec79cec3c2546d35a4372cc074377"
+  },
+  "history/togetherplay_plan_b_2026-11-15/docs/data_environment.md": {
+    "bytes": 5473,
+    "sha256": "fe76b1902efbe09653a532eaba278f3700c74a02430f3950e5d9bff2cb80e63c"
+  },
+  "history/togetherplay_plan_b_2026-11-15/docs/demo.md": {
+    "bytes": 2153,
+    "sha256": "6a485be3574306575fb031e37d616ddb43ba9392909876253b1560227dc9d366"
+  },
+  "history/togetherplay_plan_b_2026-11-15/docs/implementation_plan.md": {
+    "bytes": 2776,
+    "sha256": "f3f0c7d1880911d3cd847ef5b1b01168b97d0739092f6fa789dd6f07fc71e3a3"
+  },
+  "history/togetherplay_plan_b_2026-11-15/docs/sources.md": {
+    "bytes": 1524,
+    "sha256": "c8636f936e126d8d2d75ee10ccda4d26ddf17f41eb48a86f82e88e2f1cc9cc1e"
+  },
+  "history/togetherplay_plan_b_2026-11-15/docs/student.md": {
+    "bytes": 3820,
+    "sha256": "eac36d0a390e85ecc39de3d535b35d953641c2cfb62e97a227013b79b89481dc"
+  },
+  "history/togetherplay_plan_b_2026-11-15/docs/teacher.md": {
+    "bytes": 5543,
+    "sha256": "9fff4f9e4e097ec6d8509125e153b698cbb1fb5d24cc0db5d7fd5ebe634f3b24"
+  },
+  "history/togetherplay_plan_b_2026-11-15/planb/data.py": {
+    "bytes": 18935,
+    "sha256": "d33f9fc8513fb2547143732e8779d7f090abfafcfb79c1b6337d6231ef932255"
+  },
+  "history/togetherplay_plan_b_2026-11-15/planb/environment.py": {
+    "bytes": 6931,
+    "sha256": "3a009400fb3a4e307268e3745428e0da0932ce9204c1df42b605314e4fb130d6"
+  },
+  "history/togetherplay_plan_b_2026-11-15/planb/evaluation.py": {
+    "bytes": 9823,
+    "sha256": "09f7eb62f4195ac9cd1f27ce90729736f4217821c228bebc3f7e9be2118436e8"
+  },
+  "history/togetherplay_plan_b_2026-11-15/planb/export_demo.py": {
+    "bytes": 26672,
+    "sha256": "c4277c5b66c0dc4035023459e066bea5ac70c5b61caffcc3f77234bed971b0b1"
+  },
+  "history/togetherplay_plan_b_2026-11-15/planb/optimizer.py": {
+    "bytes": 5700,
+    "sha256": "7739bd20aff33710373ca928f1211d5edcda3a9d707d2c53de147d779f9c16ed"
+  },
+  "history/togetherplay_plan_b_2026-11-15/planb/providers.py": {
+    "bytes": 5363,
+    "sha256": "4b0f7e5b2f0b2e0eb3c2e6b11bea65ba5f21ab293548ab049edf5d69f213beaa"
+  },
+  "history/togetherplay_plan_b_2026-11-15/planb/student.py": {
+    "bytes": 20013,
+    "sha256": "f3533a061afbd9f0f33f08374c1ded26d02d847709ccaaf4a1f2523865992be2"
+  },
+  "history/togetherplay_plan_b_2026-11-15/planb/teacher.py": {
+    "bytes": 15741,
+    "sha256": "e162b4a0577ea2ccabf08158b366196eca74b56d529c729c25270899159db0af"
+  },
+  "history/togetherplay_plan_b_2026-11-15/planb/__init__.py": {
+    "bytes": 150,
+    "sha256": "b94e214bf3679c23a49d5fa495ee12b43a200c75f09a650dab0aafb3b8ca651b"
+  },
+  "history/togetherplay_plan_b_2026-11-15/results/comparison.csv": {
+    "bytes": 2487,
+    "sha256": "6f68d289c40e7e900c1053ab23e8ea2e2d8bd83da973f05b73c07431eca39d24"
+  },
+  "history/togetherplay_plan_b_2026-11-15/results/summary.json": {
+    "bytes": 150584,
+    "sha256": "bc6f9f72d4509d9bfb91d87af53b9ed75e48f7dbdd08c746dc41e568ab05442f"
+  },
+  "history/togetherplay_plan_b_2026-11-15/results/training_protocol.json": {
+    "bytes": 1965,
+    "sha256": "1348095928b4aae868e15292e15961942d9da83d3b0710931361d0a4ce435567"
+  },
+  "history/togetherplay_plan_b_2026-11-15/tests/test_environment.py": {
+    "bytes": 8970,
+    "sha256": "67f28b866dedc9401285f872d6246fe74acef71ac53427a927407f0915dba29c"
+  },
+  "history/togetherplay_plan_b_2026-11-15/tests/test_student.py": {
+    "bytes": 4775,
+    "sha256": "b018dabe56b4e2385081fd67b6c6111cc876e6cd0a00447019b2722cd1778aaa"
+  },
+  "history/togetherplay_plan_b_2026-11-15/tests/test_teacher.py": {
+    "bytes": 8657,
+    "sha256": "87fcf82d946b1ec5241310721010ee9bdc5797ee308e62df1bde921568efc6bd"
+  },
+  "history/togetherplay_plan_b_2026-11-15/results/action_mean/decision_metrics.json": {
+    "bytes": 69297,
+    "sha256": "88a585a6dfbe7656eb028578bc120f682e9098eddb8cdb3a241883bdd6aca7df"
+  },
+  "history/togetherplay_plan_b_2026-11-15/results/action_mean/metrics.json": {
+    "bytes": 886,
+    "sha256": "e3030fb06676e14cecf95f3812e9913e3017eda9a056381a96b6b7a85080226f"
+  },
+  "history/togetherplay_plan_b_2026-11-15/results/global_mean/decision_metrics.json": {
+    "bytes": 69140,
+    "sha256": "ac9825205f37e42211c650567779d63b23c2fe575422bba0eb6673e0ccee7cd5"
+  },
+  "history/togetherplay_plan_b_2026-11-15/results/global_mean/metrics.json": {
+    "bytes": 886,
+    "sha256": "d352cc1e9b022a62d8c0b07c55223b823ad1082eee71b782fe6b65c1b2bc220a"
+  },
+  "history/togetherplay_plan_b_2026-11-15/results/mlp/complete.json": {
+    "bytes": 8861,
+    "sha256": "9c6d4c9ed3594460502f0029c95cc7115ed4d45f54c06cb725e98829af0f6407"
+  },
+  "history/togetherplay_plan_b_2026-11-15/results/mlp/decision_metrics.json": {
+    "bytes": 69269,
+    "sha256": "880ee3b65f62dfad1d63945ab7e2fb8bb62deed7fb7901c1896df67284108f93"
+  },
+  "history/togetherplay_plan_b_2026-11-15/results/mlp/metrics.json": {
+    "bytes": 1362,
+    "sha256": "02338aa123a469b3580c2ab51a930c456438d8bf3c36d0cb454a6289fdfb373f"
+  },
+  "history/togetherplay_plan_b_2026-11-15/results/mlp/provenance.json": {
+    "bytes": 4947,
+    "sha256": "e86dd9d0fbfa7e2473b543daab8c68ce28caf6bbefc5293d3fd2f50134c13c57"
+  },
+  "history/togetherplay_plan_b_2026-11-15/results/mlp/training_log.json": {
+    "bytes": 4616,
+    "sha256": "ea458e2a23894006b6ad775919b9a04561c4ae57bc5c9e225fc683e00b0e3def"
+  },
+  "history/togetherplay_plan_b_2026-11-15/results/rule_policy/decision_metrics.json": {
+    "bytes": 69549,
+    "sha256": "4369f44c2f6e5e3c28f2ef733da8047b89e1cb47c5da7c6c987e0a9a42f7daea"
+  },
+  "history/togetherplay_plan_b_2026-11-15/results/tabm1/complete.json": {
+    "bytes": 8849,
+    "sha256": "d7462ada3e928775146b8a7ee475ef3e3e5ae7d680228e20d7de57fbdbe9f5f8"
+  },
+  "history/togetherplay_plan_b_2026-11-15/results/tabm1/decision_metrics.json": {
+    "bytes": 69334,
+    "sha256": "9164c99174fc65e8f02dbdb3753a9d41bbaa3123181dbee061203becda073a3c"
+  },
+  "history/togetherplay_plan_b_2026-11-15/results/tabm1/metrics.json": {
+    "bytes": 1350,
+    "sha256": "a67a849d4ecba148ea26e81d8c70bcc995f916e21d4f2325f6539143158bbbe8"
+  },
+  "history/togetherplay_plan_b_2026-11-15/results/tabm1/provenance.json": {
+    "bytes": 4949,
+    "sha256": "c847c4d1a4d0f741b904f388aca7272d2337db566092a2b93a3b51d53855681f"
+  },
+  "history/togetherplay_plan_b_2026-11-15/results/tabm1/training_log.json": {
+    "bytes": 4621,
+    "sha256": "979b7f14a238d330764a9947222de9850d1482f44568c348991f2a1adcd903a1"
+  },
+  "history/togetherplay_plan_b_2026-11-15/results/tabm16/complete.json": {
+    "bytes": 8875,
+    "sha256": "f9959e59e27efbf35a3d41a3f00c0184e1eb1ac340aa4bcf2037018b076849b0"
+  },
+  "history/togetherplay_plan_b_2026-11-15/results/tabm16/decision_metrics.json": {
+    "bytes": 69498,
+    "sha256": "b8db8c5feb246526a9cc8537a2e0b935de5d0a761943fa0021b3262efa72a757"
+  },
+  "history/togetherplay_plan_b_2026-11-15/results/tabm16/metrics.json": {
+    "bytes": 1367,
+    "sha256": "0aa9e82b030b3b92d2d14734fc23204113dad576720c103388d2c801cc32df5f"
+  },
+  "history/togetherplay_plan_b_2026-11-15/results/tabm16/provenance.json": {
+    "bytes": 4951,
+    "sha256": "c6706f9a3b0ef7c32a4f01b3b06b437910121744f960747a308bed288f929588"
+  },
+  "history/togetherplay_plan_b_2026-11-15/results/tabm16/training_log.json": {
+    "bytes": 5955,
+    "sha256": "092bac2ef5a1fd7575bc39be2eb5e91b7919ddf7a818c01d49c5334ca2a8b4de"
+  },
+  "history/togetherplay_plan_b_2026-11-15/results/tabm8/complete.json": {
+    "bytes": 8866,
+    "sha256": "fc7eb2da22442528f237477eaf35ace47e49a5dc2de0f72ff97ec02b58f7710c"
+  },
+  "history/togetherplay_plan_b_2026-11-15/results/tabm8/decision_metrics.json": {
+    "bytes": 69310,
+    "sha256": "46cbddd851adf148ef0c4721d19653a34ae04f76cde2527a5a6a9179d0afcd85"
+  },
+  "history/togetherplay_plan_b_2026-11-15/results/tabm8/metrics.json": {
+    "bytes": 1365,
+    "sha256": "bd4d2b46acb126a818ee1318278e2bfb8b25f6ab9fadac8447a3a8ffa7f8c1cd"
+  },
+  "history/togetherplay_plan_b_2026-11-15/results/tabm8/provenance.json": {
+    "bytes": 4948,
+    "sha256": "9878b08562bf98b8329a019ad38d828ccf310db43a1984e7ea6250f7851b0121"
+  },
+  "history/togetherplay_plan_b_2026-11-15/results/tabm8/training_log.json": {
+    "bytes": 8312,
+    "sha256": "381005eaf912a98cf87abef943011a95a11ca9c1ca1294e336dc2855a2867a00"
+  },
+  "history/togetherplay_plan_b_2026-11-15/results/tabm8_no_memory/complete.json": {
+    "bytes": 8774,
+    "sha256": "8ff4a440fe15a7926d23af27829a7d51fcfe0606acff63f885a59182d0cf1841"
+  },
+  "history/togetherplay_plan_b_2026-11-15/results/tabm8_no_memory/decision_metrics.json": {
+    "bytes": 69591,
+    "sha256": "56802ebf2c6cc0da2386b8a9c089989f8a171e227c5dbe31f72e6317993ee3a1"
+  },
+  "history/togetherplay_plan_b_2026-11-15/results/tabm8_no_memory/metrics.json": {
+    "bytes": 1369,
+    "sha256": "25830e54b8c3c549b7f43e930ac7c2a51cdce9dc1b5b1a8bb8f44d3dd9ef9ed3"
+  },
+  "history/togetherplay_plan_b_2026-11-15/results/tabm8_no_memory/provenance.json": {
+    "bytes": 4844,
+    "sha256": "8eb9042e86d5938900860da9672656134e67fff1be7ee45349cf8e00e015f5da"
+  },
+  "history/togetherplay_plan_b_2026-11-15/results/tabm8_no_memory/training_log.json": {
+    "bytes": 8672,
+    "sha256": "bd56033da8304a9eb30b7b15e0388b1976a3c6ca698307bb195bef1dac940318"
+  },
+  "history/togetherplay_plan_b_2026-11-15/results/tabm8_no_persona/complete.json": {
+    "bytes": 8138,
+    "sha256": "c12851607c2b206e38b9239d5fa721ca9679654eb5876b10c649617a51175dde"
+  },
+  "history/togetherplay_plan_b_2026-11-15/results/tabm8_no_persona/decision_metrics.json": {
+    "bytes": 68998,
+    "sha256": "46b7c40daef8d123531d65f2d628837dcd6dcdbfebe3d28b3050af5c06112225"
+  },
+  "history/togetherplay_plan_b_2026-11-15/results/tabm8_no_persona/metrics.json": {
+    "bytes": 1368,
+    "sha256": "1a253184c8166d84707c364d5b7fe50250ea50dd0ec579d525c6e0c2a1ce4788"
+  },
+  "history/togetherplay_plan_b_2026-11-15/results/tabm8_no_persona/provenance.json": {
+    "bytes": 4261,
+    "sha256": "1b7a88e0f32b1722e7c7c97318a8d335fd26ebceb78fc1504de408f9691e6a17"
+  },
+  "history/togetherplay_plan_b_2026-11-15/results/tabm8_no_persona/training_log.json": {
+    "bytes": 7643,
+    "sha256": "c3c7d710f5e480b90c86dbf0eacbc8419d5fcb7a6d548418528a96d3c2c5b36b"
+  },
+  "history/togetherplay_plan_b_2026-11-15/results/tabm8_rank/complete.json": {
+    "bytes": 8858,
+    "sha256": "1c7168d8204a40ae11bd9a23e251f767afa13489991973528a56b6fa7b97a6d5"
+  },
+  "history/togetherplay_plan_b_2026-11-15/results/tabm8_rank/decision_metrics.json": {
+    "bytes": 69289,
+    "sha256": "01b443b0f7e3f7ddd0e129c41f91327cb77cbe85279f710c159e748bc27608fc"
+  },
+  "history/togetherplay_plan_b_2026-11-15/results/tabm8_rank/metrics.json": {
+    "bytes": 1353,
+    "sha256": "f0af7f89502622580d3c3b293a183a731d26f27b26ab7c99765b7827f33100d9"
+  },
+  "history/togetherplay_plan_b_2026-11-15/results/tabm8_rank/provenance.json": {
+    "bytes": 4947,
+    "sha256": "985072b52234e5dfcf5aa00f85519d66bc908e5397bb481fd1f185fc74879843"
+  },
+  "history/togetherplay_plan_b_2026-11-15/results/tabm8_rank/training_log.json": {
+    "bytes": 9409,
+    "sha256": "32acca5ae0dfba65f0e4d11e1338ea7d5f3e5076dc71c4e15ce3090944902cda"
+  },
+  "history/togetherplay_plan_b_active_2026-11-15/Connect-OpenAI.ps1": {
+    "bytes": 1245,
+    "sha256": "3d78fe5266abd6192df682889ee33ae7fdecebbf59db80eceacaca83a8574e3b"
+  },
+  "history/togetherplay_plan_b_active_2026-11-15/file_manifest.json": {
+    "bytes": 39910,
+    "sha256": "5ecfdbec79ddeb8e1120cee001e89979fd5332f9ac9038117c1b656a757f9207"
+  },
+  "history/togetherplay_plan_b_active_2026-11-15/finalize.py": {
+    "bytes": 3917,
+    "sha256": "dae84348c76fa86a74ae0be1ce2ed028fe73da9a7bfb14d808d7406fc7a6da93"
+  },
+  "history/togetherplay_plan_b_active_2026-11-15/README.md": {
+    "bytes": 11152,
+    "sha256": "811a0686274f42bb182a80323059020cff2c9e0be53e751dde3810e8b21cf56a"
+  },
+  "history/togetherplay_plan_b_active_2026-11-15/requirements.txt": {
+    "bytes": 210,
+    "sha256": "03a705e13ce5f4d4ef93664d9dcc49fcc6d4142864aed5815af0eee6bfc8adbf"
+  },
+  "history/togetherplay_plan_b_active_2026-11-15/Run-ActiveB.ps1": {
+    "bytes": 1983,
+    "sha256": "19bfcf4ba788c10f4ac9addaf54c9d630ec652ea945440b920878cad2f3979b7"
+  },
+  "history/togetherplay_plan_b_active_2026-11-15/run.py": {
+    "bytes": 3843,
+    "sha256": "d6b0fc070865e502a813ee00019b2e24b3edbead33d2040b6e7ea859342a7af5"
+  },
+  "history/togetherplay_plan_b_active_2026-11-15/activeb/acquisition.py": {
+    "bytes": 5848,
+    "sha256": "7ed8dc6d4ff050c936a6155cd273febd64e153be671322219af269fd0b276b36"
+  },
+  "history/togetherplay_plan_b_active_2026-11-15/activeb/common.py": {
+    "bytes": 3325,
+    "sha256": "328909a88fe83f328b8df215a02f4c281cd4c0831e8cab0dd4dc3ffee8bea034"
+  },
+  "history/togetherplay_plan_b_active_2026-11-15/activeb/data.py": {
+    "bytes": 13760,
+    "sha256": "7305096130252e95866a2e3989a620fb3ffdd96afd3f5e53f1d3a5cdf0dbec9a"
+  },
+  "history/togetherplay_plan_b_active_2026-11-15/activeb/diagnostics.py": {
+    "bytes": 7496,
+    "sha256": "91bab15f78d086554fbce890afe3af8cf654ba4357ef3fb3cf21b77432e2228c"
+  },
+  "history/togetherplay_plan_b_active_2026-11-15/activeb/environment.py": {
+    "bytes": 8768,
+    "sha256": "77781b6b1c673f111d717278b4285607aeb9546335d94ac1cf6e583c9170eff7"
+  },
+  "history/togetherplay_plan_b_active_2026-11-15/activeb/optimizer.py": {
+    "bytes": 5725,
+    "sha256": "f5f00f90f1e7e17566b047cc80d73e04bfcb100901c82d76b177030f8216ac7d"
+  },
+  "history/togetherplay_plan_b_active_2026-11-15/activeb/pipeline.py": {
+    "bytes": 21365,
+    "sha256": "3fb6855b56aace27fde0c750e75ca718f90b4eb093765c4981878b6a1ae2cd69"
+  },
+  "history/togetherplay_plan_b_active_2026-11-15/activeb/providers.py": {
+    "bytes": 11544,
+    "sha256": "54231b90166eafa15bc4a08043bd0b08c866a052245356164222f6e2aea21081"
+  },
+  "history/togetherplay_plan_b_active_2026-11-15/activeb/student.py": {
+    "bytes": 21410,
+    "sha256": "41ffb3a65964f016cf0b03189a7ed315eb335df9696104922c05136edee4cd20"
+  },
+  "history/togetherplay_plan_b_active_2026-11-15/activeb/teacher.py": {
+    "bytes": 25673,
+    "sha256": "534a71ecb0b199e4a6429a05f361da3bd73bea24e99dbd18530eceac2e5e53b3"
+  },
+  "history/togetherplay_plan_b_active_2026-11-15/activeb/__init__.py": {
+    "bytes": 77,
+    "sha256": "862b85710cf7a8668b5e0d0cfe0e095e2fe25b584d7a9e3805f5eee1879c22e9"
+  },
+  "history/togetherplay_plan_b_active_2026-11-15/audits/credential_bridge.md": {
+    "bytes": 792,
+    "sha256": "c30544177fd302441f12c6c7c1eed40ba34e2c9228a2d3672be9e81cd1c08040"
+  },
+  "history/togetherplay_plan_b_active_2026-11-15/audits/doctor.json": {
+    "bytes": 332,
+    "sha256": "6a20e0bf3232566bb999ab9822bd6c81bee41e389e13cde4cf3675d25cf6b135"
+  },
+  "history/togetherplay_plan_b_active_2026-11-15/audits/final_verification.json": {
+    "bytes": 8891,
+    "sha256": "106c561bd67d2382ca324eec57e04b5d40916f8b931c89cf3420992ac9c79168"
+  },
+  "history/togetherplay_plan_b_active_2026-11-15/audits/live_low_pilot.json": {
+    "bytes": 437,
+    "sha256": "ef68e6beaf0eaeb20a883bd2d28abac7447e6069c4db05617de05d14719f44b6"
+  },
+  "history/togetherplay_plan_b_active_2026-11-15/audits/original_readonly_manifest.json": {
+    "bytes": 207008,
+    "sha256": "d262568817e1f750cfbf614a9fea46e4b68be991af2e03b786723b1da5474050"
+  },
+  "history/togetherplay_plan_b_active_2026-11-15/audits/pending_openai_payload_example.json": {
+    "bytes": 6558,
+    "sha256": "cd114f2db8ffe7665275cba873e8529ba059fe8dff224cda8fe4994270f6d02b"
+  },
+  "history/togetherplay_plan_b_active_2026-11-15/audits/tests.txt": {
+    "bytes": 7345,
+    "sha256": "2929d15633fc825b68deda048af41d82c4d1ea371da9a86386e0cbd33a82b9f5"
+  },
+  "history/togetherplay_plan_b_active_2026-11-15/configs/deepseek.example.json": {
+    "bytes": 457,
+    "sha256": "6587525019fe2a3221de1675aead326fe6be2c51d0a68482b281f01af35494f6"
+  },
+  "history/togetherplay_plan_b_active_2026-11-15/configs/fixture.json": {
+    "bytes": 289,
+    "sha256": "acbd12caf86765acc30046323e8deef42f39effea7f1508c42f435be4316f439"
+  },
+  "history/togetherplay_plan_b_active_2026-11-15/configs/lmstudio.example.json": {
+    "bytes": 326,
+    "sha256": "96496ab51f85f7dcff4620c6f7d0b35b26f8d8a5dfb19aff8ae0933427dd3200"
+  },
+  "history/togetherplay_plan_b_active_2026-11-15/configs/openai.json": {
+    "bytes": 421,
+    "sha256": "03543cd7955837a667b145c0ab2665cd757f59b042e2fdd1e9e8cff13687a0a8"
+  },
+  "history/togetherplay_plan_b_active_2026-11-15/configs/study.json": {
+    "bytes": 749,
+    "sha256": "3eeb5beb7cbdeeb5baa2df86724a712d455f931f8aecee273aab8b2d8ea5401a"
+  },
+  "history/togetherplay_plan_b_active_2026-11-15/docs/IMPLEMENTATION_CONTRACT.md": {
+    "bytes": 4380,
+    "sha256": "c4ae81fb1838a90daaa595127a02a633d0ab0f2f9b9e63c9fb4e588f5fc7906f"
+  },
+  "history/togetherplay_plan_b_active_2026-11-15/tests/test_common.py": {
+    "bytes": 1306,
+    "sha256": "af8b777e29bbdc373ee072a4b6c504ab9b3cd72acdc9a547b5bc7a3eb89b82ff"
+  },
+  "history/togetherplay_plan_b_active_2026-11-15/tests/test_diagnostics.py": {
+    "bytes": 2700,
+    "sha256": "53bef0f47d59cdd7603e0946ddce518dbb1cde303844bfa826229bc710858287"
+  },
+  "history/togetherplay_plan_b_active_2026-11-15/tests/test_environment.py": {
+    "bytes": 7052,
+    "sha256": "56b71f4111e570915f0201dfaf325dd3ee6228b05f6cb5ed355bd7f6e49625d3"
+  },
+  "history/togetherplay_plan_b_active_2026-11-15/tests/test_pipeline.py": {
+    "bytes": 10969,
+    "sha256": "3b4c999b41f8208314b54b72141111e8525823851a0f8c0da8f2af6d23811556"
+  },
+  "history/togetherplay_plan_b_active_2026-11-15/tests/test_providers.py": {
+    "bytes": 5412,
+    "sha256": "eb052493e3ed6d6a831b45889a341a39ebf1fe8f6b11e7e8f064d5267f010798"
+  },
+  "history/togetherplay_plan_b_active_2026-11-15/tests/test_student.py": {
+    "bytes": 8373,
+    "sha256": "365c7061a4db606d49aa6df9035cc1be9a768f384f26fa215e422321d8417022"
+  },
+  "history/togetherplay_plan_b_active_2026-11-15/tests/test_teacher.py": {
+    "bytes": 13578,
+    "sha256": "4665b375d513b0e380bc2bc626dbd5e130d08fb5f9cb82308d504af11191e351"
+  },
+  "history/togetherplay_plan_b_medium_2026-11-15/Connect-OpenAI.ps1": {
+    "bytes": 1245,
+    "sha256": "3d78fe5266abd6192df682889ee33ae7fdecebbf59db80eceacaca83a8574e3b"
+  },
+  "history/togetherplay_plan_b_medium_2026-11-15/diagnose_behavior.py": {
+    "bytes": 4771,
+    "sha256": "0da043eeae91fd1daf7d6948f1e0318105d11a68ac79e3db44bb839ce5b2599c"
+  },
+  "history/togetherplay_plan_b_medium_2026-11-15/file_manifest.json": {
+    "bytes": 103413,
+    "sha256": "364f4d7c8f0e88468c994b426c0ab0ef692eeb101b5daca975ee9f881bbbd28e"
+  },
+  "history/togetherplay_plan_b_medium_2026-11-15/finalize_live.py": {
+    "bytes": 3171,
+    "sha256": "92995cefbfa7ccaab8965e9877e61d923d0e82a478408f2f48bf531a40f23728"
+  },
+  "history/togetherplay_plan_b_medium_2026-11-15/Finish-Experiments.ps1": {
+    "bytes": 2450,
+    "sha256": "8a97f8d30d25a7c02415f94c187e3bbc9e02c624f48fa2d6854bf913cb4b63fc"
+  },
+  "history/togetherplay_plan_b_medium_2026-11-15/learning_curves.py": {
+    "bytes": 2126,
+    "sha256": "717c4beb45db103c17924167dbc181a54158381f2e01cc2897ff9914c2bcea55"
+  },
+  "history/togetherplay_plan_b_medium_2026-11-15/monitor.py": {
+    "bytes": 3109,
+    "sha256": "63887c66c8c5425cda5ca6646c688abff3d23c07248f69825fc249cf1a330779"
+  },
+  "history/togetherplay_plan_b_medium_2026-11-15/README.md": {
+    "bytes": 4076,
+    "sha256": "8c836d51996c900ff3d572f032101dbe27451c7c29c0a7b66ad7e23ef270c7f1"
+  },
+  "history/togetherplay_plan_b_medium_2026-11-15/requirements.txt": {
+    "bytes": 210,
+    "sha256": "03a705e13ce5f4d4ef93664d9dcc49fcc6d4142864aed5815af0eee6bfc8adbf"
+  },
+  "history/togetherplay_plan_b_medium_2026-11-15/Run-ActiveB.ps1": {
+    "bytes": 2086,
+    "sha256": "478ab0f8d7927d38c44e343d9672dfe53747ca5df79a0ee60bbff41e02a63585"
+  },
+  "history/togetherplay_plan_b_medium_2026-11-15/run.py": {
+    "bytes": 4415,
+    "sha256": "91868f3bfb3fe297a992f75d8c64596fa01be91380dfe470a978449f03292f7c"
+  },
+  "history/togetherplay_plan_b_medium_2026-11-15/summarize_results.py": {
+    "bytes": 12527,
+    "sha256": "f81f5eecc9cab508be56d5978559c773ca0c13dd4066ebec10751bc9832789ac"
+  },
+  "history/togetherplay_plan_b_medium_2026-11-15/activeb/acquisition.py": {
+    "bytes": 5848,
+    "sha256": "7ed8dc6d4ff050c936a6155cd273febd64e153be671322219af269fd0b276b36"
+  },
+  "history/togetherplay_plan_b_medium_2026-11-15/activeb/common.py": {
+    "bytes": 3325,
+    "sha256": "328909a88fe83f328b8df215a02f4c281cd4c0831e8cab0dd4dc3ffee8bea034"
+  },
+  "history/togetherplay_plan_b_medium_2026-11-15/activeb/data.py": {
+    "bytes": 13760,
+    "sha256": "7305096130252e95866a2e3989a620fb3ffdd96afd3f5e53f1d3a5cdf0dbec9a"
+  },
+  "history/togetherplay_plan_b_medium_2026-11-15/activeb/diagnostics.py": {
+    "bytes": 7496,
+    "sha256": "91bab15f78d086554fbce890afe3af8cf654ba4357ef3fb3cf21b77432e2228c"
+  },
+  "history/togetherplay_plan_b_medium_2026-11-15/activeb/environment.py": {
+    "bytes": 8768,
+    "sha256": "77781b6b1c673f111d717278b4285607aeb9546335d94ac1cf6e583c9170eff7"
+  },
+  "history/togetherplay_plan_b_medium_2026-11-15/activeb/optimizer.py": {
+    "bytes": 5725,
+    "sha256": "f5f00f90f1e7e17566b047cc80d73e04bfcb100901c82d76b177030f8216ac7d"
+  },
+  "history/togetherplay_plan_b_medium_2026-11-15/activeb/pipeline.py": {
+    "bytes": 22994,
+    "sha256": "fcfe9b03c233a24cd63f02d0040b95b134ecb8d1440c21ff08ba2c57b3618f61"
+  },
+  "history/togetherplay_plan_b_medium_2026-11-15/activeb/providers.py": {
+    "bytes": 11544,
+    "sha256": "54231b90166eafa15bc4a08043bd0b08c866a052245356164222f6e2aea21081"
+  },
+  "history/togetherplay_plan_b_medium_2026-11-15/activeb/recovery.py": {
+    "bytes": 1965,
+    "sha256": "bea31dee93835c85e255c3fc1538ea607ff0bf6edf42eb54d8addf13931c5ab1"
+  },
+  "history/togetherplay_plan_b_medium_2026-11-15/activeb/student.py": {
+    "bytes": 21410,
+    "sha256": "41ffb3a65964f016cf0b03189a7ed315eb335df9696104922c05136edee4cd20"
+  },
+  "history/togetherplay_plan_b_medium_2026-11-15/activeb/teacher.py": {
+    "bytes": 27057,
+    "sha256": "b9ddc1596985f7d0fe4ef7ace7950075a17b6bad2f63277fa0385141cf367d59"
+  },
+  "history/togetherplay_plan_b_medium_2026-11-15/activeb/__init__.py": {
+    "bytes": 77,
+    "sha256": "862b85710cf7a8668b5e0d0cfe0e095e2fe25b584d7a9e3805f5eee1879c22e9"
+  },
+  "history/togetherplay_plan_b_medium_2026-11-15/audits/coordinator_status.json": {
+    "bytes": 108,
+    "sha256": "d966408f4fa1764224d0e19f4e091d5982b5b3fd4c70a182c047afc65a9051ea"
+  },
+  "history/togetherplay_plan_b_medium_2026-11-15/audits/final_verification.json": {
+    "bytes": 7790,
+    "sha256": "233d71ca2884acbe4a7a7a51ed1fcb1a6816942f6a3c204e2d5e616be6a7f7cc"
+  },
+  "history/togetherplay_plan_b_medium_2026-11-15/audits/original_readonly_manifest.json": {
+    "bytes": 207008,
+    "sha256": "d262568817e1f750cfbf614a9fea46e4b68be991af2e03b786723b1da5474050"
+  },
+  "history/togetherplay_plan_b_medium_2026-11-15/audits/readonly_audit.md": {
+    "bytes": 1100,
+    "sha256": "b6b140757cefe014a4c45e138e8d3412edb7b7f536039bfbe7af80c04b368fc3"
+  },
+  "history/togetherplay_plan_b_medium_2026-11-15/audits/tests.txt": {
+    "bytes": 8261,
+    "sha256": "b6e5dc91913f229bb19fcffd89bddab2911f90c43d63d9e7e5f8fb340fdca7d4"
+  },
+  "history/togetherplay_plan_b_medium_2026-11-15/configs/deepseek.example.json": {
+    "bytes": 457,
+    "sha256": "6587525019fe2a3221de1675aead326fe6be2c51d0a68482b281f01af35494f6"
+  },
+  "history/togetherplay_plan_b_medium_2026-11-15/configs/fixture.json": {
+    "bytes": 289,
+    "sha256": "acbd12caf86765acc30046323e8deef42f39effea7f1508c42f435be4316f439"
+  },
+  "history/togetherplay_plan_b_medium_2026-11-15/configs/lmstudio.example.json": {
+    "bytes": 326,
+    "sha256": "96496ab51f85f7dcff4620c6f7d0b35b26f8d8a5dfb19aff8ae0933427dd3200"
+  },
+  "history/togetherplay_plan_b_medium_2026-11-15/configs/openai.json": {
+    "bytes": 469,
+    "sha256": "dc19d59bcecf0db71ea11980fee3b8b5271c84116592638895b4add0daa764b0"
+  },
+  "history/togetherplay_plan_b_medium_2026-11-15/configs/study.json": {
+    "bytes": 961,
+    "sha256": "df90fe6136b5ead4a0a84cfaf3e1c465bdf9c47f10c4bbf2e5210ae7c91d4109"
+  },
+  "history/togetherplay_plan_b_medium_2026-11-15/docs/IMPLEMENTATION_CONTRACT.md": {
+    "bytes": 4380,
+    "sha256": "c4ae81fb1838a90daaa595127a02a633d0ab0f2f9b9e63c9fb4e588f5fc7906f"
+  },
+  "history/togetherplay_plan_b_medium_2026-11-15/docs/PREVIOUS_VERSION_README.md": {
+    "bytes": 11152,
+    "sha256": "811a0686274f42bb182a80323059020cff2c9e0be53e751dde3810e8b21cf56a"
+  },
+  "history/togetherplay_plan_b_medium_2026-11-15/reports/behavior_prior_diagnostic.json": {
+    "bytes": 30390,
+    "sha256": "30fd2d12911664910306fb6f7e97c4b158ec30666b75acc4652b70650e21f214"
+  },
+  "history/togetherplay_plan_b_medium_2026-11-15/reports/formal_results.json": {
+    "bytes": 67518,
+    "sha256": "025a85c41f4e12eb4ba85b40bc9ecd281ffba310a381143d7841e4987b9d2b6c"
+  },
+  "history/togetherplay_plan_b_medium_2026-11-15/reports/learning_curves.json": {
+    "bytes": 43167,
+    "sha256": "e8c72eb618de87e54cf63f4c2fe6339678388e7f87db2085d89bb4df1e4feb94"
+  },
+  "history/togetherplay_plan_b_medium_2026-11-15/reports/正式实验结果.md": {
+    "bytes": 8106,
+    "sha256": "b1d1737ccf433ca61c74a7d4857bb3f92e0b483d2ca44fa1c6a96525bd5aa2b0"
+  },
+  "history/togetherplay_plan_b_medium_2026-11-15/reports/结论与建议.md": {
+    "bytes": 5797,
+    "sha256": "20cf9ef3c24c28e7119cf46808e34d376d4ab37ca1d16660d0017bbead1f0ef3"
+  },
+  "history/togetherplay_plan_b_medium_2026-11-15/reports/行为头诊断.md": {
+    "bytes": 1541,
+    "sha256": "f003271f6c90b759be68b8f5431f705f50acc3925d4ea3bac2e75b0a9971a56c"
+  },
+  "history/togetherplay_plan_b_medium_2026-11-15/tests/test_common.py": {
+    "bytes": 1306,
+    "sha256": "af8b777e29bbdc373ee072a4b6c504ab9b3cd72acdc9a547b5bc7a3eb89b82ff"
+  },
+  "history/togetherplay_plan_b_medium_2026-11-15/tests/test_diagnostics.py": {
+    "bytes": 2700,
+    "sha256": "53bef0f47d59cdd7603e0946ddce518dbb1cde303844bfa826229bc710858287"
+  },
+  "history/togetherplay_plan_b_medium_2026-11-15/tests/test_environment.py": {
+    "bytes": 7052,
+    "sha256": "56b71f4111e570915f0201dfaf325dd3ee6228b05f6cb5ed355bd7f6e49625d3"
+  },
+  "history/togetherplay_plan_b_medium_2026-11-15/tests/test_medium.py": {
+    "bytes": 4208,
+    "sha256": "fafd80ff2aefe397bb628a6e319059d556610f17ed42650156ea1d3a8ef8ad42"
+  },
+  "history/togetherplay_plan_b_medium_2026-11-15/tests/test_pipeline.py": {
+    "bytes": 10969,
+    "sha256": "3b4c999b41f8208314b54b72141111e8525823851a0f8c0da8f2af6d23811556"
+  },
+  "history/togetherplay_plan_b_medium_2026-11-15/tests/test_providers.py": {
+    "bytes": 5412,
+    "sha256": "eb052493e3ed6d6a831b45889a341a39ebf1fe8f6b11e7e8f064d5267f010798"
+  },
+  "history/togetherplay_plan_b_medium_2026-11-15/tests/test_student.py": {
+    "bytes": 8373,
+    "sha256": "365c7061a4db606d49aa6df9035cc1be9a768f384f26fa215e422321d8417022"
+  },
+  "history/togetherplay_plan_b_medium_2026-11-15/tests/test_teacher.py": {
+    "bytes": 13578,
+    "sha256": "4665b375d513b0e380bc2bc626dbd5e130d08fb5f9cb82308d504af11191e351"
+  },
+  "history/frontier_research_2026-11-06/file_manifest.json": {
+    "bytes": 293072,
+    "sha256": "006e617bf48c83f5914a0cec842527b6e96b2c727b5bebaaa43d2fc61ec3e137"
+  },
+  "history/frontier_research_2026-11-06/joint_semantic_protocol.json": {
+    "bytes": 3574,
+    "sha256": "5143b8e18090e2b0765619e30db285e6c33852cfa9f1b3d9649b04a5653379de"
+  },
+  "history/frontier_research_2026-11-06/protocol.json": {
+    "bytes": 3642,
+    "sha256": "4badb036f0b6f4df781a16413bf38f5ad88ab82302bb6523a76d9a5ff88592df"
+  },
+  "history/frontier_research_2026-11-06/review_package_manifest.json": {
+    "bytes": 627,
+    "sha256": "99e1571a3b327cc120804386ccb4a77459225fdbad74ac700117d3a12a4ba1f9"
+  },
+  "history/frontier_research_2026-11-06/Run-Research.ps1": {
+    "bytes": 640,
+    "sha256": "e33c4573fd524960a15201c347d08c22bac83d396d3c0f83fbe5e6019e1b3097"
+  },
+  "history/frontier_research_2026-11-06/semantic_protocol.json": {
+    "bytes": 4383,
+    "sha256": "15970bff6e5044e2e3697b23ae103f6180eb1b262667f1daa3ece745c22abb68"
+  },
+  "history/frontier_research_2026-11-06/演示与复查说明.md": {
+    "bytes": 6012,
+    "sha256": "c7698997ffeccfaf23a238d685fa0d1e73d2cef1b61fea04d9f509f3305f9220"
+  },
+  "history/frontier_research_2026-11-06/研究总报告.md": {
+    "bytes": 15365,
+    "sha256": "242058635724a99ea30e6fedb251cbeb940fdb65d4fc03e9c72e92b8d62c29c8"
+  },
+  "history/frontier_research_2026-11-06/code/analyze_results.py": {
+    "bytes": 25612,
+    "sha256": "00e5bc4390456a0deb7c91bd4425e1e9846cbc9878f082f2811720617d41a542"
+  },
+  "history/frontier_research_2026-11-06/code/benchmark.py": {
+    "bytes": 18535,
+    "sha256": "f672879892380f50c80fdca3f5b13a4597dcfd73f8cd4e746e794cb2839a4f6e"
+  },
+  "history/frontier_research_2026-11-06/code/build_demo.py": {
+    "bytes": 3938,
+    "sha256": "e9312e47ef19e17de9d6b8dec9f31e18dd59a6c27384586fdcc1fb3561e596d3"
+  },
+  "history/frontier_research_2026-11-06/code/challengers.py": {
+    "bytes": 6635,
+    "sha256": "4184826f4bbe02a46b6b7cc7c4a892c0cf5e99a4a961262a42088c27b8026e62"
+  },
+  "history/frontier_research_2026-11-06/code/demo_template.html": {
+    "bytes": 21143,
+    "sha256": "9c420ec3d8a0be5c47c1c66bafe062377d36132ffb9f88656a20b1ea5efdfc67"
+  },
+  "history/frontier_research_2026-11-06/code/finalize_report.py": {
+    "bytes": 7945,
+    "sha256": "34a27f3328c46143849c0d5e5e11bc1f9982584f9ddd0a5ae96aa0fd266fb6f5"
+  },
+  "history/frontier_research_2026-11-06/code/joint_semantic.py": {
+    "bytes": 12513,
+    "sha256": "38777e924b7a8c7c68c1c10fc73db9a0401c302fcdc861bfaa2a53c70b738e68"
+  },
+  "history/frontier_research_2026-11-06/code/package_review.py": {
+    "bytes": 2910,
+    "sha256": "303af02bc0fd9ea5059ce8c3833935ac719373c441abffbd7bcb5f86a9ac695d"
+  },
+  "history/frontier_research_2026-11-06/code/real_graph_benchmark.py": {
+    "bytes": 16335,
+    "sha256": "0e23fc508ee73a20e4123cb2f1abecd5f27a73671ee5a892910dcd499935d20b"
+  },
+  "history/frontier_research_2026-11-06/code/semantic_coldstart.py": {
+    "bytes": 20361,
+    "sha256": "ad7818e3936dbce96ac21e7fe8ed342fef7b9c237e353cd4bd334746ff92dbcf"
+  },
+  "history/frontier_research_2026-11-06/code/validate_demo_logic.py": {
+    "bytes": 10874,
+    "sha256": "83fc43e576796b55215db46dfd2662e66b4db8dcc03f210703c337ce8dcbe285"
+  },
+  "history/frontier_research_2026-11-06/code/verify_evidence.py": {
+    "bytes": 2943,
+    "sha256": "b08bded611e65aa80ba8f5d342a4eb17c5c11ed7733cda6af9938ea309279f33"
+  },
+  "history/frontier_research_2026-11-06/research/benchmark_review.md": {
+    "bytes": 8140,
+    "sha256": "406e1ca7ca73ca6bff28c6b1eae919e5957233a1c152cd44f2882989f6cb7894"
+  },
+  "history/frontier_research_2026-11-06/research/final_audit.md": {
+    "bytes": 7380,
+    "sha256": "cb15470a6ab24594ff5c4c22c7e9d0fe39622ee2c3a96c0f8ba586ba1dbfb755"
+  },
+  "history/frontier_research_2026-11-06/research/generative_recsys.md": {
+    "bytes": 12170,
+    "sha256": "d5024804911428bf8c28dbbf54beff06593da81f0acd8ca7c434593c1d9747c5"
+  },
+  "history/frontier_research_2026-11-06/research/graph_bigdata.md": {
+    "bytes": 10735,
+    "sha256": "5cc86bc01985e4805ddba1ac009135fd29a24edb5060acb3d602e9ea8f972bea"
+  },
+  "history/frontier_research_2026-11-06/research/literature_index.json": {
+    "bytes": 41128,
+    "sha256": "3feb6dba09855ae0ce9814293cfe715e5716204d8c48f3e7d566cb190e8be859"
+  },
+  "history/frontier_research_2026-11-06/research/semantic_feasibility.md": {
+    "bytes": 8498,
+    "sha256": "5ab4c0b00f07794af916649994aee206e4565f0445b58aa79b929e4c1f7503e6"
+  },
+  "history/frontier_research_2026-11-06/research/social_decision.md": {
+    "bytes": 13980,
+    "sha256": "aaa4314a38615cfb7505f5d96323b13e22c4033a8a70383634b3e0b0da157e0c"
+  },
+  "history/frontier_research_2026-11-06/research/sources_generative.json": {
+    "bytes": 15137,
+    "sha256": "6dfe6337c04c8637a7180169e6de3f42358cc3e00496feb950e0889b661e39fa"
+  },
+  "history/frontier_research_2026-11-06/research/sources_graph.json": {
+    "bytes": 11063,
+    "sha256": "73365c23610a391372ea265a97bbfb9076bcae072d1fef55c374afa20842ebb3"
+  },
+  "history/frontier_research_2026-11-06/research/sources_social.json": {
+    "bytes": 11621,
+    "sha256": "8e570fa851071a1c8766b0fa08746fb6a9f57dd698b8ea1333a259c2862c4bcb"
+  },
+  "history/frontier_research_2026-11-06/research/system_innovation_brief.md": {
+    "bytes": 11868,
+    "sha256": "a271c519e1bacee3e1b5661b922fb5044463e15a54471acd944431cb7828d901"
+  },
+  "history/frontier_research_2026-11-06/research/研究决策记录.md": {
+    "bytes": 3368,
+    "sha256": "97371bb5c52eb50dee997afc045dc2800d6667e136c33fac6c33a0b84b2d9080"
+  },
+  "history/frontier_research_2026-11-06/results/analysis_manifest.json": {
+    "bytes": 5800,
+    "sha256": "c81b57de2b00ac64ad696e0e3ff2ba088d5e840b4a3f25b6683a83c5b8775067"
+  },
+  "history/frontier_research_2026-11-06/results/analysis_summary.md": {
+    "bytes": 4389,
+    "sha256": "fca50c96de7e50f6a6856d5cb9b53e736362e8607b0a4294f2bbc6aa0671dc7a"
+  },
+  "history/frontier_research_2026-11-06/results/completion.json": {
+    "bytes": 162,
+    "sha256": "ade43b195843e2fbd30a025d732d27ae909430f250dc3e75cadac2b81e6b228f"
+  },
+  "history/frontier_research_2026-11-06/results/data_provenance.json": {
+    "bytes": 25414,
+    "sha256": "41c6ee0e19936e49cb2951fd86ba600bda49ac2cc02439ae0906d37a5a970f16"
+  },
+  "history/frontier_research_2026-11-06/results/demo_export_logic_validation.json": {
+    "bytes": 2293,
+    "sha256": "9fe3be79bfd091d67aa8f073d36b3d338fbcd7ca17904504d1fc0859bcdf1ac4"
+  },
+  "history/frontier_research_2026-11-06/results/demo_template_logic_validation.json": {
+    "bytes": 2363,
+    "sha256": "737dc0c6409996af679950d5a023a587407a7c04e7a434c0416c8525c0eb0dac"
+  },
+  "history/frontier_research_2026-11-06/results/demo_template_validation.json": {
+    "bytes": 430,
+    "sha256": "e8993cae55d2143ea2c98add2255efc37ad451358084692504b9c33d97d03d53"
+  },
+  "history/frontier_research_2026-11-06/results/environment.json": {
+    "bytes": 773,
+    "sha256": "2f57e8164fa3d93814866c8581cb52c4d7a781d5583e10945ccf49576a1ff6af"
+  },
+  "history/frontier_research_2026-11-06/results/final_integrity_check.json": {
+    "bytes": 220,
+    "sha256": "90efb51c35a2e4a37908812f325a38dbbf24587d0e4286949c7838991484fd63"
+  },
+  "history/frontier_research_2026-11-06/results/paired_comparisons.json": {
+    "bytes": 2445763,
+    "sha256": "f0921ea61ec1257bccece9c965b56c5bcfbf1339c11794841e65f7c110e592c9"
+  },
+  "history/frontier_research_2026-11-06/results/summary_aggregate.csv": {
+    "bytes": 573674,
+    "sha256": "c0994873c3860d7c638eaa3d02a529d2e9da0771f809271b918a55ad07af727d"
+  },
+  "history/frontier_research_2026-11-06/results/summary_by_seed.csv": {
+    "bytes": 193300,
+    "sha256": "da7a0996b10db61437466c0de98215d1a0716cad143f2ca5d241e30f6175aee6"
+  },
+  "history/frontier_research_2026-11-06/results/training_profile_complement.json": {
+    "bytes": 530,
+    "sha256": "637172733ce60f28fded25b3879c4967ec544e65fe2b4ac5ed07eaacd2808d1f"
+  },
+  "history/frontier_research_2026-11-06/results/training_profile_conflict.json": {
+    "bytes": 526,
+    "sha256": "4f669a0858c06d8342d93386a199e22646029a268f1940c3ca4ec5c991380ee5"
+  },
+  "history/frontier_research_2026-11-06/results/training_profile_coordination.json": {
+    "bytes": 792,
+    "sha256": "02cd602461ab0c420928edfa5659d073f1431f8c10033b3f6545c61d98c759b8"
+  },
+  "history/frontier_research_2026-11-06/results/training_profile_fixed.json": {
+    "bytes": 526,
+    "sha256": "6eb55a6772321762b488e2b31308717db5dbed542120987a28e0f6624f89c470"
+  },
+  "history/frontier_research_2026-11-06/results/training_profile_null.json": {
+    "bytes": 527,
+    "sha256": "12723c93464be5d9e15b2d2a0339243ec82939f2fc184fdff91461e327e886e1"
+  },
+  "history/frontier_research_2026-11-06/results/training_profile_similarity.json": {
+    "bytes": 530,
+    "sha256": "563547c3b254e8b848193f7717c097fbc1fce9819710dd948571d8a012537749"
+  },
+  "history/frontier_research_2026-11-06/results/training_profile_skill.json": {
+    "bytes": 526,
+    "sha256": "2c16d721987a24691a2199a9f91f675653a2ae2fa579dbceaa7bb055e7490460"
+  },
+  "history/frontier_research_2026-11-06/results/training_profile_threshold.json": {
+    "bytes": 528,
+    "sha256": "27f32a7c920b619cd68a74d7664d815585946a3900e1efe5960659466f9e5802"
+  },
+  "history/frontier_research_2026-11-06/results/执行结果摘要.md": {
+    "bytes": 5435,
+    "sha256": "9e50005a5e9dace04e1a95e86b5a7f715cdaa36a271e942a8840142220834c45"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/archive_note.json": {
+    "bytes": 273,
+    "sha256": "2393e9f79b6ff4621d483e85ff647f79e57f6a454cc894e919b67f75abd67826"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/protocol.json": {
+    "bytes": 3019,
+    "sha256": "5acc5b171dafc0ffdf963d38cdf2f8606dcf13d7fa00f1dc7226707f75d96c38"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/analysis_manifest.json": {
+    "bytes": 11510,
+    "sha256": "e967144b0c17004ba16d86126119594b38a3c62f38491ef749bba98c4a7150fc"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/analysis_summary.md": {
+    "bytes": 3306,
+    "sha256": "b52b02298722d22867822cd4d6c6475a6ac831575720e4950188996218f52a74"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/data_provenance.json": {
+    "bytes": 20990,
+    "sha256": "2b43f1dc3596d9df9a233534cf5c2fbd14c20cc695f05d226cd5bb04e5a8b3c5"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/environment.json": {
+    "bytes": 578,
+    "sha256": "611ce82bc62ac0cc35d9abf4467e060abcd2a706bb60403bcb72d2e3ee3452e0"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/paired_comparisons.json": {
+    "bytes": 414991,
+    "sha256": "11164e1b522d9997b85ce31374fe999f9640e5cf5e2d98decfb2311f628c1177"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/summary_aggregate.csv": {
+    "bytes": 77813,
+    "sha256": "4d8729686e21387904eeeb1ac1b90af720518f11a2e860e8361fbc0af2ab2ae8"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/summary_by_seed.csv": {
+    "bytes": 57096,
+    "sha256": "2fc510876158cb74e1ab0221b5023e5f21d49361cd509724c021be1fe054f1b8"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/training_profile_coordination.json": {
+    "bytes": 791,
+    "sha256": "4d10721f7cf827b0b87d4882859ac2cc0a2696c0b1fc0ea4b3c4074bf4a9fc73"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/training_profile_fixed.json": {
+    "bytes": 530,
+    "sha256": "f69df79d758713750f3fea36904f574a4c6e0723768b9a57c58990e6a6f30e6a"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/training_profile_null.json": {
+    "bytes": 527,
+    "sha256": "480b56f0e42908e6b036cc0892f5c83f34983a673b61e764b7210d21715d0901"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/coordination__pair_cross__mixed__base__s17/market_metrics.csv": {
+    "bytes": 37926,
+    "sha256": "f39b4d0505cfa35b572d363e959161e6a3e1a67453a15f034e22b09451eadd73"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/coordination__pair_cross__mixed__base__s17/training.json": {
+    "bytes": 2203,
+    "sha256": "59e50fcc53fae49a29a2ab80ebc113e1fe1e660bcd6905caa797b43e83aa7438"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/coordination__pair_cross__mixed__base__s29/market_metrics.csv": {
+    "bytes": 37930,
+    "sha256": "9c9dba5a086bd00524ba554f6d2efe4557e74752402c994fb7d5f0ffcb152487"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/coordination__pair_cross__mixed__base__s29/training.json": {
+    "bytes": 2198,
+    "sha256": "b14147a2d080b1cc2553f82526d90f2f36b73e12cfc62a018ef2fc63ea6512e6"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/coordination__pair_cross__mixed__base__s43/market_metrics.csv": {
+    "bytes": 37959,
+    "sha256": "1eb4ea3356f66a87366e6d6849d2d3e999d418a02952468adb4edee2a7154b94"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/coordination__pair_cross__mixed__base__s43/training.json": {
+    "bytes": 2205,
+    "sha256": "a7627a4a69cd19a0ee5b6e188f39aa73afea5673c4f5a12cc57fbb8b2da13c98"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/coordination__pair_cross__original__base__s17/market_metrics.csv": {
+    "bytes": 38389,
+    "sha256": "e584c91563497425b1e74001fbc44b9d9c157abc2a89b3ad9b2b9d0005782e4e"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/coordination__pair_cross__original__base__s17/training.json": {
+    "bytes": 2210,
+    "sha256": "4e61d9faeeb508ab97d73118b20c17a9a5061ef5c4128e0053d7ff51d2df5960"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/coordination__pair_cross__original__base__s29/market_metrics.csv": {
+    "bytes": 38393,
+    "sha256": "9b450729c872903e8a106842a0d928e1cc06a980ec9101b411a570c5f72ca6e4"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/coordination__pair_cross__original__base__s29/training.json": {
+    "bytes": 2211,
+    "sha256": "0fc490bba09bb98e87e6d4a47892d021108bc05571ea2029b4528610dc45bfc1"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/coordination__pair_cross__original__base__s43/market_metrics.csv": {
+    "bytes": 38392,
+    "sha256": "cce80cfba0121636d0294c98428da39534b7ad7a9b4df1733020a01ae8462646"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/coordination__pair_cross__original__base__s43/training.json": {
+    "bytes": 2213,
+    "sha256": "dd465d8c3de9d17f6f3abe5635b3ff23a453f07e660b87b0081a9b5da3888dd3"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/coordination__symmetric_mlp__mixed__base__s17/market_metrics.csv": {
+    "bytes": 38404,
+    "sha256": "64894dc2e50eb2b21433de8a6fee13ea5ec55efd97ce20142212ace97180ca26"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/coordination__symmetric_mlp__mixed__base__s17/training.json": {
+    "bytes": 2194,
+    "sha256": "4c0909e195b065770819fcde4e3a693ada564cef2dd2757b2c730ba38bdd6705"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/coordination__symmetric_mlp__mixed__base__s29/market_metrics.csv": {
+    "bytes": 38398,
+    "sha256": "b6a9c60bdcc8260f1bcf5f4be694745ad90fc0a028552742c462b8fa5ee6aeee"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/coordination__symmetric_mlp__mixed__base__s29/training.json": {
+    "bytes": 2199,
+    "sha256": "45633fe9421d0a97b3d8a0fd20bcf9374715e6606a5decd172a98318de66973b"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/coordination__symmetric_mlp__mixed__base__s43/market_metrics.csv": {
+    "bytes": 38389,
+    "sha256": "0c0a8db5d853c376e190bc54172b0b9459b50bdded2652585ed868b50a27a147"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/coordination__symmetric_mlp__mixed__base__s43/training.json": {
+    "bytes": 2198,
+    "sha256": "84a64ad4a54ef2d79e762c629ca8e3008c0a887e5f5b8933a66e2ca707d28f47"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/coordination__symmetric_mlp__original__base__s17/market_metrics.csv": {
+    "bytes": 38861,
+    "sha256": "f35b0d600a9664b1f89e84e9e2e8bee99fe970ee09ea562a597ea37c361f1958"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/coordination__symmetric_mlp__original__base__s17/training.json": {
+    "bytes": 2211,
+    "sha256": "2d104978a34ee6611bc09f0703bd59d72604767b3a0f057246823fdb4ab9f0b0"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/coordination__symmetric_mlp__original__base__s29/market_metrics.csv": {
+    "bytes": 38886,
+    "sha256": "de511bc02b17cc54ed17cbd01dd394f0481c5542920999e3acad8b9c89436ce8"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/coordination__symmetric_mlp__original__base__s29/training.json": {
+    "bytes": 2212,
+    "sha256": "b5a47cb8aa81e3bbc6afb62c5adbc6c4f9184081e3a0dc7068ce980fcb8d21f9"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/coordination__symmetric_mlp__original__base__s43/market_metrics.csv": {
+    "bytes": 38854,
+    "sha256": "7307d8b760a5e852845cc61af17010650656a954c52f40c46687fbcc496c2a3d"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/coordination__symmetric_mlp__original__base__s43/training.json": {
+    "bytes": 2210,
+    "sha256": "4599cbf7047fd0b61727d6e414d5ea5fdef77864be091f6a2ec73e455212e6b6"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/coordination__tabm8__mixed__base__s17/market_metrics.csv": {
+    "bytes": 148330,
+    "sha256": "471f7177bb4a2974e1c5e9e971c21417550e6a93df3958c1a7a42645c1fda03c"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/coordination__tabm8__mixed__base__s17/training.json": {
+    "bytes": 2202,
+    "sha256": "a635986a65c401ab3a2c40a55f5c96cc79cb8d53a4e45bddc7b8d37c8fb27777"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/coordination__tabm8__mixed__base__s29/market_metrics.csv": {
+    "bytes": 148298,
+    "sha256": "e24daa1a6e5d418ecfbe00ee9f8d8b3d81ac2ea7e0b0da582ab5844dd65a9fde"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/coordination__tabm8__mixed__base__s29/training.json": {
+    "bytes": 2197,
+    "sha256": "4b01a4da34115843a5d4ad8ae5e0bc97056bf91653a4519e680b390f53de3cfe"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/coordination__tabm8__mixed__base__s43/market_metrics.csv": {
+    "bytes": 148283,
+    "sha256": "8eb22378c47956e7d9a415616353ec2546db0a5f2d71dd10cb4cc367b5b664ad"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/coordination__tabm8__mixed__base__s43/training.json": {
+    "bytes": 2199,
+    "sha256": "060d3a6711afdc21afa7a73dbd76df8dfcef437fa31174e0cc3fb7821c08a8ee"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/coordination__tabm8__mixed__shuffled_social__s17/market_metrics.csv": {
+    "bytes": 155241,
+    "sha256": "271806117b92b7cf3702c3ce2eefa2050466e0e2e37fdaebba15ff99f06d7f72"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/coordination__tabm8__mixed__shuffled_social__s17/training.json": {
+    "bytes": 2203,
+    "sha256": "6ff98ddf47c23ae7c8ffc7b5465c2fff22a10976a724e6b65e2fb16e35685bd1"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/coordination__tabm8__mixed__shuffled_social__s29/market_metrics.csv": {
+    "bytes": 155213,
+    "sha256": "162a2c78fcdfaf2c637847970a8e28c625e75928fba4bb99f721265a7663f58f"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/coordination__tabm8__mixed__shuffled_social__s29/training.json": {
+    "bytes": 2197,
+    "sha256": "c62c245a60f18d77af19cdc2a99d5228f2b8dcd761ab837341cea82aebba6099"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/coordination__tabm8__mixed__shuffled_social__s43/market_metrics.csv": {
+    "bytes": 155316,
+    "sha256": "8e7e4c41d6c43e4a695f9b167c104351971676c849a163bcedd2223ecc8e7513"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/coordination__tabm8__mixed__shuffled_social__s43/training.json": {
+    "bytes": 2200,
+    "sha256": "979650e91b8444bc826352829333adede38fc5be4923193961efba720f11d554"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/coordination__tabm8__mixed__social__s17/market_metrics.csv": {
+    "bytes": 149430,
+    "sha256": "e7000d91b4fa4d3e69b6b8dd78fa913e86dee6497e94708e8a976e42bdd2375f"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/coordination__tabm8__mixed__social__s17/training.json": {
+    "bytes": 2199,
+    "sha256": "1a016b0ef94cd2c4e4515d76e595f626bf09eb2907e0418d7f1d50af91efa9bb"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/coordination__tabm8__mixed__social__s29/market_metrics.csv": {
+    "bytes": 149372,
+    "sha256": "d765be1111a78128ef6856b985303de15451eefe52ffb3f4720d0777853dabd6"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/coordination__tabm8__mixed__social__s29/training.json": {
+    "bytes": 2203,
+    "sha256": "178ad7e25b062e2928a75f4a09d63eee18842cf67da1fce1b65ebd301e00764d"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/coordination__tabm8__mixed__social__s43/market_metrics.csv": {
+    "bytes": 149505,
+    "sha256": "7da8f15f636be85dbffd3dce28c519e74b33d8283778c84f9a3b49d65aa0b5f0"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/coordination__tabm8__mixed__social__s43/training.json": {
+    "bytes": 2201,
+    "sha256": "aa2d068c76ae6456612a2a36639eeff07c9bd9dadd089cdc8d14f3e29d0ba96d"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/coordination__tabm8__original__base__s17/market_metrics.csv": {
+    "bytes": 150259,
+    "sha256": "d2e1b651196579f1328abc3671679847b0a250a4e9b12ade49e65003428fc77c"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/coordination__tabm8__original__base__s17/training.json": {
+    "bytes": 2211,
+    "sha256": "44c13855581425ea3922c94ae154a7db35503c1ad76eb837740aae59259eead4"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/coordination__tabm8__original__base__s29/market_metrics.csv": {
+    "bytes": 150057,
+    "sha256": "935afe8488ff638b6fb128e1c97b46ebd8034c533c94d3fce7007f729be3ba82"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/coordination__tabm8__original__base__s29/training.json": {
+    "bytes": 2211,
+    "sha256": "591a8b14f30ed0dfd63b1d1c2d009fca91948eabeb7dad1b45afd07eeadec6e7"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/coordination__tabm8__original__base__s43/market_metrics.csv": {
+    "bytes": 150301,
+    "sha256": "e490e0f703498243b4106c58c552961cec6a9e24a76de8d10e47b8f42b45e42d"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/coordination__tabm8__original__base__s43/training.json": {
+    "bytes": 2212,
+    "sha256": "980213584de03ba659c7b4529b3422039140a137babcd2556e94a535e91516b2"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/coordination__tabm8__resampled__base__s17/market_metrics.csv": {
+    "bytes": 150757,
+    "sha256": "99462dfe8c96b9b001503e9c15b3bf391d80cc665054843e1a86ab60c0f54b96"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/coordination__tabm8__resampled__base__s17/training.json": {
+    "bytes": 2217,
+    "sha256": "ee894217adacc8fe90007dc8937f03f2c9505d1cc81ba925aba847e008e61231"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/coordination__tabm8__resampled__base__s29/market_metrics.csv": {
+    "bytes": 150583,
+    "sha256": "bbf0313a72cb8aab91ec47b819db60eb734b14f5c7829d2220dd1344e21b63ca"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/coordination__tabm8__resampled__base__s29/training.json": {
+    "bytes": 2207,
+    "sha256": "30552d4d14a2868548aaf4cc6e283ec4323b6707cdbfa706265cc24e8164dd94"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/coordination__tabm8__resampled__base__s43/market_metrics.csv": {
+    "bytes": 150619,
+    "sha256": "86e4beb41e7544bcac8a9b5db62294fb62cd9013b3620f99a08c9e736b9c9d9c"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/coordination__tabm8__resampled__base__s43/training.json": {
+    "bytes": 2216,
+    "sha256": "34f0230f99ad01bf0670cb44d755dbc29f24ad466cbd6167f85d912633afc2b0"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/coordination__token_attention__mixed__base__s17/market_metrics.csv": {
+    "bytes": 38706,
+    "sha256": "cf7b18dee60673642b5a0c7d60151cdedfaf4d803ffe1191fa41cb2e21e0a78a"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/coordination__token_attention__mixed__base__s17/training.json": {
+    "bytes": 2202,
+    "sha256": "8652f2fdd278601be6d1e801400fd256e210809908ff76144a92f1b4ac450d32"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/coordination__token_attention__mixed__base__s29/market_metrics.csv": {
+    "bytes": 38703,
+    "sha256": "c8d61d6432c13602e1733a7bcffd676febf41f363d63b04184e3b89df4a33daa"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/coordination__token_attention__mixed__base__s29/training.json": {
+    "bytes": 2201,
+    "sha256": "1bf1f97c722c45cbf994ba1bc8c8eb855d9836c55f47a9c0e20e4393d415239a"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/coordination__token_attention__mixed__base__s43/market_metrics.csv": {
+    "bytes": 38737,
+    "sha256": "fccda37fb18c9d5a9b0e56202b93409658e74163fb693a94ab1feb471ab441a1"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/coordination__token_attention__mixed__base__s43/training.json": {
+    "bytes": 2197,
+    "sha256": "31f48cf9dc2a3b1bfa1529401b126aaedd4a00ca5cd33038ffcb34b32090c41f"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/coordination__token_attention__original__base__s17/market_metrics.csv": {
+    "bytes": 39219,
+    "sha256": "d9ae2c0e88f3ff8c6f841eb43bb6cb10e895a500b8e6f8152b4eabf22dcb0dd0"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/coordination__token_attention__original__base__s17/training.json": {
+    "bytes": 2209,
+    "sha256": "94cb946c930a09a5d4efec9b16b02530d139abe1f939e0a66a3da9714189660e"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/coordination__token_attention__original__base__s29/market_metrics.csv": {
+    "bytes": 39196,
+    "sha256": "2775f878f9c21fb699c4d0df6e9d283074ca89bdd4076deea5ef5a7e50031cef"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/coordination__token_attention__original__base__s29/training.json": {
+    "bytes": 2213,
+    "sha256": "15f6c4ef38b2d03d7a20bdfdd1c2bb7472a861d3ee7231dc5e001cb7432bc9a0"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/coordination__token_attention__original__base__s43/market_metrics.csv": {
+    "bytes": 39200,
+    "sha256": "9f19c101d21c29d3eb9d41e2ec25371b4dded1acfab360735da68a23ec97442c"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/coordination__token_attention__original__base__s43/training.json": {
+    "bytes": 2216,
+    "sha256": "7c79ef7ad8b5ed45b60df732e7868df94d50d26718c3c0e882c1812443150109"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/fixed__pair_cross__original__base__s17/market_metrics.csv": {
+    "bytes": 36142,
+    "sha256": "ab65808d5b1b48dbdc6cb05dd27f674923c2344e2241873afaa91b48d66ef1b1"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/fixed__pair_cross__original__base__s17/training.json": {
+    "bytes": 2212,
+    "sha256": "0c7c1643b10e5acc3c8ed239801bae96582c51d8870911b990322d144ebea6a8"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/fixed__pair_cross__original__base__s29/market_metrics.csv": {
+    "bytes": 36159,
+    "sha256": "dc72c231a0b4dd341aebf3b401e6abca7f615895d208be3b361b112edca981f7"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/fixed__pair_cross__original__base__s29/training.json": {
+    "bytes": 2212,
+    "sha256": "825b75002a00048ed2b3d9ebba5dc3eaee127630d8db75a86ccb943ca1d87251"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/fixed__pair_cross__original__base__s43/market_metrics.csv": {
+    "bytes": 36110,
+    "sha256": "2daca2daf5b3daf4c0615c60b77a8ed092aee25f76797e529b1f4eeec86d310b"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/fixed__pair_cross__original__base__s43/training.json": {
+    "bytes": 2211,
+    "sha256": "679b97bd34be3e307835f4a8e2db808ae9c6a4223dfd06314938e39bb1989f9a"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/fixed__symmetric_mlp__mixed__base__s17/market_metrics.csv": {
+    "bytes": 36113,
+    "sha256": "6aa63e04889fb8a36731d9718ad127320bd686bd571b44d36686ea52905d1440"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/fixed__symmetric_mlp__mixed__base__s17/training.json": {
+    "bytes": 2205,
+    "sha256": "108c63afb6c29d7c83ba431891faa2c7845e25415b7325c29910aa828f376dcc"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/fixed__symmetric_mlp__mixed__base__s29/market_metrics.csv": {
+    "bytes": 36136,
+    "sha256": "8f49822c642a7472275a84bd6135476e7f9b6f5c851ff3eeeff4aa99eebb403b"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/fixed__symmetric_mlp__mixed__base__s29/training.json": {
+    "bytes": 2203,
+    "sha256": "54fee2438867b1aad8b50fcc23ec399fa6e5ad59048d61f3c696eaeab2dfbdb7"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/fixed__symmetric_mlp__original__base__s17/market_metrics.csv": {
+    "bytes": 36628,
+    "sha256": "0e2d23eafacae473dc9ba4946b913d3e077a2660158bc1f72ad32929bec24ecd"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/fixed__symmetric_mlp__original__base__s17/training.json": {
+    "bytes": 2209,
+    "sha256": "34c495e5827c7ca8956d816e04e86651dd578a39fef14b0104bbf7ba81b033a4"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/fixed__symmetric_mlp__original__base__s29/market_metrics.csv": {
+    "bytes": 36566,
+    "sha256": "a35ffc17358eb4fe2df9a8040202e1e6782522acf101bf1948e574ad55ad7f50"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/fixed__symmetric_mlp__original__base__s29/training.json": {
+    "bytes": 2209,
+    "sha256": "cf1573467d4c3acb5b14b88b5f16d64f60215bcecd0715b7ef071c3b80259e83"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/fixed__symmetric_mlp__original__base__s43/market_metrics.csv": {
+    "bytes": 36638,
+    "sha256": "598936177d69fe48fef67c8cc4fded1111a11225974d9ab646b95aaf92aac0fb"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/fixed__symmetric_mlp__original__base__s43/training.json": {
+    "bytes": 2212,
+    "sha256": "9212dc09bc257920369742197673bfbff02db1c6e80f4c2c1b2c2aecf8f0fab5"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/fixed__tabm8__original__base__s17/market_metrics.csv": {
+    "bytes": 141196,
+    "sha256": "cb3c37c4687b25fd4f6efd6cc8d32f73639802bc9c7445bb2bec1f677e62916c"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/fixed__tabm8__original__base__s17/training.json": {
+    "bytes": 2213,
+    "sha256": "aa17586960082962cf99b56ca9eb8d8cc07e3e6e9ec2e792ed85d521e93e7beb"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/fixed__tabm8__original__base__s29/market_metrics.csv": {
+    "bytes": 141148,
+    "sha256": "20c940ac8b8eb85cdfd899c4beb27dcf9c7bc5e950fb42dcc3f3d68b50190185"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/fixed__tabm8__original__base__s29/training.json": {
+    "bytes": 2211,
+    "sha256": "6d8bdc8bccd58fa684031b1d58a1c2d34632c217b553d913d1f05ac071c64f51"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/fixed__tabm8__original__base__s43/market_metrics.csv": {
+    "bytes": 141163,
+    "sha256": "d00a0d5c348bdc959d33a6991b8b947765a54871cad208afa037809b2d54b5b1"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/fixed__tabm8__original__base__s43/training.json": {
+    "bytes": 2212,
+    "sha256": "34f434eb2644242da286b8537446f2619c983dcb22e2562d8868e643b339cfc5"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/fixed__token_attention__original__base__s17/market_metrics.csv": {
+    "bytes": 36908,
+    "sha256": "9b6cbb33f61b044f1363489c969b3d38da7efbe5fbf8fa4c8bc4ce24f190d14f"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/fixed__token_attention__original__base__s17/training.json": {
+    "bytes": 2213,
+    "sha256": "8b7abf6b81334a07a2e7ee9568f6d0d787903846117a3ed1d3e2bf27e39fcf7a"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/fixed__token_attention__original__base__s29/market_metrics.csv": {
+    "bytes": 36946,
+    "sha256": "3a2f71770c9dca87d635665a87863943732322881dc1b0eef4be04df3197c2d8"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/fixed__token_attention__original__base__s29/training.json": {
+    "bytes": 2209,
+    "sha256": "ba79aea39ff3537d36514c54619b25794a52fc5701cb6b284ea06ecf9f838771"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/fixed__token_attention__original__base__s43/market_metrics.csv": {
+    "bytes": 36925,
+    "sha256": "f37209e305245da43fea5e89fd098870cb2e6c6595a46f2449fb5a5e7c75ebf1"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/fixed__token_attention__original__base__s43/training.json": {
+    "bytes": 2211,
+    "sha256": "d92b5cb033f62f88ceae71a65f1d31d00ab2d81efd9f08158ddb58df1650a792"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/null__pair_cross__mixed__base__s17/market_metrics.csv": {
+    "bytes": 35400,
+    "sha256": "35e4f1cae6379474dcddfb70abe3f4f786f5cdb1aad33d9c76cef51cc5d2d4a6"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/null__pair_cross__mixed__base__s17/training.json": {
+    "bytes": 2204,
+    "sha256": "c54a3aabd6492a38d70c278179516b0d69bece044f72ae904c046bc1f49da95e"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/null__pair_cross__mixed__base__s29/market_metrics.csv": {
+    "bytes": 35414,
+    "sha256": "9cdcd0de4f53c9db8d7df0cba89999f96b3e816c495299532956da6f32dcb881"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/null__pair_cross__mixed__base__s29/training.json": {
+    "bytes": 2204,
+    "sha256": "e6f71fd0604eb6c03a55c874c524ac28b5529e3f2a7a9a44df43755e5f72a374"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/null__pair_cross__mixed__base__s43/market_metrics.csv": {
+    "bytes": 35410,
+    "sha256": "371eb1cd723c327d0fad4a7e13b98e56a7c0c9c7d02bba9b00c703a428075da1"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/null__pair_cross__mixed__base__s43/training.json": {
+    "bytes": 2199,
+    "sha256": "b8c355397bbd9c066fb971529507a4e3ab1204a04b195ecf6047b7ddfab9dab7"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/null__pair_cross__original__base__s17/market_metrics.csv": {
+    "bytes": 35873,
+    "sha256": "1ae0f4df99c32c7ac97dfded420b9a4bb2af2c083e17724395c10159e192e7f5"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/null__pair_cross__original__base__s17/training.json": {
+    "bytes": 2214,
+    "sha256": "9e418f6efd9aae5709f3795bab8437d51f89689294dfedf9e10e964d210b22ba"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/null__pair_cross__original__base__s29/market_metrics.csv": {
+    "bytes": 35891,
+    "sha256": "f417c49772211cb861a8f293443f3c7969e946790f40c1f2c09a9778f4bfe304"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/null__pair_cross__original__base__s29/training.json": {
+    "bytes": 2210,
+    "sha256": "043f36771caf4eebbe192c8d7993a5f6bb5b2676951fa17642272d6677394b34"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/null__pair_cross__original__base__s43/market_metrics.csv": {
+    "bytes": 35868,
+    "sha256": "fb8c0318db26235a5265b6f11c1a1fea5e80df795cfe06ed4548265d230ca25c"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/null__pair_cross__original__base__s43/training.json": {
+    "bytes": 2213,
+    "sha256": "0ab2dd650f38ae119fd9608b30358f39ab4dc91f6c48af335f0fc839a3063e4b"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/null__symmetric_mlp__mixed__base__s17/market_metrics.csv": {
+    "bytes": 35894,
+    "sha256": "1894cc7c078ac6f5f1d3802c1987889b316cf0018b56d6c729bf64f2265fe6ac"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/null__symmetric_mlp__mixed__base__s17/training.json": {
+    "bytes": 2204,
+    "sha256": "54ca31e52629b8e1c6ff15aaf7745296f1fc5dd7fbb9eedec5799067af5c753f"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/null__symmetric_mlp__mixed__base__s29/market_metrics.csv": {
+    "bytes": 35897,
+    "sha256": "a9970c1187183fe59a63421633b1bdeffc9ef28865a353f2bbb282f488fbd078"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/null__symmetric_mlp__mixed__base__s29/training.json": {
+    "bytes": 2208,
+    "sha256": "473dc9d840da64e45e0e13b9961f2ff83d2428d33a63e6c7423e00bc466fce37"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/null__symmetric_mlp__mixed__base__s43/market_metrics.csv": {
+    "bytes": 35854,
+    "sha256": "9f2e2f8c9c6c364afdb436b90e75cf239bc0b24a676d6c73b074da82f220eada"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/null__symmetric_mlp__mixed__base__s43/training.json": {
+    "bytes": 2202,
+    "sha256": "a34836d033ad70cde339f86ec6f7646bd20a236318964b0e362d622a2648fb44"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/null__symmetric_mlp__original__base__s17/market_metrics.csv": {
+    "bytes": 36328,
+    "sha256": "5de0b72e0fa5ce3b57ef53023764f4af3438ac15461eebbee81c4ca842395cee"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/null__symmetric_mlp__original__base__s17/training.json": {
+    "bytes": 2207,
+    "sha256": "b54c6ec437b84f651abbc5258fd2264111979e4db9fde38451d197624dec624b"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/null__symmetric_mlp__original__base__s29/market_metrics.csv": {
+    "bytes": 36335,
+    "sha256": "fa94573972692b53ebd27ebff352ab22d250547bd4e3d32449a6713c6c915429"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/null__symmetric_mlp__original__base__s29/training.json": {
+    "bytes": 2218,
+    "sha256": "ef13b90579c371db17774dd2501b0db7d56aca328c201d84f1a8a9904ef5d313"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/null__symmetric_mlp__original__base__s43/market_metrics.csv": {
+    "bytes": 36329,
+    "sha256": "62365d5a5f8d62ee766b3466560adae6c382a0735ad9493bf62e9cb0fa1cd08b"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/null__symmetric_mlp__original__base__s43/training.json": {
+    "bytes": 2215,
+    "sha256": "3c01303259beb4c5025a27eee0cdc89a1fdb11d73931693df5f9eeb64026efe9"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/null__tabm8__mixed__base__s17/market_metrics.csv": {
+    "bytes": 138188,
+    "sha256": "dc5abc4fa8d89b239404770cfdafe028a54523ef24686814db742f1282a95e69"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/null__tabm8__mixed__base__s17/training.json": {
+    "bytes": 2204,
+    "sha256": "b3d472a86b68fd56e888ac4b083b3de1ef96b004421073aec01ec9bcbfef22d4"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/null__tabm8__mixed__base__s29/market_metrics.csv": {
+    "bytes": 138029,
+    "sha256": "3d3a8b31e5de5a66913d20f9a8282d3e7ef7e863882256add920087f354e0566"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/null__tabm8__mixed__base__s29/training.json": {
+    "bytes": 2203,
+    "sha256": "6092c6402ee69af05c099f300e5942920aaff9ce88b82714f1488c106933af9e"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/null__tabm8__mixed__base__s43/market_metrics.csv": {
+    "bytes": 138179,
+    "sha256": "d4f82fb53ef01b764c7556e84190386bb09345c0e3567068ddc79853df2aff68"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/null__tabm8__mixed__base__s43/training.json": {
+    "bytes": 2210,
+    "sha256": "195e5d02c556380753ccc7db89db11f02bd962d15a8df1223f4bd44dbd92423f"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/null__tabm8__mixed__shuffled_social__s17/market_metrics.csv": {
+    "bytes": 145133,
+    "sha256": "8783651d0dfc49bc076a7e72218784d06294ae05fff045de7ca8fa9dfa356b42"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/null__tabm8__mixed__shuffled_social__s17/training.json": {
+    "bytes": 2206,
+    "sha256": "400c5c91cf0311e9e2517eee7650b7ee2f234c04982a8bbb7d908ddc8d950553"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/null__tabm8__mixed__shuffled_social__s29/market_metrics.csv": {
+    "bytes": 145011,
+    "sha256": "3810ce9a17ae5fac55e670deace3fbc91af2cda0d77a56692ee331d0c817287c"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/null__tabm8__mixed__shuffled_social__s29/training.json": {
+    "bytes": 2204,
+    "sha256": "b2dcc89c086bbc0651fd88a96c5efd55070d0ade6be3b35ca1867cead6aeebed"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/null__tabm8__mixed__shuffled_social__s43/market_metrics.csv": {
+    "bytes": 145122,
+    "sha256": "7f05c150e4917cee71bedb354033283b0675e7088256844653e05d9a40831174"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/null__tabm8__mixed__shuffled_social__s43/training.json": {
+    "bytes": 2205,
+    "sha256": "579afdfd43b6068c1299337def3557d0261674367089346930b91f3fddff04e7"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/null__tabm8__mixed__social__s17/market_metrics.csv": {
+    "bytes": 139416,
+    "sha256": "7fc71e1ea2e569e6cc97fc53b4333f648ca9f088098e5a8ba63a1b6f773cb256"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/null__tabm8__mixed__social__s17/training.json": {
+    "bytes": 2206,
+    "sha256": "b11b07dae41eb682f7948ef07217fdd66ce29ed6ddbc2d21800f074b335123e6"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/null__tabm8__mixed__social__s29/market_metrics.csv": {
+    "bytes": 139327,
+    "sha256": "d1a688d096dfa14c47c6eb1d4904c55090fbeb6021c14f332fa65ae82e5305f8"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/null__tabm8__mixed__social__s29/training.json": {
+    "bytes": 2208,
+    "sha256": "bdc98eae00dd3f48001eaae2937481345449769f41f0da695eef7f29004ccc39"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/null__tabm8__mixed__social__s43/market_metrics.csv": {
+    "bytes": 139369,
+    "sha256": "bc03147d4a9cadff61838e80d0d256d853b6c00dbb3d6ef568cd17524e964358"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/null__tabm8__mixed__social__s43/training.json": {
+    "bytes": 2204,
+    "sha256": "df0e115b363fd7bfdca612e8aceab56a7709992990e750c49b9e9d93f17db021"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/null__tabm8__original__base__s17/market_metrics.csv": {
+    "bytes": 140088,
+    "sha256": "6bf9cd8c578f0621512d68e8363474c7773af131f0c11cd829d83fa771cf6f67"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/null__tabm8__original__base__s17/training.json": {
+    "bytes": 2211,
+    "sha256": "c7c224473579d5e951ef5af59afb7d4ba18f55c48775bceebf1a76e22816d9b8"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/null__tabm8__original__base__s29/market_metrics.csv": {
+    "bytes": 139974,
+    "sha256": "3d7ddd09b97a73a92e54e0ceb18702c9e8f6393e3634c11ec4b9314be0b97583"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/null__tabm8__original__base__s29/training.json": {
+    "bytes": 2217,
+    "sha256": "9449ee8aae5d61b3aa05da41d652487787df73e01263725f04f5e2b92a057b56"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/null__tabm8__original__base__s43/market_metrics.csv": {
+    "bytes": 140094,
+    "sha256": "2cc10c87d5f4f25d89e928c5d259eb8a320155c6ca464e0876ba941ddfda2006"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/null__tabm8__original__base__s43/training.json": {
+    "bytes": 2210,
+    "sha256": "ae3e3b43fc3f3a2259969464ac56b8108861b549431fb129ef68c7b88cf40088"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/null__token_attention__mixed__base__s17/market_metrics.csv": {
+    "bytes": 36220,
+    "sha256": "4ff9ebac250d191528b271ab4fdd7059e98444941866916adb421a4dd5e016ca"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/null__token_attention__mixed__base__s17/training.json": {
+    "bytes": 2203,
+    "sha256": "a0a8d63c275c66eb67a6697c0ba9cb2c8984cee81345e5574cac8f7b1e6289ee"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/null__token_attention__mixed__base__s29/market_metrics.csv": {
+    "bytes": 36201,
+    "sha256": "3dc005e05bf47601482c7372e5656e3eb3137bece582b694482597c521878d37"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/null__token_attention__mixed__base__s29/training.json": {
+    "bytes": 2201,
+    "sha256": "337f121bf1fbb830eb9ac074aa007a6b877f9b40e37a7904170fd51124ba03a6"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/null__token_attention__mixed__base__s43/market_metrics.csv": {
+    "bytes": 36230,
+    "sha256": "abff3c5e59b3d4f5f0227a4de776ae437cc79062d1e6e6c3b17aeee5e3abe75a"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/null__token_attention__mixed__base__s43/training.json": {
+    "bytes": 2204,
+    "sha256": "61a1b2b5c79fdf1a3aae603bf56b0c86f56c7bbcd16c6c5d932049006d9e47f6"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/null__token_attention__original__base__s17/market_metrics.csv": {
+    "bytes": 36665,
+    "sha256": "227ae6407a85587307718b7b003a0e324429b3de52d87bceb998d520f96943f8"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/null__token_attention__original__base__s17/training.json": {
+    "bytes": 2211,
+    "sha256": "4f20ede0607cd77bda6b701a3b4155fcd6c125fe9e04d8a97fac99bbb1e756a6"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/null__token_attention__original__base__s29/market_metrics.csv": {
+    "bytes": 36701,
+    "sha256": "fd80b62725bf309b99fe09e0b5464596e9585954a845689ceda95bcd013d52ef"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/null__token_attention__original__base__s29/training.json": {
+    "bytes": 2211,
+    "sha256": "e64166c5b6230346d18766bae38b274244dc548a9cd2f46af4806add629adc3d"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/null__token_attention__original__base__s43/market_metrics.csv": {
+    "bytes": 36689,
+    "sha256": "bad4c4f54f6fef7c83e1734de8ee5039a004322a81089f1d7fd8eefb88fa7c4e"
+  },
+  "history/frontier_research_2026-11-06/history/superseded_multiseed/results/runs/null__token_attention__original__base__s43/training.json": {
+    "bytes": 2210,
+    "sha256": "47600997992c795b89af340c84e8f29aa19d2ea6a678735b16d58840642a379d"
+  },
+  "history/frontier_research_2026-11-06/results/joint_semantic/comparisons.json": {
+    "bytes": 2452,
+    "sha256": "0bd7b33d3106ca92c52ee736a211bae5f079241542795beb69b1954d9907bb54"
+  },
+  "history/frontier_research_2026-11-06/results/joint_semantic/completion.json": {
+    "bytes": 376,
+    "sha256": "b109574a9ec6cf198d0fad42365068da76eff0f9678358cc81ef45016563d0c3"
+  },
+  "history/frontier_research_2026-11-06/results/joint_semantic/environment.json": {
+    "bytes": 140,
+    "sha256": "c8c517cff562d4c3e36f0312d8a03856df660f0e289a1213565f488110532751"
+  },
+  "history/frontier_research_2026-11-06/results/joint_semantic/input_provenance.json": {
+    "bytes": 29991,
+    "sha256": "b94972a0a068518f2934f318530d456305e3a4b4130955780df73ad401fa5d3f"
+  },
+  "history/frontier_research_2026-11-06/results/joint_semantic/protocol_frozen.json": {
+    "bytes": 3776,
+    "sha256": "f682ccf83509e32b2d230016f4915fd3679674953a973a28baf67ae8be84871e"
+  },
+  "history/frontier_research_2026-11-06/results/joint_semantic/summary.csv": {
+    "bytes": 4092,
+    "sha256": "f9372b9c902190a9186b4a2263c98fd3cd149ebb933ae9625c3b4042a868462e"
+  },
+  "history/frontier_research_2026-11-06/results/real_graph/baseline_comparison.json": {
+    "bytes": 903,
+    "sha256": "abf6b08d807a94db2cb835a6a6627371f83b3d51f9365a80083d1c0098971a85"
+  },
+  "history/frontier_research_2026-11-06/results/real_graph/metadata.json": {
+    "bytes": 4488,
+    "sha256": "9bd55f4003a61b608218e276fa3e61626931f1044529b890247df4bb9c0e9cb0"
+  },
+  "history/frontier_research_2026-11-06/results/real_graph/protocol.json": {
+    "bytes": 2783,
+    "sha256": "34a13a557f0f2588cee12a755029df1e077ec4b827bc2840cd9d119329571ae0"
+  },
+  "history/frontier_research_2026-11-06/results/real_graph/selection_frozen.json": {
+    "bytes": 1199,
+    "sha256": "e23ae0076289d9b65d18b997dfd84833ade8f531d70a212eb853420ff6e8377c"
+  },
+  "history/frontier_research_2026-11-06/results/real_graph/test_metrics.csv": {
+    "bytes": 305,
+    "sha256": "f7208c226806784fc2902460b9a82464c31ccc1634be103c0862aced025f0ef7"
+  },
+  "history/frontier_research_2026-11-06/results/real_graph/validation_metrics.csv": {
+    "bytes": 1108,
+    "sha256": "b446e10050ac3bebbb849be2cbee3a4b5f4eb02ad8f2d0d27186754bc506c609"
+  },
+  "history/frontier_research_2026-11-06/results/semantic_coldstart/cpu_text_smoke.json": {
+    "bytes": 486,
+    "sha256": "6f8b9315fbc8834f41a0915fd4669f1a2917cd44c550ad89644631e8b71431e5"
+  },
+  "history/frontier_research_2026-11-06/results/semantic_coldstart/data_audit.json": {
+    "bytes": 1370,
+    "sha256": "de264d91906fde25bb5db22b5332c109a5f32d876495c1cb5e4f45b3d1e9cd22"
+  },
+  "history/frontier_research_2026-11-06/results/semantic_coldstart/frozen_split.json": {
+    "bytes": 96947,
+    "sha256": "4f7347c232691086c0e767941f85287a1f4c6c67fa84c8874c3c6a52468062cf"
+  },
+  "history/frontier_research_2026-11-06/results/semantic_coldstart/genres_per_user.csv": {
+    "bytes": 1065897,
+    "sha256": "0a4197654dcc826df9ea671349f64b223a639775db4890fda4dfc72b55f7f726"
+  },
+  "history/frontier_research_2026-11-06/results/semantic_coldstart/genres_result.json": {
+    "bytes": 1866,
+    "sha256": "682a98ddfdd022917528708f55a8939af53dae984308f42a8fe74504ea15157e"
+  },
+  "history/frontier_research_2026-11-06/results/semantic_coldstart/minilm_per_user.csv": {
+    "bytes": 1079695,
+    "sha256": "2c9bfd81c4f3f2de70e07c404f1041d71943ea7bb442d6182b1629b434049e78"
+  },
+  "history/frontier_research_2026-11-06/results/semantic_coldstart/minilm_result.json": {
+    "bytes": 3458,
+    "sha256": "f47ddcb59df15a19bbb3839643025348ff211aadda77a4094f65bf45426c6cfa"
+  },
+  "history/frontier_research_2026-11-06/results/semantic_coldstart/random_per_user.csv": {
+    "bytes": 1049831,
+    "sha256": "da20f76b14dd551bf24d7e58ed87a4ff5148dfa7bad8f3aa45efeeef75be72f8"
+  },
+  "history/frontier_research_2026-11-06/results/semantic_coldstart/random_result.json": {
+    "bytes": 1867,
+    "sha256": "d4b4ab78593565e35b37741f5b162d5be470d0bf2584f35f2e3f5feb71d2811b"
+  },
+  "history/frontier_research_2026-11-06/results/semantic_coldstart/tags_per_user.csv": {
+    "bytes": 1070731,
+    "sha256": "1c49f1b84bcf12a2e1c2334df7e75213b63ab6908da176c0d79de27ae6095757"
+  },
+  "history/frontier_research_2026-11-06/results/semantic_coldstart/tags_result.json": {
+    "bytes": 1861,
+    "sha256": "9ca102b29c763964a51070813c6cb185b380f068a2b9becd2d13dd95315dd530"
+  },
+  "history/frontier_research_2026-11-06/results/semantic_coldstart/tfidf_per_user.csv": {
+    "bytes": 1096928,
+    "sha256": "c7657902004db394e9e5a59213bef0dd906ec4f19209bda3859eae276e708c93"
+  },
+  "history/frontier_research_2026-11-06/results/semantic_coldstart/tfidf_result.json": {
+    "bytes": 1865,
+    "sha256": "2cda1e657c2e58762e05328b7f8dd6fd9343bf2067b548d7d196d3d4cddb95ea"
+  },
+  "history/frontier_research_2026-11-06/results/source_snapshot/benchmark_executed.py": {
+    "bytes": 18309,
+    "sha256": "bf3e7b83e1d5b16e8a13820865ceeda6d9e6580aeae077a6206cb039457a8f13"
+  },
+  "history/frontier_research_2026-11-06/results/source_snapshot/challengers.py": {
+    "bytes": 6635,
+    "sha256": "4184826f4bbe02a46b6b7cc7c4a892c0cf5e99a4a961262a42088c27b8026e62"
+  },
+  "history/frontier_research_2026-11-06/results/joint_semantic/runs/coordination__tabm8__mixed__random32__s17/market_metrics.csv": {
+    "bytes": 37854,
+    "sha256": "1fb01982be4146885078497fb11ef805b4afb0fefe6393e52ec6b251a0e6a11b"
+  },
+  "history/frontier_research_2026-11-06/results/joint_semantic/runs/coordination__tabm8__mixed__random32__s17/training.json": {
+    "bytes": 2202,
+    "sha256": "233b0bc87cc5cec149df6e48f98ad2f5f36e8881255dbe13c0d2745f67c1de0d"
+  },
+  "history/frontier_research_2026-11-06/results/joint_semantic/runs/coordination__tabm8__mixed__semantic32__s17/market_metrics.csv": {
+    "bytes": 38158,
+    "sha256": "8a1b9f1194d85c0ea2a89098fc3584bd4683a9e593622638bc8e8fb4b22b1d27"
+  },
+  "history/frontier_research_2026-11-06/results/joint_semantic/runs/coordination__tabm8__mixed__semantic32__s17/training.json": {
+    "bytes": 2195,
+    "sha256": "b4577dca43b04f3e1edfbe62657e15c5ec41f8b79bbf2680d4ed19f92643dd9f"
+  },
+  "history/frontier_research_2026-11-06/results/runs/complement__pair_cross__mixed__base__s17/market_metrics.csv": {
+    "bytes": 37268,
+    "sha256": "b23218d53c65c97cd5c3446d5251452eb11602266aa5b0c12042777db65a39c6"
+  },
+  "history/frontier_research_2026-11-06/results/runs/complement__pair_cross__mixed__base__s17/training.json": {
+    "bytes": 2195,
+    "sha256": "433a0bf25e40ad083b4483d8aa74a0ea9b0dc02d06029352080f10b028e88f7e"
+  },
+  "history/frontier_research_2026-11-06/results/runs/complement__pair_cross__original__base__s17/market_metrics.csv": {
+    "bytes": 37753,
+    "sha256": "f31e99d15d610bede321462abf0c033b61fec4f22e76fe367fa2bdaaf7725394"
+  },
+  "history/frontier_research_2026-11-06/results/runs/complement__pair_cross__original__base__s17/training.json": {
+    "bytes": 2203,
+    "sha256": "b4e8096749d2a03d40199f7c2d53a7ee6227292ebcd32281d4480865d2dbbc64"
+  },
+  "history/frontier_research_2026-11-06/results/runs/complement__symmetric_mlp__mixed__base__s17/market_metrics.csv": {
+    "bytes": 37687,
+    "sha256": "65a1e8f7e73912f4f7d9e97bb27292dea11a48347044eadd8033bca79a3e7060"
+  },
+  "history/frontier_research_2026-11-06/results/runs/complement__symmetric_mlp__mixed__base__s17/training.json": {
+    "bytes": 2192,
+    "sha256": "505a7f94f03156c81019e38417b3c459efcf6ade59b73f1ae601289f07878715"
+  },
+  "history/frontier_research_2026-11-06/results/runs/complement__symmetric_mlp__original__base__s17/market_metrics.csv": {
+    "bytes": 38179,
+    "sha256": "f0dcd3784d9fba207411bef5a6398b7024253edf67e42a23028b2d0fa27ba8f6"
+  },
+  "history/frontier_research_2026-11-06/results/runs/complement__symmetric_mlp__original__base__s17/training.json": {
+    "bytes": 2196,
+    "sha256": "3692b6007f04b6af95175e1f721da2f9480a6093b1c9ccdba912c640dddbb1a1"
+  },
+  "history/frontier_research_2026-11-06/results/runs/complement__tabm8__mixed__base__s17/market_metrics.csv": {
+    "bytes": 145613,
+    "sha256": "f911a5a0ca92aaa2de2ed9773cdc209a98a53e5f8be8676289fdcfecf6dbcda0"
+  },
+  "history/frontier_research_2026-11-06/results/runs/complement__tabm8__mixed__base__s17/training.json": {
+    "bytes": 2203,
+    "sha256": "a14280f360425319b93dc6ea94e46175d798c46b1ab1df11817e9b724a0391f1"
+  },
+  "history/frontier_research_2026-11-06/results/runs/complement__tabm8__mixed__shuffled_social__s17/market_metrics.csv": {
+    "bytes": 152605,
+    "sha256": "b1525211d66122843d614b55677b9fef624c344489a2846323774c079ea5b969"
+  },
+  "history/frontier_research_2026-11-06/results/runs/complement__tabm8__mixed__shuffled_social__s17/training.json": {
+    "bytes": 2195,
+    "sha256": "34e545b78df1746d5251dc039ede7d922c4640e514cfb64e5ce3c09755338d25"
+  },
+  "history/frontier_research_2026-11-06/results/runs/complement__tabm8__mixed__social__s17/market_metrics.csv": {
+    "bytes": 146873,
+    "sha256": "aebb1ba534f2539be1bcc63bb3175a1a9369348be2be047cb99f2fb600261dbe"
+  },
+  "history/frontier_research_2026-11-06/results/runs/complement__tabm8__mixed__social__s17/training.json": {
+    "bytes": 2194,
+    "sha256": "1358b2bd850bdeaf1f3905345468677570216f045306c22be821e9aefc5cde7b"
+  },
+  "history/frontier_research_2026-11-06/results/runs/complement__tabm8__original__base__s17/market_metrics.csv": {
+    "bytes": 147429,
+    "sha256": "b6de22f0886c0b6f653d939435d4608bc167236de03a7597de2bc21af5fd2057"
+  },
+  "history/frontier_research_2026-11-06/results/runs/complement__tabm8__original__base__s17/training.json": {
+    "bytes": 2205,
+    "sha256": "4091127f46f2b925b622c45e90262a5e8e46235285e4754429036c8900ec297d"
+  },
+  "history/frontier_research_2026-11-06/results/runs/complement__token_attention__mixed__base__s17/market_metrics.csv": {
+    "bytes": 38049,
+    "sha256": "be3520d7383a65cb845f8c806ee9f82cad18af34a9b213c714171bbfeb9b35c9"
+  },
+  "history/frontier_research_2026-11-06/results/runs/complement__token_attention__mixed__base__s17/training.json": {
+    "bytes": 2193,
+    "sha256": "8fca56dac7d99778bbe18db47c1731b278332c455156de39d5ea4cd7680f58d4"
+  },
+  "history/frontier_research_2026-11-06/results/runs/complement__token_attention__original__base__s17/market_metrics.csv": {
+    "bytes": 38522,
+    "sha256": "95c9050630f44d3d97d287cc3f0023e5c237ba7baa72c694be76d2d1a3aa9c9f"
+  },
+  "history/frontier_research_2026-11-06/results/runs/complement__token_attention__original__base__s17/training.json": {
+    "bytes": 2204,
+    "sha256": "bb0e185fb6a1bb86327d72c994be18c7ebb12a5d935581facca1f2457853f1aa"
+  },
+  "history/frontier_research_2026-11-06/results/runs/conflict__pair_cross__mixed__base__s17/market_metrics.csv": {
+    "bytes": 36656,
+    "sha256": "66124dbfee066518abb0722dcf721eccab48714e93f5058431e787e45a7dc53b"
+  },
+  "history/frontier_research_2026-11-06/results/runs/conflict__pair_cross__mixed__base__s17/training.json": {
+    "bytes": 2199,
+    "sha256": "0ebcaa2f7f2b4f8a33119c38961427e99cae208447ef66522702aa03dbd2ab08"
+  },
+  "history/frontier_research_2026-11-06/results/runs/conflict__pair_cross__original__base__s17/market_metrics.csv": {
+    "bytes": 37174,
+    "sha256": "dd92d0b6346aefef535a4c9bcc04d8d413e2a6578b4c8d81cb3f5cf28848d085"
+  },
+  "history/frontier_research_2026-11-06/results/runs/conflict__pair_cross__original__base__s17/training.json": {
+    "bytes": 2214,
+    "sha256": "ddd8a81820f766f0b321f9d0058305f3f81bb07a496ee734125b3100e2fbeb8b"
+  },
+  "history/frontier_research_2026-11-06/results/runs/conflict__symmetric_mlp__mixed__base__s17/market_metrics.csv": {
+    "bytes": 37110,
+    "sha256": "abd0985388e1d05023d82ff6d4a7f160c90d861f7b6f1a65d2a185983aceb2b6"
+  },
+  "history/frontier_research_2026-11-06/results/runs/conflict__symmetric_mlp__mixed__base__s17/training.json": {
+    "bytes": 2203,
+    "sha256": "4260125dfa2bcf715eb99ef59032e04706cf0b03315a2ed5c84e07db779cfa6a"
+  },
+  "history/frontier_research_2026-11-06/results/runs/conflict__symmetric_mlp__original__base__s17/market_metrics.csv": {
+    "bytes": 37537,
+    "sha256": "2845611b009d3ae77fb449d3ad035bb0a46e86d2d8be633af924b33c67add3ef"
+  },
+  "history/frontier_research_2026-11-06/results/runs/conflict__symmetric_mlp__original__base__s17/training.json": {
+    "bytes": 2211,
+    "sha256": "ca39b04bf73e82c69a1f23e0f457e898a714921e8798a1d285ed47a8fcec4888"
+  },
+  "history/frontier_research_2026-11-06/results/runs/conflict__tabm8__mixed__base__s17/market_metrics.csv": {
+    "bytes": 143121,
+    "sha256": "5a1735655587272da0e6e56f85c0069b1b825396d5eceee6048b574b5b78e682"
+  },
+  "history/frontier_research_2026-11-06/results/runs/conflict__tabm8__mixed__base__s17/training.json": {
+    "bytes": 2205,
+    "sha256": "dc077a1ffb1cdaca908add42adbd44dd8fc0c1f060c5f03e363ee50863ae8848"
+  },
+  "history/frontier_research_2026-11-06/results/runs/conflict__tabm8__mixed__shuffled_social__s17/market_metrics.csv": {
+    "bytes": 150074,
+    "sha256": "3462bb1c91b19ed1569ac6db91ace5f8fe46cd67aa273c5a525f3f14a5c229d3"
+  },
+  "history/frontier_research_2026-11-06/results/runs/conflict__tabm8__mixed__shuffled_social__s17/training.json": {
+    "bytes": 2206,
+    "sha256": "80f20db404eee816857d1af0ea1610b31d583561ba9b6a283e347680d03db7fd"
+  },
+  "history/frontier_research_2026-11-06/results/runs/conflict__tabm8__mixed__social__s17/market_metrics.csv": {
+    "bytes": 144334,
+    "sha256": "b99ce8dcca71e3bc972316e081ff0b68cc17f97afc7434153e9142883ea443bb"
+  },
+  "history/frontier_research_2026-11-06/results/runs/conflict__tabm8__mixed__social__s17/training.json": {
+    "bytes": 2198,
+    "sha256": "65ecbe3809af1382b97b59c5de4be1fee57342fd324468f0e0ab839d3d84d194"
+  },
+  "history/frontier_research_2026-11-06/results/runs/conflict__tabm8__original__base__s17/market_metrics.csv": {
+    "bytes": 144896,
+    "sha256": "508200a066f933a378a5fa423db6952f7469b8fcacff8e2bc5aaaaa0ca5cd0ae"
+  },
+  "history/frontier_research_2026-11-06/results/runs/conflict__tabm8__original__base__s17/training.json": {
+    "bytes": 2208,
+    "sha256": "8ebe35f2670a77f10f9e0184097ee6e65c8666e9dc0f37dc59a2559604630272"
+  },
+  "history/frontier_research_2026-11-06/results/runs/conflict__token_attention__mixed__base__s17/market_metrics.csv": {
+    "bytes": 37449,
+    "sha256": "b7fb2b6589b2e3677e99fd71773c2d4bc28dee33d9cc8996ba25188115847f44"
+  },
+  "history/frontier_research_2026-11-06/results/runs/conflict__token_attention__mixed__base__s17/training.json": {
+    "bytes": 2200,
+    "sha256": "497315b3e3fc6c8f9cf30fe1d5647fce4955730b6e811aaaa6f785d73bf434b4"
+  },
+  "history/frontier_research_2026-11-06/results/runs/conflict__token_attention__original__base__s17/market_metrics.csv": {
+    "bytes": 37926,
+    "sha256": "954e517fb4dc1c56fd1cc19c30dc76689f9d3d8e9b98ddcc324352b9e43b9caa"
+  },
+  "history/frontier_research_2026-11-06/results/runs/conflict__token_attention__original__base__s17/training.json": {
+    "bytes": 2212,
+    "sha256": "1d90f6617cc450333c74732d45c289dfab582f9a3f733a04b10bf19e9d146a2d"
+  },
+  "history/frontier_research_2026-11-06/results/runs/coordination__pair_cross__mixed__base__s17/market_metrics.csv": {
+    "bytes": 37947,
+    "sha256": "e60aa78d636c2d0cc868ea9a294facba1d575333a484eddadc594f463b51f2b1"
+  },
+  "history/frontier_research_2026-11-06/results/runs/coordination__pair_cross__mixed__base__s17/training.json": {
+    "bytes": 2203,
+    "sha256": "15a22aff05736685c21a8c0f7926764b446b00c3f6151faddca1ac7a257b1106"
+  },
+  "history/frontier_research_2026-11-06/results/runs/coordination__pair_cross__original__base__s17/market_metrics.csv": {
+    "bytes": 38455,
+    "sha256": "65f13fbee640909cdb6194bb8e55c4ac55d034252a7759d6f13e02e8c060164c"
+  },
+  "history/frontier_research_2026-11-06/results/runs/coordination__pair_cross__original__base__s17/training.json": {
+    "bytes": 2211,
+    "sha256": "92b51e9184f5a752fdd1ace66fff3d03b99306bbd070da9dacb19c4c4c4bb272"
+  },
+  "history/frontier_research_2026-11-06/results/runs/coordination__symmetric_mlp__mixed__base__s17/market_metrics.csv": {
+    "bytes": 38411,
+    "sha256": "3e81fc281140a8e71724a79111fddcdfee0ae1256965e546b99d1bb6f8a02097"
+  },
+  "history/frontier_research_2026-11-06/results/runs/coordination__symmetric_mlp__mixed__base__s17/training.json": {
+    "bytes": 2204,
+    "sha256": "0f45adce5362f4b9c16fdac9dcdb56ebbeb5143043a3caa751e2779a4bda7b54"
+  },
+  "history/frontier_research_2026-11-06/results/runs/coordination__symmetric_mlp__original__base__s17/market_metrics.csv": {
+    "bytes": 38846,
+    "sha256": "7e9440be051e377a8a4c245d044e22364609eadd61e1d14a53c6c8a0f1a94514"
+  },
+  "history/frontier_research_2026-11-06/results/runs/coordination__symmetric_mlp__original__base__s17/training.json": {
+    "bytes": 2210,
+    "sha256": "f37d087a40c5218511c545506043264c5664ceac9462de6e9cd33befa97d24c8"
+  },
+  "history/frontier_research_2026-11-06/results/runs/coordination__tabm8__mixed__base__s17/market_metrics.csv": {
+    "bytes": 148239,
+    "sha256": "237e3e08d5a564b88c56eca854912aa2636459a5f48e58ac4a6262a445ec2e9c"
+  },
+  "history/frontier_research_2026-11-06/results/runs/coordination__tabm8__mixed__base__s17/training.json": {
+    "bytes": 2200,
+    "sha256": "b2907c3854622b9a5d00691f80a2db43860488a0e4a4ed93f58ce589f4ad8e8d"
+  },
+  "history/frontier_research_2026-11-06/results/runs/coordination__tabm8__mixed__shuffled_social__s17/market_metrics.csv": {
+    "bytes": 155252,
+    "sha256": "d1ab72d6f2238af4899024a9a9431fb4fe0c22430a4fcfa6226c7686a0f95aa4"
+  },
+  "history/frontier_research_2026-11-06/results/runs/coordination__tabm8__mixed__shuffled_social__s17/training.json": {
+    "bytes": 2205,
+    "sha256": "5d980cfb304605d7d66c576d0967ca7924f7a0e2500be3100a957fd4de47dcfa"
+  },
+  "history/frontier_research_2026-11-06/results/runs/coordination__tabm8__mixed__social__s17/market_metrics.csv": {
+    "bytes": 149532,
+    "sha256": "06eee527b59cb3e4bf4e4894b8cb39f8927c977488848a6533a74c0e927bc057"
+  },
+  "history/frontier_research_2026-11-06/results/runs/coordination__tabm8__mixed__social__s17/training.json": {
+    "bytes": 2204,
+    "sha256": "1318e37feceab6a07474812ddbc9631f538246bed944713873ecf4e378b945ce"
+  },
+  "history/frontier_research_2026-11-06/results/runs/coordination__tabm8__original__base__s17/market_metrics.csv": {
+    "bytes": 150190,
+    "sha256": "2a5267adc20421e0320f8b4e408c0765e08547ea1f786acadf9795ce8f90d75c"
+  },
+  "history/frontier_research_2026-11-06/results/runs/coordination__tabm8__original__base__s17/training.json": {
+    "bytes": 2212,
+    "sha256": "cf96bc02fef5d0a97fa4f2c3dc30506af830c94ab6fbb079408deae8e3a43070"
+  },
+  "history/frontier_research_2026-11-06/results/runs/coordination__tabm8__resampled__base__s17/market_metrics.csv": {
+    "bytes": 150716,
+    "sha256": "3ce79404491896a1c6c5f24a5cb485be15f65db69010a04fc58a767c76dca670"
+  },
+  "history/frontier_research_2026-11-06/results/runs/coordination__tabm8__resampled__base__s17/training.json": {
+    "bytes": 2216,
+    "sha256": "573f7fe287c8a429608109c83d265c34d7b3b6b2291ec81302e1c3bb40a93359"
+  },
+  "history/frontier_research_2026-11-06/results/runs/coordination__token_attention__mixed__base__s17/market_metrics.csv": {
+    "bytes": 38729,
+    "sha256": "582f30b5d26829fdc868762c4e57203dcc4264bcd953e4f3063a7c6fac8b527b"
+  },
+  "history/frontier_research_2026-11-06/results/runs/coordination__token_attention__mixed__base__s17/training.json": {
+    "bytes": 2200,
+    "sha256": "9a853f4c03e4bd652611234c70def8ab07f1501802daa1f21fde20537ae78d09"
+  },
+  "history/frontier_research_2026-11-06/results/runs/coordination__token_attention__original__base__s17/market_metrics.csv": {
+    "bytes": 39237,
+    "sha256": "839b1e5f094b517afc0eb78bd04568c4682d1eb48a921ddc08d6ff74fe27bb23"
+  },
+  "history/frontier_research_2026-11-06/results/runs/coordination__token_attention__original__base__s17/training.json": {
+    "bytes": 2210,
+    "sha256": "17015e85fad86380b5bcb564e21e661bea082d9547bb4be60eb166a24c843081"
+  },
+  "history/frontier_research_2026-11-06/results/runs/fixed__pair_cross__mixed__base__s17/market_metrics.csv": {
+    "bytes": 35683,
+    "sha256": "fbb4ce019ff0aed5cdae47d115d4534c654bb3ef3a268ea1329bfe748023e03b"
+  },
+  "history/frontier_research_2026-11-06/results/runs/fixed__pair_cross__mixed__base__s17/training.json": {
+    "bytes": 2196,
+    "sha256": "e4265f30ad3070ec3fa5356d6f9feefe006a5783261769c1f6180b5fc1a0035e"
+  },
+  "history/frontier_research_2026-11-06/results/runs/fixed__pair_cross__original__base__s17/market_metrics.csv": {
+    "bytes": 36121,
+    "sha256": "0e6c2908f68652ae101e9aaceac30c5d8058b07282c00bc5f71131fd9eb5ec1e"
+  },
+  "history/frontier_research_2026-11-06/results/runs/fixed__pair_cross__original__base__s17/training.json": {
+    "bytes": 2209,
+    "sha256": "3aa36b0d034e5aacc2c867f6d9801de76e3aefcc76bc16246d5e4e89d57a810b"
+  },
+  "history/frontier_research_2026-11-06/results/runs/fixed__symmetric_mlp__mixed__base__s17/market_metrics.csv": {
+    "bytes": 36146,
+    "sha256": "99e0c7c29c3b0a9e83cd0ba7992f87b86f910cb2b37633e25d095fadee3941b6"
+  },
+  "history/frontier_research_2026-11-06/results/runs/fixed__symmetric_mlp__mixed__base__s17/training.json": {
+    "bytes": 2202,
+    "sha256": "95e52dfc2b7c1ba3b4e8af80a84070910277250295164dac81c0733dba6ac7a9"
+  },
+  "history/frontier_research_2026-11-06/results/runs/fixed__symmetric_mlp__original__base__s17/market_metrics.csv": {
+    "bytes": 36579,
+    "sha256": "a3c83b479de102b5ff3eb09da0504d328a0b2d4e1579f2c45b8e5bebaacae3f2"
+  },
+  "history/frontier_research_2026-11-06/results/runs/fixed__symmetric_mlp__original__base__s17/training.json": {
+    "bytes": 2213,
+    "sha256": "8f10260fa1e3743bf8483641b77041be17c2de35913b7da6bfcdefcb3a2c72ab"
+  },
+  "history/frontier_research_2026-11-06/results/runs/fixed__tabm8__mixed__base__s17/market_metrics.csv": {
+    "bytes": 139243,
+    "sha256": "5a1bce910b846bf1a8a62ed69bed84f12aef3f54eec751d32176a58f8ff44095"
+  },
+  "history/frontier_research_2026-11-06/results/runs/fixed__tabm8__mixed__base__s17/training.json": {
+    "bytes": 2204,
+    "sha256": "682712426ceb36565dc10e8e7ab06e8c265d014c1b3f4aa059a2ac279997d3c7"
+  },
+  "history/frontier_research_2026-11-06/results/runs/fixed__tabm8__mixed__shuffled_social__s17/market_metrics.csv": {
+    "bytes": 146235,
+    "sha256": "7e2e1897be0c2de33ecdcf3a121d1e0aa8229e960323bf4233273d4176731865"
+  },
+  "history/frontier_research_2026-11-06/results/runs/fixed__tabm8__mixed__shuffled_social__s17/training.json": {
+    "bytes": 2201,
+    "sha256": "79716997315ccfb08f5ae287d1ee0b0983df03179e178d6552356ea2368001a1"
+  },
+  "history/frontier_research_2026-11-06/results/runs/fixed__tabm8__mixed__social__s17/market_metrics.csv": {
+    "bytes": 140475,
+    "sha256": "aed0dc6f58b815b14e050e4d52d7f5d6b97a111dba0ab2d8c15bdb20351206ac"
+  },
+  "history/frontier_research_2026-11-06/results/runs/fixed__tabm8__mixed__social__s17/training.json": {
+    "bytes": 2198,
+    "sha256": "8296b8b5190b951dbada31e43e3273f948f303bfad7d08fa37313d712f2a6812"
+  },
+  "history/frontier_research_2026-11-06/results/runs/fixed__tabm8__original__base__s17/market_metrics.csv": {
+    "bytes": 141124,
+    "sha256": "0268641ec3a3d08eac75b7cb5bdb3bb27cd41102024aa7b4bc83a49cea7ba031"
+  },
+  "history/frontier_research_2026-11-06/results/runs/fixed__tabm8__original__base__s17/training.json": {
+    "bytes": 2201,
+    "sha256": "0f5c9509d2d4e2b7349b6b83c8ce6515ac1807e49788a05db7e438315108247b"
+  },
+  "history/frontier_research_2026-11-06/results/runs/fixed__token_attention__mixed__base__s17/market_metrics.csv": {
+    "bytes": 36479,
+    "sha256": "65cf8fec0f6e8de8a38f223030e9e9d521d41b088111bcfad398ae31e9de4ff3"
+  },
+  "history/frontier_research_2026-11-06/results/runs/fixed__token_attention__mixed__base__s17/training.json": {
+    "bytes": 2200,
+    "sha256": "702ff95acf0b3479d4d38a9826f8c97e73b68432a7be966e8b8a375e86895615"
+  },
+  "history/frontier_research_2026-11-06/results/runs/fixed__token_attention__original__base__s17/market_metrics.csv": {
+    "bytes": 36907,
+    "sha256": "904967339cd05d4e93227a26770cef50d5d1488a50cb4586c60cc91635580835"
+  },
+  "history/frontier_research_2026-11-06/results/runs/fixed__token_attention__original__base__s17/training.json": {
+    "bytes": 2208,
+    "sha256": "5883f985b9315824b92159141177ee0461756958c99da910163c186325c06a1e"
+  },
+  "history/frontier_research_2026-11-06/results/runs/null__pair_cross__mixed__base__s17/market_metrics.csv": {
+    "bytes": 35422,
+    "sha256": "2b6a61addceabcbb06ec723ad261a1d785f53f190de482b3dd06cc42ab7879b9"
+  },
+  "history/frontier_research_2026-11-06/results/runs/null__pair_cross__mixed__base__s17/training.json": {
+    "bytes": 2199,
+    "sha256": "b00c779864042f1701699562717fe90a92a7be08d6dcce721a72795ac351bb5c"
+  },
+  "history/frontier_research_2026-11-06/results/runs/null__pair_cross__original__base__s17/market_metrics.csv": {
+    "bytes": 35894,
+    "sha256": "8b3df2e2416a36e47a54ea558c3f69f463e9551cba566497cd0182d03c69c767"
+  },
+  "history/frontier_research_2026-11-06/results/runs/null__pair_cross__original__base__s17/training.json": {
+    "bytes": 2217,
+    "sha256": "7103d0aa5a3486eac6aabfb6c0a346f07d50db262a7008d9d0363b0a0dd55215"
+  },
+  "history/frontier_research_2026-11-06/results/runs/null__symmetric_mlp__mixed__base__s17/market_metrics.csv": {
+    "bytes": 35853,
+    "sha256": "8c5b1bc6515b3eab0969a69f8678aacbfc8a80630610aa9580e8f801360c74d7"
+  },
+  "history/frontier_research_2026-11-06/results/runs/null__symmetric_mlp__mixed__base__s17/training.json": {
+    "bytes": 2201,
+    "sha256": "2801d8c8288fcc3bc4574f11195b4ef6b9bd2bda49ad1995eb31ab78db310cf5"
+  },
+  "history/frontier_research_2026-11-06/results/runs/null__symmetric_mlp__original__base__s17/market_metrics.csv": {
+    "bytes": 36329,
+    "sha256": "e2f296ff69a193f135d6bd2e3855ddbc7a24a9d3730c1ce69979d9d7c8036082"
+  },
+  "history/frontier_research_2026-11-06/results/runs/null__symmetric_mlp__original__base__s17/training.json": {
+    "bytes": 2216,
+    "sha256": "4e1b30c395df7e92de74699b25a329abcfd895c6a83767130ae244f6eb203ebd"
+  },
+  "history/frontier_research_2026-11-06/results/runs/null__tabm8__mixed__base__s17/market_metrics.csv": {
+    "bytes": 138179,
+    "sha256": "3519178710e933ab34bf6d9c3bdbe6b14b8b75a15e5e8fcc7582959ba3b4df7f"
+  },
+  "history/frontier_research_2026-11-06/results/runs/null__tabm8__mixed__base__s17/training.json": {
+    "bytes": 2199,
+    "sha256": "935296bf1d5c3a478244ceaae6ccfb9ad95a875cb86a2abcaee75e9e3b5123cd"
+  },
+  "history/frontier_research_2026-11-06/results/runs/null__tabm8__mixed__shuffled_social__s17/market_metrics.csv": {
+    "bytes": 145206,
+    "sha256": "83993a53f18e70d9715c1fde9abde8fd812c33dc06d4e37ef237141e83352883"
+  },
+  "history/frontier_research_2026-11-06/results/runs/null__tabm8__mixed__shuffled_social__s17/training.json": {
+    "bytes": 2202,
+    "sha256": "0c2b5687353f3df074e0f37642681ceef0484efc6e87888b5cd2351f11e5dd96"
+  },
+  "history/frontier_research_2026-11-06/results/runs/null__tabm8__mixed__social__s17/market_metrics.csv": {
+    "bytes": 139395,
+    "sha256": "a0f96252f0f12d3fa1b9388fa79a61240e98c2a51790a485605b50d61a484d9d"
+  },
+  "history/frontier_research_2026-11-06/results/runs/null__tabm8__mixed__social__s17/training.json": {
+    "bytes": 2207,
+    "sha256": "166653020f9ad847500ff6964b1c900cdce668f4247d99cd592e02c517c2d7e6"
+  },
+  "history/frontier_research_2026-11-06/results/runs/null__tabm8__original__base__s17/market_metrics.csv": {
+    "bytes": 140072,
+    "sha256": "0264341ec82fb87e762ad811cda5144a0d35a759de785248c3cf1e227632110b"
+  },
+  "history/frontier_research_2026-11-06/results/runs/null__tabm8__original__base__s17/training.json": {
+    "bytes": 2217,
+    "sha256": "9f42a57a06fc4077f8dd6c580d19b1f05cb5f0de936c14083e9627cfb1ebb7bd"
+  },
+  "history/frontier_research_2026-11-06/results/runs/null__token_attention__mixed__base__s17/market_metrics.csv": {
+    "bytes": 36193,
+    "sha256": "f9e07ecc93c7fc4ea5a07d6844888570f8803cb369474e149675fbbcfd439884"
+  },
+  "history/frontier_research_2026-11-06/results/runs/null__token_attention__mixed__base__s17/training.json": {
+    "bytes": 2205,
+    "sha256": "8b5fa1530d3b213fe1866643a4ffbdffa377430f1a2867cde32a76cd3f271a24"
+  },
+  "history/frontier_research_2026-11-06/results/runs/null__token_attention__original__base__s17/market_metrics.csv": {
+    "bytes": 36695,
+    "sha256": "e9c84accb1877dbd7ebb5e7ed1c294eac0133780645f88088263bb403d52a814"
+  },
+  "history/frontier_research_2026-11-06/results/runs/null__token_attention__original__base__s17/training.json": {
+    "bytes": 2212,
+    "sha256": "b2d9a9ba13966593a4b72cb2508e94284f6c64181dfa3e1236eb39645cf443e3"
+  },
+  "history/frontier_research_2026-11-06/results/runs/similarity__pair_cross__mixed__base__s17/market_metrics.csv": {
+    "bytes": 37300,
+    "sha256": "ec7046111ccd8c8572ffb895fb6c9c2904085b8d0ab7710a21fdb2a1fdd89288"
+  },
+  "history/frontier_research_2026-11-06/results/runs/similarity__pair_cross__mixed__base__s17/training.json": {
+    "bytes": 2199,
+    "sha256": "63d1ff54d14459228567020dff3825425ac937e89621331b4a5e5959c50f2c26"
+  },
+  "history/frontier_research_2026-11-06/results/runs/similarity__pair_cross__original__base__s17/market_metrics.csv": {
+    "bytes": 37802,
+    "sha256": "75ef4340b3613098b500f8146e81dc9c543be2106e203abc28e627708f63193a"
+  },
+  "history/frontier_research_2026-11-06/results/runs/similarity__pair_cross__original__base__s17/training.json": {
+    "bytes": 2217,
+    "sha256": "ab15c3f4a223a39b63aae8e7c14dde5063a89efe3a793f450c2a5eac7f731d72"
+  },
+  "history/frontier_research_2026-11-06/results/runs/similarity__symmetric_mlp__mixed__base__s17/market_metrics.csv": {
+    "bytes": 37746,
+    "sha256": "396a7eaa8f15dc7626ca18ef61742db0719855a396133b3b0fa098777198791d"
+  },
+  "history/frontier_research_2026-11-06/results/runs/similarity__symmetric_mlp__mixed__base__s17/training.json": {
+    "bytes": 2208,
+    "sha256": "06dcc7135f7d912828902efb043027a5ff243533aef038f7b0db93c600cb0c4b"
+  },
+  "history/frontier_research_2026-11-06/results/runs/similarity__symmetric_mlp__original__base__s17/market_metrics.csv": {
+    "bytes": 38241,
+    "sha256": "6e1604d76b68ae1bb7d3b9757d2c96dd31bc724660479af54a00de5c63206aaf"
+  },
+  "history/frontier_research_2026-11-06/results/runs/similarity__symmetric_mlp__original__base__s17/training.json": {
+    "bytes": 2215,
+    "sha256": "3828a1b55555af44a4f6e0d817e9c2f3606f63260f762bd76df81ae2607dd403"
+  },
+  "history/frontier_research_2026-11-06/results/runs/similarity__tabm8__mixed__base__s17/market_metrics.csv": {
+    "bytes": 145704,
+    "sha256": "c4dbdea0a3e1a65ebe8b4f6c7ee217b69d90e3900b210567271fbfa970c826f0"
+  },
+  "history/frontier_research_2026-11-06/results/runs/similarity__tabm8__mixed__base__s17/training.json": {
+    "bytes": 2198,
+    "sha256": "ecd482b45277a94d9c3937dcce1e17fc85c31fa28a968085c44d005ccf9d91fb"
+  },
+  "history/frontier_research_2026-11-06/results/runs/similarity__tabm8__mixed__shuffled_social__s17/market_metrics.csv": {
+    "bytes": 152712,
+    "sha256": "1034fd0aa989aeff051ab11be6137b7ed3c0375189fa7a3abb8c4ffedad74378"
+  },
+  "history/frontier_research_2026-11-06/results/runs/similarity__tabm8__mixed__shuffled_social__s17/training.json": {
+    "bytes": 2208,
+    "sha256": "f4c6f5d4fb2cdddd1d2fac491714c3f68866b55a73a13f480f8c2e167107e39e"
+  },
+  "history/frontier_research_2026-11-06/results/runs/similarity__tabm8__mixed__social__s17/market_metrics.csv": {
+    "bytes": 147019,
+    "sha256": "81ec33a7d8afbfb5fe7a5e431bad8ec4795022cdca680d7506d87c6eb0b072a0"
+  },
+  "history/frontier_research_2026-11-06/results/runs/similarity__tabm8__mixed__social__s17/training.json": {
+    "bytes": 2198,
+    "sha256": "67fb50055ac28ff8a3c69c151d63d603e272a7eccaa5b7af48aa46bfe3ce2b83"
+  },
+  "history/frontier_research_2026-11-06/results/runs/similarity__tabm8__original__base__s17/market_metrics.csv": {
+    "bytes": 147645,
+    "sha256": "6456b722da2ff00d7adaea536769132d3e9f736bd413e37849ba52b0a91932b7"
+  },
+  "history/frontier_research_2026-11-06/results/runs/similarity__tabm8__original__base__s17/training.json": {
+    "bytes": 2215,
+    "sha256": "dc0f61fa3962ca2e9b97b78d6643be2e13bd45d70d306d250968200fd4a3211b"
+  },
+  "history/frontier_research_2026-11-06/results/runs/similarity__token_attention__mixed__base__s17/market_metrics.csv": {
+    "bytes": 38086,
+    "sha256": "a7d21a6aaae2ee62648a5707c72052ab3828d87f1840906e13f9b75ca67edad8"
+  },
+  "history/frontier_research_2026-11-06/results/runs/similarity__token_attention__mixed__base__s17/training.json": {
+    "bytes": 2200,
+    "sha256": "c24b440750f8397743cf0601252d0f4bf64b1e51a6d561d9e4315715e4b4c035"
+  },
+  "history/frontier_research_2026-11-06/results/runs/similarity__token_attention__original__base__s17/market_metrics.csv": {
+    "bytes": 38565,
+    "sha256": "b1a2c7b962986d99b62ee6877ead008accaa93f403e98a6991da1b1ab96dab55"
+  },
+  "history/frontier_research_2026-11-06/results/runs/similarity__token_attention__original__base__s17/training.json": {
+    "bytes": 2214,
+    "sha256": "1b9911a80a33569907f1e09a9ad636f3d6f6cd8e8bfba1e29c5f82aed04a7eb0"
+  },
+  "history/frontier_research_2026-11-06/results/runs/skill__pair_cross__mixed__base__s17/market_metrics.csv": {
+    "bytes": 35688,
+    "sha256": "53e2129b883b7ffc075e5c34f8d924f909d07d8cb0913edc7f49fe55f910804e"
+  },
+  "history/frontier_research_2026-11-06/results/runs/skill__pair_cross__mixed__base__s17/training.json": {
+    "bytes": 2204,
+    "sha256": "df86805fc14bac2341ac5fe88497662df2cb6cbb36aa4579b718b2d4603733bf"
+  },
+  "history/frontier_research_2026-11-06/results/runs/skill__pair_cross__original__base__s17/market_metrics.csv": {
+    "bytes": 36200,
+    "sha256": "313c5ff13d5eb872d5d2498605e0594e8299808face48a6614cd28ea4367c2fa"
+  },
+  "history/frontier_research_2026-11-06/results/runs/skill__pair_cross__original__base__s17/training.json": {
+    "bytes": 2216,
+    "sha256": "c782fea0b71024b22b08a6615f7294a7a604fd0635c0c7e8571a319e20308588"
+  },
+  "history/frontier_research_2026-11-06/results/runs/skill__symmetric_mlp__mixed__base__s17/market_metrics.csv": {
+    "bytes": 36152,
+    "sha256": "b54cd4d192ed7f141fa1418218e1090016792eac9abbccee9f4e4c777ec40c13"
+  },
+  "history/frontier_research_2026-11-06/results/runs/skill__symmetric_mlp__mixed__base__s17/training.json": {
+    "bytes": 2198,
+    "sha256": "f26f09a8bfe0ed84b8588a5fbeb00634f241850effcd64b772ec44b2559a162a"
+  },
+  "history/frontier_research_2026-11-06/results/runs/skill__symmetric_mlp__original__base__s17/market_metrics.csv": {
+    "bytes": 36633,
+    "sha256": "720167c0a737151a997618916cb972d26ec74c97a8b14b9ea4789ed6e83d3e4e"
+  },
+  "history/frontier_research_2026-11-06/results/runs/skill__symmetric_mlp__original__base__s17/training.json": {
+    "bytes": 2214,
+    "sha256": "6a96a2944a9dea76c8cfaf148c84c9c37785d2cb1ebe07cdd4613f0739dfd709"
+  },
+  "history/frontier_research_2026-11-06/results/runs/skill__tabm8__mixed__base__s17/market_metrics.csv": {
+    "bytes": 139304,
+    "sha256": "ddd1251774b17e5e20f5ce6065940935168fbda14bd45760fda88e1c5cf647f5"
+  },
+  "history/frontier_research_2026-11-06/results/runs/skill__tabm8__mixed__base__s17/training.json": {
+    "bytes": 2203,
+    "sha256": "eafac8f69a3848b1949ddb4ab7afae41570c0e18d6d62c52c322dfeb052a0aaa"
+  },
+  "history/frontier_research_2026-11-06/results/runs/skill__tabm8__mixed__shuffled_social__s17/market_metrics.csv": {
+    "bytes": 146288,
+    "sha256": "07f4fce42f6573504e749fd017a2e35ef071b5ee4974cd94e4557d0e00753bb1"
+  },
+  "history/frontier_research_2026-11-06/results/runs/skill__tabm8__mixed__shuffled_social__s17/training.json": {
+    "bytes": 2207,
+    "sha256": "6ce707e2dd596865d884e77d512706f8e4546988a44e9a763fe04e4a74a9fb33"
+  },
+  "history/frontier_research_2026-11-06/results/runs/skill__tabm8__mixed__social__s17/market_metrics.csv": {
+    "bytes": 140618,
+    "sha256": "fbe2bc7ae9da0c7e43821575f78068ed52771f2c5685c338bb4a2daa2ad6b290"
+  },
+  "history/frontier_research_2026-11-06/results/runs/skill__tabm8__mixed__social__s17/training.json": {
+    "bytes": 2200,
+    "sha256": "9a74e7203e94150c138e0767a558591b5ecdab7683603de18e974351e14d0d81"
+  },
+  "history/frontier_research_2026-11-06/results/runs/skill__tabm8__original__base__s17/market_metrics.csv": {
+    "bytes": 141328,
+    "sha256": "e32b48ca4308ae1eb6921d979759a4670fe4e7d74aec03ee6baac2baefaca8c9"
+  },
+  "history/frontier_research_2026-11-06/results/runs/skill__tabm8__original__base__s17/training.json": {
+    "bytes": 2211,
+    "sha256": "af7fb88b51c07089d65713c6c1359aad957e3c3dd7bb1d259e1e2e38844f4c60"
+  },
+  "history/frontier_research_2026-11-06/results/runs/skill__token_attention__mixed__base__s17/market_metrics.csv": {
+    "bytes": 36478,
+    "sha256": "b81a6d2229ca74030a984a178e6560f8d8e51658ca90125f7a5fb88f5e7e50ae"
+  },
+  "history/frontier_research_2026-11-06/results/runs/skill__token_attention__mixed__base__s17/training.json": {
+    "bytes": 2205,
+    "sha256": "8b2d19577ae19c30e054401840eff2989fd856026a61b4c69886b8b59542c4b3"
+  },
+  "history/frontier_research_2026-11-06/results/runs/skill__token_attention__original__base__s17/market_metrics.csv": {
+    "bytes": 36970,
+    "sha256": "9d8b2c9d0c872efffde1932437c14dbce2baa70503c95b6a981f684048cf8ebe"
+  },
+  "history/frontier_research_2026-11-06/results/runs/skill__token_attention__original__base__s17/training.json": {
+    "bytes": 2206,
+    "sha256": "8d67c414fbad4ab15ccd0512668260aac0fe25d0a9f646735bdc59d770417bcd"
+  },
+  "history/frontier_research_2026-11-06/results/runs/threshold__pair_cross__mixed__base__s17/market_metrics.csv": {
+    "bytes": 36965,
+    "sha256": "f9edf377573377df089580ac529eaf02efe418efde57957039f57c25c81c39d5"
+  },
+  "history/frontier_research_2026-11-06/results/runs/threshold__pair_cross__mixed__base__s17/training.json": {
+    "bytes": 2195,
+    "sha256": "1a66068d4d3398872e3c562bd89365d68fa8d2594bb52a76c19de2a6867df906"
+  },
+  "history/frontier_research_2026-11-06/results/runs/threshold__pair_cross__original__base__s17/market_metrics.csv": {
+    "bytes": 37433,
+    "sha256": "3680239ec305814472bff2e654d7b64348a82ef21d690046b2684769982d4b89"
+  },
+  "history/frontier_research_2026-11-06/results/runs/threshold__pair_cross__original__base__s17/training.json": {
+    "bytes": 2204,
+    "sha256": "344a119c167aece41b01c7c6579dbc5c3f62c62243d9e7d68dd5fc63168cb4ca"
+  },
+  "history/frontier_research_2026-11-06/results/runs/threshold__symmetric_mlp__mixed__base__s17/market_metrics.csv": {
+    "bytes": 37401,
+    "sha256": "49f82de4bbc402a6abc5e71f8b49c63767ed6916f8e034f420a18a31f3f8ef01"
+  },
+  "history/frontier_research_2026-11-06/results/runs/threshold__symmetric_mlp__mixed__base__s17/training.json": {
+    "bytes": 2203,
+    "sha256": "59caf802ad8eae75dea0473465afabed50c20000f18c4f968eb8f5351212efe3"
+  },
+  "history/frontier_research_2026-11-06/results/runs/threshold__symmetric_mlp__original__base__s17/market_metrics.csv": {
+    "bytes": 37879,
+    "sha256": "bcd88755f7e9ddc5c277841827a8a97abe30bfb375ce78aa44d454696e0c3af2"
+  },
+  "history/frontier_research_2026-11-06/results/runs/threshold__symmetric_mlp__original__base__s17/training.json": {
+    "bytes": 2207,
+    "sha256": "091f82cdf6326f7e91052080138ec3b9264d6940358b4bc88e4637bf3d1b27b3"
+  },
+  "history/frontier_research_2026-11-06/results/runs/threshold__tabm8__mixed__base__s17/market_metrics.csv": {
+    "bytes": 144417,
+    "sha256": "b29dd271d2f71ee6e10dc6aa2466eb82e015eaf920e6abc599c55a36ddb7800c"
+  },
+  "history/frontier_research_2026-11-06/results/runs/threshold__tabm8__mixed__base__s17/training.json": {
+    "bytes": 2202,
+    "sha256": "428ffef8d763222236aa5ba7ff3b6e28ea5818e9931c38c385439390b70115dd"
+  },
+  "history/frontier_research_2026-11-06/results/runs/threshold__tabm8__mixed__shuffled_social__s17/market_metrics.csv": {
+    "bytes": 151453,
+    "sha256": "7a6e9dcf51c51d30c4576979c803b3fbb6420275f6c97e735be8bfc9e1ca2e27"
+  },
+  "history/frontier_research_2026-11-06/results/runs/threshold__tabm8__mixed__shuffled_social__s17/training.json": {
+    "bytes": 2204,
+    "sha256": "aab9bc3a43ca0c71426d8f110bc52b7d5daa0cd0f8c8170d208dc00cf98a0a25"
+  },
+  "history/frontier_research_2026-11-06/results/runs/threshold__tabm8__mixed__social__s17/market_metrics.csv": {
+    "bytes": 145630,
+    "sha256": "5f8b336df13273b579f2461ce9d6ad970069f1c54414514bd274c2d6bbfbd950"
+  },
+  "history/frontier_research_2026-11-06/results/runs/threshold__tabm8__mixed__social__s17/training.json": {
+    "bytes": 2197,
+    "sha256": "27a1cfa5962bd2d3eb947273c15b8df5e2e7dd3489f396cbf40aad1fb6292123"
+  },
+  "history/frontier_research_2026-11-06/results/runs/threshold__tabm8__original__base__s17/market_metrics.csv": {
+    "bytes": 146367,
+    "sha256": "8a6d78d9710a56e914704d2148bb7e5135ea2e05a40ca9900cb5468126807ede"
+  },
+  "history/frontier_research_2026-11-06/results/runs/threshold__tabm8__original__base__s17/training.json": {
+    "bytes": 2206,
+    "sha256": "f8dc03ae7cec933c9673e6f033edc281ca8b7ee91f5e239e191d5029a2659534"
+  },
+  "history/frontier_research_2026-11-06/results/runs/threshold__token_attention__mixed__base__s17/market_metrics.csv": {
+    "bytes": 37769,
+    "sha256": "ab80292184df686c37a5ec5d9196ca3c7363c374f1d381d89d677623705650cc"
+  },
+  "history/frontier_research_2026-11-06/results/runs/threshold__token_attention__mixed__base__s17/training.json": {
+    "bytes": 2195,
+    "sha256": "5cd2db726374cf74c5e3fac0730707565a425cb0cd8861b8f688edeb14e53265"
+  },
+  "history/frontier_research_2026-11-06/results/runs/threshold__token_attention__original__base__s17/market_metrics.csv": {
+    "bytes": 38247,
+    "sha256": "cdce02c3171f7d6e705742b05490e818c73b70769578d835560deeb82ec9ef65"
+  },
+  "history/frontier_research_2026-11-06/results/runs/threshold__token_attention__original__base__s17/training.json": {
+    "bytes": 2208,
+    "sha256": "689a835ae09e1bb5aa3a1439774fb6653671e9dfe8575e92dcea3d9793196332"
+  },
+  "history/research_redesign_2026-11-15/brainstorm.md": {
+    "bytes": 14361,
+    "sha256": "967d15a3f10924147c86057be86e1ee91bc3166ec568d9cc48b3da0dafa9df93"
+  },
+  "history/research_redesign_2026-11-15/evidence_review.md": {
+    "bytes": 22873,
+    "sha256": "43ec912e90b4fdf27787bcf68b52c85c1dd2a187657869aa4fe07ea8d39bad43"
+  },
+  "history/research_redesign_2026-11-15/redesign_recommendation.md": {
+    "bytes": 16575,
+    "sha256": "6cf2442288d0207edd71b5c68a63bad0811fb46e4e24cb7bb43e5f9140de7c69"
+  },
+  "history/research_social_attribute_2026-11-15/brainstorm.md": {
+    "bytes": 24189,
+    "sha256": "809526f7bdbf6e0ebbd4c5bfc66a25db723a340fc95909ce0777fe0863033977"
+  },
+  "history/research_social_attribute_2026-11-15/evidence_and_data_plan.md": {
+    "bytes": 19522,
+    "sha256": "29e21249ba1b1daf4da7d9bc30802655d342385fa4f420877b8b085e00d6196e"
+  },
+  "history/research_social_attribute_2026-11-15/innovation_pivot.md": {
+    "bytes": 4069,
+    "sha256": "e260b032fa2ea2c5ff4601ff8b89a3fce697f4b1b9c50fa7ff86c512bb096d13"
+  },
+  "history/research_social_attribute_2026-11-15/literature_review.md": {
+    "bytes": 23551,
+    "sha256": "469855c1df750db953089cb97e896b7d955b2c632837687e63c6873a2fde0e20"
+  },
+  "history/research_social_attribute_2026-11-15/recommendation.md": {
+    "bytes": 18796,
+    "sha256": "dcf3198e2a57e63516a80c61ab663973ef97abf7f041bc98bf3ddb036949dc0f"
+  },
+  "history/research_unconventional_2026-11-15/frontier_and_feasibility.md": {
+    "bytes": 23432,
+    "sha256": "007f0cfea9aa2163f045f5bdc7af3a66b46606b815554d12974f7e1ca473f3a8"
+  },
+  "history/research_unconventional_2026-11-15/geometry_and_structures.md": {
+    "bytes": 27158,
+    "sha256": "e81095eacc8c135bf39720d30f5de9e35a5631d485f003498ac1b679eadfed6b"
+  },
+  "history/research_unconventional_2026-11-15/llm_agent_redesign.md": {
+    "bytes": 7035,
+    "sha256": "0ab4c0048e7155a5375f2eadd975a101a1139c575aee59ec95c3e21677cdd807"
+  },
+  "history/research_unconventional_2026-11-15/recommendation.md": {
+    "bytes": 12634,
+    "sha256": "c79984d40d06c5881a8d9e434ce68c366848d73fbc891cc44cfca29ff884f8ba"
+  },
+  "history/research_unconventional_2026-11-15/symbolic_and_memory.md": {
+    "bytes": 17758,
+    "sha256": "9fec3011bc408d8455cadaef26833c018f7a9502cf737d524b7f08c016cf7b55"
+  },
+  "history/research_unconventional_2026-11-15/方案B_主动实验Agent_确认记录.md": {
+    "bytes": 6974,
+    "sha256": "55f9e972e7575a181f0684ec728f8dae2984171feb3fe5e24743f470e9fbf3cf"
+  },
+  "archives/TogetherPlay_PlanB_Social_2026-11-16.zip": {
+    "bytes": 62761286,
+    "sha256": "c0ffc207ff5a4ace53cdb60db401edbc2a87aef08297313e9fe1a01ec8391675"
+  },
+  "archives/TogetherPlay_PlanB_Social_2026-11-16.zip.sha256": {
+    "bytes": 107,
+    "sha256": "228a24cdca3eb38094d51b186b05864d32ac61706315eb95de0ef21691adf7af"
+  }
+}
