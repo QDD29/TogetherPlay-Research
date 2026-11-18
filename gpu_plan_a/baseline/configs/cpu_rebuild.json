@@ -1,0 +1,13 @@
+{
+  "version": "2026-11-04-cpu-rebuild-v1",
+  "seed": 17,
+  "threads": 4,
+  "backbone": {"dim": 32, "learning_rates": [0.01, 0.03, 0.06], "epochs": 30, "samples_per_epoch": 65536, "eval_every": 5},
+  "families": ["null", "fixed", "similarity", "complement", "skill", "coordination", "conflict", "threshold"],
+  "simulation": {"outside_option": 0.35, "exposure_cost": 0.025, "invitation_cost": 0.008, "linked_cost": 0.012, "feedback_rate": 0.85, "beta_concentration": 35, "measurement_noise": 0.1, "two_person_fraction": 0.15},
+  "market": {"users": 32, "games_per_edge": 6, "personal_games": 8, "budget_fraction": 0.75, "validation_markets": 24, "test_markets_per_regime": 80},
+  "joint": {"training_contexts": 6000, "prediction_validation_contexts": 1500, "epochs": 16, "batch_size": 512, "widths": [48, 80], "learning_rates": [0.001, 0.003], "depth": 2, "dropout": 0.05, "branches": [1, 4, 8, 16], "bootstrap_resamples": 2000, "search_protocol": "Two predefined paired width/lr configurations per model on coordination; other seven mechanisms refit four models at coordination-validation-selected configurations without additional search."},
+  "performance": {"candidate_counts": [10000, 100000, 1000000], "batch_sizes": [1024, 8192], "repeats": 3},
+  "primary_analysis": "coordination / B, TabM selected by validation versus same-input symmetric MLP; all other families are reported, never used to replace primary after testing",
+  "scope": "New CPU method reconstruction; original dense simulator source and frontier weights are absent. No old numerical result is treated as reproduced."
+}
