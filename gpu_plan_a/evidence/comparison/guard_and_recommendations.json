@@ -1,0 +1,882 @@
+{
+  "integration_status": "PASS",
+  "inference_device": "cuda:0",
+  "source_checkpoint": {
+    "path": "E:\\大数据技术导论台式\\local_reproduction_results\\gpu_repeat_01\\refit_gpu.pt",
+    "sha256": "6cfbfbf82f5985da1a7571d094fa0f82a150f648bf6851a1302d76db1d0f8984"
+  },
+  "delivered_guard": {
+    "path": "E:\\大数据技术导论台式\\.togetherplay_work\\gpu_repeat_01\\checkpoints\\constant_guard\\coordination\\tabm8.pt",
+    "sha256": "8f916b14822fe27263782e20569b958087274f79253a9878d1e9edbf361eef00"
+  },
+  "guard_application": {
+    "path": "E:\\大数据技术导论台式\\.togetherplay_work\\gpu_repeat_01\\audit\\constant_guard_application.json",
+    "sha256": "fa007ef9bc6352f009a881f349eb9c7200708902616e90de21ebccd75c7d914a"
+  },
+  "protocol": {
+    "path": "E:\\大数据技术导论台式\\.togetherplay_work\\gpu_repeat_01\\audit\\constant_guard_protocol.json",
+    "sha256": "8b2d1b2626e63c522bfe5f61702b726e872106cbdb46db4a1aa8406d6893f2d0"
+  },
+  "frozen_mask": [
+    132,
+    154
+  ],
+  "modified_parameters": [
+    "core.layers.0.weight"
+  ],
+  "policy": {
+    "alpha": 1.0,
+    "penalty": 0.0,
+    "value": 0.07865474167022299
+  },
+  "guard_parameters": {
+    "tensor_count": 14,
+    "values": 14756,
+    "exact": false,
+    "max_abs": 0.1235395111143589,
+    "mean_abs": 0.010652833199371017,
+    "tensors": {
+      "input_mean": {
+        "values": 169,
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "passes_1e_6": true
+      },
+      "input_scale": {
+        "values": 169,
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "passes_1e_6": true
+      },
+      "swap_indices": {
+        "values": 169,
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "passes_1e_6": true
+      },
+      "swap_signs": {
+        "values": 169,
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "passes_1e_6": true
+      },
+      "core.head_weight": {
+        "values": 384,
+        "exact": false,
+        "max_abs": 0.06631700694561005,
+        "mean_abs": 0.007170939247468293,
+        "passes_1e_6": false
+      },
+      "core.head_bias": {
+        "values": 8,
+        "exact": false,
+        "max_abs": 0.0034683719277381897,
+        "mean_abs": 0.0020077237859368324,
+        "passes_1e_6": false
+      },
+      "core.layers.0.weight": {
+        "values": 8112,
+        "exact": false,
+        "max_abs": 0.08934248983860016,
+        "mean_abs": 0.010958550011402883,
+        "passes_1e_6": false
+      },
+      "core.layers.0.r": {
+        "values": 1352,
+        "exact": false,
+        "max_abs": 0.08721649646759033,
+        "mean_abs": 0.018578921108556218,
+        "passes_1e_6": false
+      },
+      "core.layers.0.s": {
+        "values": 384,
+        "exact": false,
+        "max_abs": 0.06237858533859253,
+        "mean_abs": 0.01275972214837869,
+        "passes_1e_6": false
+      },
+      "core.layers.0.bias": {
+        "values": 384,
+        "exact": false,
+        "max_abs": 0.0591665655374527,
+        "mean_abs": 0.013235202484622732,
+        "passes_1e_6": false
+      },
+      "core.layers.1.weight": {
+        "values": 2304,
+        "exact": false,
+        "max_abs": 0.1235395111143589,
+        "mean_abs": 0.008265693263706138,
+        "passes_1e_6": false
+      },
+      "core.layers.1.r": {
+        "values": 384,
+        "exact": false,
+        "max_abs": 0.061045825481414795,
+        "mean_abs": 0.012443846091628075,
+        "passes_1e_6": false
+      },
+      "core.layers.1.s": {
+        "values": 384,
+        "exact": false,
+        "max_abs": 0.052705585956573486,
+        "mean_abs": 0.008332218198726574,
+        "passes_1e_6": false
+      },
+      "core.layers.1.bias": {
+        "values": 384,
+        "exact": false,
+        "max_abs": 0.06358011590782553,
+        "mean_abs": 0.008866740029134235,
+        "passes_1e_6": false
+      }
+    }
+  },
+  "guard_validation_members": {
+    "values": 67600,
+    "exact": false,
+    "max_abs": 0.08781960606575012,
+    "mean_abs": 0.011462123973030576,
+    "passes_1e_6": false
+  },
+  "guard_validation_mean": {
+    "values": 8450,
+    "exact": false,
+    "max_abs": 0.02870546095073223,
+    "mean_abs": 0.004107029084667299,
+    "passes_1e_6": false
+  },
+  "scope": "coordination/B markets 0,1,2 only",
+  "markets": [
+    {
+      "market": 0,
+      "seed": 160000,
+      "pool": {
+        "path": "E:\\大数据技术导论台式\\.togetherplay_work\\gpu_repeat_01\\results\\constant_guard\\predictions\\coordination_B_market000.npz",
+        "sha256": "3177fbf430cc09f005e1103e6939efcbd9d98d66acd3faac216b75682137d264"
+      },
+      "candidate_rows": 1421,
+      "roster_size": 32,
+      "budget": 24,
+      "constraints": {
+        "actions": 23,
+        "users": 32,
+        "exposures": 23
+      },
+      "participant_conflicts": 0,
+      "predictions": {
+        "values": 1421,
+        "exact": false,
+        "max_abs": 0.0215162206441164,
+        "mean_abs": 0.004462208666522148,
+        "passes_1e_6": false
+      },
+      "identical_order": false,
+      "identical_set": false,
+      "shared_actions": 16,
+      "expected_sum": 3.4064801558852196,
+      "delivered_expected_sum": 3.416298756375909,
+      "realized_sum": 3.0821763835847378,
+      "actions": [
+        {
+          "row": 365,
+          "user": 1115,
+          "partner": 2277,
+          "game_id": 923,
+          "game": "Mafia II (Classic)",
+          "action": "invite_v",
+          "predicted_net": 0.3194795250892639
+        },
+        {
+          "row": 788,
+          "user": 3013,
+          "partner": 3050,
+          "game_id": 2801,
+          "game": "Metro 2033 Redux",
+          "action": "invite_u",
+          "predicted_net": 0.29998019337654114
+        },
+        {
+          "row": 720,
+          "user": 2778,
+          "partner": 3014,
+          "game_id": 23,
+          "game": "Portal 2",
+          "action": "invite_u",
+          "predicted_net": 0.2665584683418274
+        },
+        {
+          "row": 209,
+          "user": 658,
+          "partner": 2373,
+          "game_id": 21,
+          "game": "Left 4 Dead 2",
+          "action": "invite_v",
+          "predicted_net": 0.25405269861221313
+        },
+        {
+          "row": 117,
+          "user": 483,
+          "partner": 2846,
+          "game_id": 1018,
+          "game": "The Darkness II",
+          "action": "invite_v",
+          "predicted_net": 0.2178378701210022
+        },
+        {
+          "row": 940,
+          "user": 819,
+          "partner": null,
+          "game_id": 21,
+          "game": "Left 4 Dead 2",
+          "action": "personal",
+          "predicted_net": 0.21769259870052338
+        },
+        {
+          "row": 644,
+          "user": 2005,
+          "partner": 4309,
+          "game_id": 1762,
+          "game": "BattleBlock Theater®",
+          "action": "invite_u",
+          "predicted_net": 0.21758082509040833
+        },
+        {
+          "row": 878,
+          "user": 504,
+          "partner": null,
+          "game_id": 1251,
+          "game": "Castle Crashers®",
+          "action": "personal",
+          "predicted_net": 0.19011765718460083
+        },
+        {
+          "row": 49,
+          "user": 374,
+          "partner": 974,
+          "game_id": 1542,
+          "game": "POSTAL 2",
+          "action": "invite_v",
+          "predicted_net": 0.18423673510551453
+        },
+        {
+          "row": 220,
+          "user": 814,
+          "partner": 1639,
+          "game_id": 2323,
+          "game": "Dead Rising 3 Apocalypse Edition",
+          "action": "invite_u",
+          "predicted_net": 0.18159472942352295
+        },
+        {
+          "row": 577,
+          "user": 1654,
+          "partner": 4205,
+          "game_id": 677,
+          "game": "Lara Croft and the Guardian of Light",
+          "action": "invite_v",
+          "predicted_net": 0.1728820502758026
+        },
+        {
+          "row": 1042,
+          "user": 1134,
+          "partner": null,
+          "game_id": 9,
+          "game": "Half-Life 2",
+          "action": "personal",
+          "predicted_net": 0.15649203956127167
+        },
+        {
+          "row": 889,
+          "user": 509,
+          "partner": null,
+          "game_id": 1090,
+          "game": "Defy Gravity Extended",
+          "action": "personal",
+          "predicted_net": 0.14904233813285828
+        },
+        {
+          "row": 823,
+          "user": 66,
+          "partner": null,
+          "game_id": 11669,
+          "game": "Power Hover",
+          "action": "personal",
+          "predicted_net": 0.1464371383190155
+        },
+        {
+          "row": 1061,
+          "user": 1261,
+          "partner": null,
+          "game_id": 1576,
+          "game": "Sven Co-op",
+          "action": "personal",
+          "predicted_net": 0.12766912579536438
+        },
+        {
+          "row": 986,
+          "user": 1108,
+          "partner": null,
+          "game_id": 14,
+          "game": "Half-Life 2: Lost Coast",
+          "action": "personal",
+          "predicted_net": 0.12357240915298462
+        },
+        {
+          "row": 1351,
+          "user": 3256,
+          "partner": null,
+          "game_id": 11813,
+          "game": "Serious Sam Fusion 2017 (beta)",
+          "action": "personal",
+          "predicted_net": 0.1045960932970047
+        },
+        {
+          "row": 960,
+          "user": 822,
+          "partner": null,
+          "game_id": 5696,
+          "game": "DARK SOULS™ III",
+          "action": "personal",
+          "predicted_net": 0.0855647474527359
+        },
+        {
+          "row": 1278,
+          "user": 3002,
+          "partner": null,
+          "game_id": 2532,
+          "game": "Revolution Ace",
+          "action": "personal",
+          "predicted_net": 0.07321998476982117
+        },
+        {
+          "row": 1152,
+          "user": 2103,
+          "partner": null,
+          "game_id": 1251,
+          "game": "Castle Crashers®",
+          "action": "personal",
+          "predicted_net": 0.07077360898256302
+        },
+        {
+          "row": 836,
+          "user": 204,
+          "partner": null,
+          "game_id": 1251,
+          "game": "Castle Crashers®",
+          "action": "personal",
+          "predicted_net": 0.06035816669464111
+        },
+        {
+          "row": 1141,
+          "user": 2015,
+          "partner": null,
+          "game_id": 6781,
+          "game": "Eventide: Slavic Fable",
+          "action": "personal",
+          "predicted_net": 0.05644536018371582
+        },
+        {
+          "row": 1203,
+          "user": 2478,
+          "partner": null,
+          "game_id": 917,
+          "game": "Borderlands 2",
+          "action": "personal",
+          "predicted_net": 0.054134663194417953
+        }
+      ]
+    },
+    {
+      "market": 1,
+      "seed": 160001,
+      "pool": {
+        "path": "E:\\大数据技术导论台式\\.togetherplay_work\\gpu_repeat_01\\results\\constant_guard\\predictions\\coordination_B_market001.npz",
+        "sha256": "47b9be51f0b614732beb142c51cf983c3d4a990bcf045db1b467fdc23fa7cebe"
+      },
+      "candidate_rows": 1527,
+      "roster_size": 32,
+      "budget": 24,
+      "constraints": {
+        "actions": 23,
+        "users": 32,
+        "exposures": 23
+      },
+      "participant_conflicts": 0,
+      "predictions": {
+        "values": 1527,
+        "exact": false,
+        "max_abs": 0.028477579355239868,
+        "mean_abs": 0.004731370871990295,
+        "passes_1e_6": false
+      },
+      "identical_order": false,
+      "identical_set": false,
+      "shared_actions": 11,
+      "expected_sum": 2.7026332693640143,
+      "delivered_expected_sum": 2.561839430127293,
+      "realized_sum": 2.632552931085229,
+      "actions": [
+        {
+          "row": 68,
+          "user": 1731,
+          "partner": 3579,
+          "game_id": 28,
+          "game": "Killing Floor",
+          "action": "invite_u",
+          "predicted_net": 0.2508407533168793
+        },
+        {
+          "row": 736,
+          "user": 3396,
+          "partner": 3397,
+          "game_id": 9,
+          "game": "Half-Life 2",
+          "action": "invite_u",
+          "predicted_net": 0.2255023568868637
+        },
+        {
+          "row": 521,
+          "user": 2450,
+          "partner": 2526,
+          "game_id": 1576,
+          "game": "Sven Co-op",
+          "action": "invite_v",
+          "predicted_net": 0.21981234848499298
+        },
+        {
+          "row": 1335,
+          "user": 3409,
+          "partner": null,
+          "game_id": 903,
+          "game": "LIMBO",
+          "action": "personal",
+          "predicted_net": 0.19259263575077057
+        },
+        {
+          "row": 141,
+          "user": 1894,
+          "partner": 3428,
+          "game_id": 19,
+          "game": "Team Fortress 2",
+          "action": "invite_v",
+          "predicted_net": 0.1740773618221283
+        },
+        {
+          "row": 200,
+          "user": 2385,
+          "partner": 2387,
+          "game_id": 4,
+          "game": "Half-Life: Opposing Force",
+          "action": "invite_u",
+          "predicted_net": 0.1604713499546051
+        },
+        {
+          "row": 789,
+          "user": 3420,
+          "partner": 3646,
+          "game_id": 3489,
+          "game": "Enter the Gungeon",
+          "action": "invite_v",
+          "predicted_net": 0.155819371342659
+        },
+        {
+          "row": 652,
+          "user": 3337,
+          "partner": 3448,
+          "game_id": 1573,
+          "game": "Just Cause™ 3",
+          "action": "invite_u",
+          "predicted_net": 0.15221917629241943
+        },
+        {
+          "row": 696,
+          "user": 3373,
+          "partner": 3443,
+          "game_id": 21202,
+          "game": "Pummel Party",
+          "action": "invite_u",
+          "predicted_net": 0.1294245421886444
+        },
+        {
+          "row": 905,
+          "user": 3435,
+          "partner": 3457,
+          "game_id": 25,
+          "game": "Counter-Strike 2",
+          "action": "invite_v",
+          "predicted_net": 0.12526485323905945
+        },
+        {
+          "row": 1161,
+          "user": 2512,
+          "partner": null,
+          "game_id": 21,
+          "game": "Left 4 Dead 2",
+          "action": "personal",
+          "predicted_net": 0.11238935589790344
+        },
+        {
+          "row": 1221,
+          "user": 2524,
+          "partner": null,
+          "game_id": 11387,
+          "game": "Tayutama 2-you're the only one-",
+          "action": "personal",
+          "predicted_net": 0.08436576277017593
+        },
+        {
+          "row": 1198,
+          "user": 2521,
+          "partner": null,
+          "game_id": 2124,
+          "game": "The Talos Principle",
+          "action": "personal",
+          "predicted_net": 0.08306421339511871
+        },
+        {
+          "row": 1112,
+          "user": 2403,
+          "partner": null,
+          "game_id": 1131,
+          "game": "Terraria",
+          "action": "personal",
+          "predicted_net": 0.06071317195892334
+        },
+        {
+          "row": 965,
+          "user": 755,
+          "partner": null,
+          "game_id": 25249,
+          "game": "ELDEN RING",
+          "action": "personal",
+          "predicted_net": 0.05530484393239021
+        },
+        {
+          "row": 1187,
+          "user": 2516,
+          "partner": null,
+          "game_id": 16112,
+          "game": "Doki Doki Literature Club!",
+          "action": "personal",
+          "predicted_net": 0.054440394043922424
+        },
+        {
+          "row": 1366,
+          "user": 3423,
+          "partner": null,
+          "game_id": 3340,
+          "game": "Unturned",
+          "action": "personal",
+          "predicted_net": 0.05331628397107124
+        },
+        {
+          "row": 990,
+          "user": 1783,
+          "partner": null,
+          "game_id": 10680,
+          "game": "Haydee",
+          "action": "personal",
+          "predicted_net": 0.05084817111492157
+        },
+        {
+          "row": 1029,
+          "user": 2383,
+          "partner": null,
+          "game_id": 3343,
+          "game": "Outland",
+          "action": "personal",
+          "predicted_net": 0.05073552578687668
+        },
+        {
+          "row": 1252,
+          "user": 2729,
+          "partner": null,
+          "game_id": 1772,
+          "game": "Hammerwatch",
+          "action": "personal",
+          "predicted_net": 0.04536927118897438
+        },
+        {
+          "row": 1448,
+          "user": 3551,
+          "partner": null,
+          "game_id": 3340,
+          "game": "Unturned",
+          "action": "personal",
+          "predicted_net": 0.04402526468038559
+        },
+        {
+          "row": 1006,
+          "user": 1791,
+          "partner": null,
+          "game_id": 9328,
+          "game": "RiME",
+          "action": "personal",
+          "predicted_net": 0.03413897752761841
+        },
+        {
+          "row": 1155,
+          "user": 2510,
+          "partner": null,
+          "game_id": 18533,
+          "game": "Muse Dash",
+          "action": "personal",
+          "predicted_net": 0.03180135041475296
+        }
+      ]
+    },
+    {
+      "market": 2,
+      "seed": 160002,
+      "pool": {
+        "path": "E:\\大数据技术导论台式\\.togetherplay_work\\gpu_repeat_01\\results\\constant_guard\\predictions\\coordination_B_market002.npz",
+        "sha256": "c337fe96c986bc0a96cbe59e64d24f6dc0acef0068a4a8db6a4716ec9c782533"
+      },
+      "candidate_rows": 1354,
+      "roster_size": 32,
+      "budget": 24,
+      "constraints": {
+        "actions": 24,
+        "users": 30,
+        "exposures": 24
+      },
+      "participant_conflicts": 0,
+      "predictions": {
+        "values": 1354,
+        "exact": false,
+        "max_abs": 0.019368864595890045,
+        "mean_abs": 0.004179216145628588,
+        "passes_1e_6": false
+      },
+      "identical_order": false,
+      "identical_set": false,
+      "shared_actions": 18,
+      "expected_sum": 2.3837784323841333,
+      "delivered_expected_sum": 2.4989830795675516,
+      "realized_sum": 3.3292296770960093,
+      "actions": [
+        {
+          "row": 25,
+          "user": 243,
+          "partner": 1877,
+          "game_id": 21,
+          "game": "Left 4 Dead 2",
+          "action": "invite_v",
+          "predicted_net": 0.2555202841758728
+        },
+        {
+          "row": 233,
+          "user": 633,
+          "partner": 1688,
+          "game_id": 6184,
+          "game": "BlazBlue: Chronophantasma Extend",
+          "action": "invite_v",
+          "predicted_net": 0.25470659136772156
+        },
+        {
+          "row": 737,
+          "user": 2409,
+          "partner": 2499,
+          "game_id": 1414,
+          "game": "LEGO® The Lord of the Rings™",
+          "action": "invite_v",
+          "predicted_net": 0.23596253991127014
+        },
+        {
+          "row": 300,
+          "user": 931,
+          "partner": 1526,
+          "game_id": 20,
+          "game": "Left 4 Dead",
+          "action": "invite_u",
+          "predicted_net": 0.18468765914440155
+        },
+        {
+          "row": 693,
+          "user": 2358,
+          "partner": 2857,
+          "game_id": 9343,
+          "game": "Figment",
+          "action": "invite_v",
+          "predicted_net": 0.15437987446784973
+        },
+        {
+          "row": 1267,
+          "user": 2872,
+          "partner": null,
+          "game_id": 990,
+          "game": "BIT.TRIP RUNNER",
+          "action": "personal",
+          "predicted_net": 0.1394578218460083
+        },
+        {
+          "row": 477,
+          "user": 1383,
+          "partner": 2038,
+          "game_id": 7977,
+          "game": "Wizard of Legend",
+          "action": "invite_v",
+          "predicted_net": 0.13520191609859467
+        },
+        {
+          "row": 973,
+          "user": 1291,
+          "partner": null,
+          "game_id": 17398,
+          "game": "Golden Hornet",
+          "action": "personal",
+          "predicted_net": 0.12448714673519135
+        },
+        {
+          "row": 975,
+          "user": 1364,
+          "partner": null,
+          "game_id": 1131,
+          "game": "Terraria",
+          "action": "personal",
+          "predicted_net": 0.10299529880285263
+        },
+        {
+          "row": 1281,
+          "user": 3072,
+          "partner": null,
+          "game_id": 1759,
+          "game": "Outlast",
+          "action": "personal",
+          "predicted_net": 0.09818047285079956
+        },
+        {
+          "row": 1012,
+          "user": 1518,
+          "partner": null,
+          "game_id": 8046,
+          "game": "Cat on a Diet",
+          "action": "personal",
+          "predicted_net": 0.08836846053600311
+        },
+        {
+          "row": 1069,
+          "user": 1856,
+          "partner": null,
+          "game_id": 8315,
+          "game": "DRAGON BALL XENOVERSE 2",
+          "action": "personal",
+          "predicted_net": 0.08696532249450684
+        },
+        {
+          "row": 906,
+          "user": 731,
+          "partner": null,
+          "game_id": 7734,
+          "game": "HoPiKo",
+          "action": "personal",
+          "predicted_net": 0.08627298474311829
+        },
+        {
+          "row": 910,
+          "user": 836,
+          "partner": null,
+          "game_id": 17,
+          "game": "Portal",
+          "action": "personal",
+          "predicted_net": 0.08030851185321808
+        },
+        {
+          "row": 1045,
+          "user": 1568,
+          "partner": null,
+          "game_id": 7275,
+          "game": "Invasion: Brain Craving",
+          "action": "personal",
+          "predicted_net": 0.07867714762687683
+        },
+        {
+          "row": 833,
+          "user": 453,
+          "partner": null,
+          "game_id": 221,
+          "game": "Tomb Raider: Underworld",
+          "action": "personal",
+          "predicted_net": 0.07704955339431763
+        },
+        {
+          "row": 810,
+          "user": 294,
+          "partner": null,
+          "game_id": 3066,
+          "game": "Never Alone (Kisima Ingitchuna)",
+          "action": "personal",
+          "predicted_net": 0.07536117732524872
+        },
+        {
+          "row": 1300,
+          "user": 3371,
+          "partner": null,
+          "game_id": 3483,
+          "game": "METAL GEAR SOLID V: GROUND ZEROES",
+          "action": "personal",
+          "predicted_net": 0.0740872323513031
+        },
+        {
+          "row": 800,
+          "user": 267,
+          "partner": null,
+          "game_id": 3340,
+          "game": "Unturned",
+          "action": "personal",
+          "predicted_net": 0.07056716084480286
+        },
+        {
+          "row": 1312,
+          "user": 3858,
+          "partner": null,
+          "game_id": 3296,
+          "game": "Dead Bits",
+          "action": "personal",
+          "predicted_net": 0.07011105120182037
+        },
+        {
+          "row": 1137,
+          "user": 2115,
+          "partner": null,
+          "game_id": 672,
+          "game": "Sniper: Ghost Warrior 2",
+          "action": "personal",
+          "predicted_net": 0.0629434883594513
+        },
+        {
+          "row": 1126,
+          "user": 2058,
+          "partner": null,
+          "game_id": 2156,
+          "game": "Chicken Shoot Gold",
+          "action": "personal",
+          "predicted_net": 0.0628940761089325
+        },
+        {
+          "row": 831,
+          "user": 401,
+          "partner": null,
+          "game_id": 17587,
+          "game": "Touhou Tenkuushou ~ Hidden Star in Four Seasons.",
+          "action": "personal",
+          "predicted_net": 0.04621943086385727
+        },
+        {
+          "row": 779,
+          "user": 207,
+          "partner": null,
+          "game_id": 7432,
+          "game": "Kivi, Toilet and Shotgun",
+          "action": "personal",
+          "predicted_net": 0.042762190103530884
+        }
+      ]
+    }
+  ]
+}
