@@ -1,0 +1,1610 @@
+{
+  "sum_unmodulated": {
+    "screening": [
+      {
+        "kind": "sum_unmodulated",
+        "config": {
+          "hidden": 32,
+          "lr": 0.001,
+          "weight_decay": 0.01,
+          "dropout": 0.0,
+          "experience_weight": 0.0,
+          "rank_weight": 0.0
+        },
+        "seed": 17,
+        "epoch": 165,
+        "validation_ndcg": 0.8788426011239481,
+        "validation_hr": 0.3126491904258728,
+        "validation_mse": 0.05970630422234535,
+        "seconds": 9.492285499996797
+      },
+      {
+        "kind": "sum_unmodulated",
+        "config": {
+          "hidden": 32,
+          "lr": 0.002,
+          "weight_decay": 0.01,
+          "dropout": 0.0,
+          "experience_weight": 0.0,
+          "rank_weight": 0.0
+        },
+        "seed": 17,
+        "epoch": 99,
+        "validation_ndcg": 0.8805533023344009,
+        "validation_hr": 0.310262531042099,
+        "validation_mse": 0.05958563834428787,
+        "seconds": 0.3375004999979865
+      },
+      {
+        "kind": "sum_unmodulated",
+        "config": {
+          "hidden": 32,
+          "lr": 0.004,
+          "weight_decay": 0.01,
+          "dropout": 0.0,
+          "experience_weight": 0.0,
+          "rank_weight": 0.0
+        },
+        "seed": 17,
+        "epoch": 99,
+        "validation_ndcg": 0.8797124512444796,
+        "validation_hr": 0.30071601271629333,
+        "validation_mse": 0.05898022651672363,
+        "seconds": 0.31825779999780934
+      },
+      {
+        "kind": "sum_unmodulated",
+        "config": {
+          "hidden": 48,
+          "lr": 0.001,
+          "weight_decay": 0.01,
+          "dropout": 0.0,
+          "experience_weight": 0.0,
+          "rank_weight": 0.0
+        },
+        "seed": 17,
+        "epoch": 177,
+        "validation_ndcg": 0.8939349281733538,
+        "validation_hr": 0.3126491904258728,
+        "validation_mse": 0.058192331343889236,
+        "seconds": 0.47491900000022724
+      },
+      {
+        "kind": "sum_unmodulated",
+        "config": {
+          "hidden": 48,
+          "lr": 0.002,
+          "weight_decay": 0.01,
+          "dropout": 0.0,
+          "experience_weight": 0.0,
+          "rank_weight": 0.0
+        },
+        "seed": 17,
+        "epoch": 117,
+        "validation_ndcg": 0.8984849039074224,
+        "validation_hr": 0.3293556272983551,
+        "validation_mse": 0.057780999690294266,
+        "seconds": 0.35965679999935674
+      },
+      {
+        "kind": "sum_unmodulated",
+        "config": {
+          "hidden": 48,
+          "lr": 0.004,
+          "weight_decay": 0.01,
+          "dropout": 0.0,
+          "experience_weight": 0.0,
+          "rank_weight": 0.0
+        },
+        "seed": 17,
+        "epoch": 87,
+        "validation_ndcg": 0.8933575472046806,
+        "validation_hr": 0.30071601271629333,
+        "validation_mse": 0.05742131546139717,
+        "seconds": 0.2957192000030773
+      },
+      {
+        "kind": "sum_unmodulated",
+        "config": {
+          "hidden": 96,
+          "lr": 0.001,
+          "weight_decay": 0.01,
+          "dropout": 0.0,
+          "experience_weight": 0.0,
+          "rank_weight": 0.0
+        },
+        "seed": 17,
+        "epoch": 183,
+        "validation_ndcg": 0.886654661304358,
+        "validation_hr": 0.28639620542526245,
+        "validation_mse": 0.05753094702959061,
+        "seconds": 0.6156067000047187
+      },
+      {
+        "kind": "sum_unmodulated",
+        "config": {
+          "hidden": 96,
+          "lr": 0.002,
+          "weight_decay": 0.01,
+          "dropout": 0.0,
+          "experience_weight": 0.0,
+          "rank_weight": 0.0
+        },
+        "seed": 17,
+        "epoch": 135,
+        "validation_ndcg": 0.8856645417952833,
+        "validation_hr": 0.2768496572971344,
+        "validation_mse": 0.05790505185723305,
+        "seconds": 0.49008770000364166
+      },
+      {
+        "kind": "sum_unmodulated",
+        "config": {
+          "hidden": 96,
+          "lr": 0.004,
+          "weight_decay": 0.01,
+          "dropout": 0.0,
+          "experience_weight": 0.0,
+          "rank_weight": 0.0
+        },
+        "seed": 17,
+        "epoch": 60,
+        "validation_ndcg": 0.8856667560877703,
+        "validation_hr": 0.2959427237510681,
+        "validation_mse": 0.057825371623039246,
+        "seconds": 0.32486539999808883
+      },
+      {
+        "kind": "sum_unmodulated",
+        "config": {
+          "hidden": 48,
+          "lr": 0.003,
+          "weight_decay": 0.02,
+          "dropout": 0.15,
+          "experience_weight": 0.0,
+          "rank_weight": 0.0
+        },
+        "seed": 17,
+        "epoch": 99,
+        "validation_ndcg": 0.8984105116618353,
+        "validation_hr": 0.3627685010433197,
+        "validation_mse": 0.05697520822286606,
+        "seconds": 0.5548776000068756
+      },
+      {
+        "kind": "sum_unmodulated",
+        "config": {
+          "hidden": 96,
+          "lr": 0.003,
+          "weight_decay": 0.02,
+          "dropout": 0.15,
+          "experience_weight": 0.0,
+          "rank_weight": 0.0
+        },
+        "seed": 17,
+        "epoch": 129,
+        "validation_ndcg": 0.8927158792916478,
+        "validation_hr": 0.34128880500793457,
+        "validation_mse": 0.05664448067545891,
+        "seconds": 0.5025143000020762
+      },
+      {
+        "kind": "sum_unmodulated",
+        "config": {
+          "hidden": 160,
+          "lr": 0.003,
+          "weight_decay": 0.02,
+          "dropout": 0.15,
+          "experience_weight": 0.0,
+          "rank_weight": 0.0
+        },
+        "seed": 17,
+        "epoch": 45,
+        "validation_ndcg": 0.8955044587525811,
+        "validation_hr": 0.343675434589386,
+        "validation_mse": 0.0575501024723053,
+        "seconds": 0.46406659999775
+      },
+      {
+        "kind": "sum_unmodulated",
+        "config": {
+          "hidden": 48,
+          "lr": 0.003,
+          "weight_decay": 0.0,
+          "dropout": 0.1,
+          "experience_weight": 0.0,
+          "rank_weight": 0.0
+        },
+        "seed": 17,
+        "epoch": 96,
+        "validation_ndcg": 0.8978418170935674,
+        "validation_hr": 0.3651551306247711,
+        "validation_mse": 0.05704936385154724,
+        "seconds": 0.3405888999986928
+      },
+      {
+        "kind": "sum_unmodulated",
+        "config": {
+          "hidden": 48,
+          "lr": 0.003,
+          "weight_decay": 0.08,
+          "dropout": 0.1,
+          "experience_weight": 0.0,
+          "rank_weight": 0.0
+        },
+        "seed": 17,
+        "epoch": 105,
+        "validation_ndcg": 0.8976823782212835,
+        "validation_hr": 0.3651551306247711,
+        "validation_mse": 0.05679949373006821,
+        "seconds": 0.37711770000169054
+      },
+      {
+        "kind": "sum_unmodulated",
+        "config": {
+          "hidden": 96,
+          "lr": 0.003,
+          "weight_decay": 0.0,
+          "dropout": 0.1,
+          "experience_weight": 0.0,
+          "rank_weight": 0.0
+        },
+        "seed": 17,
+        "epoch": 93,
+        "validation_ndcg": 0.888807046815286,
+        "validation_hr": 0.3126491904258728,
+        "validation_mse": 0.0569489449262619,
+        "seconds": 0.39826999999786494
+      },
+      {
+        "kind": "sum_unmodulated",
+        "config": {
+          "hidden": 96,
+          "lr": 0.003,
+          "weight_decay": 0.08,
+          "dropout": 0.1,
+          "experience_weight": 0.0,
+          "rank_weight": 0.0
+        },
+        "seed": 17,
+        "epoch": 93,
+        "validation_ndcg": 0.8892156293385662,
+        "validation_hr": 0.310262531042099,
+        "validation_mse": 0.05690357834100723,
+        "seconds": 0.39589859999978216
+      },
+      {
+        "kind": "sum_unmodulated",
+        "config": {
+          "hidden": 48,
+          "lr": 0.003,
+          "weight_decay": 0.01,
+          "dropout": 0.0,
+          "experience_weight": 0.75,
+          "rank_weight": 0.0
+        },
+        "seed": 17,
+        "epoch": 96,
+        "validation_ndcg": 0.8958204481967804,
+        "validation_hr": 0.3293556272983551,
+        "validation_mse": 0.057349756360054016,
+        "seconds": 0.37820320000173524
+      },
+      {
+        "kind": "sum_unmodulated",
+        "config": {
+          "hidden": 48,
+          "lr": 0.003,
+          "weight_decay": 0.01,
+          "dropout": 0.0,
+          "experience_weight": 0.75,
+          "rank_weight": 0.15
+        },
+        "seed": 17,
+        "epoch": 132,
+        "validation_ndcg": 0.8936867489034342,
+        "validation_hr": 0.35560861229896545,
+        "validation_mse": 0.05696004256606102,
+        "seconds": 1.0784171000050264
+      },
+      {
+        "kind": "sum_unmodulated",
+        "config": {
+          "hidden": 96,
+          "lr": 0.003,
+          "weight_decay": 0.01,
+          "dropout": 0.0,
+          "experience_weight": 0.75,
+          "rank_weight": 0.0
+        },
+        "seed": 17,
+        "epoch": 66,
+        "validation_ndcg": 0.8856960299649782,
+        "validation_hr": 0.30071601271629333,
+        "validation_mse": 0.057672541588544846,
+        "seconds": 0.35330299999623094
+      },
+      {
+        "kind": "sum_unmodulated",
+        "config": {
+          "hidden": 96,
+          "lr": 0.003,
+          "weight_decay": 0.01,
+          "dropout": 0.0,
+          "experience_weight": 0.75,
+          "rank_weight": 0.15
+        },
+        "seed": 17,
+        "epoch": 57,
+        "validation_ndcg": 0.8909848371235538,
+        "validation_hr": 0.3293556272983551,
+        "validation_mse": 0.0576927624642849,
+        "seconds": 0.5328362000000197
+      },
+      {
+        "kind": "sum_unmodulated",
+        "config": {
+          "hidden": 160,
+          "lr": 0.003,
+          "weight_decay": 0.01,
+          "dropout": 0.0,
+          "experience_weight": 0.75,
+          "rank_weight": 0.0
+        },
+        "seed": 17,
+        "epoch": 42,
+        "validation_ndcg": 0.8947862460193854,
+        "validation_hr": 0.33651551604270935,
+        "validation_mse": 0.057962168008089066,
+        "seconds": 0.44732269999803975
+      },
+      {
+        "kind": "sum_unmodulated",
+        "config": {
+          "hidden": 160,
+          "lr": 0.003,
+          "weight_decay": 0.01,
+          "dropout": 0.0,
+          "experience_weight": 0.75,
+          "rank_weight": 0.15
+        },
+        "seed": 17,
+        "epoch": 36,
+        "validation_ndcg": 0.8919862088016427,
+        "validation_hr": 0.3317422568798065,
+        "validation_mse": 0.05776991695165634,
+        "seconds": 0.654482799996913
+      },
+      {
+        "kind": "sum_unmodulated",
+        "config": {
+          "hidden": 48,
+          "lr": 0.003,
+          "weight_decay": 0.01,
+          "dropout": 0.1,
+          "experience_weight": 0.0,
+          "rank_weight": 0.4
+        },
+        "seed": 17,
+        "epoch": 111,
+        "validation_ndcg": 0.8993801461641775,
+        "validation_hr": 0.3460620641708374,
+        "validation_mse": 0.057067979127168655,
+        "seconds": 0.6756868000011309
+      },
+      {
+        "kind": "sum_unmodulated",
+        "config": {
+          "hidden": 96,
+          "lr": 0.003,
+          "weight_decay": 0.01,
+          "dropout": 0.1,
+          "experience_weight": 0.0,
+          "rank_weight": 0.4
+        },
+        "seed": 17,
+        "epoch": 90,
+        "validation_ndcg": 0.8978297484666827,
+        "validation_hr": 0.3460620641708374,
+        "validation_mse": 0.05682786926627159,
+        "seconds": 0.6024410999962129
+      },
+      {
+        "kind": "sum_unmodulated",
+        "config": {
+          "hidden": 48,
+          "lr": 0.0021,
+          "weight_decay": 0.01,
+          "dropout": 0.1,
+          "experience_weight": 0.0,
+          "rank_weight": 0.4
+        },
+        "seed": 17,
+        "epoch": 183,
+        "validation_ndcg": 0.8983703077923421,
+        "validation_hr": 0.35799524188041687,
+        "validation_mse": 0.056772105395793915,
+        "seconds": 0.9025069999988773
+      },
+      {
+        "kind": "sum_unmodulated",
+        "config": {
+          "hidden": 48,
+          "lr": 0.0042,
+          "weight_decay": 0.01,
+          "dropout": 0.1,
+          "experience_weight": 0.0,
+          "rank_weight": 0.4
+        },
+        "seed": 17,
+        "epoch": 87,
+        "validation_ndcg": 0.901307168453352,
+        "validation_hr": 0.3627685010433197,
+        "validation_mse": 0.05698370933532715,
+        "seconds": 0.5247569999992265
+      },
+      {
+        "kind": "sum_unmodulated",
+        "config": {
+          "hidden": 48,
+          "lr": 0.0014,
+          "weight_decay": 0.01,
+          "dropout": 0.0,
+          "experience_weight": 0.0,
+          "rank_weight": 0.0
+        },
+        "seed": 17,
+        "epoch": 174,
+        "validation_ndcg": 0.8974918231565894,
+        "validation_hr": 0.3150358200073242,
+        "validation_mse": 0.057625364512205124,
+        "seconds": 0.41230260000156704
+      },
+      {
+        "kind": "sum_unmodulated",
+        "config": {
+          "hidden": 48,
+          "lr": 0.0028,
+          "weight_decay": 0.01,
+          "dropout": 0.0,
+          "experience_weight": 0.0,
+          "rank_weight": 0.0
+        },
+        "seed": 17,
+        "epoch": 108,
+        "validation_ndcg": 0.89718109791983,
+        "validation_hr": 0.32219570875167847,
+        "validation_mse": 0.05734977871179581,
+        "seconds": 0.2912482999963686
+      },
+      {
+        "kind": "sum_unmodulated",
+        "config": {
+          "hidden": 48,
+          "lr": 0.0021,
+          "weight_decay": 0.02,
+          "dropout": 0.15,
+          "experience_weight": 0.0,
+          "rank_weight": 0.0
+        },
+        "seed": 17,
+        "epoch": 156,
+        "validation_ndcg": 0.9007597553221982,
+        "validation_hr": 0.3651551306247711,
+        "validation_mse": 0.056541718542575836,
+        "seconds": 0.39531600000191247
+      },
+      {
+        "kind": "sum_unmodulated",
+        "config": {
+          "hidden": 48,
+          "lr": 0.0042,
+          "weight_decay": 0.02,
+          "dropout": 0.15,
+          "experience_weight": 0.0,
+          "rank_weight": 0.0
+        },
+        "seed": 17,
+        "epoch": 81,
+        "validation_ndcg": 0.8956421394270584,
+        "validation_hr": 0.3293556272983551,
+        "validation_mse": 0.0570148266851902,
+        "seconds": 0.24891909999860218
+      }
+    ],
+    "shortlist": [
+      [
+        {
+          "kind": "sum_unmodulated",
+          "config": {
+            "hidden": 48,
+            "lr": 0.0042,
+            "weight_decay": 0.01,
+            "dropout": 0.1,
+            "experience_weight": 0.0,
+            "rank_weight": 0.4
+          },
+          "seed": 17,
+          "epoch": 87,
+          "validation_ndcg": 0.901307168453352,
+          "validation_hr": 0.3627685010433197,
+          "validation_mse": 0.05698370933532715,
+          "seconds": 0.5247569999992265
+        },
+        {
+          "kind": "sum_unmodulated",
+          "config": {
+            "hidden": 48,
+            "lr": 0.0042,
+            "weight_decay": 0.01,
+            "dropout": 0.1,
+            "experience_weight": 0.0,
+            "rank_weight": 0.4
+          },
+          "seed": 31,
+          "epoch": 102,
+          "validation_ndcg": 0.8967714710309823,
+          "validation_hr": 0.3484486937522888,
+          "validation_mse": 0.05675497651100159,
+          "seconds": 0.5731147999977111
+        },
+        {
+          "kind": "sum_unmodulated",
+          "config": {
+            "hidden": 48,
+            "lr": 0.0042,
+            "weight_decay": 0.01,
+            "dropout": 0.1,
+            "experience_weight": 0.0,
+            "rank_weight": 0.4
+          },
+          "seed": 59,
+          "epoch": 231,
+          "validation_ndcg": 0.8953523800845591,
+          "validation_hr": 0.33890217542648315,
+          "validation_mse": 0.0562279149889946,
+          "seconds": 0.928775600004883
+        }
+      ],
+      [
+        {
+          "kind": "sum_unmodulated",
+          "config": {
+            "hidden": 48,
+            "lr": 0.0021,
+            "weight_decay": 0.02,
+            "dropout": 0.15,
+            "experience_weight": 0.0,
+            "rank_weight": 0.0
+          },
+          "seed": 17,
+          "epoch": 156,
+          "validation_ndcg": 0.9007597553221982,
+          "validation_hr": 0.3651551306247711,
+          "validation_mse": 0.056541718542575836,
+          "seconds": 0.39531600000191247
+        },
+        {
+          "kind": "sum_unmodulated",
+          "config": {
+            "hidden": 48,
+            "lr": 0.0021,
+            "weight_decay": 0.02,
+            "dropout": 0.15,
+            "experience_weight": 0.0,
+            "rank_weight": 0.0
+          },
+          "seed": 31,
+          "epoch": 87,
+          "validation_ndcg": 0.8862228808043744,
+          "validation_hr": 0.310262531042099,
+          "validation_mse": 0.05813351646065712,
+          "seconds": 0.2645981999958167
+        },
+        {
+          "kind": "sum_unmodulated",
+          "config": {
+            "hidden": 48,
+            "lr": 0.0021,
+            "weight_decay": 0.02,
+            "dropout": 0.15,
+            "experience_weight": 0.0,
+            "rank_weight": 0.0
+          },
+          "seed": 59,
+          "epoch": 183,
+          "validation_ndcg": 0.894149122185612,
+          "validation_hr": 0.33890217542648315,
+          "validation_mse": 0.05696779862046242,
+          "seconds": 0.44428189999598544
+        }
+      ],
+      [
+        {
+          "kind": "sum_unmodulated",
+          "config": {
+            "hidden": 48,
+            "lr": 0.003,
+            "weight_decay": 0.01,
+            "dropout": 0.1,
+            "experience_weight": 0.0,
+            "rank_weight": 0.4
+          },
+          "seed": 17,
+          "epoch": 111,
+          "validation_ndcg": 0.8993801461641775,
+          "validation_hr": 0.3460620641708374,
+          "validation_mse": 0.057067979127168655,
+          "seconds": 0.6756868000011309
+        },
+        {
+          "kind": "sum_unmodulated",
+          "config": {
+            "hidden": 48,
+            "lr": 0.003,
+            "weight_decay": 0.01,
+            "dropout": 0.1,
+            "experience_weight": 0.0,
+            "rank_weight": 0.4
+          },
+          "seed": 31,
+          "epoch": 156,
+          "validation_ndcg": 0.8986718555835067,
+          "validation_hr": 0.32219570875167847,
+          "validation_mse": 0.05686583369970322,
+          "seconds": 0.7869368000028771
+        },
+        {
+          "kind": "sum_unmodulated",
+          "config": {
+            "hidden": 48,
+            "lr": 0.003,
+            "weight_decay": 0.01,
+            "dropout": 0.1,
+            "experience_weight": 0.0,
+            "rank_weight": 0.4
+          },
+          "seed": 59,
+          "epoch": 99,
+          "validation_ndcg": 0.8935720375956155,
+          "validation_hr": 0.33890217542648315,
+          "validation_mse": 0.05772976949810982,
+          "seconds": 0.5734149999989313
+        }
+      ],
+      [
+        {
+          "kind": "sum_unmodulated",
+          "config": {
+            "hidden": 48,
+            "lr": 0.002,
+            "weight_decay": 0.01,
+            "dropout": 0.0,
+            "experience_weight": 0.0,
+            "rank_weight": 0.0
+          },
+          "seed": 17,
+          "epoch": 117,
+          "validation_ndcg": 0.8984849039074224,
+          "validation_hr": 0.3293556272983551,
+          "validation_mse": 0.057780999690294266,
+          "seconds": 0.35965679999935674
+        },
+        {
+          "kind": "sum_unmodulated",
+          "config": {
+            "hidden": 48,
+            "lr": 0.002,
+            "weight_decay": 0.01,
+            "dropout": 0.0,
+            "experience_weight": 0.0,
+            "rank_weight": 0.0
+          },
+          "seed": 31,
+          "epoch": 84,
+          "validation_ndcg": 0.8862160930663138,
+          "validation_hr": 0.29832935333251953,
+          "validation_mse": 0.058654963970184326,
+          "seconds": 0.24359190000541275
+        },
+        {
+          "kind": "sum_unmodulated",
+          "config": {
+            "hidden": 48,
+            "lr": 0.002,
+            "weight_decay": 0.01,
+            "dropout": 0.0,
+            "experience_weight": 0.0,
+            "rank_weight": 0.0
+          },
+          "seed": 59,
+          "epoch": 87,
+          "validation_ndcg": 0.8821379778861325,
+          "validation_hr": 0.2935560941696167,
+          "validation_mse": 0.05955921486020088,
+          "seconds": 0.25076329999865266
+        }
+      ]
+    ],
+    "chosen_single": {
+      "kind": "sum_unmodulated",
+      "config": {
+        "hidden": 48,
+        "lr": 0.0042,
+        "weight_decay": 0.01,
+        "dropout": 0.1,
+        "experience_weight": 0.0,
+        "rank_weight": 0.4
+      },
+      "seed": 17,
+      "epoch": 87,
+      "validation_ndcg": 0.901307168453352,
+      "validation_hr": 0.3627685010433197,
+      "validation_mse": 0.05698370933532715,
+      "seconds": 0.5247569999992265
+    },
+    "chosen_single_seed_mean_ndcg": 0.8978103398562979,
+    "chosen_ensemble": [
+      {
+        "kind": "sum_unmodulated",
+        "config": {
+          "hidden": 48,
+          "lr": 0.0042,
+          "weight_decay": 0.01,
+          "dropout": 0.1,
+          "experience_weight": 0.0,
+          "rank_weight": 0.4
+        },
+        "seed": 17,
+        "epoch": 87,
+        "validation_ndcg": 0.901307168453352,
+        "validation_hr": 0.3627685010433197,
+        "validation_mse": 0.05698370933532715,
+        "seconds": 0.5247569999992265
+      },
+      {
+        "kind": "sum_unmodulated",
+        "config": {
+          "hidden": 48,
+          "lr": 0.0042,
+          "weight_decay": 0.01,
+          "dropout": 0.1,
+          "experience_weight": 0.0,
+          "rank_weight": 0.4
+        },
+        "seed": 31,
+        "epoch": 102,
+        "validation_ndcg": 0.8967714710309823,
+        "validation_hr": 0.3484486937522888,
+        "validation_mse": 0.05675497651100159,
+        "seconds": 0.5731147999977111
+      },
+      {
+        "kind": "sum_unmodulated",
+        "config": {
+          "hidden": 48,
+          "lr": 0.0042,
+          "weight_decay": 0.01,
+          "dropout": 0.1,
+          "experience_weight": 0.0,
+          "rank_weight": 0.4
+        },
+        "seed": 59,
+        "epoch": 231,
+        "validation_ndcg": 0.8953523800845591,
+        "validation_hr": 0.33890217542648315,
+        "validation_mse": 0.0562279149889946,
+        "seconds": 0.928775600004883
+      }
+    ],
+    "ensemble_validation": [
+      0.9010201270470113,
+      0.37470167875289917,
+      0.0557330884039402
+    ]
+  },
+  "mlp": {
+    "screening": [
+      {
+        "kind": "mlp",
+        "config": {
+          "hidden": 32,
+          "lr": 0.001,
+          "weight_decay": 0.01,
+          "dropout": 0.0,
+          "experience_weight": 0.0,
+          "rank_weight": 0.0
+        },
+        "seed": 17,
+        "epoch": 183,
+        "validation_ndcg": 0.8814997881735566,
+        "validation_hr": 0.2911694645881653,
+        "validation_mse": 0.06100019812583923,
+        "seconds": 0.3853428000002168
+      },
+      {
+        "kind": "mlp",
+        "config": {
+          "hidden": 32,
+          "lr": 0.002,
+          "weight_decay": 0.01,
+          "dropout": 0.0,
+          "experience_weight": 0.0,
+          "rank_weight": 0.0
+        },
+        "seed": 17,
+        "epoch": 156,
+        "validation_ndcg": 0.8833530496978652,
+        "validation_hr": 0.274463027715683,
+        "validation_mse": 0.06044775992631912,
+        "seconds": 0.2955068000010215
+      },
+      {
+        "kind": "mlp",
+        "config": {
+          "hidden": 32,
+          "lr": 0.004,
+          "weight_decay": 0.01,
+          "dropout": 0.0,
+          "experience_weight": 0.0,
+          "rank_weight": 0.0
+        },
+        "seed": 17,
+        "epoch": 48,
+        "validation_ndcg": 0.8805746077941226,
+        "validation_hr": 0.31742244958877563,
+        "validation_mse": 0.061839509755373,
+        "seconds": 0.17543799999839393
+      },
+      {
+        "kind": "mlp",
+        "config": {
+          "hidden": 48,
+          "lr": 0.001,
+          "weight_decay": 0.01,
+          "dropout": 0.0,
+          "experience_weight": 0.0,
+          "rank_weight": 0.0
+        },
+        "seed": 17,
+        "epoch": 153,
+        "validation_ndcg": 0.8901048309644808,
+        "validation_hr": 0.3460620641708374,
+        "validation_mse": 0.06001031771302223,
+        "seconds": 0.2777037999985623
+      },
+      {
+        "kind": "mlp",
+        "config": {
+          "hidden": 48,
+          "lr": 0.002,
+          "weight_decay": 0.01,
+          "dropout": 0.0,
+          "experience_weight": 0.0,
+          "rank_weight": 0.0
+        },
+        "seed": 17,
+        "epoch": 102,
+        "validation_ndcg": 0.8898763313383684,
+        "validation_hr": 0.33651551604270935,
+        "validation_mse": 0.05964983254671097,
+        "seconds": 0.21468800000002375
+      },
+      {
+        "kind": "mlp",
+        "config": {
+          "hidden": 48,
+          "lr": 0.004,
+          "weight_decay": 0.01,
+          "dropout": 0.0,
+          "experience_weight": 0.0,
+          "rank_weight": 0.0
+        },
+        "seed": 17,
+        "epoch": 39,
+        "validation_ndcg": 0.8902034048527111,
+        "validation_hr": 0.343675434589386,
+        "validation_mse": 0.061019137501716614,
+        "seconds": 0.16480769999907352
+      },
+      {
+        "kind": "mlp",
+        "config": {
+          "hidden": 96,
+          "lr": 0.001,
+          "weight_decay": 0.01,
+          "dropout": 0.0,
+          "experience_weight": 0.0,
+          "rank_weight": 0.0
+        },
+        "seed": 17,
+        "epoch": 108,
+        "validation_ndcg": 0.8820807398433876,
+        "validation_hr": 0.30548927187919617,
+        "validation_mse": 0.060461439192295074,
+        "seconds": 0.22233369999594288
+      },
+      {
+        "kind": "mlp",
+        "config": {
+          "hidden": 96,
+          "lr": 0.002,
+          "weight_decay": 0.01,
+          "dropout": 0.0,
+          "experience_weight": 0.0,
+          "rank_weight": 0.0
+        },
+        "seed": 17,
+        "epoch": 60,
+        "validation_ndcg": 0.882002179437157,
+        "validation_hr": 0.3150358200073242,
+        "validation_mse": 0.060665421187877655,
+        "seconds": 0.16949059999751626
+      },
+      {
+        "kind": "mlp",
+        "config": {
+          "hidden": 96,
+          "lr": 0.004,
+          "weight_decay": 0.01,
+          "dropout": 0.0,
+          "experience_weight": 0.0,
+          "rank_weight": 0.0
+        },
+        "seed": 17,
+        "epoch": 54,
+        "validation_ndcg": 0.8850683925089139,
+        "validation_hr": 0.3245823383331299,
+        "validation_mse": 0.059578459709882736,
+        "seconds": 0.17588389999582432
+      },
+      {
+        "kind": "mlp",
+        "config": {
+          "hidden": 48,
+          "lr": 0.003,
+          "weight_decay": 0.02,
+          "dropout": 0.15,
+          "experience_weight": 0.0,
+          "rank_weight": 0.0
+        },
+        "seed": 17,
+        "epoch": 72,
+        "validation_ndcg": 0.8896692443218273,
+        "validation_hr": 0.33890217542648315,
+        "validation_mse": 0.05979759246110916,
+        "seconds": 0.17821920000278624
+      },
+      {
+        "kind": "mlp",
+        "config": {
+          "hidden": 96,
+          "lr": 0.003,
+          "weight_decay": 0.02,
+          "dropout": 0.15,
+          "experience_weight": 0.0,
+          "rank_weight": 0.0
+        },
+        "seed": 17,
+        "epoch": 66,
+        "validation_ndcg": 0.8855436968612821,
+        "validation_hr": 0.3150358200073242,
+        "validation_mse": 0.059357304126024246,
+        "seconds": 0.17444119999709073
+      },
+      {
+        "kind": "mlp",
+        "config": {
+          "hidden": 160,
+          "lr": 0.003,
+          "weight_decay": 0.02,
+          "dropout": 0.15,
+          "experience_weight": 0.0,
+          "rank_weight": 0.0
+        },
+        "seed": 17,
+        "epoch": 48,
+        "validation_ndcg": 0.8939139712347683,
+        "validation_hr": 0.33651551604270935,
+        "validation_mse": 0.05910652503371239,
+        "seconds": 0.21638759999768808
+      },
+      {
+        "kind": "mlp",
+        "config": {
+          "hidden": 48,
+          "lr": 0.003,
+          "weight_decay": 0.0,
+          "dropout": 0.1,
+          "experience_weight": 0.0,
+          "rank_weight": 0.0
+        },
+        "seed": 17,
+        "epoch": 51,
+        "validation_ndcg": 0.8901146920363716,
+        "validation_hr": 0.35083532333374023,
+        "validation_mse": 0.06063253432512283,
+        "seconds": 0.1633914000049117
+      },
+      {
+        "kind": "mlp",
+        "config": {
+          "hidden": 48,
+          "lr": 0.003,
+          "weight_decay": 0.08,
+          "dropout": 0.1,
+          "experience_weight": 0.0,
+          "rank_weight": 0.0
+        },
+        "seed": 17,
+        "epoch": 51,
+        "validation_ndcg": 0.8904157580022822,
+        "validation_hr": 0.3484486937522888,
+        "validation_mse": 0.060628145933151245,
+        "seconds": 0.16589879999810364
+      },
+      {
+        "kind": "mlp",
+        "config": {
+          "hidden": 96,
+          "lr": 0.003,
+          "weight_decay": 0.0,
+          "dropout": 0.1,
+          "experience_weight": 0.0,
+          "rank_weight": 0.0
+        },
+        "seed": 17,
+        "epoch": 72,
+        "validation_ndcg": 0.8833466988750671,
+        "validation_hr": 0.3150358200073242,
+        "validation_mse": 0.05915582552552223,
+        "seconds": 0.17466959999728715
+      },
+      {
+        "kind": "mlp",
+        "config": {
+          "hidden": 96,
+          "lr": 0.003,
+          "weight_decay": 0.08,
+          "dropout": 0.1,
+          "experience_weight": 0.0,
+          "rank_weight": 0.0
+        },
+        "seed": 17,
+        "epoch": 66,
+        "validation_ndcg": 0.8832521957895487,
+        "validation_hr": 0.3245823383331299,
+        "validation_mse": 0.05941912904381752,
+        "seconds": 0.17539389999728883
+      },
+      {
+        "kind": "mlp",
+        "config": {
+          "hidden": 48,
+          "lr": 0.003,
+          "weight_decay": 0.01,
+          "dropout": 0.0,
+          "experience_weight": 0.75,
+          "rank_weight": 0.0
+        },
+        "seed": 17,
+        "epoch": 84,
+        "validation_ndcg": 0.8905683103372039,
+        "validation_hr": 0.3317422568798065,
+        "validation_mse": 0.05955454334616661,
+        "seconds": 0.2367993000007118
+      },
+      {
+        "kind": "mlp",
+        "config": {
+          "hidden": 48,
+          "lr": 0.003,
+          "weight_decay": 0.01,
+          "dropout": 0.0,
+          "experience_weight": 0.75,
+          "rank_weight": 0.15
+        },
+        "seed": 17,
+        "epoch": 51,
+        "validation_ndcg": 0.8890154443197577,
+        "validation_hr": 0.32219570875167847,
+        "validation_mse": 0.06040727719664574,
+        "seconds": 0.4188639999993029
+      },
+      {
+        "kind": "mlp",
+        "config": {
+          "hidden": 96,
+          "lr": 0.003,
+          "weight_decay": 0.01,
+          "dropout": 0.0,
+          "experience_weight": 0.75,
+          "rank_weight": 0.0
+        },
+        "seed": 17,
+        "epoch": 45,
+        "validation_ndcg": 0.884706493622681,
+        "validation_hr": 0.343675434589386,
+        "validation_mse": 0.06035605072975159,
+        "seconds": 0.19895069999620318
+      },
+      {
+        "kind": "mlp",
+        "config": {
+          "hidden": 96,
+          "lr": 0.003,
+          "weight_decay": 0.01,
+          "dropout": 0.0,
+          "experience_weight": 0.75,
+          "rank_weight": 0.15
+        },
+        "seed": 17,
+        "epoch": 57,
+        "validation_ndcg": 0.886602289122846,
+        "validation_hr": 0.33412888646125793,
+        "validation_mse": 0.05915123224258423,
+        "seconds": 0.409180100003141
+      },
+      {
+        "kind": "mlp",
+        "config": {
+          "hidden": 160,
+          "lr": 0.003,
+          "weight_decay": 0.01,
+          "dropout": 0.0,
+          "experience_weight": 0.75,
+          "rank_weight": 0.0
+        },
+        "seed": 17,
+        "epoch": 45,
+        "validation_ndcg": 0.8940667093152823,
+        "validation_hr": 0.3126491904258728,
+        "validation_mse": 0.059415627270936966,
+        "seconds": 0.20257610000408022
+      },
+      {
+        "kind": "mlp",
+        "config": {
+          "hidden": 160,
+          "lr": 0.003,
+          "weight_decay": 0.01,
+          "dropout": 0.0,
+          "experience_weight": 0.75,
+          "rank_weight": 0.15
+        },
+        "seed": 17,
+        "epoch": 48,
+        "validation_ndcg": 0.896915400239021,
+        "validation_hr": 0.35322198271751404,
+        "validation_mse": 0.058839160948991776,
+        "seconds": 0.43919080000341637
+      },
+      {
+        "kind": "mlp",
+        "config": {
+          "hidden": 48,
+          "lr": 0.003,
+          "weight_decay": 0.01,
+          "dropout": 0.1,
+          "experience_weight": 0.0,
+          "rank_weight": 0.4
+        },
+        "seed": 17,
+        "epoch": 87,
+        "validation_ndcg": 0.8916309072565454,
+        "validation_hr": 0.34128880500793457,
+        "validation_mse": 0.05986270681023598,
+        "seconds": 0.4781851000007009
+      },
+      {
+        "kind": "mlp",
+        "config": {
+          "hidden": 96,
+          "lr": 0.003,
+          "weight_decay": 0.01,
+          "dropout": 0.1,
+          "experience_weight": 0.0,
+          "rank_weight": 0.4
+        },
+        "seed": 17,
+        "epoch": 117,
+        "validation_ndcg": 0.8956454404262734,
+        "validation_hr": 0.33412888646125793,
+        "validation_mse": 0.058116257190704346,
+        "seconds": 0.5767564999987371
+      },
+      {
+        "kind": "mlp",
+        "config": {
+          "hidden": 160,
+          "lr": 0.0021,
+          "weight_decay": 0.01,
+          "dropout": 0.0,
+          "experience_weight": 0.75,
+          "rank_weight": 0.15
+        },
+        "seed": 17,
+        "epoch": 57,
+        "validation_ndcg": 0.8967696744752417,
+        "validation_hr": 0.3484486937522888,
+        "validation_mse": 0.05904686823487282,
+        "seconds": 0.4368512000000919
+      },
+      {
+        "kind": "mlp",
+        "config": {
+          "hidden": 160,
+          "lr": 0.0042,
+          "weight_decay": 0.01,
+          "dropout": 0.0,
+          "experience_weight": 0.75,
+          "rank_weight": 0.15
+        },
+        "seed": 17,
+        "epoch": 42,
+        "validation_ndcg": 0.8989136074740597,
+        "validation_hr": 0.343675434589386,
+        "validation_mse": 0.05878642201423645,
+        "seconds": 0.47650679999787826
+      },
+      {
+        "kind": "mlp",
+        "config": {
+          "hidden": 96,
+          "lr": 0.0021,
+          "weight_decay": 0.01,
+          "dropout": 0.1,
+          "experience_weight": 0.0,
+          "rank_weight": 0.4
+        },
+        "seed": 17,
+        "epoch": 222,
+        "validation_ndcg": 0.8949362262398194,
+        "validation_hr": 0.3269689977169037,
+        "validation_mse": 0.058196648955345154,
+        "seconds": 0.8587946999978158
+      },
+      {
+        "kind": "mlp",
+        "config": {
+          "hidden": 96,
+          "lr": 0.0042,
+          "weight_decay": 0.01,
+          "dropout": 0.1,
+          "experience_weight": 0.0,
+          "rank_weight": 0.4
+        },
+        "seed": 17,
+        "epoch": 63,
+        "validation_ndcg": 0.8920556151680076,
+        "validation_hr": 0.35083532333374023,
+        "validation_mse": 0.058964621275663376,
+        "seconds": 0.4101280999966548
+      },
+      {
+        "kind": "mlp",
+        "config": {
+          "hidden": 160,
+          "lr": 0.0021,
+          "weight_decay": 0.01,
+          "dropout": 0.0,
+          "experience_weight": 0.75,
+          "rank_weight": 0.0
+        },
+        "seed": 17,
+        "epoch": 57,
+        "validation_ndcg": 0.8930764999469739,
+        "validation_hr": 0.3150358200073242,
+        "validation_mse": 0.05932162329554558,
+        "seconds": 0.20533789999899454
+      },
+      {
+        "kind": "mlp",
+        "config": {
+          "hidden": 160,
+          "lr": 0.0042,
+          "weight_decay": 0.01,
+          "dropout": 0.0,
+          "experience_weight": 0.75,
+          "rank_weight": 0.0
+        },
+        "seed": 17,
+        "epoch": 48,
+        "validation_ndcg": 0.8955131562472854,
+        "validation_hr": 0.30548927187919617,
+        "validation_mse": 0.05881844088435173,
+        "seconds": 0.20705840000300668
+      }
+    ],
+    "shortlist": [
+      [
+        {
+          "kind": "mlp",
+          "config": {
+            "hidden": 160,
+            "lr": 0.0042,
+            "weight_decay": 0.01,
+            "dropout": 0.0,
+            "experience_weight": 0.75,
+            "rank_weight": 0.15
+          },
+          "seed": 17,
+          "epoch": 42,
+          "validation_ndcg": 0.8989136074740597,
+          "validation_hr": 0.343675434589386,
+          "validation_mse": 0.05878642201423645,
+          "seconds": 0.47650679999787826
+        },
+        {
+          "kind": "mlp",
+          "config": {
+            "hidden": 160,
+            "lr": 0.0042,
+            "weight_decay": 0.01,
+            "dropout": 0.0,
+            "experience_weight": 0.75,
+            "rank_weight": 0.15
+          },
+          "seed": 31,
+          "epoch": 36,
+          "validation_ndcg": 0.8895217466851496,
+          "validation_hr": 0.3245823383331299,
+          "validation_mse": 0.059532999992370605,
+          "seconds": 0.44600500000524335
+        },
+        {
+          "kind": "mlp",
+          "config": {
+            "hidden": 160,
+            "lr": 0.0042,
+            "weight_decay": 0.01,
+            "dropout": 0.0,
+            "experience_weight": 0.75,
+            "rank_weight": 0.15
+          },
+          "seed": 59,
+          "epoch": 42,
+          "validation_ndcg": 0.8935329435805479,
+          "validation_hr": 0.3245823383331299,
+          "validation_mse": 0.05862361565232277,
+          "seconds": 0.45166530000278726
+        }
+      ],
+      [
+        {
+          "kind": "mlp",
+          "config": {
+            "hidden": 160,
+            "lr": 0.003,
+            "weight_decay": 0.01,
+            "dropout": 0.0,
+            "experience_weight": 0.75,
+            "rank_weight": 0.15
+          },
+          "seed": 17,
+          "epoch": 48,
+          "validation_ndcg": 0.896915400239021,
+          "validation_hr": 0.35322198271751404,
+          "validation_mse": 0.058839160948991776,
+          "seconds": 0.43919080000341637
+        },
+        {
+          "kind": "mlp",
+          "config": {
+            "hidden": 160,
+            "lr": 0.003,
+            "weight_decay": 0.01,
+            "dropout": 0.0,
+            "experience_weight": 0.75,
+            "rank_weight": 0.15
+          },
+          "seed": 31,
+          "epoch": 36,
+          "validation_ndcg": 0.8900772285475667,
+          "validation_hr": 0.31980907917022705,
+          "validation_mse": 0.06007854640483856,
+          "seconds": 0.4503144999980577
+        },
+        {
+          "kind": "mlp",
+          "config": {
+            "hidden": 160,
+            "lr": 0.003,
+            "weight_decay": 0.01,
+            "dropout": 0.0,
+            "experience_weight": 0.75,
+            "rank_weight": 0.15
+          },
+          "seed": 59,
+          "epoch": 48,
+          "validation_ndcg": 0.8949845962730019,
+          "validation_hr": 0.3126491904258728,
+          "validation_mse": 0.05878405645489693,
+          "seconds": 0.44035409999924013
+        }
+      ],
+      [
+        {
+          "kind": "mlp",
+          "config": {
+            "hidden": 160,
+            "lr": 0.0021,
+            "weight_decay": 0.01,
+            "dropout": 0.0,
+            "experience_weight": 0.75,
+            "rank_weight": 0.15
+          },
+          "seed": 17,
+          "epoch": 57,
+          "validation_ndcg": 0.8967696744752417,
+          "validation_hr": 0.3484486937522888,
+          "validation_mse": 0.05904686823487282,
+          "seconds": 0.4368512000000919
+        },
+        {
+          "kind": "mlp",
+          "config": {
+            "hidden": 160,
+            "lr": 0.0021,
+            "weight_decay": 0.01,
+            "dropout": 0.0,
+            "experience_weight": 0.75,
+            "rank_weight": 0.15
+          },
+          "seed": 31,
+          "epoch": 48,
+          "validation_ndcg": 0.8884293660949915,
+          "validation_hr": 0.3269689977169037,
+          "validation_mse": 0.059866901487112045,
+          "seconds": 0.43298800000047777
+        },
+        {
+          "kind": "mlp",
+          "config": {
+            "hidden": 160,
+            "lr": 0.0021,
+            "weight_decay": 0.01,
+            "dropout": 0.0,
+            "experience_weight": 0.75,
+            "rank_weight": 0.15
+          },
+          "seed": 59,
+          "epoch": 60,
+          "validation_ndcg": 0.893971956690148,
+          "validation_hr": 0.30548927187919617,
+          "validation_mse": 0.058741964399814606,
+          "seconds": 0.4325556999974651
+        }
+      ],
+      [
+        {
+          "kind": "mlp",
+          "config": {
+            "hidden": 96,
+            "lr": 0.003,
+            "weight_decay": 0.01,
+            "dropout": 0.1,
+            "experience_weight": 0.0,
+            "rank_weight": 0.4
+          },
+          "seed": 17,
+          "epoch": 117,
+          "validation_ndcg": 0.8956454404262734,
+          "validation_hr": 0.33412888646125793,
+          "validation_mse": 0.058116257190704346,
+          "seconds": 0.5767564999987371
+        },
+        {
+          "kind": "mlp",
+          "config": {
+            "hidden": 96,
+            "lr": 0.003,
+            "weight_decay": 0.01,
+            "dropout": 0.1,
+            "experience_weight": 0.0,
+            "rank_weight": 0.4
+          },
+          "seed": 31,
+          "epoch": 48,
+          "validation_ndcg": 0.8919329312371338,
+          "validation_hr": 0.343675434589386,
+          "validation_mse": 0.06013793498277664,
+          "seconds": 0.40861949999816716
+        },
+        {
+          "kind": "mlp",
+          "config": {
+            "hidden": 96,
+            "lr": 0.003,
+            "weight_decay": 0.01,
+            "dropout": 0.1,
+            "experience_weight": 0.0,
+            "rank_weight": 0.4
+          },
+          "seed": 59,
+          "epoch": 123,
+          "validation_ndcg": 0.8925497006674369,
+          "validation_hr": 0.35799524188041687,
+          "validation_mse": 0.05773482844233513,
+          "seconds": 0.5925711000018055
+        }
+      ]
+    ],
+    "chosen_single": {
+      "kind": "mlp",
+      "config": {
+        "hidden": 160,
+        "lr": 0.003,
+        "weight_decay": 0.01,
+        "dropout": 0.0,
+        "experience_weight": 0.75,
+        "rank_weight": 0.15
+      },
+      "seed": 17,
+      "epoch": 48,
+      "validation_ndcg": 0.896915400239021,
+      "validation_hr": 0.35322198271751404,
+      "validation_mse": 0.058839160948991776,
+      "seconds": 0.43919080000341637
+    },
+    "chosen_single_seed_mean_ndcg": 0.8939924083531965,
+    "chosen_ensemble": [
+      {
+        "kind": "mlp",
+        "config": {
+          "hidden": 160,
+          "lr": 0.0042,
+          "weight_decay": 0.01,
+          "dropout": 0.0,
+          "experience_weight": 0.75,
+          "rank_weight": 0.15
+        },
+        "seed": 17,
+        "epoch": 42,
+        "validation_ndcg": 0.8989136074740597,
+        "validation_hr": 0.343675434589386,
+        "validation_mse": 0.05878642201423645,
+        "seconds": 0.47650679999787826
+      },
+      {
+        "kind": "mlp",
+        "config": {
+          "hidden": 160,
+          "lr": 0.0042,
+          "weight_decay": 0.01,
+          "dropout": 0.0,
+          "experience_weight": 0.75,
+          "rank_weight": 0.15
+        },
+        "seed": 31,
+        "epoch": 36,
+        "validation_ndcg": 0.8895217466851496,
+        "validation_hr": 0.3245823383331299,
+        "validation_mse": 0.059532999992370605,
+        "seconds": 0.44600500000524335
+      },
+      {
+        "kind": "mlp",
+        "config": {
+          "hidden": 160,
+          "lr": 0.0042,
+          "weight_decay": 0.01,
+          "dropout": 0.0,
+          "experience_weight": 0.75,
+          "rank_weight": 0.15
+        },
+        "seed": 59,
+        "epoch": 42,
+        "validation_ndcg": 0.8935329435805479,
+        "validation_hr": 0.3245823383331299,
+        "validation_mse": 0.05862361565232277,
+        "seconds": 0.45166530000278726
+      }
+    ],
+    "ensemble_validation": [
+      0.8959627925621354,
+      0.3484486937522888,
+      0.0584719218313694
+    ]
+  }
+}

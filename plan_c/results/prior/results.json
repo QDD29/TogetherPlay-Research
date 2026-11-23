@@ -1,0 +1,14 @@
+{
+  "sum_unmodulated": {
+    "parameters": 9122,
+    "regret": 0.07186,
+    "brier": 0.14098826050758362,
+    "satisfaction_rmse": 0.07550446689128876
+  },
+  "mlp": {
+    "parameters": 30402,
+    "regret": 0.06963499999999999,
+    "brier": 0.1480918526649475,
+    "satisfaction_rmse": 0.06942583620548248
+  }
+}

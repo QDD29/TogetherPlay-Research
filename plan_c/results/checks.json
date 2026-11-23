@@ -1,0 +1,10 @@
+{
+  "new_users": 2900,
+  "independent_test_users": 400,
+  "train_users": 2176,
+  "validation_users": 419,
+  "pilot_users": 18,
+  "fresh_observations": 69371,
+  "fresh_test_observations": 16908,
+  "complete": true
+}

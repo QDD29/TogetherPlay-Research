@@ -1,0 +1,19 @@
+{
+  "pending": {
+    "coordinator": 42534,
+    "player": 119381
+  },
+  "new_cohort_required": {
+    "coordinator": 43500,
+    "player": 121145
+  },
+  "reused_player_and_proposal_calls": 2730,
+  "original_113_observations": 963,
+  "original_113_calls": 2353,
+  "allocated_users": {
+    "train": 2176,
+    "validation": 419,
+    "new_test": 400,
+    "pilot": 18
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "mlp": {
+    "parameters": 9122,
+    "device": "cuda",
+    "peak_allocated_bytes": 232759808,
+    "best_epoch": 137,
+    "validation_mse": 0.05908268690109253,
+    "train_seconds": 8.860050199997204,
+    "rows_per_second": 386574603.1241646,
+    "regret": 0.06909749999999999,
+    "brier": 0.14716960489749908,
+    "validation_regret": 0.07842983316977431,
+    "conditional_satisfaction_rmse": 0.06981092691421509
+  },
+  "sum_unmodulated": {
+    "parameters": 9122,
+    "device": "cuda",
+    "peak_allocated_bytes": 297765888,
+    "best_epoch": 153,
+    "validation_mse": 0.05746973305940628,
+    "train_seconds": 0.5007360999952652,
+    "rows_per_second": 80393312.91520442,
+    "regret": 0.07419749999999999,
+    "brier": 0.14325198531150818,
+    "validation_regret": 0.07880765456329736,
+    "conditional_satisfaction_rmse": 0.0692640095949173
+  }
+}

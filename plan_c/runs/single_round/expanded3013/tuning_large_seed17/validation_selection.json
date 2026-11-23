@@ -1,0 +1,284 @@
+{
+  "seed": 17,
+  "device": "cuda",
+  "phases": [
+    [
+      512,
+      72,
+      6
+    ],
+    [
+      96,
+      180,
+      6
+    ],
+    [
+      24,
+      360,
+      3
+    ]
+  ],
+  "search_seconds": 604.2344094,
+  "models": {
+    "sum_unmodulated": {
+      "single_validation": [
+        0.9060618462135861,
+        0.37470167875289917,
+        -0.06501239538192749
+      ],
+      "product_validation": [
+        0.9053532227048602,
+        0.37231504917144775,
+        -0.06339889764785767
+      ],
+      "ensemble_validation": [
+        0.9099203508692992,
+        0.3794749677181244,
+        0.05850040540099144
+      ],
+      "product_model": {
+        "kind": "sum_unmodulated",
+        "config": {
+          "hidden": 256,
+          "lr": 0.010914869606494904,
+          "weight_decay": 0.22948439419269562,
+          "dropout": 0.43121349811553955,
+          "experience_weight": 1.0533747673034668,
+          "rank_weight": 1.4234658479690552,
+          "rank_temperature": 0.3577834665775299,
+          "target_temperature": 0.09682858735322952,
+          "satisfaction_weight": 0.7282087206840515
+        },
+        "seed": 17,
+        "epoch": 258,
+        "validation_ndcg": 0.9053532227048602,
+        "validation_hr": 0.37231504917144775,
+        "validation_mse": 0.06339889764785767,
+        "seconds": 2.8546236000038334,
+        "epochs_run": 360,
+        "participation_exponent": 1.0
+      },
+      "single_model": {
+        "kind": "sum_unmodulated",
+        "config": {
+          "hidden": 256,
+          "lr": 0.010914869606494904,
+          "weight_decay": 0.22948439419269562,
+          "dropout": 0.43121349811553955,
+          "experience_weight": 1.0533747673034668,
+          "rank_weight": 1.4234658479690552,
+          "rank_temperature": 0.3577834665775299,
+          "target_temperature": 0.09682858735322952,
+          "satisfaction_weight": 0.7282087206840515
+        },
+        "seed": 17,
+        "epoch": 258,
+        "validation_ndcg": 0.9053532227048602,
+        "validation_hr": 0.37231504917144775,
+        "validation_mse": 0.06339889764785767,
+        "seconds": 2.8546236000038334,
+        "epochs_run": 360,
+        "participation_exponent": 1.2
+      },
+      "blend_models": [
+        {
+          "kind": "sum_unmodulated",
+          "config": {
+            "hidden": 256,
+            "lr": 0.010914869606494904,
+            "weight_decay": 0.22948439419269562,
+            "dropout": 0.43121349811553955,
+            "experience_weight": 1.0533747673034668,
+            "rank_weight": 1.4234658479690552,
+            "rank_temperature": 0.3577834665775299,
+            "target_temperature": 0.09682858735322952,
+            "satisfaction_weight": 0.7282087206840515
+          },
+          "seed": 17,
+          "epoch": 258,
+          "validation_ndcg": 0.9053532227048602,
+          "validation_hr": 0.37231504917144775,
+          "validation_mse": 0.06339889764785767,
+          "seconds": 2.8546236000038334,
+          "epochs_run": 360,
+          "participation_exponent": 1.2
+        },
+        {
+          "kind": "sum_unmodulated",
+          "config": {
+            "hidden": 128,
+            "lr": 0.009186618030071259,
+            "weight_decay": 0.19026710093021393,
+            "dropout": 0.0,
+            "experience_weight": 0.0,
+            "rank_weight": 0.7036776542663574,
+            "rank_temperature": 0.2648099362850189,
+            "target_temperature": 0.288143128156662,
+            "satisfaction_weight": 2.3224236965179443
+          },
+          "seed": 17,
+          "epoch": 81,
+          "validation_ndcg": 0.9032636820434534,
+          "validation_hr": 0.3603818714618683,
+          "validation_mse": 0.05931477248668671,
+          "seconds": 1.8377626000001328,
+          "epochs_run": 360,
+          "participation_exponent": 0.85
+        },
+        {
+          "kind": "sum_unmodulated",
+          "config": {
+            "hidden": 48,
+            "lr": 0.008114202904701233,
+            "weight_decay": 0.0014769792556762697,
+            "dropout": 0.1660773754119873,
+            "experience_weight": 0.0,
+            "rank_weight": 0.11912143230438232,
+            "rank_temperature": 0.1694786548614502,
+            "target_temperature": 0.10370676219463348,
+            "satisfaction_weight": 1.9421793222427368
+          },
+          "seed": 17,
+          "epoch": 237,
+          "validation_ndcg": 0.9053038829871382,
+          "validation_hr": 0.3603818714618683,
+          "validation_mse": 0.055882811546325684,
+          "seconds": 1.462998000002699,
+          "epochs_run": 360,
+          "participation_exponent": 2.0
+        }
+      ],
+      "score_calibration_cases": 192
+    },
+    "mlp": {
+      "single_validation": [
+        0.9038226315948564,
+        0.343675434589386,
+        -0.07701684534549713
+      ],
+      "product_validation": [
+        0.9033880696253862,
+        0.3484486937522888,
+        -0.06930043548345566
+      ],
+      "ensemble_validation": [
+        0.9066260731214347,
+        0.35799524188041687,
+        0.056086596101522446
+      ],
+      "product_model": {
+        "kind": "mlp",
+        "config": {
+          "hidden": 256,
+          "lr": 0.010914869606494904,
+          "weight_decay": 0.22948439419269562,
+          "dropout": 0.43121349811553955,
+          "experience_weight": 1.0533747673034668,
+          "rank_weight": 1.4234658479690552,
+          "rank_temperature": 0.3577834665775299,
+          "target_temperature": 0.09682858735322952,
+          "satisfaction_weight": 0.7282087206840515
+        },
+        "seed": 17,
+        "epoch": 228,
+        "validation_ndcg": 0.9033880696253862,
+        "validation_hr": 0.3484486937522888,
+        "validation_mse": 0.06930043548345566,
+        "seconds": 1.5240927999984706,
+        "epochs_run": 360,
+        "participation_exponent": 1.0
+      },
+      "single_model": {
+        "kind": "mlp",
+        "config": {
+          "hidden": 256,
+          "lr": 0.010914869606494904,
+          "weight_decay": 0.22948439419269562,
+          "dropout": 0.43121349811553955,
+          "experience_weight": 1.0533747673034668,
+          "rank_weight": 1.4234658479690552,
+          "rank_temperature": 0.3577834665775299,
+          "target_temperature": 0.09682858735322952,
+          "satisfaction_weight": 0.7282087206840515
+        },
+        "seed": 17,
+        "epoch": 228,
+        "validation_ndcg": 0.9033880696253862,
+        "validation_hr": 0.3484486937522888,
+        "validation_mse": 0.06930043548345566,
+        "seconds": 1.5240927999984706,
+        "epochs_run": 360,
+        "participation_exponent": 2.0
+      },
+      "blend_models": [
+        {
+          "kind": "mlp",
+          "config": {
+            "hidden": 256,
+            "lr": 0.010914869606494904,
+            "weight_decay": 0.22948439419269562,
+            "dropout": 0.43121349811553955,
+            "experience_weight": 1.0533747673034668,
+            "rank_weight": 1.4234658479690552,
+            "rank_temperature": 0.3577834665775299,
+            "target_temperature": 0.09682858735322952,
+            "satisfaction_weight": 0.7282087206840515
+          },
+          "seed": 17,
+          "epoch": 228,
+          "validation_ndcg": 0.9033880696253862,
+          "validation_hr": 0.3484486937522888,
+          "validation_mse": 0.06930043548345566,
+          "seconds": 1.5240927999984706,
+          "epochs_run": 360,
+          "participation_exponent": 2.0
+        },
+        {
+          "kind": "mlp",
+          "config": {
+            "hidden": 96,
+            "lr": 0.004253157414495945,
+            "weight_decay": 0.03241683170199394,
+            "dropout": 0.28872784972190857,
+            "experience_weight": 2.348546028137207,
+            "rank_weight": 1.9382189512252808,
+            "rank_temperature": 0.10678282380104065,
+            "target_temperature": 0.07160759717226028,
+            "satisfaction_weight": 0.9291743636131287
+          },
+          "seed": 17,
+          "epoch": 171,
+          "validation_ndcg": 0.9018241119016656,
+          "validation_hr": 0.33890217542648315,
+          "validation_mse": 0.05793393403291702,
+          "seconds": 1.247043700001086,
+          "epochs_run": 360,
+          "participation_exponent": 0.7
+        },
+        {
+          "kind": "mlp",
+          "config": {
+            "hidden": 160,
+            "lr": 0.007637817412614822,
+            "weight_decay": 0.020807592198252678,
+            "dropout": 0.34046876430511475,
+            "experience_weight": 0.31405165791511536,
+            "rank_weight": 0.465532124042511,
+            "rank_temperature": 0.30917423963546753,
+            "target_temperature": 0.23378737270832062,
+            "satisfaction_weight": 2.6617109775543213
+          },
+          "seed": 17,
+          "epoch": 120,
+          "validation_ndcg": 0.8989504718224526,
+          "validation_hr": 0.3460620641708374,
+          "validation_mse": 0.05755110830068588,
+          "seconds": 1.3391513999958988,
+          "epochs_run": 360,
+          "participation_exponent": 0.5
+        }
+      ],
+      "score_calibration_cases": 192
+    }
+  }
+}
